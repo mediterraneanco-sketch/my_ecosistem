@@ -9,7 +9,15 @@ Official web hub for **Vakhtang Imerlishvili’s International Business Network*
 * **Structured Sections:**
   * **About the Network**
   * **Business Areas** (International Business, Tourism & Hospitality, Investment & Development, Agriculture & Trade, Eco-Tourism, Culture & International Relations)
-  * **Projects & Initiatives** (Chargali Legacy, Africa Forward Insights, Host & Guest, Stumar-Maspinzeli, The Fawn’s Tale, Africarabia)
+  * **Projects & Initiatives:**
+    * **Chargali Legacy** (`https://chargali-legacy.blogspot.com/`)
+    * **Africa Forward Insights** (`https://www.linkedin.com/company/africa-forward-insights/`)
+    * **Host & Guest** (`https://hostandguest21.blogspot.com/`)
+    * **Stumar-Maspinzeli** (`https://stumar-maspinzeli21.blogspot.com/`)
+    * **The Fawn’s Tale** (`https://the-fawns-tale.blogspot.com/`)
+    * **Khmelitsipeli** (`https://mediterraneanco-sketch.github.io/Khmelitsipeli/`)
+    * **Nandi Crest Coffee** (`https://nandicrestcoffee-dev.github.io/`)
+    * **Kenya RiftBloom Exports** (`https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/`)
   * **International Network Partner** (Great Times Travel — Kenya)
   * **Our Vision** & **Contact**
 * **Visual Gallery:** Embedded visual assets showcasing the ecosystem.
