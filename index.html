@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Vakhtang Imerlishvili — Ecosystem Hub (Georgia Heritage, Literary Works & Kenya Agro-Trade)" />
-  <title>Vakhtang Imerlishvili — Ecosystem Hub</title>
+  <meta name="description" content="Vakhtang Imerlishvili's International Business Network — Connecting Nations, Building Partnerships, Creating Opportunities." />
+  <meta name="theme-color" content="#0b0f17" />
+  <title>Vakhtang Imerlishvili | International Business Network</title>
   <style>
     :root {
       --bg: #0b0f17;
@@ -21,61 +22,63 @@
 
     * {
       box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
-      margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Noto Sans Georgian", "Noto Sans Arabic", Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.5;
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1160px, 92%);
+      margin: auto;
     }
 
     .topbar {
       position: sticky;
       top: 0;
-      z-index: 20;
+      z-index: 30;
       backdrop-filter: blur(12px);
       background: rgba(11, 15, 23, 0.9);
       border-bottom: 1px solid var(--border);
-      padding: 16px 24px;
+      padding: 14px 0;
     }
 
     .topbar-inner {
-      max-width: 1240px;
-      margin: 0 auto;
       display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
       align-items: center;
       justify-content: space-between;
-    }
-
-    .brand h1 {
-      margin: 0;
-      font-size: 18px;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-      display: flex;
-      align-items: center;
-      gap: 8px;
+      gap: 16px;
       flex-wrap: wrap;
     }
 
-    .badge {
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--accent);
-      background: rgba(56, 189, 248, 0.12);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      padding: 2px 8px;
-      border-radius: 999px;
+    .brand {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: 0.3px;
     }
 
-    .brand p {
-      margin: 2px 0 0;
-      font-size: 12px;
-      color: var(--muted);
+    .brand small {
+      display: block;
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.6px;
+      margin-top: 2px;
     }
 
     .controls {
@@ -111,34 +114,15 @@
       color: #fff;
     }
 
-    .input {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 8px 12px;
-      border-radius: 8px;
-      font-size: 13px;
-      outline: none;
-    }
-
-    .input:focus {
-      border-color: var(--accent);
-    }
-
-    .search-input {
-      min-width: 210px;
-    }
-
     .btn {
       background: var(--surface-2);
       border: 1px solid var(--border);
       color: var(--text);
-      padding: 8px 12px;
+      padding: 8px 13px;
       border-radius: 8px;
       font-size: 12px;
       font-weight: 600;
       cursor: pointer;
-      text-decoration: none;
       display: inline-flex;
       align-items: center;
       gap: 6px;
@@ -148,6 +132,17 @@
     .btn:hover {
       border-color: var(--accent);
       color: #fff;
+    }
+
+    .btn-accent {
+      background: rgba(56, 189, 248, 0.16);
+      border-color: rgba(56, 189, 248, 0.5);
+      color: #e0f2fe;
+    }
+
+    .btn-accent:hover {
+      background: rgba(56, 189, 248, 0.28);
+      border-color: var(--accent);
     }
 
     .btn-wa {
@@ -162,199 +157,229 @@
       color: #fff;
     }
 
-    .container {
-      max-width: 1240px;
-      margin: 0 auto;
-      padding: 24px;
+    nav {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
     }
 
-    .filters {
+    .nav-inner {
       display: flex;
+      justify-content: center;
+      gap: 24px;
       flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 20px;
+      padding: 11px 0;
     }
 
-    .filter-chip {
-      background: var(--surface);
-      border: 1px solid var(--border);
+    nav a {
       color: var(--muted);
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 12px;
+      font-size: 13px;
       font-weight: 600;
-      cursor: pointer;
+      transition: color 0.15s ease;
     }
 
-    .filter-chip.active,
-    .filter-chip:hover {
-      background: rgba(56, 189, 248, 0.14);
-      border-color: var(--accent);
-      color: var(--text);
-    }
-
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-      gap: 12px;
-      margin-bottom: 24px;
-    }
-
-    .stat-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 14px 16px;
-    }
-
-    .stat-label {
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--muted);
-    }
-
-    .stat-value {
-      font-size: 22px;
-      font-weight: 700;
-      margin-top: 4px;
+    nav a:hover {
       color: var(--accent);
     }
 
-    .groups {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
-      gap: 18px;
-      margin-bottom: 28px;
-    }
-
-    .group-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .group-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
+    .hero {
+      padding: 72px 0 60px;
+      text-align: center;
       border-bottom: 1px solid var(--border);
-      padding-bottom: 10px;
+      background: radial-gradient(circle at top, rgba(56, 189, 248, 0.08), transparent 60%);
     }
 
-    .group-title {
-      margin: 0;
-      font-size: 15px;
+    .hero .eyebrow {
+      color: var(--accent);
+      letter-spacing: 2.5px;
+      font-size: 12px;
+      margin-bottom: 14px;
       font-weight: 700;
     }
 
-    .group-count {
-      font-size: 12px;
-      color: var(--muted);
+    .hero h1 {
+      font-size: clamp(28px, 4.5vw, 48px);
+      line-height: 1.2;
+      margin-bottom: 16px;
+      color: #fff;
     }
 
-    .inbox-item {
-      background: var(--surface-2);
+    .hero .tagline {
+      color: var(--accent-2);
+      font-size: clamp(16px, 2.2vw, 20px);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .hero .regions {
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: 0.8px;
+      margin: 18px auto 28px;
+      max-width: 820px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    section {
+      padding: 58px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      color: #fff;
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .accent-line {
+      width: 60px;
+      height: 3px;
+      background: var(--accent);
+      margin: 12px auto 22px;
+      border-radius: 999px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--muted);
+      max-width: 720px;
+      margin: 0 auto 32px;
+      font-size: 14px;
+    }
+
+    .card-box {
+      max-width: 900px;
+      margin: auto;
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 12px;
+      padding: 28px;
+      border-radius: var(--radius);
+    }
+
+    .founder {
+      color: var(--accent);
+      font-weight: 700;
+      margin-top: 16px;
+      font-size: 14px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      padding: 22px;
+      border-radius: var(--radius);
       display: flex;
       flex-direction: column;
-      gap: 8px;
-    }
-
-    .item-top {
-      display: flex;
-      align-items: flex-start;
       justify-content: space-between;
       gap: 10px;
     }
 
-    .item-title {
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--text);
-      margin: 0;
+    .card h3 {
+      color: #fff;
+      font-size: 17px;
+      margin-bottom: 4px;
     }
 
-    .item-meta {
-      font-size: 11px;
+    .card p {
       color: var(--muted);
-      margin-top: 2px;
+      font-size: 13px;
     }
 
-    .item-url {
-      font-size: 12px;
+    .card a.card-link {
+      display: inline-block;
       color: var(--accent);
-      text-decoration: none;
-      word-break: break-all;
+      font-weight: 600;
+      margin-top: 8px;
+      font-size: 13px;
     }
 
-    .item-url:hover {
+    .card a.card-link:hover {
       text-decoration: underline;
     }
 
-    .item-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      align-items: center;
-      justify-content: space-between;
+    .partner-section {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
     }
 
-    .action-left {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      align-items: center;
-    }
-
-    .mini-btn {
-      background: var(--bg);
+    .partner-card {
+      max-width: 860px;
+      margin: auto;
+      background: var(--surface-2);
       border: 1px solid var(--border);
-      color: var(--muted);
-      padding: 4px 8px;
-      border-radius: 6px;
-      font-size: 11px;
-      cursor: pointer;
+      border-radius: var(--radius);
+      padding: 30px;
+      text-align: center;
     }
 
-    .mini-btn:hover {
-      color: var(--text);
-      border-color: var(--accent);
-    }
-
-    .status-pill {
+    .partner-label {
+      display: inline-block;
+      color: #062016;
+      background: var(--accent-2);
       font-size: 11px;
-      font-weight: 600;
-      padding: 3px 8px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      padding: 4px 12px;
       border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--bg);
+      margin-bottom: 14px;
+    }
+
+    .partner-card h3 {
+      font-size: 24px;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .partner-card p {
       color: var(--muted);
-      white-space: nowrap;
+      margin-bottom: 20px;
+      font-size: 14px;
     }
 
-    .status-pill.active {
-      color: #6ee7b7;
-      border-color: rgba(52, 211, 153, 0.35);
-      background: rgba(52, 211, 153, 0.1);
+    .cooperation {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 10px;
+      text-align: left;
     }
 
-    .status-pill.review {
-      color: #7dd3fc;
-      border-color: rgba(56, 189, 248, 0.35);
-      background: rgba(56, 189, 248, 0.1);
+    .cooperation div {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      color: var(--text);
+      font-size: 13px;
+    }
+
+    .vision-box {
+      max-width: 820px;
+      margin: auto;
+      text-align: center;
+      font-size: 16px;
+      color: var(--muted);
     }
 
     .visual-strip {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 14px;
+      margin-top: 32px;
     }
 
     .visual-card {
@@ -365,7 +390,7 @@
     }
 
     .visual-media {
-      height: 190px;
+      height: 195px;
       background: var(--surface-2);
       overflow: hidden;
     }
@@ -375,6 +400,47 @@
       height: 100%;
       object-fit: cover;
       display: block;
+    }
+
+    .contact-section {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+    }
+
+    .contact-box {
+      max-width: 780px;
+      margin: auto;
+      text-align: center;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    footer {
+      background: #070a10;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      text-align: center;
+      padding: 24px 15px;
+      font-size: 12px;
+    }
+
+    footer strong {
+      color: var(--text);
     }
 
     .toast {
@@ -396,544 +462,566 @@
     .toast.show {
       opacity: 1;
     }
+
+    [dir="rtl"] .cooperation {
+      text-align: right;
+    }
+
+    @media (max-width: 650px) {
+      .topbar-inner {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .nav-inner {
+        gap: 14px;
+      }
+
+      .hero {
+        padding: 52px 0 44px;
+      }
+
+      section {
+        padding: 42px 0;
+      }
+    }
   </style>
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="brand">
-        <h1><span id="appTitle">Vakhtang Imerlishvili — Ecosystem Hub</span> <span class="badge" id="appBadge">HUB</span></h1>
-        <p id="appSubtitle">Georgia Heritage, Literary Works &amp; Kenya Agro-Trade</p>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <div class="brand">
+      VAKHTANG IMERLISHVILI
+      <small>INTERNATIONAL BUSINESS NETWORK</small>
+    </div>
+
+    <div class="controls">
+      <div class="lang-group" role="group" aria-label="Language switcher">
+        <button class="lang-btn active" data-lang="en" onclick="setLanguage('en')" type="button">EN</button>
+        <button class="lang-btn" data-lang="ka" onclick="setLanguage('ka')" type="button">ქარ</button>
+        <button class="lang-btn" data-lang="ar" onclick="setLanguage('ar')" type="button">العربية</button>
+        <button class="lang-btn" data-lang="ru" onclick="setLanguage('ru')" type="button">RU</button>
       </div>
-      <div class="controls">
-        <div class="lang-group" role="group" aria-label="Language switcher">
-          <button class="lang-btn active" data-lang="en" type="button">EN</button>
-          <button class="lang-btn" data-lang="ka" type="button">ქარ</button>
-          <button class="lang-btn" data-lang="ar" type="button">العربية</button>
-        </div>
-        <a class="btn btn-wa" href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer">WhatsApp (+995 599 426 782)</a>
-        <a class="btn" href="mailto:chargalilegacy@gmail.com">chargalilegacy@gmail.com</a>
-        <button id="copyEmailBtn" class="btn" type="button">Copy Email</button>
-        <input id="searchInput" class="input search-input" type="text" placeholder="Search links, projects, channels..." />
+      <a class="btn btn-wa" href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer">WhatsApp (+995 599 426 782)</a>
+      <button id="copyEmailBtn" class="btn" type="button">Copy Email</button>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="container nav-inner">
+    <a href="#about" data-t="navAbout">About</a>
+    <a href="#areas" data-t="navAreas">Business Areas</a>
+    <a href="#projects" data-t="navProjects">Projects</a>
+    <a href="#partners" data-t="navPartners">Partners</a>
+    <a href="#contact" data-t="navContact">Contact</a>
+  </div>
+</nav>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow" data-t="eyebrow">INTERNATIONAL BUSINESS &amp; PARTNERSHIP NETWORK</div>
+      <h1>Vakhtang Imerlishvili’s<br>International Business Network</h1>
+      <p class="tagline" data-t="tagline">Connecting Nations. Building Partnerships. Creating Opportunities.</p>
+      <p class="regions" data-t="regions">GEORGIA · EAST AFRICA · EUROPE · MIDDLE EAST · RUSSIAN-SPEAKING COUNTRIES &amp; REGIONS</p>
+      <div class="hero-buttons">
+        <a href="#about" class="btn btn-accent" data-t="explore">Explore the Network</a>
+        <a href="#contact" class="btn" data-t="connect">Get in Touch</a>
       </div>
     </div>
-  </header>
+  </section>
 
-  <main class="container">
-    <div id="filters" class="filters"></div>
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title" data-t="aboutTitle">About the Network</h2>
+      <div class="accent-line"></div>
+      <div class="card-box">
+        <p data-t="aboutText">
+          Vakhtang Imerlishvili’s International Business Network is an independent
+          platform designed to encourage international business connections,
+          strategic partnerships and cross-border cooperation. The network brings
+          together people, companies, projects and initiatives across different
+          markets, with a focus on Georgia, East Africa, Europe and the Middle East.
+        </p>
+        <p class="founder" data-t="founder">Founder &amp; International Network Coordinator</p>
+      </div>
+    </div>
+  </section>
 
-    <section class="stats">
-      <div class="stat-card">
-        <div id="labelTotal" class="stat-label">Total Links</div>
-        <div id="statTotal" class="stat-value">0</div>
-      </div>
-      <div class="stat-card">
-        <div id="labelActive" class="stat-label">Active / Ready</div>
-        <div id="statActive" class="stat-value">0</div>
-      </div>
-      <div class="stat-card">
-        <div id="labelReview" class="stat-label">Needs Review</div>
-        <div id="statReview" class="stat-value">0</div>
-      </div>
-      <div class="stat-card">
-        <div id="labelVisible" class="stat-label">Visible Now</div>
-        <div id="statVisible" class="stat-value">0</div>
-      </div>
-    </section>
+  <section id="areas">
+    <div class="container">
+      <h2 class="section-title" data-t="areasTitle">Business Areas</h2>
+      <div class="accent-line"></div>
+      <p class="section-subtitle" data-t="areasSubtitle">
+        Connecting ideas and opportunities across industries and international markets.
+      </p>
 
-    <section id="groupsContainer" class="groups"></section>
+      <div class="grid">
+        <article class="card">
+          <h3 data-t="area1">International Business</h3>
+          <p data-t="area1Text">Business development, strategic partnerships and international cooperation.</p>
+        </article>
 
-    <section class="visual-strip" aria-label="Ecosystem Visuals">
-      <article class="visual-card">
-        <div class="visual-media">
-          <img src="./406d655bb8677b473126ff86981e140b.jpg" alt="" />
+        <article class="card">
+          <h3 data-t="area2">Tourism &amp; Hospitality</h3>
+          <p data-t="area2Text">Tourism promotion, travel partnerships and hospitality development.</p>
+        </article>
+
+        <article class="card">
+          <h3 data-t="area3">Investment &amp; Development</h3>
+          <p data-t="area3Text">Connecting projects with investors and strategic business partners.</p>
+        </article>
+
+        <article class="card">
+          <h3 data-t="area4">Agriculture &amp; Trade</h3>
+          <p data-t="area4Text">Agricultural cooperation and international trade opportunities.</p>
+        </article>
+
+        <article class="card">
+          <h3 data-t="area5">Eco-Tourism</h3>
+          <p data-t="area5Text">Sustainable tourism and nature-integrated development.</p>
+        </article>
+
+        <article class="card">
+          <h3 data-t="area6">Culture &amp; International Relations</h3>
+          <p data-t="area6Text">Cultural exchange, dialogue and international connections.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title" data-t="projectsTitle">Projects &amp; Initiatives</h2>
+      <div class="accent-line"></div>
+      <p class="section-subtitle" data-t="projectsSubtitle">
+        A portfolio of initiatives connecting tourism, business, culture and international cooperation.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <div>
+            <h3>Chargali Legacy</h3>
+            <p data-t="chargedesc">Georgia — mountain tourism, eco-tourism, wellness and sustainable regional development.</p>
+          </div>
+          <a class="card-link" href="https://chargali-legacy.blogspot.com/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Africa Forward Insights</h3>
+            <p data-t="africadesc">East African business opportunities and international perspectives.</p>
+          </div>
+          <a class="card-link" href="https://www.linkedin.com/company/africa-forward-insights/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Host &amp; Guest</h3>
+            <p data-t="hostdesc">Hospitality, guest relations and international connections.</p>
+          </div>
+          <a class="card-link" href="https://hostandguest21.blogspot.com/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Stumar-Maspinzeli</h3>
+            <p data-t="stumardesc">Georgian hospitality, traditions and cultural identity.</p>
+          </div>
+          <a class="card-link" href="https://stumar-maspinzeli21.blogspot.com/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>The Fawn’s Tale</h3>
+            <p data-t="fawndesc">Literature, environmental awareness and the relationship between humanity and nature.</p>
+          </div>
+          <a class="card-link" href="https://the-fawns-tale.blogspot.com/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Africarabia</h3>
+            <p data-t="africarabiadesc">Cultural and historical connections between Africa, the Arab world and Georgia.</p>
+          </div>
+          <a class="card-link" href="https://africarabia-imerlishvili.blogspot.com/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+        </article>
+      </div>
+
+      <div class="visual-strip" aria-label="Ecosystem Visuals">
+        <article class="visual-card">
+          <div class="visual-media">
+            <img src="./406d655bb8677b473126ff86981e140b.jpg" alt="" />
+          </div>
+        </article>
+        <article class="visual-card">
+          <div class="visual-media">
+            <img src="./Screenshot_20261104_000131_Photo%20Editor.jpg" alt="" />
+          </div>
+        </article>
+        <article class="visual-card">
+          <div class="visual-media">
+            <img src="./ef9cefa7c0c8281086e5a288ccf3b814.jpg" alt="" />
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="partners" class="partner-section">
+    <div class="container">
+      <h2 class="section-title" data-t="partnersTitle">International Network Partner</h2>
+      <div class="accent-line"></div>
+      <p class="section-subtitle" data-t="partnersSubtitle">
+        Building cooperation through trusted international partnerships.
+      </p>
+
+      <div class="partner-card">
+        <div class="partner-label" data-t="partnerLabel">NETWORK PARTNER · KENYA</div>
+        <h3>Great Times Travel</h3>
+        <p data-t="partnerText">
+          Great Times Travel is a partner of Vakhtang Imerlishvili’s International
+          Business Network. Based in Kenya, the partnership creates opportunities
+          for tourism promotion, travel services and international cooperation.
+        </p>
+        <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer" class="btn btn-accent" data-t="partnerLink">
+          Visit Great Times Travel
+        </a>
+
+        <div class="cooperation">
+          <div data-t="co1">Kenya–Georgia tourism development</div>
+          <div data-t="co2">International travel packages</div>
+          <div data-t="co3">African safari experiences</div>
+          <div data-t="co4">Corporate and group travel</div>
+          <div data-t="co5">International tourism promotion</div>
         </div>
-      </article>
+      </div>
+    </div>
+  </section>
 
-      <article class="visual-card">
-        <div class="visual-media">
-          <img src="./Screenshot_20261104_000131_Photo%20Editor.jpg" alt="" />
+  <section id="vision">
+    <div class="container">
+      <h2 class="section-title" data-t="visionTitle">Our Vision</h2>
+      <div class="accent-line"></div>
+      <p class="vision-box" data-t="visionText">
+        To develop a reliable international business network that connects
+        people, markets, ideas and opportunities. We believe that partnership,
+        mutual trust and international cooperation are essential foundations
+        for sustainable growth and shared success.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2 class="section-title" data-t="contactTitle">Contact</h2>
+      <div class="accent-line"></div>
+      <div class="contact-box">
+        <p data-t="contactText">
+          For business inquiries, partnerships and international cooperation,
+          please get in touch.
+        </p>
+        <div class="contact-links">
+          <a class="btn btn-wa" href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer">WhatsApp (+995 599 426 782)</a>
+          <a class="btn" href="mailto:chargalilegacy@gmail.com">chargalilegacy@gmail.com</a>
+          <a class="btn" href="https://www.linkedin.com/in/vakhtang-imerlishvili-africa/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+          <a class="btn" href="https://maps.app.goo.gl/KbPJifWnDAJzJuyC9" target="_blank" rel="noopener noreferrer">Chargali (Google Maps)</a>
+          <a class="btn" href="https://maps.app.goo.gl/ku9itt4rF3cHwhen6" target="_blank" rel="noopener noreferrer">Nairobi (Google Maps)</a>
         </div>
-      </article>
+      </div>
+    </div>
+  </section>
+</main>
 
-      <article class="visual-card">
-        <div class="visual-media">
-          <img src="./ef9cefa7c0c8281086e5a288ccf3b814.jpg" alt="" />
-        </div>
-      </article>
-    </section>
-  </main>
+<footer>
+  <p><strong>Vakhtang Imerlishvili’s International Business Network</strong></p>
+  <p data-t="footer">International Business · Tourism · Partnership · Development</p>
+  <p>© <span id="year"></span> · <span data-t="rights">All rights reserved.</span></p>
+</footer>
 
-  <div id="toast" class="toast">Copied to clipboard</div>
+<div id="toast" class="toast">Email copied</div>
 
-  <script>
-    const LANG_STORAGE_KEY = "my_ecosystem_hub_lang_v1";
+<script>
+  const LANG_KEY = "vakhtang_network_lang_v1";
 
-    const I18N = {
-      en: {
-        lang: "en",
-        dir: "ltr",
-        pageTitle: "Vakhtang Imerlishvili — Ecosystem Hub",
-        appTitle: "Vakhtang Imerlishvili — Ecosystem Hub",
-        appBadge: "HUB",
-        appSubtitle: "Georgia Heritage, Literary Works & Kenya Agro-Trade",
-        copyEmail: "Copy Email",
-        searchPlaceholder: "Search links, projects, channels...",
-        totalLinks: "Total Links",
-        activeReady: "Active / Ready",
-        needsReview: "Needs Review",
-        visibleNow: "Visible Now",
-        linksSuffix: "links",
-        copyUrl: "Copy URL",
-        openLink: "Open ↗",
-        noMatches: "No matching links found.",
-        toastLinkCopied: "Link copied",
-        toastEmailCopied: "Email copied",
-        toastCopyFailed: "Copy failed",
-        categories: {
-          "All": "All",
-          "Georgia": "Georgia",
-          "Literature": "Literature",
-          "Africa & Trade": "Africa & Trade",
-          "Social": "Social"
-        },
-        statuses: {
-          "Active": "Active",
-          "Review": "Review",
-          "Archive": "Archive"
-        },
-        groups: {
-          "Chargali / Pshavi (Heritage & Investment)": "Chargali / Pshavi (Heritage & Investment)",
-          "Literary Adaptations (Vazha-Pshavela)": "Literary Adaptations (Vazha-Pshavela)",
-          "Mtskheta / Natakhtari (Two Roots)": "Mtskheta / Natakhtari (Two Roots)",
-          "Kenya Agro-Export & Trade (B2B)": "Kenya Agro-Export & Trade (B2B)",
-          "LinkedIn & Instagram": "LinkedIn & Instagram",
-          "Facebook Share Links": "Facebook Share Links"
-        },
-        items: {
-          "cg-web": { title: "Chargali Legacy Official Website", role: "Main landing page & investment offer" },
-          "cg-map": { title: "Chargali Location (Google Maps)", role: "Pshavi, Georgia map pin" },
-          "cg-blog": { title: "Chargali Legacy Blog (Main)", role: "Mobile blog feed" },
-          "cg-blog-page": { title: "Chargali Legacy Blog Page", role: "Secondary blog page" },
-          "lit-hg-ge": { title: "Host and Guest — Georgian Edition", role: "Narrative adaptation hub" },
-          "lit-fawn": { title: "The Fawn's Tale (KA / EN / AR)", role: "Multilingual literary adaptation" },
-          "lit-khmelitsipeli": { title: "Khmelitsipeli", role: "Literary adaptation page" },
-          "tr-main": { title: "Two Roots Natakhtari", role: "Location & project page" },
-          "tr-visit": { title: "Two Roots — Visit Section", role: "Visitor anchor section" },
-          "tr-intl": { title: "Two Roots Natakhtari International", role: "International version" },
-          "ke-coffee": { title: "Nandi Crest Coffee", role: "High-altitude Arabica • FOB/CIF" },
-          "ke-rift-web": { title: "Kenya RiftBloom Exports", role: "Hass Avocado, Roses & Herbs" },
-          "ke-map": { title: "Nairobi Location (Google Maps)", role: "Nairobi, Kenya trade desk location" },
-          "ke-rift-blog": { title: "Kenya RiftBloom Exports Blog", role: "Mobile blog channel" },
-          "ke-share": { title: "Google Shared Link", role: "Shared reference link" },
-          "li-personal": { title: "Vakhtang Imerlishvili (LinkedIn)", role: "Personal executive profile" },
-          "li-chargali": { title: "Chargali Legacy (LinkedIn)", role: "Company page" },
-          "li-africa": { title: "Africa Forward Insights (LinkedIn)", role: "Trade & insights company page" },
-          "ig-chargali": { title: "@tradicioniheritagei.chargali (Instagram)", role: "Chargali & heritage visual feed" },
-          "ig-personal": { title: "@vakhtang.imerlishvili (Instagram)", role: "Personal Instagram" },
-          "fb-1": { title: "Facebook Share Link #1", role: "Facebook share URL" },
-          "fb-2": { title: "Facebook Share Link #2", role: "Facebook share URL" },
-          "fb-3": { title: "Facebook Share Link #3", role: "Facebook share URL" },
-          "fb-4": { title: "Facebook Share Link #4", role: "Facebook share URL" },
-          "fb-5": { title: "Facebook Share Link #5", role: "Facebook share URL" }
-        }
-      },
-      ka: {
-        lang: "ka",
-        dir: "ltr",
-        pageTitle: "ვახტანგ იმერლიშვილი — პროექტებისა და პარტნიორობის ჰაბი",
-        appTitle: "ვახტანგ იმერლიშვილი — პროექტებისა და პარტნიორობის ჰაბი",
-        appBadge: "ჰაბი",
-        appSubtitle: "საქართველოს მემკვიდრეობა, ლიტერატურა და კენიის აგრო-ვაჭრობა",
-        copyEmail: "ელფოსტის კოპირება",
-        searchPlaceholder: "ძიება ბმულებში, პროექტებში, არხებში...",
-        totalLinks: "სულ ბმული",
-        activeReady: "აქტიური / მზად",
-        needsReview: "გადასამოწმებელი",
-        visibleNow: "ახლა ხილული",
-        linksSuffix: "ბმული",
-        copyUrl: "ბმულის კოპირება",
-        openLink: "გახსნა ↗",
-        noMatches: "შესაბამისი ბმული ვერ მოიძებნა.",
-        toastLinkCopied: "ბმული დაკოპირდა",
-        toastEmailCopied: "ელფოსტა დაკოპირდა",
-        toastCopyFailed: "კოპირება ვერ მოხერხდა",
-        categories: {
-          "All": "ყველა",
-          "Georgia": "საქართველო",
-          "Literature": "ლიტერატურა",
-          "Africa & Trade": "აფრიკა და ვაჭრობა",
-          "Social": "სოციალური"
-        },
-        statuses: {
-          "Active": "აქტიური",
-          "Review": "გადასამოწმებელი",
-          "Archive": "არქივი"
-        },
-        groups: {
-          "Chargali / Pshavi (Heritage & Investment)": "ჩარგალი / ფშავი (მემკვიდრეობა და ინვესტიცია)",
-          "Literary Adaptations (Vazha-Pshavela)": "ლიტერატურული ადაპტაციები (ვაჟა-ფშაველა)",
-          "Mtskheta / Natakhtari (Two Roots)": "მცხეთა / ნატახტარი (Two Roots)",
-          "Kenya Agro-Export & Trade (B2B)": "კენიის აგრო-ექსპორტი და ვაჭრობა (B2B)",
-          "LinkedIn & Instagram": "LinkedIn და Instagram",
-          "Facebook Share Links": "Facebook ბმულები"
-        },
-        items: {
-          "cg-web": { title: "Chargali Legacy ოფიციალური საიტი", role: "მთავარი გვერდი და საინვესტიციო შეთავაზება" },
-          "cg-map": { title: "ჩარგლის ლოკაცია (Google Maps)", role: "ფშავი, საქართველო — რუკის წერტილი" },
-          "cg-blog": { title: "Chargali Legacy ბლოგი (მთავარი)", role: "მობილური ბლოგის ლენტი" },
-          "cg-blog-page": { title: "Chargali Legacy ბლოგის გვერდი", role: "დამატებითი ბლოგ-გვერდი" },
-          "lit-hg-ge": { title: "სტუმარ-მასპინძელი — ქართული გამოცემა", role: "თხრობითი ადაპტაციის ჰაბი" },
-          "lit-fawn": { title: "შვლის ნუკრის ნაამბობი (KA / EN / AR)", role: "მრავალენოვანი ლიტერატურული ადაპტაცია" },
-          "lit-khmelitsipeli": { title: "ხმელი წიფელი (Khmelitsipeli)", role: "ლიტერატურული ადაპტაციის გვერდი" },
-          "tr-main": { title: "Two Roots ნატახტარი", role: "ლოკაციისა და პროექტის გვერდი" },
-          "tr-visit": { title: "Two Roots — სტუმრობის სექცია", role: "ვიზიტორის სექცია" },
-          "tr-intl": { title: "Two Roots ნატახტარი საერთაშორისო", role: "საერთაშორისო ვერსია" },
-          "ke-coffee": { title: "Nandi Crest Coffee", role: "მაღალმთიანი არაბიკა • FOB/CIF" },
-          "ke-rift-web": { title: "Kenya RiftBloom Exports", role: "ჰას ავოკადო, ვარდები და მწვანილი" },
-          "ke-map": { title: "ნაირობის ლოკაცია (Google Maps)", role: "ნაირობი, კენია — სავაჭრო ლოკაცია" },
-          "ke-rift-blog": { title: "Kenya RiftBloom Exports ბლოგი", role: "მობილური ბლოგის არხი" },
-          "ke-share": { title: "Google გაზიარებული ბმული", role: "საერთო საცნობარო ბმული" },
-          "li-personal": { title: "ვახტანგ იმერლიშვილი (LinkedIn)", role: "პირადი პროფილი" },
-          "li-chargali": { title: "Chargali Legacy (LinkedIn)", role: "კომპანიის გვერდი" },
-          "li-africa": { title: "Africa Forward Insights (LinkedIn)", role: "ვაჭრობისა და ანალიტიკის გვერდი" },
-          "ig-chargali": { title: "@tradicioniheritagei.chargali (Instagram)", role: "ჩარგლისა და მემკვიდრეობის გვერდი" },
-          "ig-personal": { title: "@vakhtang.imerlishvili (Instagram)", role: "პირადი Instagram" },
-          "fb-1": { title: "Facebook გაზიარებული ბმული #1", role: "Facebook ბმული" },
-          "fb-2": { title: "Facebook გაზიარებული ბმული #2", role: "Facebook ბმული" },
-          "fb-3": { title: "Facebook გაზიარებული ბმული #3", role: "Facebook ბმული" },
-          "fb-4": { title: "Facebook გაზიარებული ბმული #4", role: "Facebook ბმული" },
-          "fb-5": { title: "Facebook გაზიარებული ბმული #5", role: "Facebook ბმული" }
-        }
-      },
-      ar: {
-        lang: "ar",
-        dir: "rtl",
-        pageTitle: "فاختانغ إيمرليشفيلي — منصة المشاريع والتراث",
-        appTitle: "فاختانغ إيمرليشفيلي — منصة المشاريع والتراث",
-        appBadge: "المركز",
-        appSubtitle: "تراث جورجيا والأعمال الأدبية وتجارة كينيا الزراعية",
-        copyEmail: "نسخ البريد",
-        searchPlaceholder: "ابحث في الروابط والمشاريع والقنوات...",
-        totalLinks: "إجمالي الروابط",
-        activeReady: "نشط / جاهز",
-        needsReview: "يحتاج مراجعة",
-        visibleNow: "الظاهر الآن",
-        linksSuffix: "روابط",
-        copyUrl: "نسخ الرابط",
-        openLink: "فتح ↗",
-        noMatches: "لم يتم العثور على روابط مطابقة.",
-        toastLinkCopied: "تم نسخ الرابط",
-        toastEmailCopied: "تم نسخ البريد الإلكتروني",
-        toastCopyFailed: "فشل النسخ",
-        categories: {
-          "All": "الكل",
-          "Georgia": "جورجيا",
-          "Literature": "الأدب",
-          "Africa & Trade": "أفريقيا والتجارة",
-          "Social": "التواصل الاجتماعي"
-        },
-        statuses: {
-          "Active": "نشط",
-          "Review": "مراجعة",
-          "Archive": "أرشيف"
-        },
-        groups: {
-          "Chargali / Pshavi (Heritage & Investment)": "شارغالي / بشافي (التراث والاستثمار)",
-          "Literary Adaptations (Vazha-Pshavela)": "الاقتباسات الأدبية (فاجا بشافيلا)",
-          "Mtskheta / Natakhtari (Two Roots)": "متسخيتا / ناتاختاري (Two Roots)",
-          "Kenya Agro-Export & Trade (B2B)": "التصدير الزراعي والتجارة في كينيا (B2B)",
-          "LinkedIn & Instagram": "لينكدإن وإنستغرام",
-          "Facebook Share Links": "روابط فيسبوك"
-        },
-        items: {
-          "cg-web": { title: "الموقع الرسمي Chargali Legacy", role: "الصفحة الرئيسية والعرض الاستثماري" },
-          "cg-map": { title: "موقع شارغالي (خرائط جوجل)", role: "بشافي، جورجيا — موقع الخريطة" },
-          "cg-blog": { title: "مدونة Chargali Legacy (الرئيسية)", role: "خلاصة المدونة للجوال" },
-          "cg-blog-page": { title: "صفحة مدونة Chargali Legacy", role: "صفحة مدونة إضافية" },
-          "lit-hg-ge": { title: "الضيف والمضيف — النسخة الجورجية", role: "منصة الاقتباس السردي" },
-          "lit-fawn": { title: "حكاية الظبي الصغير (KA / EN / AR)", role: "اقتباس أدبي متعدد اللغات" },
-          "lit-khmelitsipeli": { title: "خميليتسيبيلي (Khmelitsipeli)", role: "صفحة اقتباس أدبي" },
-          "tr-main": { title: "Two Roots ناتاختاري", role: "صفحة الموقع والمشروع" },
-          "tr-visit": { title: "Two Roots — قسم الزيارة", role: "قسم الزوار" },
-          "tr-intl": { title: "Two Roots ناتاختاري الدولية", role: "النسخة الدولية" },
-          "ke-coffee": { title: "Nandi Crest Coffee", role: "بن أرابيكا مرتفعات • FOB/CIF" },
-          "ke-rift-web": { title: "Kenya RiftBloom Exports", role: "أفوكادو هاس، ورود وأعشاب" },
-          "ke-map": { title: "موقع نيروبي (خرائط جوجل)", role: "نيروبي، كينيا — موقع التجارة" },
-          "ke-rift-blog": { title: "مدونة Kenya RiftBloom Exports", role: "قناة مدونة للجوال" },
-          "ke-share": { title: "رابط جوجل المشارك", role: "رابط مرجعي مشترك" },
-          "li-personal": { title: "فاختانغ إيمرليشفيلي (لينكدإن)", role: "الملف الشخصي" },
-          "li-chargali": { title: "Chargali Legacy (لينكدإن)", role: "صفحة الشركة" },
-          "li-africa": { title: "Africa Forward Insights (لينكدإن)", role: "صفحة التجارة والتحليلات" },
-          "ig-chargali": { title: "@tradicioniheritagei.chargali (إنستغرام)", role: "حساب التراث وشارغالي" },
-          "ig-personal": { title: "@vakhtang.imerlishvili (إنستغرام)", role: "إنستغرام الشخصي" },
-          "fb-1": { title: "رابط مشاركة فيسبوك #1", role: "رابط فيسبوك" },
-          "fb-2": { title: "رابط مشاركة فيسبوك #2", role: "رابط فيسبوك" },
-          "fb-3": { title: "رابط مشاركة فيسبوك #3", role: "رابط فيسبوك" },
-          "fb-4": { title: "رابط مشاركة فيسبوك #4", role: "رابط فيسبوك" },
-          "fb-5": { title: "رابط مشاركة فيسبوك #5", role: "رابط فيسبوك" }
-        }
-      }
-    };
-
-    const GROUPS = [
-      {
-        group: "Chargali / Pshavi (Heritage & Investment)",
-        category: "Georgia",
-        items: [
-          { id: "cg-web", title: "Chargali Legacy Official Website", role: "Main landing page & investment offer", url: "https://chargalilegacy.github.io/", status: "Active" },
-          { id: "cg-map", title: "Chargali Location (Google Maps)", role: "Pshavi, Georgia map pin", url: "https://maps.app.goo.gl/KbPJifWnDAJzJuyC9", status: "Active" },
-          { id: "cg-blog", title: "Chargali Legacy Blog (Main)", role: "Mobile blog feed", url: "https://chargali-legacy.blogspot.com/?m=1", status: "Review" },
-          { id: "cg-blog-page", title: "Chargali Legacy Blog Page", role: "Secondary blog page", url: "https://chargali-legacy.blogspot.com/p/blog-page.html?m=1", status: "Review" }
-        ]
-      },
-      {
-        group: "Literary Adaptations (Vazha-Pshavela)",
-        category: "Literature",
-        items: [
-          { id: "lit-hg-ge", title: "Host and Guest — Georgian Edition", role: "Narrative adaptation hub", url: "https://mediterraneanco-sketch.github.io/hg/ge.html", status: "Active" },
-          { id: "lit-fawn", title: "The Fawn's Tale (KA / EN / AR)", role: "Multilingual literary adaptation", url: "https://mediterraneanco-sketch.github.io/fawns-tale/", status: "Active" },
-          { id: "lit-khmelitsipeli", title: "Khmelitsipeli", role: "Literary adaptation page", url: "https://mediterraneanco-sketch.github.io/Khmelitsipeli/", status: "Active" }
-        ]
-      },
-      {
-        group: "Mtskheta / Natakhtari (Two Roots)",
-        category: "Georgia",
-        items: [
-          { id: "tr-main", title: "Two Roots Natakhtari", role: "Location & project page", url: "https://two-roots-mtskheta.github.io/two-roots-natakhtari/", status: "Review" },
-          { id: "tr-visit", title: "Two Roots — Visit Section", role: "Visitor anchor section", url: "https://two-roots-mtskheta.github.io/#visit", status: "Review" },
-          { id: "tr-intl", title: "Two Roots Natakhtari International", role: "International version", url: "https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/", status: "Review" }
-        ]
-      },
-      {
-        group: "Kenya Agro-Export & Trade (B2B)",
-        category: "Africa & Trade",
-        items: [
-          { id: "ke-coffee", title: "Nandi Crest Coffee", role: "High-altitude Arabica • FOB/CIF", url: "https://nandicrestcoffee-dev.github.io/", status: "Active" },
-          { id: "ke-rift-web", title: "Kenya RiftBloom Exports", role: "Hass Avocado, Roses & Herbs", url: "https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/", status: "Active" },
-          { id: "ke-map", title: "Nairobi Location (Google Maps)", role: "Nairobi, Kenya trade desk location", url: "https://maps.app.goo.gl/ku9itt4rF3cHwhen6", status: "Active" },
-          { id: "ke-rift-blog", title: "Kenya RiftBloom Exports Blog", role: "Mobile blog channel", url: "https://kenyariftbloomexports.blogspot.com/?m=1", status: "Review" },
-          { id: "ke-share", title: "Google Shared Link", role: "Shared reference link", url: "https://share.google/LP47N4QW7ywd0U2h5", status: "Review" }
-        ]
-      },
-      {
-        group: "LinkedIn & Instagram",
-        category: "Social",
-        items: [
-          { id: "li-personal", title: "Vakhtang Imerlishvili (LinkedIn)", role: "Personal executive profile", url: "https://www.linkedin.com/in/vakhtang-imerlishvili-africa?utm_source=share_via&utm_content=profile&utm_medium=member_android", status: "Active" },
-          { id: "li-chargali", title: "Chargali Legacy (LinkedIn)", role: "Company page", url: "https://www.linkedin.com/company/chargali-legacy/", status: "Active" },
-          { id: "li-africa", title: "Africa Forward Insights (LinkedIn)", role: "Trade & insights company page", url: "https://www.linkedin.com/company/africa-forward-insights/", status: "Active" },
-          { id: "ig-chargali", title: "@tradicioniheritagei.chargali (Instagram)", role: "Chargali & heritage visual feed", url: "https://www.instagram.com/tradicioniheritagei.chargali?fqnt=ejZvazd3OXVwd2Js", status: "Active" },
-          { id: "ig-personal", title: "@vakhtang.imerlishvili (Instagram)", role: "Personal Instagram", url: "https://www.instagram.com/vakhtang.imerlishvili?bqrl=b2poNnIzaXV4djA2", status: "Active" }
-        ]
-      },
-      {
-        group: "Facebook Share Links",
-        category: "Social",
-        items: [
-          { id: "fb-1", title: "Facebook Share Link #1", role: "Facebook share URL", url: "https://www.facebook.com/share/1A8zo9DzTk/", status: "Review" },
-          { id: "fb-2", title: "Facebook Share Link #2", role: "Facebook share URL", url: "https://www.facebook.com/share/1ChcZEmuts/", status: "Review" },
-          { id: "fb-3", title: "Facebook Share Link #3", role: "Facebook share URL", url: "https://www.facebook.com/share/1EEJMa4r5w/", status: "Review" },
-          { id: "fb-4", title: "Facebook Share Link #4", role: "Facebook share URL", url: "https://www.facebook.com/share/1EnVD8Wo1L/", status: "Review" },
-          { id: "fb-5", title: "Facebook Share Link #5", role: "Facebook share URL", url: "https://www.facebook.com/share/1WfBSYV9a4/", status: "Review" }
-        ]
-      }
-    ];
-
-    const categories = ["All", "Georgia", "Literature", "Africa & Trade", "Social"];
-    let activeCategory = "All";
-    let searchQuery = "";
-    let currentLang = loadLang();
-
-    function loadLang() {
-      try {
-        const saved = localStorage.getItem(LANG_STORAGE_KEY);
-        return ["en", "ka", "ar"].includes(saved) ? saved : "en";
-      } catch {
-        return "en";
-      }
+  const translations = {
+    en: {
+      dir: "ltr",
+      copyEmail: "Copy Email",
+      toastEmailCopied: "Email copied",
+      navAbout: "About",
+      navAreas: "Business Areas",
+      navProjects: "Projects",
+      navPartners: "Partners",
+      navContact: "Contact",
+      eyebrow: "INTERNATIONAL BUSINESS & PARTNERSHIP NETWORK",
+      tagline: "Connecting Nations. Building Partnerships. Creating Opportunities.",
+      regions: "GEORGIA · EAST AFRICA · EUROPE · MIDDLE EAST · RUSSIAN-SPEAKING COUNTRIES & REGIONS",
+      explore: "Explore the Network",
+      connect: "Get in Touch",
+      aboutTitle: "About the Network",
+      aboutText: "Vakhtang Imerlishvili’s International Business Network is an independent platform designed to encourage international business connections, strategic partnerships and cross-border cooperation. The network brings together people, companies, projects and initiatives across different markets, with a focus on Georgia, East Africa, Europe and the Middle East.",
+      founder: "Founder & International Network Coordinator",
+      areasTitle: "Business Areas",
+      areasSubtitle: "Connecting ideas and opportunities across industries and international markets.",
+      area1: "International Business",
+      area1Text: "Business development, strategic partnerships and international cooperation.",
+      area2: "Tourism & Hospitality",
+      area2Text: "Tourism promotion, travel partnerships and hospitality development.",
+      area3: "Investment & Development",
+      area3Text: "Connecting projects with investors and strategic business partners.",
+      area4: "Agriculture & Trade",
+      area4Text: "Agricultural cooperation and international trade opportunities.",
+      area5: "Eco-Tourism",
+      area5Text: "Sustainable tourism and nature-integrated development.",
+      area6: "Culture & International Relations",
+      area6Text: "Cultural exchange, dialogue and international connections.",
+      projectsTitle: "Projects & Initiatives",
+      projectsSubtitle: "A portfolio of initiatives connecting tourism, business, culture and international cooperation.",
+      chargedesc: "Georgia — mountain tourism, eco-tourism, wellness and sustainable regional development.",
+      africadesc: "East African business opportunities and international perspectives.",
+      hostdesc: "Hospitality, guest relations and international connections.",
+      stumardesc: "Georgian hospitality, traditions and cultural identity.",
+      fawndesc: "Literature, environmental awareness and the relationship between humanity and nature.",
+      africarabiadesc: "Cultural and historical connections between Africa, the Arab world and Georgia.",
+      projectLink: "Visit Project →",
+      partnersTitle: "International Network Partner",
+      partnersSubtitle: "Building cooperation through trusted international partnerships.",
+      partnerLabel: "NETWORK PARTNER · KENYA",
+      partnerText: "Great Times Travel is a partner of Vakhtang Imerlishvili’s International Business Network. Based in Kenya, the partnership creates opportunities for tourism promotion, travel services and international cooperation.",
+      partnerLink: "Visit Great Times Travel",
+      co1: "Kenya–Georgia tourism development",
+      co2: "International travel packages",
+      co3: "African safari experiences",
+      co4: "Corporate and group travel",
+      co5: "International tourism promotion",
+      visionTitle: "Our Vision",
+      visionText: "To develop a reliable international business network that connects people, markets, ideas and opportunities. We believe that partnership, mutual trust and international cooperation are essential foundations for sustainable growth and shared success.",
+      contactTitle: "Contact",
+      contactText: "For business inquiries, partnerships and international cooperation, please get in touch.",
+      footer: "International Business · Tourism · Partnership · Development",
+      rights: "All rights reserved."
+    },
+    ka: {
+      dir: "ltr",
+      copyEmail: "ელფოსტის კოპირება",
+      toastEmailCopied: "ელფოსტა დაკოპირდა",
+      navAbout: "ჩვენ შესახებ",
+      navAreas: "საქმიანობის სფეროები",
+      navProjects: "პროექტები",
+      navPartners: "პარტნიორები",
+      navContact: "კონტაქტი",
+      eyebrow: "საერთაშორისო ბიზნესისა და პარტნიორობის ქსელი",
+      tagline: "ქვეყნების დაკავშირება. პარტნიორობის განვითარება. შესაძლებლობების შექმნა.",
+      regions: "საქართველო · აღმოსავლეთ აფრიკა · ევროპა · ახლო აღმოსავლეთი · რუსულენოვანი ქვეყნები და რეგიონები",
+      explore: "გაეცანით ქსელს",
+      connect: "დაგვიკავშირდით",
+      aboutTitle: "ქსელის შესახებ",
+      aboutText: "ვახტანგ იმერლიშვილის საერთაშორისო ბიზნესქსელი დამოუკიდებელი პლატფორმაა, რომლის მიზანია საერთაშორისო საქმიანი კავშირების, სტრატეგიული პარტნიორობისა და ქვეყნებს შორის თანამშრომლობის ხელშეწყობა. ქსელი აერთიანებს ადამიანებს, კომპანიებს, პროექტებსა და ინიციატივებს სხვადასხვა ბაზარზე. მისი ძირითადი გეოგრაფიული მიმართულებებია საქართველო, აღმოსავლეთ აფრიკა, ევროპა და ახლო აღმოსავლეთი.",
+      founder: "დამფუძნებელი და საერთაშორისო ქსელის კოორდინატორი",
+      areasTitle: "საქმიანობის სფეროები",
+      areasSubtitle: "იდეებისა და შესაძლებლობების დაკავშირება სხვადასხვა სექტორსა და საერთაშორისო ბაზარზე.",
+      area1: "საერთაშორისო ბიზნესი",
+      area1Text: "ბიზნესის განვითარება, სტრატეგიული პარტნიორობა და საერთაშორისო თანამშრომლობა.",
+      area2: "ტურიზმი და სტუმარმასპინძლობა",
+      area2Text: "ტურისტული მიმართულებების პოპულარიზაცია, სამოგზაურო პარტნიორობა და სტუმარმასპინძლობის განვითარება.",
+      area3: "ინვესტიციები და განვითარება",
+      area3Text: "პროექტების დაკავშირება ინვესტორებთან და სტრატეგიულ ბიზნესპარტნიორებთან.",
+      area4: "სოფლის მეურნეობა და ვაჭრობა",
+      area4Text: "აგრარული თანამშრომლობა და საერთაშორისო ვაჭრობის შესაძლებლობები.",
+      area5: "ეკოტურიზმი",
+      area5Text: "მდგრადი ტურიზმი და ბუნებასთან ჰარმონიული განვითარება.",
+      area6: "კულტურა და საერთაშორისო ურთიერთობები",
+      area6Text: "კულტურული გაცვლა, დიალოგი და საერთაშორისო კავშირები.",
+      projectsTitle: "პროექტები და ინიციატივები",
+      projectsSubtitle: "ინიციატივები, რომლებიც აერთიანებს ტურიზმს, ბიზნესს, კულტურასა და საერთაშორისო თანამშრომლობას.",
+      chargedesc: "საქართველო — სამთო ტურიზმი, ეკოტურიზმი, ველნესი და მდგრადი რეგიონული განვითარება.",
+      africadesc: "აღმოსავლეთ აფრიკის ბიზნესშესაძლებლობები და საერთაშორისო პერსპექტივები.",
+      hostdesc: "სტუმარმასპინძლობა, სტუმრებთან ურთიერთობა და საერთაშორისო კავშირები.",
+      stumardesc: "ქართული სტუმარმასპინძლობა, ტრადიციები და კულტურული თვითმყოფადობა.",
+      fawndesc: "ლიტერატურა, გარემოსდაცვითი ცნობიერება და ადამიანის ურთიერთობა ბუნებასთან.",
+      africarabiadesc: "კულტურული და ისტორიული კავშირები აფრიკას, არაბულ სამყაროსა და საქართველოს შორის.",
+      projectLink: "პროექტის ნახვა →",
+      partnersTitle: "საერთაშორისო ქსელის პარტნიორი",
+      partnersSubtitle: "თანამშრომლობა სანდო საერთაშორისო პარტნიორობის საფუძველზე.",
+      partnerLabel: "ქსელის პარტნიორი · კენია",
+      partnerText: "Great Times Travel ვახტანგ იმერლიშვილის საერთაშორისო ბიზნესქსელის პარტნიორია. კენიაში მოქმედი ეს პარტნიორობა ქმნის შესაძლებლობებს ტურიზმის პოპულარიზაციის, სამოგზაურო მომსახურებისა და საერთაშორისო თანამშრომლობის განვითარებისთვის.",
+      partnerLink: "ეწვიეთ Great Times Travel-ს",
+      co1: "კენია-საქართველოს ტურიზმის განვითარება",
+      co2: "საერთაშორისო ტურისტული პაკეტები",
+      co3: "აფრიკული საფარი ტურები",
+      co4: "კორპორაციული და ჯგუფური მოგზაურობა",
+      co5: "საერთაშორისო ტურიზმის პოპულარიზაცია",
+      visionTitle: "ჩვენი ხედვა",
+      visionText: "ჩვენი მიზანია სანდო საერთაშორისო ბიზნესქსელის განვითარება, რომელიც დააკავშირებს ადამიანებს, ბაზრებს, იდეებსა და შესაძლებლობებს. გვჯერა, რომ პარტნიორობა, ურთიერთნდობა და საერთაშორისო თანამშრომლობა მდგრადი ზრდისა და საერთო წარმატების საფუძველია.",
+      contactTitle: "კონტაქტი",
+      contactText: "საქმიანი შეკითხვების, პარტნიორობისა და საერთაშორისო თანამშრომლობის საკითხებზე დაგვიკავშირდით.",
+      footer: "საერთაშორისო ბიზნესი · ტურიზმი · პარტნიორობა · განვითარება",
+      rights: "ყველა უფლება დაცულია."
+    },
+    ar: {
+      dir: "rtl",
+      copyEmail: "نسخ البريد",
+      toastEmailCopied: "تم نسخ البريد الإلكتروني",
+      navAbout: "نبذة عنا",
+      navAreas: "مجالات العمل",
+      navProjects: "المشاريع",
+      navPartners: "الشركاء",
+      navContact: "اتصل بنا",
+      eyebrow: "شبكة الأعمال والشراكات الدولية",
+      tagline: "ربط الدول. بناء الشراكات. خلق الفرص.",
+      regions: "جورجيا · شرق أفريقيا · أوروبا · الشرق الأوسط · البلدان والمناطق الناطقة بالروسية",
+      explore: "استكشف الشبكة",
+      connect: "تواصل معنا",
+      aboutTitle: "نبذة عن الشبكة",
+      aboutText: "شبكة الأعمال الدولية لفاختانغ إيميرليشفيلي هي منصة مستقلة تهدف إلى تعزيز العلاقات التجارية الدولية والشراكات الاستراتيجية والتعاون عبر الحدود. تجمع الشبكة بين الأفراد والشركات والمشاريع والمبادرات في أسواق مختلفة، مع التركيز على جورجيا وشرق أفريقيا وأوروبا والشرق الأوسط.",
+      founder: "المؤسس ومنسق الشبكة الدولية",
+      areasTitle: "مجالات العمل",
+      areasSubtitle: "ربط الأفكار والفرص عبر القطاعات والأسواق الدولية.",
+      area1: "الأعمال الدولية",
+      area1Text: "تطوير الأعمال والشراكات الاستراتيجية والتعاون الدولي.",
+      area2: "السياحة والضيافة",
+      area2Text: "الترويج السياحي وشراكات السفر وتطوير قطاع الضيافة.",
+      area3: "الاستثمار والتنمية",
+      area3Text: "ربط المشاريع بالمستثمرين والشركاء التجاريين الاستراتيجيين.",
+      area4: "الزراعة والتجارة",
+      area4Text: "التعاون الزراعي وفرص التجارة الدولية.",
+      area5: "السياحة البيئية",
+      area5Text: "السياحة المستدامة والتنمية المتكاملة مع الطبيعة.",
+      area6: "الثقافة والعلاقات الدولية",
+      area6Text: "التبادل الثقافي والحوار والروابط الدولية.",
+      projectsTitle: "المشاريع والمبادرات",
+      projectsSubtitle: "مجموعة من المبادرات التي تربط السياحة والأعمال والثقافة والتعاون الدولي.",
+      chargedesc: "جورجيا — السياحة الجبلية والسياحة البيئية والعافية والتنمية الإقليمية المستدامة.",
+      africadesc: "فرص الأعمال في شرق أفريقيا وآفاق التعاون الدولي.",
+      hostdesc: "الضيافة والعلاقات مع الضيوف والروابط الدولية.",
+      stumardesc: "الضيافة الجورجية والتقاليد والهوية الثقافية.",
+      fawndesc: "الأدب والوعي البيئي والعلاقة بين الإنسان والطبيعة.",
+      africarabiadesc: "روابط ثقافية وتاريخية بين أفريقيا والعالم العربي وجورجيا.",
+      projectLink: "زيارة المشروع ←",
+      partnersTitle: "شريك الشبكة الدولية",
+      partnersSubtitle: "بناء التعاون من خلال شراكات دولية موثوقة.",
+      partnerLabel: "شريك الشبكة · كينيا",
+      partnerText: "تُعد Great Times Travel شريكاً في شبكة الأعمال الدولية لفاختانغ إيميرليشفيلي. وتوفر هذه الشراكة، التي تعمل في كينيا، فرصاً للترويج السياحي وخدمات السفر والتعاون الدولي.",
+      partnerLink: "زيارة Great Times Travel",
+      co1: "تطوير السياحة بين كينيا وجورجيا",
+      co2: "برامج سفر دولية",
+      co3: "تجارب رحلات السفاري الأفريقية",
+      co4: "السفر المؤسسي والجماعي",
+      co5: "الترويج للسياحة الدولية",
+      visionTitle: "رؤيتنا",
+      visionText: "نسعى إلى تطوير شبكة أعمال دولية موثوقة تربط الناس والأسواق والأفكار والفرص. ونؤمن بأن الشراكة والثقة المتبادلة والتعاون الدولي هي أسس النمو المستدام والنجاح المشترك.",
+      contactTitle: "اتصل بنا",
+      contactText: "للاستفسارات التجارية والشراكات والتعاون الدولي، يرجى التواصل معنا.",
+      footer: "الأعمال الدولية · السياحة · الشراكة · التنمية",
+      rights: "جميع الحقوق محفوظة."
+    },
+    ru: {
+      dir: "ltr",
+      copyEmail: "Копировать Email",
+      toastEmailCopied: "Email скопирован",
+      navAbout: "О сети",
+      navAreas: "Направления деятельности",
+      navProjects: "Проекты",
+      navPartners: "Партнёры",
+      navContact: "Контакты",
+      eyebrow: "МЕЖДУНАРОДНАЯ ДЕЛОВАЯ СЕТЬ",
+      tagline: "Объединяем страны. Развиваем партнёрство. Создаём возможности.",
+      regions: "ГРУЗИЯ · ВОСТОЧНАЯ АФРИКА · ЕВРОПА · БЛИЖНИЙ ВОСТОК · РУССКОЯЗЫЧНЫЕ СТРАНЫ И РЕГИОНЫ",
+      explore: "О сети",
+      connect: "Связаться",
+      aboutTitle: "О сети",
+      aboutText: "Международная деловая сеть Вахтанга Имерлишвили — независимая платформа для развития международных деловых связей, стратегического партнёрства и трансграничного сотрудничества. Сеть объединяет людей, компании, проекты и инициативы на различных рынках. Основные географические направления — Грузия, Восточная Африка, Европа и Ближний Восток.",
+      founder: "Основатель и координатор международной сети",
+      areasTitle: "Направления деятельности",
+      areasSubtitle: "Объединение идей и возможностей в различных отраслях и на международных рынках.",
+      area1: "Международный бизнес",
+      area1Text: "Развитие бизнеса, стратегическое партнёрство и международное сотрудничество.",
+      area2: "Туризм и гостеприимство",
+      area2Text: "Продвижение туристических направлений, партнёрство в сфере путешествий и развитие гостеприимства.",
+      area3: "Инвестиции и развитие",
+      area3Text: "Связь проектов с инвесторами и стратегическими деловыми партнёрами.",
+      area4: "Сельское хозяйство и торговля",
+      area4Text: "Сотрудничество в аграрной сфере и возможности международной торговли.",
+      area5: "Экотуризм",
+      area5Text: "Устойчивый туризм и развитие в гармонии с природой.",
+      area6: "Культура и международные отношения",
+      area6Text: "Культурный обмен, диалог и международные связи.",
+      projectsTitle: "Проекты и инициативы",
+      projectsSubtitle: "Инициативы, объединяющие туризм, бизнес, культуру и международное сотрудничество.",
+      chargedesc: "Грузия — горный туризм, экотуризм, велнес и устойчивое региональное развитие.",
+      africadesc: "Деловые возможности Восточной Африки и международные перспективы.",
+      hostdesc: "Гостеприимство, взаимодействие с гостями и международные связи.",
+      stumardesc: "Грузинское гостеприимство, традиции и культурная самобытность.",
+      fawndesc: "Литература, экологическое сознание и взаимоотношения человека и природы.",
+      africarabiadesc: "Культурные и исторические связи между Африкой, арабским миром и Грузией.",
+      projectLink: "Перейти к проекту →",
+      partnersTitle: "Партнёр международной сети",
+      partnersSubtitle: "Развитие сотрудничества на основе надёжных международных партнёрств.",
+      partnerLabel: "ПАРТНЁР СЕТИ · КЕНИЯ",
+      partnerText: "Great Times Travel является партнёром Международной деловой сети Вахтанга Имерлишвили. Партнёрство, основанное в Кении, открывает возможности для продвижения туризма, развития туристических услуг и международного сотрудничества.",
+      partnerLink: "Посетить Great Times Travel",
+      co1: "Развитие туризма между Кенией и Грузией",
+      co2: "Международные туристические пакеты",
+      co3: "Африканские сафари-туры",
+      co4: "Корпоративные и групповые поездки",
+      co5: "Продвижение международного туризма",
+      visionTitle: "Наше видение",
+      visionText: "Развитие надёжной международной деловой сети, соединяющей людей, рынки, идеи и возможности. Мы верим, что партнёрство, взаимное доверие и международное сотрудничество являются основой устойчивого роста и общего успеха.",
+      contactTitle: "Контакты",
+      contactText: "По вопросам бизнеса, партнёрства и международного сотрудничества свяжитесь с нами.",
+      footer: "Международный бизнес · Туризм · Партнёрство · Развитие",
+      rights: "Все права защищены."
     }
+  };
 
-    function saveLang(lang) {
-      try {
-        localStorage.setItem(LANG_STORAGE_KEY, lang);
-      } catch {}
-    }
+  let currentLang = "en";
+  try {
+    const saved = localStorage.getItem(LANG_KEY);
+    if (["en", "ka", "ar", "ru"].includes(saved)) currentLang = saved;
+  } catch {}
 
-    function t() {
-      return I18N[currentLang] || I18N.en;
-    }
+  function setLanguage(lang) {
+    currentLang = translations[lang] ? lang : "en";
+    try {
+      localStorage.setItem(LANG_KEY, currentLang);
+    } catch {}
 
-    function getLocalizedItem(item) {
-      const tr = t().items[item.id];
-      return {
-        title: (tr && tr.title) || item.title,
-        role: (tr && tr.role) || item.role || ""
-      };
-    }
+    const dict = translations[currentLang];
+    document.documentElement.lang = currentLang;
+    document.documentElement.dir = dict.dir;
 
-    function getLocalizedGroupTitle(groupName) {
-      return t().groups[groupName] || groupName;
-    }
+    document.querySelectorAll("[data-t]").forEach(el => {
+      const key = el.dataset.t;
+      if (dict[key]) el.textContent = dict[key];
+    });
 
-    function applyLanguageChrome() {
-      const dict = t();
-      document.documentElement.lang = dict.lang;
-      document.documentElement.dir = dict.dir;
-      document.title = dict.pageTitle;
-
-      document.getElementById("appTitle").textContent = dict.appTitle;
-      document.getElementById("appBadge").textContent = dict.appBadge;
-      document.getElementById("appSubtitle").textContent = dict.appSubtitle;
-      document.getElementById("copyEmailBtn").textContent = dict.copyEmail;
-      document.getElementById("searchInput").placeholder = dict.searchPlaceholder;
-
-      document.getElementById("labelTotal").textContent = dict.totalLinks;
-      document.getElementById("labelActive").textContent = dict.activeReady;
-      document.getElementById("labelReview").textContent = dict.needsReview;
-      document.getElementById("labelVisible").textContent = dict.visibleNow;
-
-      document.querySelectorAll(".lang-btn").forEach(btn => {
-        btn.classList.toggle("active", btn.dataset.lang === currentLang);
-      });
-    }
-
-    function showToast(msg) {
-      const toast = document.getElementById("toast");
-      toast.textContent = msg;
-      toast.classList.add("show");
-      setTimeout(() => toast.classList.remove("show"), 1600);
-    }
-
-    function renderFilters() {
-      const dict = t();
-      const el = document.getElementById("filters");
-      el.innerHTML = categories.map(cat => `
-        <button class="filter-chip ${activeCategory === cat ? "active" : ""}" data-cat="${cat}" type="button">
-          ${dict.categories[cat] || cat}
-        </button>
-      `).join("");
-
-      el.querySelectorAll(".filter-chip").forEach(btn => {
-        btn.addEventListener("click", () => {
-          activeCategory = btn.dataset.cat;
-          render();
-        });
-      });
-    }
-
-    function render() {
-      applyLanguageChrome();
-      renderFilters();
-      const dict = t();
-      const q = searchQuery.trim().toLowerCase();
-      const container = document.getElementById("groupsContainer");
-
-      let totalCount = 0;
-      let activeCount = 0;
-      let reviewCount = 0;
-      let visibleCount = 0;
-
-      const html = GROUPS.map(group => {
-        const localizedGroupName = getLocalizedGroupTitle(group.group);
-        const localizedCategoryName = dict.categories[group.category] || group.category;
-
-        const matchingItems = group.items.filter(item => {
-          totalCount++;
-          if (item.status === "Active") activeCount++;
-          if (item.status === "Review") reviewCount++;
-
-          const loc = getLocalizedItem(item);
-          const catMatch = activeCategory === "All" || group.category === activeCategory;
-          const textMatch = !q ||
-            item.title.toLowerCase().includes(q) ||
-            loc.title.toLowerCase().includes(q) ||
-            (item.role || "").toLowerCase().includes(q) ||
-            loc.role.toLowerCase().includes(q) ||
-            item.url.toLowerCase().includes(q) ||
-            group.group.toLowerCase().includes(q) ||
-            localizedGroupName.toLowerCase().includes(q);
-          return catMatch && textMatch;
-        });
-
-        visibleCount += matchingItems.length;
-        if (!matchingItems.length) return "";
-
-        return `
-          <article class="group-card">
-            <div class="group-header">
-              <h2 class="group-title">${localizedGroupName}</h2>
-              <span class="group-count">${matchingItems.length} ${dict.linksSuffix}</span>
-            </div>
-            ${matchingItems.map(item => {
-              const loc = getLocalizedItem(item);
-              const pillClass = item.status === "Active" ? "active" : "review";
-              const pillText = dict.statuses[item.status] || item.status;
-              return `
-                <div class="inbox-item">
-                  <div class="item-top">
-                    <div>
-                      <p class="item-title">${loc.title}</p>
-                      <div class="item-meta">${loc.role} • ${localizedCategoryName}</div>
-                    </div>
-                    <span class="status-pill ${pillClass}">${pillText}</span>
-                  </div>
-                  <a class="item-url" href="${item.url}" target="_blank" rel="noopener noreferrer">${item.url}</a>
-                  <div class="item-actions">
-                    <div class="action-left">
-                      <button class="mini-btn copy-btn" data-url="${item.url}" type="button">${dict.copyUrl}</button>
-                      <a class="mini-btn" href="${item.url}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">${dict.openLink}</a>
-                    </div>
-                  </div>
-                </div>
-              `;
-            }).join("")}
-          </article>
-        `;
-      }).join("");
-
-      container.innerHTML = html || `<p style="color:var(--muted);">${dict.noMatches}</p>`;
-
-      document.getElementById("statTotal").textContent = totalCount;
-      document.getElementById("statActive").textContent = activeCount;
-      document.getElementById("statReview").textContent = reviewCount;
-      document.getElementById("statVisible").textContent = visibleCount;
-
-      container.querySelectorAll(".copy-btn").forEach(btn => {
-        btn.addEventListener("click", async () => {
-          try {
-            await navigator.clipboard.writeText(btn.dataset.url);
-            showToast(t().toastLinkCopied);
-          } catch {
-            showToast(t().toastCopyFailed);
-          }
-        });
-      });
-    }
-
+    document.getElementById("copyEmailBtn").textContent = dict.copyEmail;
     document.querySelectorAll(".lang-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        currentLang = btn.dataset.lang;
-        saveLang(currentLang);
-        render();
-      });
+      btn.classList.toggle("active", btn.dataset.lang === currentLang);
     });
+  }
 
-    document.getElementById("copyEmailBtn").addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText("chargalilegacy@gmail.com");
-        showToast(t().toastEmailCopied);
-      } catch {
-        showToast(t().toastCopyFailed);
-      }
-    });
+  function showToast(msg) {
+    const toast = document.getElementById("toast");
+    toast.textContent = msg;
+    toast.classList.add("show");
+    setTimeout(() => toast.classList.remove("show"), 1600);
+  }
 
-    document.getElementById("searchInput").addEventListener("input", e => {
-      searchQuery = e.target.value;
-      render();
-    });
+  document.getElementById("copyEmailBtn").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText("chargalilegacy@gmail.com");
+      showToast(translations[currentLang].toastEmailCopied);
+    } catch {
+      showToast("Copy failed");
+    }
+  });
 
-    render();
-  </script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+  setLanguage(currentLang);
+</script>
 </body>
 </html>
