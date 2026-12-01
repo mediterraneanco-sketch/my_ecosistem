@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Vakhtang Imerlishvili's International Business Network — Connecting Nations, Building Partnerships, Creating Opportunities." />
+  <meta name="description" content="Vakhtang Imerlishvili — African–Arab Relations, Cultural Diplomacy & International Cooperation." />
   <meta name="theme-color" content="#0b0f17" />
-  <title>Vakhtang Imerlishvili | International Business Network</title>
+  <title>Vakhtang Imerlishvili | International Cooperation &amp; Ecosystem Hub</title>
   <style>
     :root {
       --bg: #0b0f17;
@@ -92,7 +92,7 @@
       color: var(--accent);
       font-size: 11px;
       font-weight: 600;
-      letter-spacing: 1.6px;
+      letter-spacing: 1.3px;
       margin-top: 2px;
     }
 
@@ -213,14 +213,6 @@
       display: block;
     }
 
-    .hero .eyebrow {
-      color: var(--accent);
-      letter-spacing: 2.5px;
-      font-size: 12px;
-      margin-bottom: 14px;
-      font-weight: 700;
-    }
-
     .hero h1 {
       font-size: clamp(28px, 4.5vw, 48px);
       line-height: 1.2;
@@ -238,9 +230,9 @@
     .hero .regions {
       color: var(--muted);
       font-size: 13px;
-      letter-spacing: 0.8px;
+      letter-spacing: 0.7px;
       margin: 18px auto 28px;
-      max-width: 820px;
+      max-width: 860px;
     }
 
     .hero-buttons {
@@ -266,14 +258,14 @@
       width: 60px;
       height: 3px;
       background: var(--accent);
-      margin: 12px auto 22px;
+      margin: 12px auto 24px;
       border-radius: 999px;
     }
 
     .section-subtitle {
       text-align: center;
       color: var(--muted);
-      max-width: 720px;
+      max-width: 740px;
       margin: 0 auto 32px;
       font-size: 14px;
     }
@@ -285,13 +277,8 @@
       border: 1px solid var(--border);
       padding: 28px;
       border-radius: var(--radius);
-    }
-
-    .founder {
-      color: var(--accent);
-      font-weight: 700;
-      margin-top: 16px;
-      font-size: 14px;
+      font-size: 15px;
+      color: var(--text);
     }
 
     .grid {
@@ -335,6 +322,23 @@
       text-decoration: underline;
     }
 
+    .pillar-block {
+      margin-bottom: 34px;
+    }
+
+    .pillar-block:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .pillar-heading {
+      color: var(--accent-2);
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 14px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
     .partner-section {
       background: var(--surface);
       border-top: 1px solid var(--border);
@@ -351,22 +355,10 @@
       text-align: center;
     }
 
-    .partner-label {
-      display: inline-block;
-      color: #062016;
-      background: var(--accent-2);
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 14px;
-    }
-
     .partner-card h3 {
       font-size: 24px;
       color: #fff;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
 
     .partner-card p {
@@ -378,7 +370,7 @@
     .cooperation {
       margin-top: 24px;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
       gap: 10px;
       text-align: left;
     }
@@ -442,17 +434,11 @@
       padding: 30px;
     }
 
-    .contact-box p {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
     .contact-links {
       display: flex;
       justify-content: center;
       gap: 10px;
       flex-wrap: wrap;
-      margin-top: 20px;
     }
 
     footer {
@@ -523,8 +509,8 @@
     <div class="brand-wrap">
       <img class="brand-logo" src="./Screenshot_20261201_192622_Gallery.jpg" alt="" />
       <div class="brand">
-        VAKHTANG IMERLISHVILI
-        <small>INTERNATIONAL BUSINESS NETWORK</small>
+        <span data-t="brandName">Vakhtang Imerlishvili</span>
+        <small data-t="brandSub">AFRICAN–ARAB RELATIONS · CULTURAL DIPLOMACY</small>
       </div>
     </div>
 
@@ -535,7 +521,7 @@
         <button class="lang-btn" data-lang="ar" onclick="setLanguage('ar')" type="button">العربية</button>
         <button class="lang-btn" data-lang="ru" onclick="setLanguage('ru')" type="button">RU</button>
       </div>
-      <a class="btn btn-wa" href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer">WhatsApp (+995 599 426 782)</a>
+      <a class="btn btn-wa" href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer" data-t="waLabel">WhatsApp (+995 599 426 782)</a>
       <button id="copyEmailBtn" class="btn" type="button">Copy Email</button>
     </div>
   </div>
@@ -544,9 +530,10 @@
 <nav>
   <div class="container nav-inner">
     <a href="#about" data-t="navAbout">About</a>
-    <a href="#areas" data-t="navAreas">Business Areas</a>
+    <a href="#areas" data-t="navAreas">Areas</a>
     <a href="#projects" data-t="navProjects">Projects</a>
-    <a href="#partners" data-t="navPartners">Partners</a>
+    <a href="#partners" data-t="navPartners">Partner</a>
+    <a href="#vision" data-t="navVision">Vision</a>
     <a href="#contact" data-t="navContact">Contact</a>
   </div>
 </nav>
@@ -555,71 +542,60 @@
   <section class="hero">
     <div class="container">
       <img class="hero-logo-banner" src="./Screenshot_20261201_192622_Gallery.jpg" alt="" />
-      <div class="eyebrow" data-t="eyebrow">INTERNATIONAL BUSINESS &amp; PARTNERSHIP NETWORK</div>
-      <h1>Vakhtang Imerlishvili’s<br>International Business Network</h1>
-      <p class="tagline" data-t="tagline">Connecting Nations. Building Partnerships. Creating Opportunities.</p>
-      <p class="regions" data-t="regions">GEORGIA · EAST AFRICA · EUROPE · MIDDLE EAST · RUSSIAN-SPEAKING COUNTRIES &amp; REGIONS</p>
+      <h1 data-t="heroTitle">Vakhtang Imerlishvili</h1>
+      <p class="tagline" data-t="tagline">African–Arab Relations · Cultural Diplomacy · International Cooperation</p>
+      <p class="regions" data-t="regions">საქართველო · ევროპა · აღმოსავლეთ აფრიკა · არაბული სამყარო · რუსულენოვანი ბაზრები</p>
       <div class="hero-buttons">
-        <a href="#about" class="btn btn-accent" data-t="explore">Explore the Network</a>
-        <a href="#contact" class="btn" data-t="connect">Get in Touch</a>
+        <a href="#about" class="btn btn-accent" data-t="explore">About</a>
+        <a href="#contact" class="btn" data-t="connect">Contact</a>
       </div>
     </div>
   </section>
 
   <section id="about">
     <div class="container">
-      <h2 class="section-title" data-t="aboutTitle">About the Network</h2>
+      <h2 class="section-title" data-t="aboutTitle">About</h2>
       <div class="accent-line"></div>
       <div class="card-box">
         <p data-t="aboutText">
-          Vakhtang Imerlishvili’s International Business Network is an independent
-          platform designed to encourage international business connections,
-          strategic partnerships and cross-border cooperation. The network brings
-          together people, companies, projects and initiatives across different
-          markets, with a focus on Georgia, East Africa, Europe and the Middle East.
+          ვახტანგ იმერლიშვილი არაბისტია, აღმოსავლეთმცოდნე და თარჯიმანი (Cairo University). ქართული მისი მშობლიური ენაა, ასევე მუშაობს არაბულად, ინგლისურად და რუსულად. მისი ქსელი აკავშირებს აფრიკას, არაბულ სამყაროს, საქართველოს, ევროპას და რუსულენოვან ბაზრებს. საფუძველი კულტურული დიპლომატია და ურთიერთგაგებაა, რომელზეც ტურიზმის, ვაჭრობისა და თანამშრომლობის პროექტები შენდება.
         </p>
-        <p class="founder" data-t="founder">Founder &amp; International Network Coordinator</p>
       </div>
     </div>
   </section>
 
   <section id="areas">
     <div class="container">
-      <h2 class="section-title" data-t="areasTitle">Business Areas</h2>
+      <h2 class="section-title" data-t="areasTitle">Areas</h2>
       <div class="accent-line"></div>
-      <p class="section-subtitle" data-t="areasSubtitle">
-        Connecting ideas and opportunities across industries and international markets.
-      </p>
 
       <div class="grid">
         <article class="card">
-          <h3 data-t="area1">International Business</h3>
-          <p data-t="area1Text">Business development, strategic partnerships and international cooperation.</p>
+          <div>
+            <h3 data-t="area1Title">1. African–Arab Relations &amp; International Cooperation</h3>
+            <p data-t="area1Text">პარტნიორების გაცნობა, კულტურული შუამავლობა, ენობრივი დიპლომატია და მრავალენოვანი კომუნიკაცია: შეხვედრების, მოლაპარაკებებისა და დოკუმენტაციის პროფესიული ენობრივი მხარდაჭერა (AR / EN / RU / KA).</p>
+          </div>
         </article>
 
         <article class="card">
-          <h3 data-t="area2">Tourism &amp; Hospitality</h3>
-          <p data-t="area2Text">Tourism promotion, travel partnerships and hospitality development.</p>
+          <div>
+            <h3 data-t="area2Title">2. Tourism &amp; Hospitality</h3>
+            <p data-t="area2Text">ქართული მთის ტურიზმი და ეკოტურიზმი (ჩარგალი, ფშავი), სტუმართა მიღება, საერთაშორისო ტურისტული პარტნიორობა.</p>
+          </div>
         </article>
 
         <article class="card">
-          <h3 data-t="area3">Investment &amp; Development</h3>
-          <p data-t="area3Text">Connecting projects with investors and strategic business partners.</p>
+          <div>
+            <h3 data-t="area3Title">3. Trade &amp; Agri-export</h3>
+            <p data-t="area3Text">კენიური ექსპორტის მიმართულებები: ყავა, ავოკადო, ვარდები.</p>
+          </div>
         </article>
 
         <article class="card">
-          <h3 data-t="area4">Agriculture &amp; Trade</h3>
-          <p data-t="area4Text">Agricultural cooperation and international trade opportunities.</p>
-        </article>
-
-        <article class="card">
-          <h3 data-t="area5">Eco-Tourism</h3>
-          <p data-t="area5Text">Sustainable tourism and nature-integrated development.</p>
-        </article>
-
-        <article class="card">
-          <h3 data-t="area6">Culture &amp; International Relations</h3>
-          <p data-t="area6Text">Cultural exchange, dialogue and international connections.</p>
+          <div>
+            <h3 data-t="area4Title">4. Culture &amp; Heritage</h3>
+            <p data-t="area4Text">ლიტერატურა, ტრადიციები, კულტურული მემკვიდრეობა.</p>
+          </div>
         </article>
       </div>
     </div>
@@ -627,76 +603,86 @@
 
   <section id="projects">
     <div class="container">
-      <h2 class="section-title" data-t="projectsTitle">Projects &amp; Initiatives</h2>
+      <h2 class="section-title" data-t="projectsTitle">Projects</h2>
       <div class="accent-line"></div>
-      <p class="section-subtitle" data-t="projectsSubtitle">
-        A portfolio of initiatives connecting tourism, business, culture and international cooperation.
-      </p>
 
-      <div class="grid">
-        <article class="card">
-          <div>
-            <h3>Chargali Legacy</h3>
-            <p data-t="chargedesc">Georgia — mountain tourism, eco-tourism, wellness and sustainable regional development.</p>
-          </div>
-          <a class="card-link" href="https://chargali-legacy.blogspot.com/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
-        </article>
+      <div class="pillar-block">
+        <h3 class="pillar-heading" data-t="pillarTourism">Tourism</h3>
+        <div class="grid">
+          <article class="card">
+            <div>
+              <h3>Chargali Legacy</h3>
+              <p data-t="chargedesc">Georgia — mountain tourism, eco-tourism, wellness and sustainable regional development.</p>
+            </div>
+            <a class="card-link" href="https://chargali-legacy.blogspot.com/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+          </article>
 
-        <article class="card">
-          <div>
-            <h3>Africa Forward Insights</h3>
-            <p data-t="africadesc">East African business opportunities and international perspectives.</p>
-          </div>
-          <a class="card-link" href="https://www.linkedin.com/company/africa-forward-insights/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
-        </article>
+          <article class="card">
+            <div>
+              <h3>Host &amp; Guest</h3>
+              <p data-t="hostdesc">Hospitality, guest relations and international connections.</p>
+            </div>
+            <a class="card-link" href="https://hostandguest21.blogspot.com/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+          </article>
+        </div>
+      </div>
 
-        <article class="card">
-          <div>
-            <h3>Host &amp; Guest</h3>
-            <p data-t="hostdesc">Hospitality, guest relations and international connections.</p>
-          </div>
-          <a class="card-link" href="https://hostandguest21.blogspot.com/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
-        </article>
+      <div class="pillar-block">
+        <h3 class="pillar-heading" data-t="pillarTrade">Trade &amp; Insights</h3>
+        <div class="grid">
+          <article class="card">
+            <div>
+              <h3>Africa Forward Insights</h3>
+              <p data-t="africadesc">East African business opportunities and international perspectives.</p>
+            </div>
+            <a class="card-link" href="https://www.linkedin.com/company/africa-forward-insights/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+          </article>
 
-        <article class="card">
-          <div>
-            <h3>Stumar-Maspinzeli</h3>
-            <p data-t="stumardesc">Georgian hospitality, traditions and cultural identity.</p>
-          </div>
-          <a class="card-link" href="https://stumar-maspinzeli21.blogspot.com/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
-        </article>
+          <article class="card">
+            <div>
+              <h3>Nandi Crest Coffee</h3>
+              <p data-t="nandidesc">Kenya agro-export — high-altitude Arabica coffee and international trade.</p>
+            </div>
+            <a class="card-link" href="https://nandicrestcoffee-dev.github.io/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+          </article>
 
-        <article class="card">
-          <div>
-            <h3>The Fawn’s Tale</h3>
-            <p data-t="fawndesc">Literature, environmental awareness and the relationship between humanity and nature.</p>
-          </div>
-          <a class="card-link" href="https://the-fawns-tale.blogspot.com/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
-        </article>
+          <article class="card">
+            <div>
+              <h3>Kenya RiftBloom Exports</h3>
+              <p data-t="riftdesc">Kenya agro-export — Hass avocados, fresh roses, and regional trade.</p>
+            </div>
+            <a class="card-link" href="https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+          </article>
+        </div>
+      </div>
 
-        <article class="card">
-          <div>
-            <h3 data-t="khmelTitle">Khmelitsipeli</h3>
-            <p data-t="khmeldesc">Literary adaptation exploring heritage, memory, and cultural narrative.</p>
-          </div>
-          <a class="card-link" href="https://mediterraneanco-sketch.github.io/Khmelitsipeli/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
-        </article>
+      <div class="pillar-block">
+        <h3 class="pillar-heading" data-t="pillarCulture">Culture</h3>
+        <div class="grid">
+          <article class="card">
+            <div>
+              <h3>Stumar-Maspinzeli</h3>
+              <p data-t="stumardesc">Georgian hospitality, traditions and cultural identity.</p>
+            </div>
+            <a class="card-link" href="https://stumar-maspinzeli21.blogspot.com/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+          </article>
 
-        <article class="card">
-          <div>
-            <h3>Nandi Crest Coffee</h3>
-            <p data-t="nandidesc">Kenya agro-export — high-altitude Arabica coffee and international B2B trade.</p>
-          </div>
-          <a class="card-link" href="https://nandicrestcoffee-dev.github.io/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
-        </article>
+          <article class="card">
+            <div>
+              <h3>The Fawn's Tale</h3>
+              <p data-t="fawndesc">Literature, environmental awareness and the relationship between humanity and nature.</p>
+            </div>
+            <a class="card-link" href="https://the-fawns-tale.blogspot.com/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+          </article>
 
-        <article class="card">
-          <div>
-            <h3>Kenya RiftBloom Exports</h3>
-            <p data-t="riftdesc">Kenya agro-export — Hass avocados, fresh roses, herbs, and regional trade.</p>
-          </div>
-          <a class="card-link" href="https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
-        </article>
+          <article class="card">
+            <div>
+              <h3>Khmelitsipeli</h3>
+              <p data-t="khmeldesc">Literary adaptation exploring heritage, memory, and cultural narrative.</p>
+            </div>
+            <a class="card-link" href="https://mediterraneanco-sketch.github.io/Khmelitsipeli/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+          </article>
+        </div>
       </div>
 
       <div class="visual-strip" aria-label="Ecosystem Visuals">
@@ -721,32 +707,22 @@
 
   <section id="partners" class="partner-section">
     <div class="container">
-      <h2 class="section-title" data-t="partnersTitle">International Network Partner</h2>
+      <h2 class="section-title" data-t="partnersTitle">Partner</h2>
       <div class="accent-line"></div>
-      <p class="section-subtitle" data-t="partnersSubtitle">
-        Building cooperation through trusted international partnerships.
-      </p>
 
       <div class="partner-card">
-        <div class="partner-label" data-t="partnerLabel">EAST AFRICA PARTNER · GREAT TIMES TRAVEL</div>
         <h3>Great Times Travel</h3>
         <p data-t="partnerText">
-          Great Times Travel is an East African partner of Vakhtang Imerlishvili’s
-          International Business Network, driving cross-border tourism corridors,
-          travel services, and regional partnership connections from East Africa.
+          Great Times Travel არის აღმოსავლეთ აფრიკის პარტნიორი ტურისტული მიმართულებებისა და სამოგზაურო სერვისებისთვის.
         </p>
         <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer" class="btn btn-accent" data-t="partnerLink">
           Visit Great Times Travel
         </a>
 
         <div class="cooperation">
-          <div data-t="co1">Kenya–Georgia tourism development</div>
-          <div data-t="co2">Uganda–Armenia tourism &amp; travel corridor</div>
-          <div data-t="co3">Tanzania–United Arab Emirates tourism &amp; hospitality corridor</div>
-          <div data-t="co4">International travel packages</div>
-          <div data-t="co5">African safari experiences</div>
-          <div data-t="co6">Corporate and group travel</div>
-          <div data-t="co7">International tourism promotion</div>
+          <div data-t="co1">Kenya–Georgia tourism corridor</div>
+          <div data-t="co2">Uganda–Armenia tourism corridor</div>
+          <div data-t="co3">Tanzania–United Arab Emirates tourism corridor</div>
         </div>
       </div>
     </div>
@@ -754,13 +730,10 @@
 
   <section id="vision">
     <div class="container">
-      <h2 class="section-title" data-t="visionTitle">Our Vision</h2>
+      <h2 class="section-title" data-t="visionTitle">Vision</h2>
       <div class="accent-line"></div>
       <p class="vision-box" data-t="visionText">
-        To develop a reliable international business network that connects
-        people, markets, ideas and opportunities. We believe that partnership,
-        mutual trust and international cooperation are essential foundations
-        for sustainable growth and shared success.
+        საერთაშორისო თანამშრომლობა იწყება ენისა და კულტურის გაგებით. ჩვენი მიზანია, ხალხი, ბაზრები და იდეები ნდობის საფუძველზე დავაკავშიროთ.
       </p>
     </div>
   </section>
@@ -770,16 +743,12 @@
       <h2 class="section-title" data-t="contactTitle">Contact</h2>
       <div class="accent-line"></div>
       <div class="contact-box">
-        <p data-t="contactText">
-          For business inquiries, partnerships and international cooperation,
-          please get in touch.
-        </p>
         <div class="contact-links">
-          <a class="btn btn-wa" href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer">WhatsApp (+995 599 426 782)</a>
-          <a class="btn" href="mailto:chargalilegacy@gmail.com">chargalilegacy@gmail.com</a>
-          <a class="btn" href="https://www.linkedin.com/in/vakhtang-imerlishvili-africa/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
-          <a class="btn" href="https://maps.app.goo.gl/KbPJifWnDAJzJuyC9" target="_blank" rel="noopener noreferrer">Chargali (Google Maps)</a>
-          <a class="btn" href="https://maps.app.goo.gl/ku9itt4rF3cHwhen6" target="_blank" rel="noopener noreferrer">Nairobi (Google Maps)</a>
+          <a class="btn btn-wa" href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer" data-t="contactWa">WhatsApp</a>
+          <a class="btn" href="mailto:chargalilegacy@gmail.com" data-t="contactEmail">Email</a>
+          <a class="btn" href="https://www.linkedin.com/in/vakhtang-imerlishvili-africa/" target="_blank" rel="noopener noreferrer" data-t="contactLi">LinkedIn</a>
+          <a class="btn" href="https://maps.app.goo.gl/KbPJifWnDAJzJuyC9" target="_blank" rel="noopener noreferrer" data-t="contactMapChargali">Maps — Chargali</a>
+          <a class="btn" href="https://maps.app.goo.gl/ku9itt4rF3cHwhen6" target="_blank" rel="noopener noreferrer" data-t="contactMapNairobi">Maps — Nairobi</a>
         </div>
       </div>
     </div>
@@ -787,9 +756,7 @@
 </main>
 
 <footer>
-  <p><strong>Vakhtang Imerlishvili’s International Business Network</strong></p>
-  <p data-t="footer">International Business · Tourism · Partnership · Development</p>
-  <p>© <span id="year"></span> · <span data-t="rights">All rights reserved.</span></p>
+  <p><strong data-t="footerCopy">© 2026 Vakhtang Imerlishvili. All rights reserved.</strong></p>
 </footer>
 
 <div id="toast" class="toast">Email copied</div>
@@ -800,251 +767,235 @@
   const translations = {
     en: {
       dir: "ltr",
+      brandName: "Vakhtang Imerlishvili",
+      brandSub: "AFRICAN–ARAB RELATIONS · CULTURAL DIPLOMACY",
+      waLabel: "WhatsApp (+995 599 426 782)",
       copyEmail: "Copy Email",
       toastEmailCopied: "Email copied",
       navAbout: "About",
-      navAreas: "Business Areas",
+      navAreas: "Areas",
       navProjects: "Projects",
-      navPartners: "Partners",
+      navPartners: "Partner",
+      navVision: "Vision",
       navContact: "Contact",
-      eyebrow: "INTERNATIONAL BUSINESS & PARTNERSHIP NETWORK",
-      tagline: "Connecting Nations. Building Partnerships. Creating Opportunities.",
-      regions: "GEORGIA · EAST AFRICA · EUROPE · MIDDLE EAST · RUSSIAN-SPEAKING COUNTRIES & REGIONS",
-      explore: "Explore the Network",
-      connect: "Get in Touch",
-      aboutTitle: "About the Network",
-      aboutText: "Vakhtang Imerlishvili’s International Business Network is an independent platform designed to encourage international business connections, strategic partnerships and cross-border cooperation. The network brings together people, companies, projects and initiatives across different markets, with a focus on Georgia, East Africa, Europe and the Middle East.",
-      founder: "Founder & International Network Coordinator",
-      areasTitle: "Business Areas",
-      areasSubtitle: "Connecting ideas and opportunities across industries and international markets.",
-      area1: "International Business",
-      area1Text: "Business development, strategic partnerships and international cooperation.",
-      area2: "Tourism & Hospitality",
-      area2Text: "Tourism promotion, travel partnerships and hospitality development.",
-      area3: "Investment & Development",
-      area3Text: "Connecting projects with investors and strategic business partners.",
-      area4: "Agriculture & Trade",
-      area4Text: "Agricultural cooperation and international trade opportunities.",
-      area5: "Eco-Tourism",
-      area5Text: "Sustainable tourism and nature-integrated development.",
-      area6: "Culture & International Relations",
-      area6Text: "Cultural exchange, dialogue and international connections.",
-      projectsTitle: "Projects & Initiatives",
-      projectsSubtitle: "A portfolio of initiatives connecting tourism, business, culture and international cooperation.",
-      chargedesc: "Georgia — mountain tourism, eco-tourism, wellness and sustainable regional development.",
+      heroTitle: "Vakhtang Imerlishvili",
+      tagline: "African–Arab Relations · Cultural Diplomacy · International Cooperation",
+      regions: "Georgia · Europe · East Africa · Arab World · Russian-Speaking Markets",
+      explore: "About",
+      connect: "Contact",
+      aboutTitle: "About",
+      aboutText: "Vakhtang Imerlishvili is an Arabist, orientalist, and interpreter (Cairo University). Georgian is his native language, and he also works in Arabic, English, and Russian. His network connects Africa, the Arab world, Georgia, Europe, and Russian-speaking markets. Its foundation is cultural diplomacy and mutual understanding, on which projects in tourism, trade, and cooperation are built.",
+      areasTitle: "Areas",
+      area1Title: "1. African–Arab Relations & International Cooperation",
+      area1Text: "Partner introductions, cultural mediation, linguistic diplomacy, and multilingual communication: professional language support for meetings, negotiations, and documentation (AR / EN / RU / KA).",
+      area2Title: "2. Tourism & Hospitality",
+      area2Text: "Georgian mountain tourism and eco-tourism (Chargali, Pshavi), guest hospitality, and international tourism partnerships.",
+      area3Title: "3. Trade & Agri-export",
+      area3Text: "Kenyan export verticals: coffee, avocados, and roses.",
+      area4Title: "4. Culture & Heritage",
+      area4Text: "Literature, traditions, and cultural heritage.",
+      projectsTitle: "Projects",
+      pillarTourism: "Tourism",
+      pillarTrade: "Trade & Insights",
+      pillarCulture: "Culture",
+      chargedesc: "Georgia — mountain tourism, eco-tourism, wellness, and sustainable regional development.",
+      hostdesc: "Hospitality, guest relations, and international connections.",
       africadesc: "East African business opportunities and international perspectives.",
-      hostdesc: "Hospitality, guest relations and international connections.",
-      stumardesc: "Georgian hospitality, traditions and cultural identity.",
-      fawndesc: "Literature, environmental awareness and the relationship between humanity and nature.",
-      khmelTitle: "Khmelitsipeli",
+      nandidesc: "Kenya agro-export — high-altitude Arabica coffee and international trade.",
+      riftdesc: "Kenya agro-export — Hass avocados, fresh roses, and regional trade.",
+      stumardesc: "Georgian hospitality, traditions, and cultural identity.",
+      fawndesc: "Literature, environmental awareness, and the relationship between humanity and nature.",
       khmeldesc: "Literary adaptation exploring heritage, memory, and cultural narrative.",
-      nandidesc: "Kenya agro-export — high-altitude Arabica coffee and international B2B trade.",
-      riftdesc: "Kenya agro-export — Hass avocados, fresh roses, herbs, and regional trade.",
       projectLink: "Visit Project →",
-      partnersTitle: "International Network Partner",
-      partnersSubtitle: "Building cooperation through trusted international partnerships.",
-      partnerLabel: "EAST AFRICA PARTNER · GREAT TIMES TRAVEL",
-      partnerText: "Great Times Travel is an East African partner of Vakhtang Imerlishvili’s International Business Network, driving cross-border tourism corridors, travel services, and regional partnership connections from East Africa.",
+      partnersTitle: "Partner",
+      partnerText: "Great Times Travel is an East African partner for tourism corridors and travel services.",
       partnerLink: "Visit Great Times Travel",
-      co1: "Kenya–Georgia tourism development",
-      co2: "Uganda–Armenia tourism & travel corridor",
-      co3: "Tanzania–United Arab Emirates tourism & hospitality corridor",
-      co4: "International travel packages",
-      co5: "African safari experiences",
-      co6: "Corporate and group travel",
-      co7: "International tourism promotion",
-      visionTitle: "Our Vision",
-      visionText: "To develop a reliable international business network that connects people, markets, ideas and opportunities. We believe that partnership, mutual trust and international cooperation are essential foundations for sustainable growth and shared success.",
+      co1: "Kenya–Georgia tourism corridor",
+      co2: "Uganda–Armenia tourism corridor",
+      co3: "Tanzania–United Arab Emirates tourism corridor",
+      visionTitle: "Vision",
+      visionText: "International cooperation begins with understanding language and culture. Our goal is to connect people, markets, and ideas on the basis of trust.",
       contactTitle: "Contact",
-      contactText: "For business inquiries, partnerships and international cooperation, please get in touch.",
-      footer: "International Business · Tourism · Partnership · Development",
-      rights: "All rights reserved."
+      contactWa: "WhatsApp",
+      contactEmail: "Email",
+      contactLi: "LinkedIn",
+      contactMapChargali: "Maps — Chargali",
+      contactMapNairobi: "Maps — Nairobi",
+      footerCopy: "© 2026 Vakhtang Imerlishvili. All rights reserved."
     },
     ka: {
       dir: "ltr",
+      brandName: "ვახტანგ იმერლიშვილი",
+      brandSub: "აფრიკულ-არაბული ურთიერთობები · კულტურული დიპლომატია",
+      waLabel: "WhatsApp (+995 599 426 782)",
       copyEmail: "ელფოსტის კოპირება",
       toastEmailCopied: "ელფოსტა დაკოპირდა",
-      navAbout: "ჩვენ შესახებ",
-      navAreas: "საქმიანობის სფეროები",
+      navAbout: "შესახებ",
+      navAreas: "მიმართულებები",
       navProjects: "პროექტები",
-      navPartners: "პარტნიორები",
+      navPartners: "პარტნიორი",
+      navVision: "ხედვა",
       navContact: "კონტაქტი",
-      eyebrow: "საერთაშორისო ბიზნესისა და პარტნიორობის ქსელი",
-      tagline: "ქვეყნების დაკავშირება. პარტნიორობის განვითარება. შესაძლებლობების შექმნა.",
-      regions: "საქართველო · აღმოსავლეთ აფრიკა · ევროპა · ახლო აღმოსავლეთი · რუსულენოვანი ქვეყნები და რეგიონები",
-      explore: "გაეცანით ქსელს",
-      connect: "დაგვიკავშირდით",
-      aboutTitle: "ქსელის შესახებ",
-      aboutText: "ვახტანგ იმერლიშვილის საერთაშორისო ბიზნესქსელი დამოუკიდებელი პლატფორმაა, რომლის მიზანია საერთაშორისო საქმიანი კავშირების, სტრატეგიული პარტნიორობისა და ქვეყნებს შორის თანამშრომლობის ხელშეწყობა. ქსელი აერთიანებს ადამიანებს, კომპანიებს, პროექტებსა და ინიციატივებს სხვადასხვა ბაზარზე. მისი ძირითადი გეოგრაფიული მიმართულებებია საქართველო, აღმოსავლეთ აფრიკა, ევროპა და ახლო აღმოსავლეთი.",
-      founder: "დამფუძნებელი და საერთაშორისო ქსელის კოორდინატორი",
-      areasTitle: "საქმიანობის სფეროები",
-      areasSubtitle: "იდეებისა და შესაძლებლობების დაკავშირება სხვადასხვა სექტორსა და საერთაშორისო ბაზარზე.",
-      area1: "საერთაშორისო ბიზნესი",
-      area1Text: "ბიზნესის განვითარება, სტრატეგიული პარტნიორობა და საერთაშორისო თანამშრომლობა.",
-      area2: "ტურიზმი და სტუმარმასპინძლობა",
-      area2Text: "ტურისტული მიმართულებების პოპულარიზაცია, სამოგზაურო პარტნიორობა და სტუმარმასპინძლობის განვითარება.",
-      area3: "ინვესტიციები და განვითარება",
-      area3Text: "პროექტების დაკავშირება ინვესტორებთან და სტრატეგიულ ბიზნესპარტნიორებთან.",
-      area4: "სოფლის მეურნეობა და ვაჭრობა",
-      area4Text: "აგრარული თანამშრომლობა და საერთაშორისო ვაჭრობის შესაძლებლობები.",
-      area5: "ეკოტურიზმი",
-      area5Text: "მდგრადი ტურიზმი და ბუნებასთან ჰარმონიული განვითარება.",
-      area6: "კულტურა და საერთაშორისო ურთიერთობები",
-      area6Text: "კულტურული გაცვლა, დიალოგი და საერთაშორისო კავშირები.",
-      projectsTitle: "პროექტები და ინიციატივები",
-      projectsSubtitle: "ინიციატივები, რომლებიც აერთიანებს ტურიზმს, ბიზნესს, კულტურასა და საერთაშორისო თანამშრომლობას.",
+      heroTitle: "ვახტანგ იმერლიშვილი",
+      tagline: "აფრიკულ-არაბული ურთიერთობები · კულტურული დიპლომატია · საერთაშორისო თანამშრომლობა",
+      regions: "საქართველო · ევროპა · აღმოსავლეთ აფრიკა · არაბული სამყარო · რუსულენოვანი ბაზრები",
+      explore: "შესახებ",
+      connect: "კონტაქტი",
+      aboutTitle: "შესახებ",
+      aboutText: "ვახტანგ იმერლიშვილი არაბისტია, აღმოსავლეთმცოდნე და თარჯიმანი (Cairo University). ქართული მისი მშობლიური ენაა, ასევე მუშაობს არაბულად, ინგლისურად და რუსულად. მისი ქსელი აკავშირებს აფრიკას, არაბულ სამყაროს, საქართველოს, ევროპას და რუსულენოვან ბაზრებს. საფუძველი კულტურული დიპლომატია და ურთიერთგაგებაა, რომელზეც ტურიზმის, ვაჭრობისა და თანამშრომლობის პროექტები შენდება.",
+      areasTitle: "მიმართულებები",
+      area1Title: "1. African–Arab Relations & International Cooperation",
+      area1Text: "პარტნიორების გაცნობა, კულტურული შუამავლობა, ენობრივი დიპლომატია და მრავალენოვანი კომუნიკაცია: შეხვედრების, მოლაპარაკებებისა და დოკუმენტაციის პროფესიული ენობრივი მხარდაჭერა (AR / EN / RU / KA).",
+      area2Title: "2. Tourism & Hospitality",
+      area2Text: "ქართული მთის ტურიზმი და ეკოტურიზმი (ჩარგალი, ფშავი), სტუმართა მიღება, საერთაშორისო ტურისტული პარტნიორობა.",
+      area3Title: "3. Trade & Agri-export",
+      area3Text: "კენიური ექსპორტის მიმართულებები: ყავა, ავოკადო, ვარდები.",
+      area4Title: "4. Culture & Heritage",
+      area4Text: "ლიტერატურა, ტრადიციები, კულტურული მემკვიდრეობა.",
+      projectsTitle: "პროექტები",
+      pillarTourism: "Tourism",
+      pillarTrade: "Trade & Insights",
+      pillarCulture: "Culture",
       chargedesc: "საქართველო — სამთო ტურიზმი, ეკოტურიზმი, ველნესი და მდგრადი რეგიონული განვითარება.",
-      africadesc: "აღმოსავლეთ აფრიკის ბიზნესშესაძლებლობები და საერთაშორისო პერსპექტივები.",
       hostdesc: "სტუმარმასპინძლობა, სტუმრებთან ურთიერთობა და საერთაშორისო კავშირები.",
+      africadesc: "აღმოსავლეთ აფრიკის ბიზნესშესაძლებლობები და საერთაშორისო პერსპექტივები.",
+      nandidesc: "კენიის აგრო-ექსპორტი — მაღალმთიანი არაბიკა ყავა და საერთაშორისო ვაჭრობა.",
+      riftdesc: "კენიის აგრო-ექსპორტი — ჰას ავოკადო, ვარდები და რეგიონული ვაჭრობა.",
       stumardesc: "ქართული სტუმარმასპინძლობა, ტრადიციები და კულტურული თვითმყოფადობა.",
       fawndesc: "ლიტერატურა, გარემოსდაცვითი ცნობიერება და ადამიანის ურთიერთობა ბუნებასთან.",
-      khmelTitle: "ხმელი წიფელი (Khmelitsipeli)",
       khmeldesc: "ლიტერატურული ადაპტაცია — მემკვიდრეობა, მეხსიერება და კულტურული თხრობა.",
-      nandidesc: "კენიის აგრო-ექსპორტი — მაღალმთიანი არაბიკა ყავა და საერთაშორისო B2B ვაჭრობა.",
-      riftdesc: "კენიის აგრო-ექსპორტი — ჰას ავოკადო, ვარდები, მწვანილი და რეგიონული ვაჭრობა.",
       projectLink: "პროექტის ნახვა →",
-      partnersTitle: "საერთაშორისო ქსელის პარტნიორი",
-      partnersSubtitle: "თანამშრომლობა სანდო საერთაშორისო პარტნიორობის საფუძველზე.",
-      partnerLabel: "აღმოსავლეთ აფრიკის პარტნიორი · GREAT TIMES TRAVEL",
-      partnerText: "Great Times Travel ვახტანგ იმერლიშვილის საერთაშორისო ბიზნესქსელის აღმოსავლეთ აფრიკის პარტნიორი კომპანიაა, რომელიც რეგიონიდან ავითარებს ტურისტულ მიმართულებებს, სამოგზაურო სერვისებსა და საერთაშორისო პარტნიორობას.",
+      partnersTitle: "პარტნიორი",
+      partnerText: "Great Times Travel არის აღმოსავლეთ აფრიკის პარტნიორი ტურისტული მიმართულებებისა და სამოგზაურო სერვისებისთვის.",
       partnerLink: "ეწვიეთ Great Times Travel-ს",
-      co1: "კენია-საქართველოს ტურიზმის განვითარება",
-      co2: "უგანდა-სომხეთის ტურიზმისა და მოგზაურობის მიმართულება",
-      co3: "ტანზანია-არაბთა გაერთიანებული საამიროების ტურიზმისა და სტუმარმასპინძლობის მიმართულება",
-      co4: "საერთაშორისო ტურისტული პაკეტები",
-      co5: "აფრიკული საფარი ტურები",
-      co6: "კორპორაციული და ჯგუფური მოგზაურობა",
-      co7: "საერთაშორისო ტურიზმის პოპულარიზაცია",
-      visionTitle: "ჩვენი ხედვა",
-      visionText: "ჩვენი მიზანია სანდო საერთაშორისო ბიზნესქსელის განვითარება, რომელიც დააკავშირებს ადამიანებს, ბაზრებს, იდეებსა და შესაძლებლობებს. გვჯერა, რომ პარტნიორობა, ურთიერთნდობა და საერთაშორისო თანამშრომლობა მდგრადი ზრდისა და საერთო წარმატების საფუძველია.",
+      co1: "კენია–საქართველოს ტურისტული მიმართულება",
+      co2: "უგანდა–სომხეთის ტურისტული მიმართულება",
+      co3: "ტანზანია–არაბთა გაერთიანებული საამიროების ტურისტული მიმართულება",
+      visionTitle: "ხედვა",
+      visionText: "საერთაშორისო თანამშრომლობა იწყება ენისა და კულტურის გაგებით. ჩვენი მიზანია, ხალხი, ბაზრები და იდეები ნდობის საფუძველზე დავაკავშიროთ.",
       contactTitle: "კონტაქტი",
-      contactText: "საქმიანი შეკითხვების, პარტნიორობისა და საერთაშორისო თანამშრომლობის საკითხებზე დაგვიკავშირდით.",
-      footer: "საერთაშორისო ბიზნესი · ტურიზმი · პარტნიორობა · განვითარება",
-      rights: "ყველა უფლება დაცულია."
+      contactWa: "WhatsApp",
+      contactEmail: "ელფოსტა",
+      contactLi: "LinkedIn",
+      contactMapChargali: "რუკა — ჩარგალი",
+      contactMapNairobi: "რუკა — ნაირობი",
+      footerCopy: "© 2026 Vakhtang Imerlishvili. All rights reserved."
     },
     ar: {
       dir: "rtl",
+      brandName: "فاختانغ إيمرليشفيلي",
+      brandSub: "العلاقات الأفريقية العربية · الدبلوماسية الثقافية",
+      waLabel: "واتساب (+995 599 426 782)",
       copyEmail: "نسخ البريد",
       toastEmailCopied: "تم نسخ البريد الإلكتروني",
-      navAbout: "نبذة عنا",
-      navAreas: "مجالات العمل",
+      navAbout: "نبذة",
+      navAreas: "المجالات",
       navProjects: "المشاريع",
-      navPartners: "الشركاء",
-      navContact: "اتصل بنا",
-      eyebrow: "شبكة الأعمال والشراكات الدولية",
-      tagline: "ربط الدول. بناء الشراكات. خلق الفرص.",
-      regions: "جورجيا · شرق أفريقيا · أوروبا · الشرق الأوسط · البلدان والمناطق الناطقة بالروسية",
-      explore: "استكشف الشبكة",
-      connect: "تواصل معنا",
-      aboutTitle: "نبذة عن الشبكة",
-      aboutText: "شبكة الأعمال الدولية لفاختانغ إيميرليشفيلي هي منصة مستقلة تهدف إلى تعزيز العلاقات التجارية الدولية والشراكات الاستراتيجية والتعاون عبر الحدود. تجمع الشبكة بين الأفراد والشركات والمشاريع والمبادرات في أسواق مختلفة، مع التركيز على جورجيا وشرق أفريقيا وأوروبا والشرق الأوسط.",
-      founder: "المؤسس ومنسق الشبكة الدولية",
-      areasTitle: "مجالات العمل",
-      areasSubtitle: "ربط الأفكار والفرص عبر القطاعات والأسواق الدولية.",
-      area1: "الأعمال الدولية",
-      area1Text: "تطوير الأعمال والشراكات الاستراتيجية والتعاون الدولي.",
-      area2: "السياحة والضيافة",
-      area2Text: "الترويج السياحي وشراكات السفر وتطوير قطاع الضيافة.",
-      area3: "الاستثمار والتنمية",
-      area3Text: "ربط المشاريع بالمستثمرين والشركاء التجاريين الاستراتيجيين.",
-      area4: "الزراعة والتجارة",
-      area4Text: "التعاون الزراعي وفرص التجارة الدولية.",
-      area5: "السياحة البيئية",
-      area5Text: "السياحة المستدامة والتنمية المتكاملة مع الطبيعة.",
-      area6: "الثقافة والعلاقات الدولية",
-      area6Text: "التبادل الثقافي والحوار والروابط الدولية.",
-      projectsTitle: "المشاريع والمبادرات",
-      projectsSubtitle: "مجموعة من المبادرات التي تربط السياحة والأعمال والثقافة والتعاون الدولي.",
+      navPartners: "الشريك",
+      navVision: "الرؤية",
+      navContact: "التواصل",
+      heroTitle: "فاختانغ إيمرليشفيلي",
+      tagline: "العلاقات الأفريقية العربية · الدبلوماسية الثقافية · التعاون الدولي",
+      regions: "جورجيا · أوروبا · شرق أفريقيا · العالم العربي · الأسواق الناطقة بالروسية",
+      explore: "نبذة",
+      connect: "التواصل",
+      aboutTitle: "نبذة",
+      aboutText: "فاختانغ إيمرليشفيلي مستعرب ومستشرق ومترجم (جامعة القاهرة). الجورجية هي لغته الأم، ويعمل أيضاً بالعربية والإنجليزية والروسية. تربط شبكته أفريقيا والعالم العربي وجورجيا وأوروبا والأسواق الناطقة بالروسية. يقوم هذا العمل على الدبلوماسية الثقافية والتفاهم المتبادل اللذين تُبنى عليهما مشاريع السياحة والتجارة والتعاون.",
+      areasTitle: "المجالات",
+      area1Title: "1. African–Arab Relations & International Cooperation",
+      area1Text: "التعريف بالشركاء، والوساطة الثقافية، والدبلوماسية اللغوية، والتواصل متعدد اللغات: دعم لغوي احترافي للاجتماعات والمفاوضات والوثائق (AR / EN / RU / KA).",
+      area2Title: "2. Tourism & Hospitality",
+      area2Text: "السياحة الجبلية والسياحة البيئية في جورجيا (تشارغالي، بشافي)، واستقبال الضيوف، والشراكات السياحية الدولية.",
+      area3Title: "3. Trade & Agri-export",
+      area3Text: "مسارات التصدير الكينية: البن، والأفوكادو، والورود.",
+      area4Title: "4. Culture & Heritage",
+      area4Text: "الأدب، والتقاليد، والتراث الثقافي.",
+      projectsTitle: "المشاريع",
+      pillarTourism: "Tourism",
+      pillarTrade: "Trade & Insights",
+      pillarCulture: "Culture",
       chargedesc: "جورجيا — السياحة الجبلية والسياحة البيئية والعافية والتنمية الإقليمية المستدامة.",
-      africadesc: "فرص الأعمال في شرق أفريقيا وآفاق التعاون الدولي.",
       hostdesc: "الضيافة والعلاقات مع الضيوف والروابط الدولية.",
+      africadesc: "فرص الأعمال في شرق أفريقيا وآفاق التعاون الدولي.",
+      nandidesc: "التصدير الزراعي في كينيا — بن أرابيكا مرتفعات وتجارة دولية.",
+      riftdesc: "التصدير الزراعي في كينيا — أفوكادو هاس، ورود طازجة، وتجارة إقليمية.",
       stumardesc: "الضيافة الجورجية والتقاليد والهوية الثقافية.",
       fawndesc: "الأدب والوعي البيئي والعلاقة بين الإنسان والطبيعة.",
-      khmelTitle: "خميليتسيبيلي (Khmelitsipeli)",
       khmeldesc: "اقتباس أدبي يستكشف التراث والذاكرة والسرد الثقافي.",
-      nandidesc: "التصدير الزراعي في كينيا — بن أرابيكا مرتفعات وتجارة دولية B2B.",
-      riftdesc: "التصدير الزراعي في كينيا — أفوكادو هاس، ورود طازجة، أعشاب وتجارة إقليمية.",
       projectLink: "زيارة المشروع ←",
-      partnersTitle: "شريك الشبكة الدولية",
-      partnersSubtitle: "بناء التعاون من خلال شراكات دولية موثوقة.",
-      partnerLabel: "شريك شرق أفريقيا · GREAT TIMES TRAVEL",
-      partnerText: "تُعد Great Times Travel شريكاً في شرق أفريقيا لشبكة الأعمال الدولية لفاختانغ إيميرليشفيلي، حيث تعمل على تعزيز مسارات السياحة وخدمات السفر والشراكات الإقليمية انطلاقاً من شرق أفريقيا.",
+      partnersTitle: "الشريك",
+      partnerText: "تُعد Great Times Travel شريكاً في شرق أفريقيا للمسارات السياحية وخدمات السفر.",
       partnerLink: "زيارة Great Times Travel",
-      co1: "تطوير السياحة بين كينيا وجورجيا",
-      co2: "مسار السياحة والسفر بين أوغندا وأرمينيا",
-      co3: "مسار السياحة والضيافة بين تنزانيا والإمارات العربية المتحدة",
-      co4: "برامج سفر دولية",
-      co5: "تجارب رحلات السفاري الأفريقية",
-      co6: "السفر المؤسسي والجماعي",
-      co7: "الترويج للسياحة الدولية",
-      visionTitle: "رؤيتنا",
-      visionText: "نسعى إلى تطوير شبكة أعمال دولية موثوقة تربط الناس والأسواق والأفكار والفرص. ونؤمن بأن الشراكة والثقة المتبادلة والتعاون الدولي هي أسس النمو المستدام والنجاح المشترك.",
-      contactTitle: "اتصل بنا",
-      contactText: "للاستفسارات التجارية والشراكات والتعاون الدولي، يرجى التواصل معنا.",
-      footer: "الأعمال الدولية · السياحة · الشراكة · التنمية",
-      rights: "جميع الحقوق محفوظة."
+      co1: "مسار السياحة بين كينيا وجورجيا",
+      co2: "مسار السياحة بين أوغندا وأرمينيا",
+      co3: "مسار السياحة بين تنزانيا والإمارات العربية المتحدة",
+      visionTitle: "الرؤية",
+      visionText: "يبدأ التعاون الدولي بفهم اللغة والثقافة. وهدفنا هو ربط الناس والأسواق والأفكار على أساس الثقة.",
+      contactTitle: "التواصل",
+      contactWa: "واتساب",
+      contactEmail: "البريد الإلكتروني",
+      contactLi: "لينكدإن",
+      contactMapChargali: "الخرائط — تشارغالي",
+      contactMapNairobi: "الخرائط — نيروبي",
+      footerCopy: "© 2026 Vakhtang Imerlishvili. All rights reserved."
     },
     ru: {
       dir: "ltr",
+      brandName: "Вахтанг Имерлишвили",
+      brandSub: "АФРИКАНО-АРАБСКИЕ ОТНОШЕНИЯ · КУЛЬТУРНАЯ ДИПЛОМАТИЯ",
+      waLabel: "WhatsApp (+995 599 426 782)",
       copyEmail: "Копировать Email",
       toastEmailCopied: "Email скопирован",
-      navAbout: "О сети",
-      navAreas: "Направления деятельности",
+      navAbout: "О себе",
+      navAreas: "Направления",
       navProjects: "Проекты",
-      navPartners: "Партнёры",
+      navPartners: "Партнёр",
+      navVision: "Видение",
       navContact: "Контакты",
-      eyebrow: "МЕЖДУНАРОДНАЯ ДЕЛОВАЯ СЕТЬ",
-      tagline: "Объединяем страны. Развиваем партнёрство. Создаём возможности.",
-      regions: "ГРУЗИЯ · ВОСТОЧНАЯ АФРИКА · ЕВРОПА · БЛИЖНИЙ ВОСТОК · РУССКОЯЗЫЧНЫЕ СТРАНЫ И РЕГИОНЫ",
-      explore: "О сети",
-      connect: "Связаться",
-      aboutTitle: "О сети",
-      aboutText: "Международная деловая сеть Вахтанга Имерлишвили — независимая платформа для развития международных деловых связей, стратегического партнёрства и трансграничного сотрудничества. Сеть объединяет людей, компании, проекты и инициативы на различных рынках. Основные географические направления — Грузия, Восточная Африка, Европа и Ближний Восток.",
-      founder: "Основатель и координатор международной сети",
-      areasTitle: "Направления деятельности",
-      areasSubtitle: "Объединение идей и возможностей в различных отраслях и на международных рынках.",
-      area1: "Международный бизнес",
-      area1Text: "Развитие бизнеса, стратегическое партнёрство и международное сотрудничество.",
-      area2: "Туризм и гостеприимство",
-      area2Text: "Продвижение туристических направлений, партнёрство в сфере путешествий и развитие гостеприимства.",
-      area3: "Инвестиции и развитие",
-      area3Text: "Связь проектов с инвесторами и стратегическими деловыми партнёрами.",
-      area4: "Сельское хозяйство и торговля",
-      area4Text: "Сотрудничество в аграрной сфере и возможности международной торговли.",
-      area5: "Экотуризм",
-      area5Text: "Устойчивый туризм и развитие в гармонии с природой.",
-      area6: "Культура и международные отношения",
-      area6Text: "Культурный обмен, диалог и международные связи.",
-      projectsTitle: "Проекты и инициативы",
-      projectsSubtitle: "Инициативы, объединяющие туризм, бизнес, культуру и международное сотрудничество.",
+      heroTitle: "Вахтанг Имерлишвили",
+      tagline: "Африкано-арабские отношения · Культурная дипломатия · Международное сотрудничество",
+      regions: "Грузия · Европа · Восточная Африка · Арабский мир · Русскоязычные рынки",
+      explore: "О себе",
+      connect: "Контакты",
+      aboutTitle: "О себе",
+      aboutText: "Вахтанг Имерлишвили — арабист, востоковед и переводчик (Каирский университет). Грузинский — его родной язык, также он работает на арабском, английском и русском языках. Его сеть связывает Африку, арабский мир, Грузию, Европу и русскоязычные рынки. Основа этой работы — культурная дипломатия и взаимопонимание, на которых строятся проекты в сфере туризма, торговли и сотрудничества.",
+      areasTitle: "Направления",
+      area1Title: "1. African–Arab Relations & International Cooperation",
+      area1Text: "Знакомство партнёров, культурное посредничество, языковая дипломатия и многоязычная коммуникация: профессиональная языковая поддержка встреч, переговоров и документации (AR / EN / RU / KA).",
+      area2Title: "2. Tourism & Hospitality",
+      area2Text: "Горный туризм и экотуризм в Грузии (Чаргали, Пшави), приём гостей, международное туристическое партнёрство.",
+      area3Title: "3. Trade & Agri-export",
+      area3Text: "Кенийские экспортные направления: кофе, авокадо, розы.",
+      area4Title: "4. Culture & Heritage",
+      area4Text: "Литература, традиции, культурное наследие.",
+      projectsTitle: "Проекты",
+      pillarTourism: "Tourism",
+      pillarTrade: "Trade & Insights",
+      pillarCulture: "Culture",
       chargedesc: "Грузия — горный туризм, экотуризм, велнес и устойчивое региональное развитие.",
-      africadesc: "Деловые возможности Восточной Африки и международные перспективы.",
       hostdesc: "Гостеприимство, взаимодействие с гостями и международные связи.",
+      africadesc: "Деловые возможности Восточной Африки и международные перспективы.",
+      nandidesc: "Агроэкспорт из Кении — высокогорный кофе арабика и международная торговля.",
+      riftdesc: "Агроэкспорт из Кении — авокадо Хасс, свежие розы и региональная торговля.",
       stumardesc: "Грузинское гостеприимство, традиции и культурная самобытность.",
       fawndesc: "Литература, экологическое сознание и взаимоотношения человека и природы.",
-      khmelTitle: "Khmelitsipeli",
       khmeldesc: "Литературная адаптация о наследии, памяти и культурном повествовании.",
-      nandidesc: "Агроэкспорт из Кении — высокогорный кофе арабика и международная B2B-торговля.",
-      riftdesc: "Агроэкспорт из Кении — авокадо Хасс, свежие розы, зелень и региональная торговля.",
       projectLink: "Перейти к проекту →",
-      partnersTitle: "Партнёр международной сети",
-      partnersSubtitle: "Развитие сотрудничества на основе надёжных международных партнёрств.",
-      partnerLabel: "ПАРТНЁР В ВОСТОЧНОЙ АФРИКЕ · GREAT TIMES TRAVEL",
-      partnerText: "Great Times Travel — партнёр Международной деловой сети Вахтанга Имерлишвили в Восточной Африке, развивающий трансграничные туристические маршруты, услуги путешествий и региональное партнёрство.",
+      partnersTitle: "Партнёр",
+      partnerText: "Great Times Travel — партнёр в Восточной Африке по туристическим направлениям и услугам путешествий.",
       partnerLink: "Посетить Great Times Travel",
-      co1: "Развитие туризма между Кенией и Грузией",
+      co1: "Туристическое направление Кения–Грузия",
       co2: "Туристическое направление Уганда–Армения",
-      co3: "Туристическое и гостиничное направление Танзания–Объединённые Арабские Эмираты",
-      co4: "Международные туристические пакеты",
-      co5: "Африканские сафари-туры",
-      co6: "Корпоративные и групповые поездки",
-      co7: "Продвижение международного туризма",
-      visionTitle: "Наше видение",
-      visionText: "Развитие надёжной международной деловой сети, соединяющей людей, рынки, идеи и возможности. Мы верим, что партнёрство, взаимное доверие и международное сотрудничество являются основой устойчивого роста и общего успеха.",
+      co3: "Туристическое направление Танзания–Объединённые Арабские Эмираты",
+      visionTitle: "Видение",
+      visionText: "Международное сотрудничество начинается с понимания языка и культуры. Наша цель — связывать людей, рынки и идеи на основе доверия.",
       contactTitle: "Контакты",
-      contactText: "По вопросам бизнеса, партнёрства и международного сотрудничества свяжитесь с нами.",
-      footer: "Международный бизнес · Туризм · Партнёрство · Развитие",
-      rights: "Все права защищены."
+      contactWa: "WhatsApp",
+      contactEmail: "Email",
+      contactLi: "LinkedIn",
+      contactMapChargali: "Карты — Чаргали",
+      contactMapNairobi: "Карты — Найроби",
+      footerCopy: "© 2026 Vakhtang Imerlishvili. All rights reserved."
     }
   };
 
@@ -1091,7 +1042,6 @@
     }
   });
 
-  document.getElementById("year").textContent = new Date().getFullYear();
   setLanguage(currentLang);
 </script>
 </body>
