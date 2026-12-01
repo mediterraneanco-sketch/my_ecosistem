@@ -10,10 +10,10 @@ Control hub and link directory for **Vakhtang Imerlishvili**, organizing Georgia
 ## Features & Repository Contents
 
 * `index.html` — Interactive inbox & control dashboard featuring:
+  * **3-Language Switcher (`EN` / `ქარ` / `العربية`):** Live interface, category, status, and project translation with RTL support (`dir="rtl"`) for Arabic
   * **Search & Category Filters:** Filter across `All`, `Georgia`, `Literature`, `Africa & Trade`, and `Social`
   * **Quick Add Link:** Add custom links directly from the browser interface
   * **Status Tracking & Private Notes:** Mark items as `Active`, `Review`, or `Archive` and save per-link notes locally in `localStorage`
-  * **Backup Export / Import:** Export and restore statuses, notes, and custom links via JSON backup
   * **One-Click Actions:** Copy URLs or email with a single click and open external links or Google Maps pins directly
 * `406d655bb8677b473126ff86981e140b.jpg` — Visual asset
 * `Screenshot_20261104_000131_Photo Editor.jpg` — Visual asset
@@ -31,5 +31,5 @@ Control hub and link directory for **Vakhtang Imerlishvili**, organizing Georgia
 
 ## Notes
 
-* Statuses, notes, and custom links are saved locally in your browser's `localStorage` on each device; use **Export Backup** and **Import Backup** to move data between devices.
+* Selected language, statuses, notes, and custom links are saved locally in your browser's `localStorage` on each device.
 * This hub is published as an open link directory without search-engine blocking tags.
