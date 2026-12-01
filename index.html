@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Ecosystem — Private Control Inbox</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #121826;
+      --surface-2: #182032;
+      --border: #253047;
+      --text: #e6edf7;
+      --muted: #8fa0bc;
+      --accent: #38bdf8;
+      --accent-2: #34d399;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(12px);
+      background: rgba(11, 15, 23, 0.88);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px;
+    }
+
+    .topbar-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .search-input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      min-width: 220px;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent);
+    }
+
+    .btn {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+
+    .visual-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .visual-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .visual-media {
+      height: 170px;
+      background: var(--surface-2);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .visual-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .visual-caption {
+      padding: 12px 14px;
+    }
+
+    .visual-title {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .visual-sub {
+      margin: 2px 0 0;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .filter-chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .filter-chip.active,
+    .filter-chip:hover {
+      background: rgba(56, 189, 248, 0.14);
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+    }
+
+    .stat-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .stat-value {
+      font-size: 22px;
+      font-weight: 700;
+      margin-top: 4px;
+      color: var(--accent);
+    }
+
+    .groups {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 18px;
+    }
+
+    .group-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .group-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+
+    .group-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .group-count {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .inbox-item {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .item-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .item-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0;
+    }
+
+    .item-meta {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .item-url {
+      font-size: 12px;
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    .item-url:hover {
+      text-decoration: underline;
+    }
+
+    .item-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .action-left {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .mini-btn {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 11px;
+      cursor: pointer;
+    }
+
+    .mini-btn:hover {
+      color: var(--text);
+      border-color: var(--accent);
+    }
+
+    .status-select {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 11px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--accent-2);
+      color: #062016;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 10px 14px;
+      border-radius: 8px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+      z-index: 50;
+    }
+
+    .toast.show {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <h1>My Ecosystem Inbox <span class="badge">PRIVATE</span></h1>
+        <p>Vakhtang Imerlishvili • Georgia &amp; Africa Control Hub (TikTok Removed)</p>
+      </div>
+      <div class="controls">
+        <input id="searchInput" class="search-input" type="text" placeholder="Search links, projects, channels..." />
+        <button id="resetStatusBtn" class="btn" type="button">Reset Statuses</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="visual-strip" aria-label="Ecosystem Visual Moodboard">
+      <article class="visual-card">
+        <div class="visual-media">
+          <img src="1000030953.jpg" alt="Urban Business &amp; Trade Identity" onerror="this.style.display='none'" />
+        </div>
+        <div class="visual-caption">
+          <p class="visual-title">Executive &amp; Trade Identity (1000030953.jpg)</p>
+          <p class="visual-sub">Personal brand, LinkedIn &amp; Kenya / Africa trade desk</p>
+        </div>
+      </article>
+
+      <article class="visual-card">
+        <div class="visual-media">
+          <img src="1000020240.jpg" alt="Mountain Cottage Concept" onerror="this.style.display='none'" />
+        </div>
+        <div class="visual-caption">
+          <p class="visual-title">Mountain Cottage Concept (1000020240.jpg)</p>
+          <p class="visual-sub">Chargali Legacy, Pshavi &amp; highland hospitality vision</p>
+        </div>
+      </article>
+
+      <article class="visual-card">
+        <div class="visual-media">
+          <img src="1000020237.jpg" alt="Panoramic Workspace &amp; Strategy" onerror="this.style.display='none'" />
+        </div>
+        <div class="visual-caption">
+          <p class="visual-title">Command Desk &amp; Literature (1000020237.jpg)</p>
+          <p class="visual-sub">Control inbox, strategy &amp; creative writing hub</p>
+        </div>
+      </article>
+    </section>
+
+    <div id="filters" class="filters"></div>
+
+    <section class="stats">
+      <div class="stat-card">
+        <div class="stat-label">Total Links</div>
+        <div id="statTotal" class="stat-value">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Active / Ready</div>
+        <div id="statActive" class="stat-value">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Needs Review</div>
+        <div id="statReview" class="stat-value">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Visible Now</div>
+        <div id="statVisible" class="stat-value">0</div>
+      </div>
+    </section>
+
+    <section id="groupsContainer" class="groups"></section>
+  </main>
+
+  <div id="toast" class="toast">Copied to clipboard</div>
+
+  <script>
+    const STORAGE_KEY = "my_ecosystem_inbox_statuses_v1";
+
+    const DATA = [
+      {
+        group: "Chargali / Pshavi (Heritage & Investment)",
+        category: "Georgia",
+        items: [
+          { id: "cg-web", title: "Chargali Legacy Official Website", role: "Main landing page & investment offer", url: "https://chargalilegacy.github.io/", defaultStatus: "Active" },
+          { id: "cg-blog", title: "Chargali Legacy Blog (Main)", role: "Mobile blog feed", url: "https://chargali-legacy.blogspot.com/?m=1", defaultStatus: "Review" },
+          { id: "cg-blog-page", title: "Chargali Legacy Blog Page", role: "Secondary blog page", url: "https://chargali-legacy.blogspot.com/p/blog-page.html?m=1", defaultStatus: "Review" }
+        ]
+      },
+      {
+        group: "Literary Adaptations (Vazha-Pshavela)",
+        category: "Literature",
+        items: [
+          { id: "lit-hg-ge", title: "Host and Guest — Georgian Edition", role: "Narrative adaptation hub", url: "https://mediterraneanco-sketch.github.io/hg/ge.html", defaultStatus: "Active" },
+          { id: "lit-fawn", title: "The Fawn's Tale (KA / EN / AR)", role: "Multilingual literary adaptation", url: "https://mediterraneanco-sketch.github.io/fawns-tale/", defaultStatus: "Active" }
+        ]
+      },
+      {
+        group: "Mtskheta / Natakhtari (Two Roots)",
+        category: "Georgia",
+        items: [
+          { id: "tr-main", title: "Two Roots Natakhtari", role: "Location & project page", url: "https://two-roots-mtskheta.github.io/two-roots-natakhtari/", defaultStatus: "Review" },
+          { id: "tr-visit", title: "Two Roots — Visit Section", role: "Visitor anchor section", url: "https://two-roots-mtskheta.github.io/#visit", defaultStatus: "Review" },
+          { id: "tr-intl", title: "Two Roots Natakhtari International", role: "International version", url: "https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/", defaultStatus: "Review" }
+        ]
+      },
+      {
+        group: "Kenya Agro-Export & Trade (B2B)",
+        category: "Africa & Trade",
+        items: [
+          { id: "ke-coffee", title: "Nandi Crest Coffee", role: "High-altitude Arabica • FOB/CIF", url: "https://nandicrestcoffee-dev.github.io/", defaultStatus: "Active" },
+          { id: "ke-rift-web", title: "Kenya RiftBloom Exports", role: "Hass Avocado, Roses & Herbs", url: "https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/", defaultStatus: "Active" },
+          { id: "ke-rift-blog", title: "Kenya RiftBloom Exports Blog", role: "Mobile blog channel", url: "https://kenyariftbloomexports.blogspot.com/?m=1", defaultStatus: "Review" },
+          { id: "ke-share", title: "Google Shared Link", role: "Shared reference link", url: "https://share.google/LP47N4QW7ywd0U2h5", defaultStatus: "Review" }
+        ]
+      },
+      {
+        group: "LinkedIn & Instagram",
+        category: "Social",
+        items: [
+          { id: "li-personal", title: "Vakhtang Imerlishvili (LinkedIn)", role: "Personal executive profile", url: "https://www.linkedin.com/in/vakhtang-imerlishvili-africa?utm_source=share_via&utm_content=profile&utm_medium=member_android", defaultStatus: "Active" },
+          { id: "li-chargali", title: "Chargali Legacy (LinkedIn)", role: "Company page", url: "https://www.linkedin.com/company/chargali-legacy/", defaultStatus: "Active" },
+          { id: "li-africa", title: "Africa Forward Insights (LinkedIn)", role: "Trade & insights company page", url: "https://www.linkedin.com/company/africa-forward-insights/", defaultStatus: "Active" },
+          { id: "ig-chargali", title: "@tradicioniheritagei.chargali (Instagram)", role: "Chargali & heritage visual feed", url: "https://www.instagram.com/tradicioniheritagei.chargali?fqnt=ejZvazd3OXVwd2Js", defaultStatus: "Active" },
+          { id: "ig-personal", title: "@vakhtang.imerlishvili (Instagram)", role: "Personal Instagram", url: "https://www.instagram.com/vakhtang.imerlishvili?bqrl=b2poNnIzaXV4djA2", defaultStatus: "Active" }
+        ]
+      },
+      {
+        group: "Facebook Share Links",
+        category: "Social",
+        items: [
+          { id: "fb-1", title: "Facebook Share Link #1", role: "Facebook share URL", url: "https://www.facebook.com/share/1A8zo9DzTk/", defaultStatus: "Review" },
+          { id: "fb-2", title: "Facebook Share Link #2", role: "Facebook share URL", url: "https://www.facebook.com/share/1ChcZEmuts/", defaultStatus: "Review" },
+          { id: "fb-3", title: "Facebook Share Link #3", role: "Facebook share URL", url: "https://www.facebook.com/share/1EEJMa4r5w/", defaultStatus: "Review" },
+          { id: "fb-4", title: "Facebook Share Link #4", role: "Facebook share URL", url: "https://www.facebook.com/share/1EnVD8Wo1L/", defaultStatus: "Review" },
+          { id: "fb-5", title: "Facebook Share Link #5", role: "Facebook share URL", url: "https://www.facebook.com/share/1WfBSYV9a4/", defaultStatus: "Review" }
+        ]
+      }
+    ];
+
+    const categories = ["All", "Georgia", "Literature", "Africa & Trade", "Social"];
+    let activeCategory = "All";
+    let searchQuery = "";
+    let statuses = loadStatuses();
+
+    function loadStatuses() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      } catch {
+        return {};
+      }
+    }
+
+    function saveStatuses() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(statuses));
+      } catch {}
+    }
+
+    function getStatus(item) {
+      return statuses[item.id] || item.defaultStatus || "Active";
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 1600);
+    }
+
+    function renderFilters() {
+      const el = document.getElementById("filters");
+      el.innerHTML = categories.map(cat => `
+        <button class="filter-chip ${activeCategory === cat ? "active" : ""}" data-cat="${cat}" type="button">
+          ${cat}
+        </button>
+      `).join("");
+
+      el.querySelectorAll(".filter-chip").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeCategory = btn.dataset.cat;
+          render();
+        });
+      });
+    }
+
+    function render() {
+      renderFilters();
+      const q = searchQuery.trim().toLowerCase();
+      const container = document.getElementById("groupsContainer");
+
+      let totalCount = 0;
+      let activeCount = 0;
+      let reviewCount = 0;
+      let visibleCount = 0;
+
+      const html = DATA.map(group => {
+        const matchingItems = group.items.filter(item => {
+          totalCount++;
+          const st = getStatus(item);
+          if (st === "Active") activeCount++;
+          if (st === "Review") reviewCount++;
+
+          const catMatch = activeCategory === "All" || group.category === activeCategory;
+          const textMatch = !q ||
+            item.title.toLowerCase().includes(q) ||
+            item.role.toLowerCase().includes(q) ||
+            item.url.toLowerCase().includes(q) ||
+            group.group.toLowerCase().includes(q);
+          return catMatch && textMatch;
+        });
+
+        visibleCount += matchingItems.length;
+        if (!matchingItems.length) return "";
+
+        return `
+          <article class="group-card">
+            <div class="group-header">
+              <h2 class="group-title">${group.group}</h2>
+              <span class="group-count">${matchingItems.length} links</span>
+            </div>
+            ${matchingItems.map(item => {
+              const st = getStatus(item);
+              return `
+                <div class="inbox-item">
+                  <div class="item-top">
+                    <div>
+                      <p class="item-title">${item.title}</p>
+                      <div class="item-meta">${item.role} • ${group.category}</div>
+                    </div>
+                    <select class="status-select" data-id="${item.id}" aria-label="Status">
+                      <option value="Active" ${st === "Active" ? "selected" : ""}>Active</option>
+                      <option value="Review" ${st === "Review" ? "selected" : ""}>Review</option>
+                      <option value="Archive" ${st === "Archive" ? "selected" : ""}>Archive</option>
+                    </select>
+                  </div>
+                  <a class="item-url" href="${item.url}" target="_blank" rel="noopener noreferrer">${item.url}</a>
+                  <div class="item-actions">
+                    <div class="action-left">
+                      <button class="mini-btn copy-btn" data-url="${item.url}" type="button">Copy URL</button>
+                      <a class="mini-btn" href="${item.url}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">Open ↗</a>
+                    </div>
+                  </div>
+                </div>
+              `;
+            }).join("")}
+          </article>
+        `;
+      }).join("");
+
+      container.innerHTML = html || `<p style="color:var(--muted);">No matching links found.</p>`;
+
+      document.getElementById("statTotal").textContent = totalCount;
+      document.getElementById("statActive").textContent = activeCount;
+      document.getElementById("statReview").textContent = reviewCount;
+      document.getElementById("statVisible").textContent = visibleCount;
+
+      container.querySelectorAll(".status-select").forEach(sel => {
+        sel.addEventListener("change", () => {
+          statuses[sel.dataset.id] = sel.value;
+          saveStatuses();
+          render();
+        });
+      });
+
+      container.querySelectorAll(".copy-btn").forEach(btn => {
+        btn.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(btn.dataset.url);
+            showToast("Link copied");
+          } catch {
+            showToast("Copy failed");
+          }
+        });
+      });
+    }
+
+    document.getElementById("searchInput").addEventListener("input", e => {
+      searchQuery = e.target.value;
+      render();
+    });
+
+    document.getElementById("resetStatusBtn").addEventListener("click", () => {
+      statuses = {};
+      saveStatuses();
+      render();
+      showToast("Statuses reset");
+    });
+
+    render();
+  </script>
+</body>
+</html>
