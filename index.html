@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -25,7 +25,7 @@
 
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Noto Sans Georgian", "Noto Sans Arabic", Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.5;
@@ -82,6 +82,32 @@
       flex-wrap: wrap;
       gap: 8px;
       align-items: center;
+    }
+
+    .lang-group {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 2px;
+      gap: 2px;
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: 0;
+      color: var(--muted);
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .lang-btn.active,
+    .lang-btn:hover {
+      background: rgba(56, 189, 248, 0.18);
+      color: #fff;
     }
 
     .input, .select {
@@ -396,17 +422,19 @@
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
-        <h1>My Ecosystem Inbox <span class="badge">CONTROL HUB</span></h1>
-        <p>Vakhtang Imerlishvili • Georgia &amp; Africa Control Hub</p>
+        <h1><span id="appTitle">My Ecosystem Inbox</span> <span class="badge" id="appBadge">CONTROL HUB</span></h1>
+        <p id="appSubtitle">Vakhtang Imerlishvili • Georgia &amp; Africa Control Hub</p>
       </div>
       <div class="controls">
+        <div class="lang-group" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang="en" type="button">EN</button>
+          <button class="lang-btn" data-lang="ka" type="button">ქარ</button>
+          <button class="lang-btn" data-lang="ar" type="button">العربية</button>
+        </div>
         <a class="btn btn-wa" href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer">WhatsApp (+995 599 426 782)</a>
         <a class="btn" href="mailto:chargalilegacy@gmail.com">chargalilegacy@gmail.com</a>
         <button id="copyEmailBtn" class="btn" type="button">Copy Email</button>
         <input id="searchInput" class="input search-input" type="text" placeholder="Search links, notes, channels..." />
-        <button id="exportJsonBtn" class="btn" type="button">Export Backup</button>
-        <button id="importJsonBtn" class="btn" type="button">Import Backup</button>
-        <input id="importFileInput" type="file" accept="application/json" style="display:none" />
         <button id="resetStatusBtn" class="btn" type="button">Reset Statuses</button>
       </div>
     </div>
@@ -414,7 +442,7 @@
 
   <main class="container">
     <section class="add-panel">
-      <h2 class="add-panel-title">Quick Add Link</h2>
+      <h2 id="addTitle" class="add-panel-title">Quick Add Link</h2>
       <form id="addLinkForm" class="add-grid">
         <input id="newTitle" class="input" type="text" placeholder="Title (e.g. New Partner Page)" required />
         <input id="newUrl" class="input" type="url" placeholder="https://..." required />
@@ -425,7 +453,7 @@
           <option value="Social">Social</option>
         </select>
         <input id="newRole" class="input" type="text" placeholder="Role / description" />
-        <button class="btn" type="submit">+ Add to Inbox</button>
+        <button id="addSubmitBtn" class="btn" type="submit">+ Add to Inbox</button>
       </form>
     </section>
 
@@ -433,19 +461,19 @@
 
     <section class="stats">
       <div class="stat-card">
-        <div class="stat-label">Total Links</div>
+        <div id="labelTotal" class="stat-label">Total Links</div>
         <div id="statTotal" class="stat-value">0</div>
       </div>
       <div class="stat-card">
-        <div class="stat-label">Active / Ready</div>
+        <div id="labelActive" class="stat-label">Active / Ready</div>
         <div id="statActive" class="stat-value">0</div>
       </div>
       <div class="stat-card">
-        <div class="stat-label">Needs Review</div>
+        <div id="labelReview" class="stat-label">Needs Review</div>
         <div id="statReview" class="stat-value">0</div>
       </div>
       <div class="stat-card">
-        <div class="stat-label">Visible Now</div>
+        <div id="labelVisible" class="stat-label">Visible Now</div>
         <div id="statVisible" class="stat-value">0</div>
       </div>
     </section>
@@ -476,7 +504,241 @@
   <div id="toast" class="toast">Copied to clipboard</div>
 
   <script>
-    const STORAGE_KEY = "my_ecosystem_inbox_state_v2";
+    const STORAGE_KEY = "my_ecosystem_inbox_state_v3";
+
+    const I18N = {
+      en: {
+        lang: "en",
+        dir: "ltr",
+        pageTitle: "My Ecosystem — Control Inbox",
+        appTitle: "My Ecosystem Inbox",
+        appBadge: "CONTROL HUB",
+        appSubtitle: "Vakhtang Imerlishvili • Georgia & Africa Control Hub",
+        copyEmail: "Copy Email",
+        searchPlaceholder: "Search links, notes, channels...",
+        resetStatus: "Reset Statuses",
+        addTitle: "Quick Add Link",
+        newTitlePlaceholder: "Title (e.g. New Partner Page)",
+        newUrlPlaceholder: "https://...",
+        newRolePlaceholder: "Role / description",
+        addSubmit: "+ Add to Inbox",
+        totalLinks: "Total Links",
+        activeReady: "Active / Ready",
+        needsReview: "Needs Review",
+        visibleNow: "Visible Now",
+        linksSuffix: "links",
+        copyUrl: "Copy URL",
+        openLink: "Open ↗",
+        notePlaceholder: "Add note...",
+        noMatches: "No matching links found.",
+        toastLinkCopied: "Link copied",
+        toastEmailCopied: "Email copied",
+        toastCopyFailed: "Copy failed",
+        toastStatusReset: "Statuses reset",
+        toastLinkAdded: "Link added",
+        categories: {
+          "All": "All",
+          "Georgia": "Georgia",
+          "Literature": "Literature",
+          "Africa & Trade": "Africa & Trade",
+          "Social": "Social"
+        },
+        statuses: {
+          "Active": "Active",
+          "Review": "Review",
+          "Archive": "Archive"
+        },
+        groups: {
+          "Chargali / Pshavi (Heritage & Investment)": "Chargali / Pshavi (Heritage & Investment)",
+          "Literary Adaptations (Vazha-Pshavela)": "Literary Adaptations (Vazha-Pshavela)",
+          "Mtskheta / Natakhtari (Two Roots)": "Mtskheta / Natakhtari (Two Roots)",
+          "Kenya Agro-Export & Trade (B2B)": "Kenya Agro-Export & Trade (B2B)",
+          "LinkedIn & Instagram": "LinkedIn & Instagram",
+          "Facebook Share Links": "Facebook Share Links"
+        },
+        items: {
+          "cg-web": { title: "Chargali Legacy Official Website", role: "Main landing page & investment offer" },
+          "cg-map": { title: "Chargali Location (Google Maps)", role: "Pshavi, Georgia map pin" },
+          "cg-blog": { title: "Chargali Legacy Blog (Main)", role: "Mobile blog feed" },
+          "cg-blog-page": { title: "Chargali Legacy Blog Page", role: "Secondary blog page" },
+          "lit-hg-ge": { title: "Host and Guest — Georgian Edition", role: "Narrative adaptation hub" },
+          "lit-fawn": { title: "The Fawn's Tale (KA / EN / AR)", role: "Multilingual literary adaptation" },
+          "lit-khmelitsipeli": { title: "Khmelitsipeli", role: "Literary adaptation page" },
+          "tr-main": { title: "Two Roots Natakhtari", role: "Location & project page" },
+          "tr-visit": { title: "Two Roots — Visit Section", role: "Visitor anchor section" },
+          "tr-intl": { title: "Two Roots Natakhtari International", role: "International version" },
+          "ke-coffee": { title: "Nandi Crest Coffee", role: "High-altitude Arabica • FOB/CIF" },
+          "ke-rift-web": { title: "Kenya RiftBloom Exports", role: "Hass Avocado, Roses & Herbs" },
+          "ke-map": { title: "Nairobi Location (Google Maps)", role: "Nairobi, Kenya trade desk location" },
+          "ke-rift-blog": { title: "Kenya RiftBloom Exports Blog", role: "Mobile blog channel" },
+          "ke-share": { title: "Google Shared Link", role: "Shared reference link" },
+          "li-personal": { title: "Vakhtang Imerlishvili (LinkedIn)", role: "Personal executive profile" },
+          "li-chargali": { title: "Chargali Legacy (LinkedIn)", role: "Company page" },
+          "li-africa": { title: "Africa Forward Insights (LinkedIn)", role: "Trade & insights company page" },
+          "ig-chargali": { title: "@tradicioniheritagei.chargali (Instagram)", role: "Chargali & heritage visual feed" },
+          "ig-personal": { title: "@vakhtang.imerlishvili (Instagram)", role: "Personal Instagram" },
+          "fb-1": { title: "Facebook Share Link #1", role: "Facebook share URL" },
+          "fb-2": { title: "Facebook Share Link #2", role: "Facebook share URL" },
+          "fb-3": { title: "Facebook Share Link #3", role: "Facebook share URL" },
+          "fb-4": { title: "Facebook Share Link #4", role: "Facebook share URL" },
+          "fb-5": { title: "Facebook Share Link #5", role: "Facebook share URL" }
+        }
+      },
+      ka: {
+        lang: "ka",
+        dir: "ltr",
+        pageTitle: "ჩემი ეკოსისტემა — საკონტროლო ინბოქსი",
+        appTitle: "ჩემი ეკოსისტემის ინბოქსი",
+        appBadge: "საკონტროლო ჰაბი",
+        appSubtitle: "ვახტანგ იმერლიშვილი • საქართველოს და აფრიკის საკონტროლო ჰაბი",
+        copyEmail: "ელფოსტის კოპირება",
+        searchPlaceholder: "ძიება ბმულებში, შენიშვნებში, არხებში...",
+        resetStatus: "სტატუსების განულება",
+        addTitle: "ბმულის სწრაფი დამატება",
+        newTitlePlaceholder: "სათაური (მაგ. ახალი გვერდი)",
+        newUrlPlaceholder: "https://...",
+        newRolePlaceholder: "აღწერა / როლი",
+        addSubmit: "+ ინბოქსში დამატება",
+        totalLinks: "სულ ბმული",
+        activeReady: "აქტიური / მზად",
+        needsReview: "გადასამოწმებელი",
+        visibleNow: "ახლა ხილული",
+        linksSuffix: "ბმული",
+        copyUrl: "ბმულის კოპირება",
+        openLink: "გახსნა ↗",
+        notePlaceholder: "შენიშვნის ჩაწერა...",
+        noMatches: "შესაბამისი ბმული ვერ მოიძებნა.",
+        toastLinkCopied: "ბმული დაკოპირდა",
+        toastEmailCopied: "ელფოსტა დაკოპირდა",
+        toastCopyFailed: "კოპირება ვერ მოხერხდა",
+        toastStatusReset: "სტატუსები განულდა",
+        toastLinkAdded: "ბმული დაემატა",
+        categories: {
+          "All": "ყველა",
+          "Georgia": "საქართველო",
+          "Literature": "ლიტერატურა",
+          "Africa & Trade": "აფრიკა და ვაჭრობა",
+          "Social": "სოციალური"
+        },
+        statuses: {
+          "Active": "აქტიური",
+          "Review": "გადასამოწმებელი",
+          "Archive": "არქივი"
+        },
+        groups: {
+          "Chargali / Pshavi (Heritage & Investment)": "ჩარგალი / ფშავი (მემკვიდრეობა და ინვესტიცია)",
+          "Literary Adaptations (Vazha-Pshavela)": "ლიტერატურული ადაპტაციები (ვაჟა-ფშაველა)",
+          "Mtskheta / Natakhtari (Two Roots)": "მცხეთა / ნატახტარი (Two Roots)",
+          "Kenya Agro-Export & Trade (B2B)": "კენიის აგრო-ექსპორტი და ვაჭრობა (B2B)",
+          "LinkedIn & Instagram": "LinkedIn და Instagram",
+          "Facebook Share Links": "Facebook ბმულები"
+        },
+        items: {
+          "cg-web": { title: "Chargali Legacy ოფიციალური საიტი", role: "მთავარი გვერდი და საინვესტიციო შეთავაზება" },
+          "cg-map": { title: "ჩარგლის ლოკაცია (Google Maps)", role: "ფშავი, საქართველო — რუკის წერტილი" },
+          "cg-blog": { title: "Chargali Legacy ბლოგი (მთავარი)", role: "მობილური ბლოგის ლენტი" },
+          "cg-blog-page": { title: "Chargali Legacy ბლოგის გვერდი", role: "დამატებითი ბლოგ-გვერდი" },
+          "lit-hg-ge": { title: "სტუმარ-მასპინძელი — ქართული გამოცემა", role: "თხრობითი ადაპტაციის ჰაბი" },
+          "lit-fawn": { title: "შვლის ნუკრის ნაამბობი (KA / EN / AR)", role: "მრავალენოვანი ლიტერატურული ადაპტაცია" },
+          "lit-khmelitsipeli": { title: "ხმელი წიფელი (Khmelitsipeli)", role: "ლიტერატურული ადაპტაციის გვერდი" },
+          "tr-main": { title: "Two Roots ნატახტარი", role: "ლოკაციისა და პროექტის გვერდი" },
+          "tr-visit": { title: "Two Roots — სტუმრობის სექცია", role: "ვიზიტორის სექცია" },
+          "tr-intl": { title: "Two Roots ნატახტარი საერთაშორისო", role: "საერთაშორისო ვერსია" },
+          "ke-coffee": { title: "Nandi Crest Coffee", role: "მაღალმთიანი არაბიკა • FOB/CIF" },
+          "ke-rift-web": { title: "Kenya RiftBloom Exports", role: "ჰას ავოკადო, ვარდები და მწვანილი" },
+          "ke-map": { title: "ნაირობის ლოკაცია (Google Maps)", role: "ნაირობი, კენია — სავაჭრო ლოკაცია" },
+          "ke-rift-blog": { title: "Kenya RiftBloom Exports ბლოგი", role: "მობილური ბლოგის არხი" },
+          "ke-share": { title: "Google გაზიარებული ბმული", role: "საერთო საცნობარო ბმული" },
+          "li-personal": { title: "ვახტანგ იმერლიშვილი (LinkedIn)", role: "პირადი პროფილი" },
+          "li-chargali": { title: "Chargali Legacy (LinkedIn)", role: "კომპანიის გვერდი" },
+          "li-africa": { title: "Africa Forward Insights (LinkedIn)", role: "ვაჭრობისა და ანალიტიკის გვერდი" },
+          "ig-chargali": { title: "@tradicioniheritagei.chargali (Instagram)", role: "ჩარგლისა და მემკვიდრეობის გვერდი" },
+          "ig-personal": { title: "@vakhtang.imerlishvili (Instagram)", role: "პირადი Instagram" },
+          "fb-1": { title: "Facebook გაზიარებული ბმული #1", role: "Facebook ბმული" },
+          "fb-2": { title: "Facebook გაზიარებული ბმული #2", role: "Facebook ბმული" },
+          "fb-3": { title: "Facebook გაზიარებული ბმული #3", role: "Facebook ბმული" },
+          "fb-4": { title: "Facebook გაზიარებული ბმული #4", role: "Facebook ბმული" },
+          "fb-5": { title: "Facebook გაზიარებული ბმული #5", role: "Facebook ბმული" }
+        }
+      },
+      ar: {
+        lang: "ar",
+        dir: "rtl",
+        pageTitle: "منظومتي — صندوق التحكم",
+        appTitle: "صندوق تحكم منظومتي",
+        appBadge: "مركز التحكم",
+        appSubtitle: "فاختانغ إيمرليشفيلي • مركز التحكم لجورجيا وأفريقيا",
+        copyEmail: "نسخ البريد",
+        searchPlaceholder: "ابحث في الروابط والملاحظات والقنوات...",
+        resetStatus: "إعادة ضبط الحالات",
+        addTitle: "إضافة رابط سريع",
+        newTitlePlaceholder: "العنوان (مثال: صفحة شريك جديدة)",
+        newUrlPlaceholder: "https://...",
+        newRolePlaceholder: "الوصف / الدور",
+        addSubmit: "+ إضافة إلى الصندوق",
+        totalLinks: "إجمالي الروابط",
+        activeReady: "نشط / جاهز",
+        needsReview: "يحتاج مراجعة",
+        visibleNow: "الظاهر الآن",
+        linksSuffix: "روابط",
+        copyUrl: "نسخ الرابط",
+        openLink: "فتح ↗",
+        notePlaceholder: "أضف ملاحظة...",
+        noMatches: "لم يتم العثور على روابط مطابقة.",
+        toastLinkCopied: "تم نسخ الرابط",
+        toastEmailCopied: "تم نسخ البريد الإلكتروني",
+        toastCopyFailed: "فشل النسخ",
+        toastStatusReset: "تمت إعادة ضبط الحالات",
+        toastLinkAdded: "تمت إضافة الرابط",
+        categories: {
+          "All": "الكل",
+          "Georgia": "جورجيا",
+          "Literature": "الأدب",
+          "Africa & Trade": "أفريقيا والتجارة",
+          "Social": "التواصل الاجتماعي"
+        },
+        statuses: {
+          "Active": "نشط",
+          "Review": "مراجعة",
+          "Archive": "أرشيف"
+        },
+        groups: {
+          "Chargali / Pshavi (Heritage & Investment)": "شارغالي / بشافي (التراث والاستثمار)",
+          "Literary Adaptations (Vazha-Pshavela)": "الاقتباسات الأدبية (فاجا بشافيلا)",
+          "Mtskheta / Natakhtari (Two Roots)": "متسخيتا / ناتاختاري (Two Roots)",
+          "Kenya Agro-Export & Trade (B2B)": "التصدير الزراعي والتجارة في كينيا (B2B)",
+          "LinkedIn & Instagram": "لينكدإن وإنستغرام",
+          "Facebook Share Links": "روابط فيسبوك"
+        },
+        items: {
+          "cg-web": { title: "الموقع الرسمي Chargali Legacy", role: "الصفحة الرئيسية والعرض الاستثماري" },
+          "cg-map": { title: "موقع شارغالي (خرائط جوجل)", role: "بشافي، جورجيا — موقع الخريطة" },
+          "cg-blog": { title: "مدونة Chargali Legacy (الرئيسية)", role: "خلاصة المدونة للجوال" },
+          "cg-blog-page": { title: "صفحة مدونة Chargali Legacy", role: "صفحة مدونة إضافية" },
+          "lit-hg-ge": { title: "الضيف والمضيف — النسخة الجورجية", role: "منصة الاقتباس السردي" },
+          "lit-fawn": { title: "حكاية الظبي الصغير (KA / EN / AR)", role: "اقتباس أدبي متعدد اللغات" },
+          "lit-khmelitsipeli": { title: "خميليتسيبيلي (Khmelitsipeli)", role: "صفحة اقتباس أدبي" },
+          "tr-main": { title: "Two Roots ناتاختاري", role: "صفحة الموقع والمشروع" },
+          "tr-visit": { title: "Two Roots — قسم الزيارة", role: "قسم الزوار" },
+          "tr-intl": { title: "Two Roots ناتاختاري الدولية", role: "النسخة الدولية" },
+          "ke-coffee": { title: "Nandi Crest Coffee", role: "بن أرابيكا مرتفعات • FOB/CIF" },
+          "ke-rift-web": { title: "Kenya RiftBloom Exports", role: "أفوكادو هاس، ورود وأعشاب" },
+          "ke-map": { title: "موقع نيروبي (خرائط جوجل)", role: "نيروبي، كينيا — موقع التجارة" },
+          "ke-rift-blog": { title: "مدونة Kenya RiftBloom Exports", role: "قناة مدونة للجوال" },
+          "ke-share": { title: "رابط جوجل المشارك", role: "رابط مرجعي مشترك" },
+          "li-personal": { title: "فاختانغ إيمرليشفيلي (لينكدإن)", role: "الملف الشخصي" },
+          "li-chargali": { title: "Chargali Legacy (لينكدإن)", role: "صفحة الشركة" },
+          "li-africa": { title: "Africa Forward Insights (لينكدإن)", role: "صفحة التجارة والتحليلات" },
+          "ig-chargali": { title: "@tradicioniheritagei.chargali (إنستغرام)", role: "حساب التراث وشارغالي" },
+          "ig-personal": { title: "@vakhtang.imerlishvili (إنستغرام)", role: "إنستغرام الشخصي" },
+          "fb-1": { title: "رابط مشاركة فيسبوك #1", role: "رابط فيسبوك" },
+          "fb-2": { title: "رابط مشاركة فيسبوك #2", role: "رابط فيسبوك" },
+          "fb-3": { title: "رابط مشاركة فيسبوك #3", role: "رابط فيسبوك" },
+          "fb-4": { title: "رابط مشاركة فيسبوك #4", role: "رابط فيسبوك" },
+          "fb-5": { title: "رابط مشاركة فيسبوك #5", role: "رابط فيسبوك" }
+        }
+      }
+    };
 
     const DEFAULT_GROUPS = [
       {
@@ -551,12 +813,13 @@
       try {
         const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
         return {
+          lang: ["en", "ka", "ar"].includes(parsed.lang) ? parsed.lang : "en",
           statuses: parsed.statuses || {},
           notes: parsed.notes || {},
           customItems: Array.isArray(parsed.customItems) ? parsed.customItems : []
         };
       } catch {
-        return { statuses: {}, notes: {}, customItems: [] };
+        return { lang: "en", statuses: {}, notes: {}, customItems: [] };
       }
     }
 
@@ -564,6 +827,56 @@
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
       } catch {}
+    }
+
+    function t() {
+      return I18N[state.lang] || I18N.en;
+    }
+
+    function getLocalizedItem(item) {
+      const tr = t().items[item.id];
+      return {
+        title: (tr && tr.title) || item.title,
+        role: (tr && tr.role) || item.role || "Ecosystem link"
+      };
+    }
+
+    function getLocalizedGroupTitle(groupName) {
+      return t().groups[groupName] || groupName;
+    }
+
+    function applyLanguageChrome() {
+      const dict = t();
+      document.documentElement.lang = dict.lang;
+      document.documentElement.dir = dict.dir;
+      document.title = dict.pageTitle;
+
+      document.getElementById("appTitle").textContent = dict.appTitle;
+      document.getElementById("appBadge").textContent = dict.appBadge;
+      document.getElementById("appSubtitle").textContent = dict.appSubtitle;
+      document.getElementById("copyEmailBtn").textContent = dict.copyEmail;
+      document.getElementById("searchInput").placeholder = dict.searchPlaceholder;
+      document.getElementById("resetStatusBtn").textContent = dict.resetStatus;
+
+      document.getElementById("addTitle").textContent = dict.addTitle;
+      document.getElementById("newTitle").placeholder = dict.newTitlePlaceholder;
+      document.getElementById("newUrl").placeholder = dict.newUrlPlaceholder;
+      document.getElementById("newRole").placeholder = dict.newRolePlaceholder;
+      document.getElementById("addSubmitBtn").textContent = dict.addSubmit;
+
+      const catSelect = document.getElementById("newCategory");
+      Array.from(catSelect.options).forEach(opt => {
+        opt.textContent = dict.categories[opt.value] || opt.value;
+      });
+
+      document.getElementById("labelTotal").textContent = dict.totalLinks;
+      document.getElementById("labelActive").textContent = dict.activeReady;
+      document.getElementById("labelReview").textContent = dict.needsReview;
+      document.getElementById("labelVisible").textContent = dict.visibleNow;
+
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.lang === state.lang);
+      });
     }
 
     function getAllGroups() {
@@ -591,10 +904,11 @@
     }
 
     function renderFilters() {
+      const dict = t();
       const el = document.getElementById("filters");
       el.innerHTML = categories.map(cat => `
         <button class="filter-chip ${activeCategory === cat ? "active" : ""}" data-cat="${cat}" type="button">
-          ${cat}
+          ${dict.categories[cat] || cat}
         </button>
       `).join("");
 
@@ -607,7 +921,9 @@
     }
 
     function render() {
+      applyLanguageChrome();
       renderFilters();
+      const dict = t();
       const q = searchQuery.trim().toLowerCase();
       const container = document.getElementById("groupsContainer");
       const groups = getAllGroups();
@@ -618,20 +934,27 @@
       let visibleCount = 0;
 
       const html = groups.map(group => {
+        const localizedGroupName = getLocalizedGroupTitle(group.group);
+        const localizedCategoryName = dict.categories[group.category] || group.category;
+
         const matchingItems = group.items.filter(item => {
           totalCount++;
           const st = getStatus(item);
           if (st === "Active") activeCount++;
           if (st === "Review") reviewCount++;
 
+          const loc = getLocalizedItem(item);
           const noteVal = getNote(item);
           const catMatch = activeCategory === "All" || group.category === activeCategory;
           const textMatch = !q ||
             item.title.toLowerCase().includes(q) ||
+            loc.title.toLowerCase().includes(q) ||
             (item.role || "").toLowerCase().includes(q) ||
+            loc.role.toLowerCase().includes(q) ||
             item.url.toLowerCase().includes(q) ||
             noteVal.toLowerCase().includes(q) ||
-            group.group.toLowerCase().includes(q);
+            group.group.toLowerCase().includes(q) ||
+            localizedGroupName.toLowerCase().includes(q);
           return catMatch && textMatch;
         });
 
@@ -641,31 +964,32 @@
         return `
           <article class="group-card">
             <div class="group-header">
-              <h2 class="group-title">${group.group}</h2>
-              <span class="group-count">${matchingItems.length} links</span>
+              <h2 class="group-title">${localizedGroupName}</h2>
+              <span class="group-count">${matchingItems.length} ${dict.linksSuffix}</span>
             </div>
             ${matchingItems.map(item => {
               const st = getStatus(item);
               const noteVal = getNote(item);
+              const loc = getLocalizedItem(item);
               return `
                 <div class="inbox-item">
                   <div class="item-top">
                     <div>
-                      <p class="item-title">${item.title}</p>
-                      <div class="item-meta">${item.role || "Ecosystem link"} • ${group.category}</div>
+                      <p class="item-title">${loc.title}</p>
+                      <div class="item-meta">${loc.role} • ${localizedCategoryName}</div>
                     </div>
                     <select class="status-select" data-id="${item.id}" aria-label="Status">
-                      <option value="Active" ${st === "Active" ? "selected" : ""}>Active</option>
-                      <option value="Review" ${st === "Review" ? "selected" : ""}>Review</option>
-                      <option value="Archive" ${st === "Archive" ? "selected" : ""}>Archive</option>
+                      <option value="Active" ${st === "Active" ? "selected" : ""}>${dict.statuses.Active}</option>
+                      <option value="Review" ${st === "Review" ? "selected" : ""}>${dict.statuses.Review}</option>
+                      <option value="Archive" ${st === "Archive" ? "selected" : ""}>${dict.statuses.Archive}</option>
                     </select>
                   </div>
                   <a class="item-url" href="${item.url}" target="_blank" rel="noopener noreferrer">${item.url}</a>
-                  <input class="note-input" data-note-id="${item.id}" type="text" placeholder="Add private note..." value="${noteVal.replace(/"/g, "&quot;")}" />
+                  <input class="note-input" data-note-id="${item.id}" type="text" placeholder="${dict.notePlaceholder}" value="${noteVal.replace(/"/g, "&quot;")}" />
                   <div class="item-actions">
                     <div class="action-left">
-                      <button class="mini-btn copy-btn" data-url="${item.url}" type="button">Copy URL</button>
-                      <a class="mini-btn" href="${item.url}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">Open ↗</a>
+                      <button class="mini-btn copy-btn" data-url="${item.url}" type="button">${dict.copyUrl}</button>
+                      <a class="mini-btn" href="${item.url}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">${dict.openLink}</a>
                     </div>
                   </div>
                 </div>
@@ -675,7 +999,7 @@
         `;
       }).join("");
 
-      container.innerHTML = html || `<p style="color:var(--muted);">No matching links found.</p>`;
+      container.innerHTML = html || `<p style="color:var(--muted);">${dict.noMatches}</p>`;
 
       document.getElementById("statTotal").textContent = totalCount;
       document.getElementById("statActive").textContent = activeCount;
@@ -701,13 +1025,21 @@
         btn.addEventListener("click", async () => {
           try {
             await navigator.clipboard.writeText(btn.dataset.url);
-            showToast("Link copied");
+            showToast(t().toastLinkCopied);
           } catch {
-            showToast("Copy failed");
+            showToast(t().toastCopyFailed);
           }
         });
       });
     }
+
+    document.querySelectorAll(".lang-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.lang = btn.dataset.lang;
+        saveState();
+        render();
+      });
+    });
 
     document.getElementById("addLinkForm").addEventListener("submit", e => {
       e.preventDefault();
@@ -728,15 +1060,15 @@
       saveState();
       e.target.reset();
       render();
-      showToast("Link added");
+      showToast(t().toastLinkAdded);
     });
 
     document.getElementById("copyEmailBtn").addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText("chargalilegacy@gmail.com");
-        showToast("Email copied");
+        showToast(t().toastEmailCopied);
       } catch {
-        showToast("Copy failed");
+        showToast(t().toastCopyFailed);
       }
     });
 
@@ -749,41 +1081,7 @@
       state.statuses = {};
       saveState();
       render();
-      showToast("Statuses reset");
-    });
-
-    document.getElementById("exportJsonBtn").addEventListener("click", () => {
-      const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob);
-      a.download = "my-ecosystem-backup.json";
-      a.click();
-      URL.revokeObjectURL(a.href);
-      showToast("Backup exported");
-    });
-
-    document.getElementById("importJsonBtn").addEventListener("click", () => {
-      document.getElementById("importFileInput").click();
-    });
-
-    document.getElementById("importFileInput").addEventListener("change", async e => {
-      const file = e.target.files?.[0];
-      if (!file) return;
-      try {
-        const text = await file.text();
-        const data = JSON.parse(text);
-        state = {
-          statuses: data.statuses || {},
-          notes: data.notes || {},
-          customItems: Array.isArray(data.customItems) ? data.customItems : []
-        };
-        saveState();
-        render();
-        showToast("Backup imported");
-      } catch {
-        showToast("Invalid backup file");
-      }
-      e.target.value = "";
+      showToast(t().toastStatusReset);
     });
 
     render();
