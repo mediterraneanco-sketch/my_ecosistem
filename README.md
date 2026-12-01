@@ -18,7 +18,7 @@ Official web hub for **Vakhtang Imerlishvili’s International Business Network*
     * **Khmelitsipeli** (`https://mediterraneanco-sketch.github.io/Khmelitsipeli/`)
     * **Nandi Crest Coffee** (`https://nandicrestcoffee-dev.github.io/`)
     * **Kenya RiftBloom Exports** (`https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/`)
-  * **International Network Partner** (Great Times Travel — Kenya)
+  * **International Network Partner (Great Times Travel):** East African partner supporting cross-border tourism and regional corridors, including **Kenya–Georgia**, **Uganda–Armenia**, and **Tanzania–United Arab Emirates**, alongside international travel packages, African safari experiences, corporate/group travel, and tourism promotion.
   * **Our Vision** & **Contact**
 * **Visual Gallery:** Embedded visual assets showcasing the ecosystem.
 
