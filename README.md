@@ -12,10 +12,10 @@ Control hub and link directory for **Vakhtang Imerlishvili**, organizing Georgia
 
 ## Included Ecosystem Channels (TikTok Excluded)
 
-* **Chargali / Pshavi (Heritage & Investment):** `chargalilegacy.github.io`, `chargali-legacy.blogspot.com`
-* **Literary Adaptations (Vazha-Pshavela):** `mediterraneanco-sketch.github.io/hg/ge.html`, `mediterraneanco-sketch.github.io/fawns-tale/`
+* **Chargali / Pshavi (Heritage & Investment):** `chargalilegacy.github.io`, `maps.app.goo.gl/KbPJifWnDAJzJuyC9` (Chargali Google Map), `chargali-legacy.blogspot.com`
+* **Literary Adaptations (Vazha-Pshavela):** `mediterraneanco-sketch.github.io/hg/ge.html`, `mediterraneanco-sketch.github.io/fawns-tale/`, `mediterraneanco-sketch.github.io/Khmelitsipeli/`
 * **Mtskheta / Natakhtari (Two Roots):** `two-roots-mtskheta.github.io/two-roots-natakhtari/`, `two-roots-mtskheta.github.io/#visit`, `two-roots-mtskheta.github.io/two-roots-natakhtari-intl/`
-* **Kenya Agro-Export & Trade (B2B):** `nandicrestcoffee-dev.github.io`, `africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/`, `kenyariftbloomexports.blogspot.com`, `share.google/LP47N4QW7ywd0U2h5`
+* **Kenya Agro-Export & Trade (B2B):** `nandicrestcoffee-dev.github.io`, `africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/`, `maps.app.goo.gl/ku9itt4rF3cHwhen6` (Nairobi Google Map), `kenyariftbloomexports.blogspot.com`, `share.google/LP47N4QW7ywd0U2h5`
 * **LinkedIn & Instagram:** Vakhtang Imerlishvili, Chargali Legacy, Africa Forward Insights, `@tradicioniheritagei.chargali`, `@vakhtang.imerlishvili`
 * **Facebook:** Saved share links (#1–#5)
 
