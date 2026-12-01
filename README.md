@@ -7,9 +7,14 @@ Control hub and link directory for **Vakhtang Imerlishvili**, organizing Georgia
 * **WhatsApp:** `+995 599 426 782` (`https://wa.me/995599426782`)
 * **Email:** `chargalilegacy@gmail.com`
 
-## Repository Contents
+## Features & Repository Contents
 
-* `index.html` — Interactive inbox & control dashboard with search, category filters, status tracking (`Active`, `Review`, `Archive` stored locally in browser `localStorage`), one-click URL & email copy, WhatsApp/Email contact actions, and clean visual cards
+* `index.html` — Interactive inbox & control dashboard featuring:
+  * **Search & Category Filters:** Filter across `All`, `Georgia`, `Literature`, `Africa & Trade`, and `Social`
+  * **Quick Add Link:** Add custom links directly from the browser interface
+  * **Status Tracking & Private Notes:** Mark items as `Active`, `Review`, or `Archive` and save per-link notes locally in `localStorage`
+  * **Backup Export / Import:** Export and restore statuses, notes, and custom links via JSON backup
+  * **One-Click Actions:** Copy URLs or email with a single click and open external links or Google Maps pins directly
 * `406d655bb8677b473126ff86981e140b.jpg` — Visual asset
 * `Screenshot_20261104_000131_Photo Editor.jpg` — Visual asset
 * `ef9cefa7c0c8281086e5a288ccf3b814.jpg` — Visual asset
@@ -26,5 +31,5 @@ Control hub and link directory for **Vakhtang Imerlishvili**, organizing Georgia
 
 ## Notes
 
-* Statuses (`Active`, `Review`, `Archive`) are saved in your browser's `localStorage` on each device.
-* To keep the repository strictly private, set repository visibility to **Private** in GitHub Settings and disable GitHub Pages if not needed.
+* Statuses, notes, and custom links are saved locally in your browser's `localStorage` on each device; use **Export Backup** and **Import Backup** to move data between devices.
+* This hub is published as an open link directory without search-engine blocking tags.
