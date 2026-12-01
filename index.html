@@ -262,14 +262,6 @@
       border-radius: 999px;
     }
 
-    .section-subtitle {
-      text-align: center;
-      color: var(--muted);
-      max-width: 740px;
-      margin: 0 auto 32px;
-      font-size: 14px;
-    }
-
     .card-box {
       max-width: 900px;
       margin: auto;
@@ -297,6 +289,16 @@
       flex-direction: column;
       justify-content: space-between;
       gap: 10px;
+    }
+
+    .card-thumb {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      margin-bottom: 12px;
+      display: block;
     }
 
     .card h3 {
@@ -507,7 +509,7 @@
 <header class="topbar">
   <div class="container topbar-inner">
     <div class="brand-wrap">
-      <img class="brand-logo" src="./Screenshot_20261201_192622_Gallery.jpg" alt="" />
+      <img class="brand-logo" src="./file_1796147375426.png" alt="" />
       <div class="brand">
         <span data-t="brandName">Vakhtang Imerlishvili</span>
         <small data-t="brandSub">AFRICAN–ARAB RELATIONS · CULTURAL DIPLOMACY</small>
@@ -541,7 +543,7 @@
 <main>
   <section class="hero">
     <div class="container">
-      <img class="hero-logo-banner" src="./Screenshot_20261201_192622_Gallery.jpg" alt="" />
+      <img class="hero-logo-banner" src="./file_1796147375426.png" alt="" />
       <h1 data-t="heroTitle">Vakhtang Imerlishvili</h1>
       <p class="tagline" data-t="tagline">African–Arab Relations · Cultural Diplomacy · International Cooperation</p>
       <p class="regions" data-t="regions">საქართველო · ევროპა · აღმოსავლეთ აფრიკა · არაბული სამყარო · რუსულენოვანი ბაზრები</p>
@@ -611,6 +613,7 @@
         <div class="grid">
           <article class="card">
             <div>
+              <img class="card-thumb" src="./Screenshot_20261201_192622_Gallery.jpg" alt="" />
               <h3>Chargali Legacy</h3>
               <p data-t="chargedesc">Georgia — mountain tourism, eco-tourism, wellness and sustainable regional development.</p>
             </div>
