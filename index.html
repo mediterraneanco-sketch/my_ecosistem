@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="My Ecosystem Control Hub — Vakhtang Imerlishvili (Georgia Heritage, Literary Adaptations & Kenya/Africa Trade)" />
   <title>My Ecosystem — Control Inbox</title>
   <style>
     :root {
@@ -35,7 +36,7 @@
       top: 0;
       z-index: 20;
       backdrop-filter: blur(12px);
-      background: rgba(11, 15, 23, 0.88);
+      background: rgba(11, 15, 23, 0.9);
       border-bottom: 1px solid var(--border);
       padding: 16px 24px;
     }
@@ -79,23 +80,26 @@
     .controls {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 8px;
       align-items: center;
     }
 
-    .search-input {
+    .input, .select {
       background: var(--surface);
       border: 1px solid var(--border);
       color: var(--text);
       padding: 8px 12px;
       border-radius: 8px;
       font-size: 13px;
-      min-width: 220px;
       outline: none;
     }
 
-    .search-input:focus {
+    .input:focus, .select:focus {
       border-color: var(--accent);
+    }
+
+    .search-input {
+      min-width: 210px;
     }
 
     .btn {
@@ -137,31 +141,24 @@
       padding: 24px;
     }
 
-    .visual-strip {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 14px;
-      margin-bottom: 22px;
-    }
-
-    .visual-card {
+    .add-panel {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      overflow: hidden;
+      padding: 16px;
+      margin-bottom: 22px;
     }
 
-    .visual-media {
-      height: 190px;
-      background: var(--surface-2);
-      overflow: hidden;
+    .add-panel-title {
+      margin: 0 0 12px;
+      font-size: 14px;
+      font-weight: 700;
     }
 
-    .visual-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
+    .add-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
     }
 
     .filters {
@@ -221,6 +218,7 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
       gap: 18px;
+      margin-bottom: 28px;
     }
 
     .group-card {
@@ -293,6 +291,21 @@
       text-decoration: underline;
     }
 
+    .note-input {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 9px;
+      border-radius: 6px;
+      font-size: 11px;
+      outline: none;
+    }
+
+    .note-input:focus {
+      border-color: var(--accent);
+    }
+
     .item-actions {
       display: flex;
       flex-wrap: wrap;
@@ -303,6 +316,7 @@
 
     .action-left {
       display: flex;
+      flex-wrap: wrap;
       gap: 6px;
       align-items: center;
     }
@@ -329,6 +343,32 @@
       padding: 4px 8px;
       border-radius: 6px;
       font-size: 11px;
+    }
+
+    .visual-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+
+    .visual-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .visual-media {
+      height: 190px;
+      background: var(--surface-2);
+      overflow: hidden;
+    }
+
+    .visual-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     .toast {
@@ -363,31 +403,30 @@
         <a class="btn btn-wa" href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer">WhatsApp (+995 599 426 782)</a>
         <a class="btn" href="mailto:chargalilegacy@gmail.com">chargalilegacy@gmail.com</a>
         <button id="copyEmailBtn" class="btn" type="button">Copy Email</button>
-        <input id="searchInput" class="search-input" type="text" placeholder="Search links, projects, channels..." />
+        <input id="searchInput" class="input search-input" type="text" placeholder="Search links, notes, channels..." />
+        <button id="exportJsonBtn" class="btn" type="button">Export Backup</button>
+        <button id="importJsonBtn" class="btn" type="button">Import Backup</button>
+        <input id="importFileInput" type="file" accept="application/json" style="display:none" />
         <button id="resetStatusBtn" class="btn" type="button">Reset Statuses</button>
       </div>
     </div>
   </header>
 
   <main class="container">
-    <section class="visual-strip" aria-label="Ecosystem Visuals">
-      <article class="visual-card">
-        <div class="visual-media">
-          <img src="./406d655bb8677b473126ff86981e140b.jpg" alt="" />
-        </div>
-      </article>
-
-      <article class="visual-card">
-        <div class="visual-media">
-          <img src="./Screenshot_20261104_000131_Photo%20Editor.jpg" alt="" />
-        </div>
-      </article>
-
-      <article class="visual-card">
-        <div class="visual-media">
-          <img src="./ef9cefa7c0c8281086e5a288ccf3b814.jpg" alt="" />
-        </div>
-      </article>
+    <section class="add-panel">
+      <h2 class="add-panel-title">Quick Add Link</h2>
+      <form id="addLinkForm" class="add-grid">
+        <input id="newTitle" class="input" type="text" placeholder="Title (e.g. New Partner Page)" required />
+        <input id="newUrl" class="input" type="url" placeholder="https://..." required />
+        <select id="newCategory" class="select">
+          <option value="Georgia">Georgia</option>
+          <option value="Literature">Literature</option>
+          <option value="Africa & Trade">Africa &amp; Trade</option>
+          <option value="Social">Social</option>
+        </select>
+        <input id="newRole" class="input" type="text" placeholder="Role / description" />
+        <button class="btn" type="submit">+ Add to Inbox</button>
+      </form>
     </section>
 
     <div id="filters" class="filters"></div>
@@ -412,14 +451,34 @@
     </section>
 
     <section id="groupsContainer" class="groups"></section>
+
+    <section class="visual-strip" aria-label="Ecosystem Visuals">
+      <article class="visual-card">
+        <div class="visual-media">
+          <img src="./406d655bb8677b473126ff86981e140b.jpg" alt="" />
+        </div>
+      </article>
+
+      <article class="visual-card">
+        <div class="visual-media">
+          <img src="./Screenshot_20261104_000131_Photo%20Editor.jpg" alt="" />
+        </div>
+      </article>
+
+      <article class="visual-card">
+        <div class="visual-media">
+          <img src="./ef9cefa7c0c8281086e5a288ccf3b814.jpg" alt="" />
+        </div>
+      </article>
+    </section>
   </main>
 
   <div id="toast" class="toast">Copied to clipboard</div>
 
   <script>
-    const STORAGE_KEY = "my_ecosystem_inbox_statuses_v1";
+    const STORAGE_KEY = "my_ecosystem_inbox_state_v2";
 
-    const DATA = [
+    const DEFAULT_GROUPS = [
       {
         group: "Chargali / Pshavi (Heritage & Investment)",
         category: "Georgia",
@@ -486,24 +545,42 @@
     const categories = ["All", "Georgia", "Literature", "Africa & Trade", "Social"];
     let activeCategory = "All";
     let searchQuery = "";
-    let statuses = loadStatuses();
+    let state = loadState();
 
-    function loadStatuses() {
+    function loadState() {
       try {
-        return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+        const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+        return {
+          statuses: parsed.statuses || {},
+          notes: parsed.notes || {},
+          customItems: Array.isArray(parsed.customItems) ? parsed.customItems : []
+        };
       } catch {
-        return {};
+        return { statuses: {}, notes: {}, customItems: [] };
       }
     }
 
-    function saveStatuses() {
+    function saveState() {
       try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(statuses));
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
       } catch {}
     }
 
+    function getAllGroups() {
+      const cloned = DEFAULT_GROUPS.map(g => ({ ...g, items: [...g.items] }));
+      for (const item of state.customItems) {
+        const target = cloned.find(g => g.category === item.category) || cloned[0];
+        target.items.push(item);
+      }
+      return cloned;
+    }
+
     function getStatus(item) {
-      return statuses[item.id] || item.defaultStatus || "Active";
+      return state.statuses[item.id] || item.defaultStatus || "Active";
+    }
+
+    function getNote(item) {
+      return state.notes[item.id] || "";
     }
 
     function showToast(msg) {
@@ -533,24 +610,27 @@
       renderFilters();
       const q = searchQuery.trim().toLowerCase();
       const container = document.getElementById("groupsContainer");
+      const groups = getAllGroups();
 
       let totalCount = 0;
       let activeCount = 0;
       let reviewCount = 0;
       let visibleCount = 0;
 
-      const html = DATA.map(group => {
+      const html = groups.map(group => {
         const matchingItems = group.items.filter(item => {
           totalCount++;
           const st = getStatus(item);
           if (st === "Active") activeCount++;
           if (st === "Review") reviewCount++;
 
+          const noteVal = getNote(item);
           const catMatch = activeCategory === "All" || group.category === activeCategory;
           const textMatch = !q ||
             item.title.toLowerCase().includes(q) ||
-            item.role.toLowerCase().includes(q) ||
+            (item.role || "").toLowerCase().includes(q) ||
             item.url.toLowerCase().includes(q) ||
+            noteVal.toLowerCase().includes(q) ||
             group.group.toLowerCase().includes(q);
           return catMatch && textMatch;
         });
@@ -566,12 +646,13 @@
             </div>
             ${matchingItems.map(item => {
               const st = getStatus(item);
+              const noteVal = getNote(item);
               return `
                 <div class="inbox-item">
                   <div class="item-top">
                     <div>
                       <p class="item-title">${item.title}</p>
-                      <div class="item-meta">${item.role} • ${group.category}</div>
+                      <div class="item-meta">${item.role || "Ecosystem link"} • ${group.category}</div>
                     </div>
                     <select class="status-select" data-id="${item.id}" aria-label="Status">
                       <option value="Active" ${st === "Active" ? "selected" : ""}>Active</option>
@@ -580,6 +661,7 @@
                     </select>
                   </div>
                   <a class="item-url" href="${item.url}" target="_blank" rel="noopener noreferrer">${item.url}</a>
+                  <input class="note-input" data-note-id="${item.id}" type="text" placeholder="Add private note..." value="${noteVal.replace(/"/g, "&quot;")}" />
                   <div class="item-actions">
                     <div class="action-left">
                       <button class="mini-btn copy-btn" data-url="${item.url}" type="button">Copy URL</button>
@@ -602,9 +684,16 @@
 
       container.querySelectorAll(".status-select").forEach(sel => {
         sel.addEventListener("change", () => {
-          statuses[sel.dataset.id] = sel.value;
-          saveStatuses();
+          state.statuses[sel.dataset.id] = sel.value;
+          saveState();
           render();
+        });
+      });
+
+      container.querySelectorAll(".note-input").forEach(inp => {
+        inp.addEventListener("input", () => {
+          state.notes[inp.dataset.noteId] = inp.value;
+          saveState();
         });
       });
 
@@ -619,6 +708,28 @@
         });
       });
     }
+
+    document.getElementById("addLinkForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const title = document.getElementById("newTitle").value.trim();
+      const url = document.getElementById("newUrl").value.trim();
+      const category = document.getElementById("newCategory").value;
+      const role = document.getElementById("newRole").value.trim() || "Custom added link";
+      if (!title || !url) return;
+
+      state.customItems.push({
+        id: "custom-" + Date.now(),
+        title,
+        url,
+        category,
+        role,
+        defaultStatus: "Active"
+      });
+      saveState();
+      e.target.reset();
+      render();
+      showToast("Link added");
+    });
 
     document.getElementById("copyEmailBtn").addEventListener("click", async () => {
       try {
@@ -635,10 +746,44 @@
     });
 
     document.getElementById("resetStatusBtn").addEventListener("click", () => {
-      statuses = {};
-      saveStatuses();
+      state.statuses = {};
+      saveState();
       render();
       showToast("Statuses reset");
+    });
+
+    document.getElementById("exportJsonBtn").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "my-ecosystem-backup.json";
+      a.click();
+      URL.revokeObjectURL(a.href);
+      showToast("Backup exported");
+    });
+
+    document.getElementById("importJsonBtn").addEventListener("click", () => {
+      document.getElementById("importFileInput").click();
+    });
+
+    document.getElementById("importFileInput").addEventListener("change", async e => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      try {
+        const text = await file.text();
+        const data = JSON.parse(text);
+        state = {
+          statuses: data.statuses || {},
+          notes: data.notes || {},
+          customItems: Array.isArray(data.customItems) ? data.customItems : []
+        };
+        saveState();
+        render();
+        showToast("Backup imported");
+      } catch {
+        showToast("Invalid backup file");
+      }
+      e.target.value = "";
     });
 
     render();
