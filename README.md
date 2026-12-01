@@ -4,11 +4,11 @@ Control hub and link directory for **Vakhtang Imerlishvili**, organizing Georgia
 
 ## Repository Contents
 
-* `index.html` — Interactive inbox & control dashboard with search, category filters, status tracking (`Active`, `Review`, `Archive` stored locally in browser `localStorage`), one-click URL copy, and visual cards.
-* `406d655bb8677b473126ff86981e140b.jpg` — Visual asset #1.
-* `Screenshot_20261104_000131_Photo Editor.jpg` — Visual asset #2.
-* `ef9cefa7c0c8281086e5a288ccf3b814.jpg` — Visual asset #3.
-* `README.md` — Repository overview and usage guide.
+* `index.html` — Interactive inbox & control dashboard with search, category filters, status tracking (`Active`, `Review`, `Archive` stored locally in browser `localStorage`), one-click URL copy, and visual cards
+* `406d655bb8677b473126ff86981e140b.jpg` — Visual asset #1
+* `Screenshot_20261104_000131_Photo Editor.jpg` — Visual asset #2
+* `ef9cefa7c0c8281086e5a288ccf3b814.jpg` — Visual asset #3
+* `README.md` — Repository overview and usage guide
 
 ## Included Ecosystem Channels (TikTok Excluded)
 
