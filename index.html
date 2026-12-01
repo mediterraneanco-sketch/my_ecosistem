@@ -14,6 +14,7 @@
       --muted: #8fa0bc;
       --accent: #38bdf8;
       --accent-2: #34d399;
+      --whatsapp: #25d366;
       --radius: 12px;
     }
 
@@ -106,11 +107,27 @@
       font-size: 12px;
       font-weight: 600;
       cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       transition: all 0.15s ease;
     }
 
     .btn:hover {
       border-color: var(--accent);
+      color: #fff;
+    }
+
+    .btn-wa {
+      background: rgba(37, 211, 102, 0.14);
+      border-color: rgba(37, 211, 102, 0.45);
+      color: #86efac;
+    }
+
+    .btn-wa:hover {
+      background: rgba(37, 211, 102, 0.24);
+      border-color: var(--whatsapp);
       color: #fff;
     }
 
@@ -132,14 +149,11 @@
       border: 1px solid var(--border);
       border-radius: var(--radius);
       overflow: hidden;
-      display: flex;
-      flex-direction: column;
     }
 
     .visual-media {
-      height: 170px;
+      height: 190px;
       background: var(--surface-2);
-      position: relative;
       overflow: hidden;
     }
 
@@ -148,22 +162,6 @@
       height: 100%;
       object-fit: cover;
       display: block;
-    }
-
-    .visual-caption {
-      padding: 12px 14px;
-    }
-
-    .visual-title {
-      margin: 0;
-      font-size: 13px;
-      font-weight: 700;
-    }
-
-    .visual-sub {
-      margin: 2px 0 0;
-      font-size: 11px;
-      color: var(--muted);
     }
 
     .filters {
@@ -359,9 +357,12 @@
     <div class="topbar-inner">
       <div class="brand">
         <h1>My Ecosystem Inbox <span class="badge">CONTROL HUB</span></h1>
-        <p>Vakhtang Imerlishvili • Georgia &amp; Africa Control Hub (TikTok Removed)</p>
+        <p>Vakhtang Imerlishvili • Georgia &amp; Africa Control Hub</p>
       </div>
       <div class="controls">
+        <a class="btn btn-wa" href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer">WhatsApp (+995 599 426 782)</a>
+        <a class="btn" href="mailto:chargalilegacy@gmail.com">chargalilegacy@gmail.com</a>
+        <button id="copyEmailBtn" class="btn" type="button">Copy Email</button>
         <input id="searchInput" class="search-input" type="text" placeholder="Search links, projects, channels..." />
         <button id="resetStatusBtn" class="btn" type="button">Reset Statuses</button>
       </div>
@@ -369,34 +370,22 @@
   </header>
 
   <main class="container">
-    <section class="visual-strip" aria-label="Ecosystem Visual Moodboard">
+    <section class="visual-strip" aria-label="Ecosystem Visuals">
       <article class="visual-card">
         <div class="visual-media">
-          <img src="./406d655bb8677b473126ff86981e140b.jpg" alt="Visual Asset 1" />
-        </div>
-        <div class="visual-caption">
-          <p class="visual-title">Visual Asset #1</p>
-          <p class="visual-sub">406d655bb8677b473126ff86981e140b.jpg</p>
+          <img src="./406d655bb8677b473126ff86981e140b.jpg" alt="" />
         </div>
       </article>
 
       <article class="visual-card">
         <div class="visual-media">
-          <img src="./Screenshot_20261104_000131_Photo%20Editor.jpg" alt="Visual Asset 2" />
-        </div>
-        <div class="visual-caption">
-          <p class="visual-title">Visual Asset #2</p>
-          <p class="visual-sub">Screenshot_20261104_000131_Photo Editor.jpg</p>
+          <img src="./Screenshot_20261104_000131_Photo%20Editor.jpg" alt="" />
         </div>
       </article>
 
       <article class="visual-card">
         <div class="visual-media">
-          <img src="./ef9cefa7c0c8281086e5a288ccf3b814.jpg" alt="Visual Asset 3" />
-        </div>
-        <div class="visual-caption">
-          <p class="visual-title">Visual Asset #3</p>
-          <p class="visual-sub">ef9cefa7c0c8281086e5a288ccf3b814.jpg</p>
+          <img src="./ef9cefa7c0c8281086e5a288ccf3b814.jpg" alt="" />
         </div>
       </article>
     </section>
@@ -630,6 +619,15 @@
         });
       });
     }
+
+    document.getElementById("copyEmailBtn").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("chargalilegacy@gmail.com");
+        showToast("Email copied");
+      } catch {
+        showToast("Copy failed");
+      }
+    });
 
     document.getElementById("searchInput").addEventListener("input", e => {
       searchQuery = e.target.value;
