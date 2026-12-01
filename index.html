@@ -65,6 +65,21 @@
       flex-wrap: wrap;
     }
 
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      width: 48px;
+      height: 48px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
     .brand {
       font-size: 17px;
       font-weight: 700;
@@ -182,10 +197,20 @@
     }
 
     .hero {
-      padding: 72px 0 60px;
+      padding: 64px 0 60px;
       text-align: center;
       border-bottom: 1px solid var(--border);
       background: radial-gradient(circle at top, rgba(56, 189, 248, 0.08), transparent 60%);
+    }
+
+    .hero-logo-banner {
+      width: min(320px, 85%);
+      max-height: 170px;
+      object-fit: cover;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      margin: 0 auto 20px;
+      display: block;
     }
 
     .hero .eyebrow {
@@ -473,12 +498,16 @@
         text-align: center;
       }
 
+      .brand-wrap {
+        justify-content: center;
+      }
+
       .nav-inner {
         gap: 14px;
       }
 
       .hero {
-        padding: 52px 0 44px;
+        padding: 48px 0 44px;
       }
 
       section {
@@ -491,9 +520,12 @@
 
 <header class="topbar">
   <div class="container topbar-inner">
-    <div class="brand">
-      VAKHTANG IMERLISHVILI
-      <small>INTERNATIONAL BUSINESS NETWORK</small>
+    <div class="brand-wrap">
+      <img class="brand-logo" src="./Screenshot_20261201_192622_Gallery.jpg" alt="" />
+      <div class="brand">
+        VAKHTANG IMERLISHVILI
+        <small>INTERNATIONAL BUSINESS NETWORK</small>
+      </div>
     </div>
 
     <div class="controls">
@@ -522,6 +554,7 @@
 <main>
   <section class="hero">
     <div class="container">
+      <img class="hero-logo-banner" src="./Screenshot_20261201_192622_Gallery.jpg" alt="" />
       <div class="eyebrow" data-t="eyebrow">INTERNATIONAL BUSINESS &amp; PARTNERSHIP NETWORK</div>
       <h1>Vakhtang Imerlishvili’s<br>International Business Network</h1>
       <p class="tagline" data-t="tagline">Connecting Nations. Building Partnerships. Creating Opportunities.</p>
@@ -695,7 +728,7 @@
       </p>
 
       <div class="partner-card">
-        <div class="partner-label" data-t="partnerLabel">NETWORK PARTNER · KENYA</div>
+        <div class="partner-label" data-t="partnerLabel">EAST AFRICA PARTNER · GREAT TIMES TRAVEL</div>
         <h3>Great Times Travel</h3>
         <p data-t="partnerText">
           Great Times Travel is an East African partner of Vakhtang Imerlishvili’s
