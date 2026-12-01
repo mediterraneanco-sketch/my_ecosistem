@@ -5,7 +5,7 @@ Multilingual web hub for **Vakhtang Imerlishvili**, focusing on African–Arab r
 ## Features
 
 * **4-Language Switcher (`EN` / `ქარ` / `العربية` / `RU`):** Instant content and interface translation with automatic RTL (`dir="rtl"`) support for Arabic and `localStorage` language persistence.
-* **Header & Hero Logo:** Displays `file_1796147375426.png` in the top navigation bar and at the top of the hero section across all four language versions.
+* **Header & Hero Logo:** Displays `file_1796147375426.png` as a circular emblem with a gold-toned border in the top navigation bar and hero section across all four language versions.
 * **Structured Sections:**
   * **About:** Arabist, orientalist, and interpreter (Cairo University) working in Georgian, Arabic, English, and Russian across Africa, the Arab world, Georgia, Europe, and Russian-speaking markets, grounded in cultural diplomacy and mutual understanding.
   * **Areas:**
@@ -25,7 +25,7 @@ Multilingual web hub for **Vakhtang Imerlishvili**, focusing on African–Arab r
 * `Screenshot_20261104_000131_Photo Editor.jpg` — Visual asset
 * `Screenshot_20261201_192622_Gallery.jpg` — Chargali Legacy project visual asset
 * `ef9cefa7c0c8281086e5a288ccf3b814.jpg` — Visual asset
-* `file_1796147375426.png` — Header and hero logo asset
+* `file_1796147375426.png` — Header and hero circular emblem logo asset
 * `README.md` — Repository documentation
 
 ## Live URL
