@@ -1,13 +1,13 @@
-# My Ecosystem — Private Control Inbox
+# My Ecosystem — Control Inbox
 
-Private control hub and link directory for **Vakhtang Imerlishvili**, organizing Georgia heritage/investment projects, literary adaptations, and Kenya/Africa agro-export & trade channels.
+Control hub and link directory for **Vakhtang Imerlishvili**, organizing Georgia heritage/investment projects, literary adaptations, and Kenya/Africa agro-export & trade channels.
 
 ## Repository Contents
 
-* `index.html` — Interactive private inbox & control dashboard with search, category filters, status tracking (`Active`, `Review`, `Archive` stored locally in browser `localStorage`), one-click URL copy, and visual moodboard cards.
-* `1000030953.jpg` — Executive & trade identity visual (urban/business context)[cite: 1].
-* `1000020240.jpg` — Mountain cottage & highland hospitality visual concept (Chargali / Pshavi)[cite: 2].
-* `1000020237.jpg` — Command desk, strategy & literary workspace visual[cite: 3].
+* `index.html` — Interactive inbox & control dashboard with search, category filters, status tracking (`Active`, `Review`, `Archive` stored locally in browser `localStorage`), one-click URL copy, and visual cards.
+* `406d655bb8677b473126ff86981e140b.jpg` — Visual asset #1.
+* `Screenshot_20261104_000131_Photo Editor.jpg` — Visual asset #2.
+* `ef9cefa7c0c8281086e5a288ccf3b814.jpg` — Visual asset #3.
 * `README.md` — Repository overview and usage guide.
 
 ## Included Ecosystem Channels (TikTok Excluded)
@@ -19,13 +19,7 @@ Private control hub and link directory for **Vakhtang Imerlishvili**, organizing
 * **LinkedIn & Instagram:** Vakhtang Imerlishvili, Chargali Legacy, Africa Forward Insights, `@tradicioniheritagei.chargali`, `@vakhtang.imerlishvili`
 * **Facebook:** Saved share links (#1–#5)
 
-## How to Use Privately
-
-1. Keep this repository set to **Private** (`mediterraneanco-sketch/my_ecosistem`) and do **not** enable GitHub Pages if you want it kept strictly private.
-2. Place `index.html` and the three `.jpg` images in the same folder/branch so local or raw previews load all visual cards properly[cite: 1, 2, 3].
-3. Open `index.html` locally in your browser (or view `Raw` inside GitHub) to search links, filter categories, and update item statuses.
-
 ## Notes
 
 * Statuses (`Active`, `Review`, `Archive`) are saved in your browser's `localStorage` on each device.
-* Certain third-party URLs (such as mobile Blogger feeds, `/share/` links, or regional/anchor pages) may require manual checking or cleanup over time.
+* To keep the repository strictly private, set repository visibility to **Private** in GitHub Settings and disable GitHub Pages if not needed.
