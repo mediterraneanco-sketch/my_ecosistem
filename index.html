@@ -318,12 +318,22 @@
       font-size: 13px;
     }
 
+    .card-links {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
     .card a.card-link {
       display: inline-block;
       color: var(--accent);
       font-weight: 600;
-      margin-top: 8px;
       font-size: 13px;
+    }
+
+    .card a.card-link.exp-link {
+      color: var(--accent-2);
     }
 
     .card a.card-link:hover {
@@ -540,7 +550,7 @@
         <button class="lang-btn" data-lang="ru" onclick="setLanguage('ru')" type="button">RU</button>
       </div>
       <a class="btn btn-wa" href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer" data-t="waLabel">WhatsApp (+995 599 426 782)</a>
-      <button id="copyEmailBtn" class="btn" type="button">Copy Email</button>
+      <button id="copyEmailBtn" class="btn" type="button" data-t="copyEmail">Copy Email</button>
     </div>
   </div>
 </header>
@@ -633,7 +643,9 @@
               <h3>Chargali Legacy</h3>
               <p data-t="chargedesc">Georgia — mountain tourism, eco-tourism, wellness and sustainable regional development.</p>
             </div>
-            <a class="card-link" href="https://chargali-legacy.blogspot.com/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+            <div class="card-links">
+              <a class="card-link" href="https://chargali-legacy.blogspot.com/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+            </div>
           </article>
 
           <article class="card">
@@ -641,7 +653,10 @@
               <h3>Host &amp; Guest</h3>
               <p data-t="hostdesc">Hospitality, guest relations and international connections.</p>
             </div>
-            <a class="card-link" href="https://hostandguest21.blogspot.com/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+            <div class="card-links">
+              <a class="card-link" href="https://hostandguest21.blogspot.com/" target="_blank" rel="noopener noreferrer" data-t="projectLink">Visit Project →</a>
+              <a class="card-link exp-link" href="https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/#tours" target="_blank" rel="noopener noreferrer" data-t="hostExperiencesLink">Discover all experiences here: 👉 https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/#tours</a>
+            </div>
           </article>
         </div>
       </div>
@@ -783,6 +798,7 @@
 
 <script>
   const LANG_KEY = "vakhtang_network_lang_v1";
+  const EMAIL_ADDR = "chargalilegacy@gmail.com";
 
   const translations = {
     en: {
@@ -820,6 +836,7 @@
       pillarCulture: "Culture",
       chargedesc: "Georgia — mountain tourism, eco-tourism, wellness, and sustainable regional development.",
       hostdesc: "Hospitality, guest relations, and international connections.",
+      hostExperiencesLink: "Discover all experiences here: 👉 https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/#tours",
       africadesc: "East African business opportunities and international perspectives.",
       nandidesc: "Kenya agro-export — high-altitude Arabica coffee and international trade.",
       riftdesc: "Kenya agro-export — Hass avocados, fresh roses, and regional trade.",
@@ -878,6 +895,7 @@
       pillarCulture: "Culture",
       chargedesc: "საქართველო — სამთო ტურიზმი, ეკოტურიზმი, ველნესი და მდგრადი რეგიონული განვითარება.",
       hostdesc: "სტუმარმასპინძლობა, სტუმრებთან ურთიერთობა და საერთაშორისო კავშირები.",
+      hostExperiencesLink: "ყველა გამოცდილება აქ: 👉 https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/#tours",
       africadesc: "აღმოსავლეთ აფრიკის ბიზნესშესაძლებლობები და საერთაშორისო პერსპექტივები.",
       nandidesc: "კენიის აგრო-ექსპორტი — მაღალმთიანი არაბიკა ყავა და საერთაშორისო ვაჭრობა.",
       riftdesc: "კენიის აგრო-ექსპორტი — ჰას ავოკადო, ვარდები და რეგიონული ვაჭრობა.",
@@ -936,28 +954,29 @@
       pillarCulture: "Culture",
       chargedesc: "جورجيا — السياحة الجبلية والسياحة البيئية والعافية والتنمية الإقليمية المستدامة.",
       hostdesc: "الضيافة والعلاقات مع الضيوف والروابط الدولية.",
+      hostExperiencesLink: "اكتشف جميع التجارب هنا: 👉 https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/#tours",
       africadesc: "فرص الأعمال في شرق أفريقيا وآفاق التعاون الدولي.",
       nandidesc: "التصدير الزراعي في كينيا — بن أرابيكا مرتفعات وتجارة دولية.",
       riftdesc: "التصدير الزراعي في كينيا — أفوكادو هاس، ورود طازجة، وتجارة إقليمية.",
-      stumardesc: "الضيافة الجورجية والتقاليد والهوية الثقافية.",
-      fawndesc: "الأدب والوعي البيئي والعلاقة بين الإنسان والطبيعة.",
-      khmeldesc: "اقتباس أدبي يستكشف التراث والذاكرة والسرد الثقافي.",
+      stumardesc: "الضيافة الجورجية، والتقاليد، والهوية الثقافية.",
+      fawndesc: "الأدب، والوعي البيئي، والعلاقة بين الإنسان والطبيعة.",
+      khmeldesc: "معالجة أدبية تستكشف التراث والذاكرة والسرد الثقافي.",
       projectLink: "زيارة المشروع ←",
       partnersTitle: "الشريك",
-      partnerText: "تُعد Great Times Travel شريكاً في شرق أفريقيا للمسارات السياحية وخدمات السفر.",
+      partnerText: "Great Times Travel شريك في شرق أفريقيا للمسارات السياحية وخدمات السفر.",
       partnerLink: "زيارة Great Times Travel",
-      co1: "مسار السياحة بين كينيا وجورجيا",
-      co2: "مسار السياحة بين أوغندا وأرمينيا",
-      co3: "مسار السياحة بين تنزانيا والإمارات العربية المتحدة",
+      co1: "الممر السياحي كينيا – جورجيا",
+      co2: "الممر السياحي أوغندا – أرمينيا",
+      co3: "الممر السياحي تنزانيا – الإمارات العربية المتحدة",
       visionTitle: "الرؤية",
-      visionText: "يبدأ التعاون الدولي بفهم اللغة والثقافة. وهدفنا هو ربط الناس والأسواق والأفكار على أساس الثقة.",
+      visionText: "يبدأ التعاون الدولي بفهم اللغة والثقافة. هدفنا ربط الناس والأسواق والأفكار على أساس الثقة.",
       contactTitle: "التواصل",
       contactWa: "واتساب",
       contactEmail: "البريد الإلكتروني",
       contactLi: "لينكدإن",
-      contactMapChargali: "الخرائط — تشارغالي",
-      contactMapNairobi: "الخرائط — نيروبي",
-      footerCopy: "© 2026 Vakhtang Imerlishvili. All rights reserved."
+      contactMapChargali: "الخريطة — تشارغالي",
+      contactMapNairobi: "الخريطة — نيروبي",
+      footerCopy: "© 2026 Vakhtang Imerlishvili. جميع الحقوق محفوظة."
     },
     ru: {
       dir: "ltr",
@@ -969,7 +988,7 @@
       navAbout: "О себе",
       navAreas: "Направления",
       navProjects: "Проекты",
-      navPartners: "Партнёр",
+      navPartners: "Партнер",
       navVision: "Видение",
       navContact: "Контакты",
       heroTitle: "Вахтанг Имерлишвили",
@@ -978,12 +997,12 @@
       explore: "О себе",
       connect: "Контакты",
       aboutTitle: "О себе",
-      aboutText: "Вахтанг Имерлишвили — арабист, востоковед и переводчик (Каирский университет). Грузинский — его родной язык, также он работает на арабском, английском и русском языках. Его сеть связывает Африку, арабский мир, Грузию, Европу и русскоязычные рынки. Основа этой работы — культурная дипломатия и взаимопонимание, на которых строятся проекты в сфере туризма, торговли и сотрудничества.",
+      aboutText: "Вахтанг Имерлишвили — арабист, востоковед и переводчик (Каирский университет). Грузинский — его родной язык, также работает на арабском, английском и русском языках. Его сеть связывает Африку, арабский мир, Грузию, Европу и русскоязычные рынки. Основа — культурная дипломатия и взаимопонимание, на которых строятся проекты в сфере туризма, торговли и сотрудничества.",
       areasTitle: "Направления",
       area1Title: "1. African–Arab Relations & International Cooperation",
-      area1Text: "Знакомство партнёров, культурное посредничество, языковая дипломатия и многоязычная коммуникация: профессиональная языковая поддержка встреч, переговоров и документации (AR / EN / RU / KA).",
+      area1Text: "Знакомство партнеров, культурное посредничество, языковая дипломатия и многоязычная коммуникация: профессиональная языковая поддержка встреч, переговоров и документации (AR / EN / RU / KA).",
       area2Title: "2. Tourism & Hospitality",
-      area2Text: "Горный туризм и экотуризм в Грузии (Чаргали, Пшави), приём гостей, международное туристическое партнёрство.",
+      area2Text: "Горный туризм и экотуризм в Грузии (Чаргали, Пшави), прием гостей, международное туристическое партнерство.",
       area3Title: "3. Trade & Agri-export",
       area3Text: "Кенийские экспортные направления: кофе, авокадо, розы.",
       area4Title: "4. Culture & Heritage",
@@ -993,76 +1012,78 @@
       pillarTrade: "Trade & Insights",
       pillarCulture: "Culture",
       chargedesc: "Грузия — горный туризм, экотуризм, велнес и устойчивое региональное развитие.",
-      hostdesc: "Гостеприимство, взаимодействие с гостями и международные связи.",
-      africadesc: "Деловые возможности Восточной Африки и международные перспективы.",
-      nandidesc: "Агроэкспорт из Кении — высокогорный кофе арабика и международная торговля.",
-      riftdesc: "Агроэкспорт из Кении — авокадо Хасс, свежие розы и региональная торговля.",
-      stumardesc: "Грузинское гостеприимство, традиции и культурная самобытность.",
-      fawndesc: "Литература, экологическое сознание и взаимоотношения человека и природы.",
+      hostdesc: "Гостеприимство, работа с гостями и международные связи.",
+      hostExperiencesLink: "Все впечатления здесь: 👉 https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/#tours",
+      africadesc: "Бизнес-возможности Восточной Африки и международные перспективы.",
+      nandidesc: "Агроэкспорт Кении — высокогорный кофе арабика и международная торговля.",
+      riftdesc: "Агроэкспорт Кении — авокадо Хасс, свежие розы и региональная торговля.",
+      stumardesc: "Грузинское гостеприимство, традиции и культурная идентичность.",
+      fawndesc: "Литература, экологическая осознанность и связь человека с природой.",
       khmeldesc: "Литературная адаптация о наследии, памяти и культурном повествовании.",
-      projectLink: "Перейти к проекту →",
-      partnersTitle: "Партнёр",
-      partnerText: "Great Times Travel — партнёр в Восточной Африке по туристическим направлениям и услугам путешествий.",
-      partnerLink: "Посетить Great Times Travel",
-      co1: "Туристическое направление Кения–Грузия",
-      co2: "Туристическое направление Уганда–Армения",
-      co3: "Туристическое направление Танзания–Объединённые Арабские Эмираты",
+      projectLink: "Открыть проект →",
+      partnersTitle: "Партнер",
+      partnerText: "Great Times Travel — партнер в Восточной Африке по туристическим направлениям и услугам путешествий.",
+      partnerLink: "Перейти на Great Times Travel",
+      co1: "Туристический коридор Кения – Грузия",
+      co2: "Туристический коридор Уганда – Армения",
+      co3: "Туристический коридор Танзания – ОАЭ",
       visionTitle: "Видение",
-      visionText: "Международное сотрудничество начинается с понимания языка и культуры. Наша цель — связывать людей, рынки и идеи на основе доверия.",
+      visionText: "Международное сотрудничество начинается с понимания языка и культуры. Наша цель — соединять людей, рынки и идеи на основе доверия.",
       contactTitle: "Контакты",
       contactWa: "WhatsApp",
       contactEmail: "Email",
       contactLi: "LinkedIn",
-      contactMapChargali: "Карты — Чаргали",
-      contactMapNairobi: "Карты — Найроби",
-      footerCopy: "© 2026 Vakhtang Imerlishvili. All rights reserved."
+      contactMapChargali: "Карта — Чаргали",
+      contactMapNairobi: "Карта — Найроби",
+      footerCopy: "© 2026 Vakhtang Imerlishvili. Все права защищены."
     }
   };
 
-  let currentLang = "en";
-  try {
-    const saved = localStorage.getItem(LANG_KEY);
-    if (["en", "ka", "ar", "ru"].includes(saved)) currentLang = saved;
-  } catch {}
-
   function setLanguage(lang) {
-    currentLang = translations[lang] ? lang : "en";
-    try {
-      localStorage.setItem(LANG_KEY, currentLang);
-    } catch {}
+    const dict = translations[lang] || translations.en;
+    localStorage.setItem(LANG_KEY, lang);
+    document.documentElement.lang = lang;
+    document.documentElement.dir = dict.dir || "ltr";
 
-    const dict = translations[currentLang];
-    document.documentElement.lang = currentLang;
-    document.documentElement.dir = dict.dir;
-
-    document.querySelectorAll("[data-t]").forEach(el => {
-      const key = el.dataset.t;
-      if (dict[key]) el.textContent = dict[key];
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.lang === lang);
     });
 
-    document.getElementById("copyEmailBtn").textContent = dict.copyEmail;
-    document.querySelectorAll(".lang-btn").forEach(btn => {
-      btn.classList.toggle("active", btn.dataset.lang === currentLang);
+    document.querySelectorAll("[data-t]").forEach((el) => {
+      const key = el.getAttribute("data-t");
+      if (dict[key] !== undefined) {
+        el.textContent = dict[key];
+      }
     });
   }
 
   function showToast(msg) {
     const toast = document.getElementById("toast");
+    if (!toast) return;
     toast.textContent = msg;
     toast.classList.add("show");
-    setTimeout(() => toast.classList.remove("show"), 1600);
+    clearTimeout(window.__toastTimer);
+    window.__toastTimer = setTimeout(() => toast.classList.remove("show"), 2000);
   }
 
-  document.getElementById("copyEmailBtn").addEventListener("click", async () => {
+  document.getElementById("copyEmailBtn")?.addEventListener("click", async () => {
+    const lang = localStorage.getItem(LANG_KEY) || "en";
+    const dict = translations[lang] || translations.en;
     try {
-      await navigator.clipboard.writeText("chargalilegacy@gmail.com");
-      showToast(translations[currentLang].toastEmailCopied);
-    } catch {
-      showToast("Copy failed");
+      await navigator.clipboard.writeText(EMAIL_ADDR);
+    } catch (_) {
+      const ta = document.createElement("textarea");
+      ta.value = EMAIL_ADDR;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
     }
+    showToast(dict.toastEmailCopied || "Email copied");
   });
 
-  setLanguage(currentLang);
+  const savedLang = localStorage.getItem(LANG_KEY) || "en";
+  setLanguage(savedLang);
 </script>
 </body>
 </html>
