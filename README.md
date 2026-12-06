@@ -1,34 +1,44 @@
-# Vakhtang Imerlishvili | International Cooperation & Ecosystem Hub
+# Vakhtang Imerlishvili — International Cooperation & Ecosystem Hub
 
-Multilingual web hub for **Vakhtang Imerlishvili**, focusing on African–Arab relations, cultural diplomacy, linguistic support (`AR` / `EN` / `RU` / `KA`), tourism & hospitality, trade & agri-export, and culture & heritage across Georgia, Europe, East Africa, the Arab world, and Russian-speaking markets[cite: 1, 7].
+Multilingual web hub presenting **Vakhtang Imerlishvili**'s work across **African–Arab Relations**, **Cultural Diplomacy**, **Tourism & Hospitality**, **Trade & Agri-export**, and **Culture & Heritage** — supporting **English (`EN`)**, **Georgian (`ქარ`)**, **Arabic (`العربية` with `RTL`)**, and **Russian (`RU`)**, with instant language switching saved in `localStorage`, one-click email copy, and direct WhatsApp contact (`+995 599 426 782`).
 
-## Features
+---
 
-* **4-Language Switcher (`EN` / `ქარ` / `العربية` / `RU`):** Instant content and interface translation with automatic RTL (`dir="rtl"`) support for Arabic and `localStorage` language persistence
-* **Header & Hero Logo:** Displays `file_1796147375426.png` as a circular emblem with a gold-toned border in the top navigation bar and hero section across all four language versions
-* **Structured Sections:**
-  * **About:** Arabist, orientalist, and interpreter (Cairo University) working in Georgian, Arabic, English, and Russian across Africa, the Arab world, Georgia, Europe, and Russian-speaking markets, grounded in cultural diplomacy and mutual understanding
-  * **Areas:**
-    1. African–Arab Relations & International Cooperation
-    2. Tourism & Hospitality
-    3. Trade & Agri-export
-    4. Culture & Heritage
-  * **Projects:** Grouped into **Tourism** (Chargali Legacy — featuring `Screenshot_20261201_192622_Gallery.jpg`, Host & Guest), **Trade & Insights** (Africa Forward Insights, Nandi Crest Coffee, Kenya RiftBloom Exports), and **Culture** (Stumar-Maspinzeli, The Fawn's Tale, Khmelitsipeli)
-  * **Partner:** **Great Times Travel** featuring `Screenshot_20261201_191014_Chrome.jpg` as an East African partner for tourism corridors and travel services, including Kenya–Georgia, Uganda–Armenia, and Tanzania–United Arab Emirates tourism corridors
-  * **Vision** & **Contact** (WhatsApp `+995 599 426 782`, Email `chargalilegacy@gmail.com` with one-click copy, LinkedIn, and Google Maps links for Chargali and Nairobi)
-* **Visual Gallery:** Embedded visual assets showcasing the ecosystem[cite: 1, 7]
+## 🌐 Connected Projects & Ecosystem
 
-## Repository Contents
+### Tourism
+- **Chargali Legacy:** Georgia — mountain tourism, eco-tourism, wellness, and sustainable regional development. ([https://chargali-legacy.blogspot.com/](https://chargali-legacy.blogspot.com/))
+- **Host & Guest:** Hospitality, guest relations, and international connections. ([https://hostandguest21.blogspot.com/](https://hostandguest21.blogspot.com/))
+  - **Two Roots Travel Georgia Experiences:** Discover all experiences here: [https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/#tours](https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/#tours)
 
-* `index.html` — Main 4-language responsive web hub
-* `406d655bb8677b473126ff86981e140b.jpg` — Visual asset
-* `Screenshot_20261104_000131_Photo Editor.jpg` — Visual asset
-* `Screenshot_20261201_191014_Chrome.jpg` — Great Times Travel partner visual asset
-* `Screenshot_20261201_192622_Gallery.jpg` — Chargali Legacy project visual asset
-* `ef9cefa7c0c8281086e5a288ccf3b814.jpg` — Visual asset
-* `file_1796147375426.png` — Header and hero circular emblem logo asset
-* `README.md` — Repository documentation
+### Trade & Insights
+- **Africa Forward Insights:** East African business opportunities and international perspectives. ([https://www.linkedin.com/company/africa-forward-insights/](https://www.linkedin.com/company/africa-forward-insights/))
+- **Nandi Crest Coffee:** Kenya agro-export — high-altitude Arabica coffee and international trade. ([https://nandicrestcoffee-dev.github.io/](https://nandicrestcoffee-dev.github.io/))
+- **Kenya RiftBloom Exports:** Kenya agro-export — Hass avocados, fresh roses, and regional trade. ([https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/](https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/))
 
-## Live URL
+### Culture
+- **Stumar-Maspinzeli:** Georgian hospitality, traditions, and cultural identity. ([https://stumar-maspinzeli21.blogspot.com/](https://stumar-maspinzeli21.blogspot.com/))
+- **The Fawn's Tale:** Literature, environmental awareness, and the relationship between humanity and nature. ([https://the-fawns-tale.blogspot.com/](https://the-fawns-tale.blogspot.com/))
+- **Khmelitsipeli:** Literary adaptation exploring heritage, memory, and cultural narrative. ([https://mediterraneanco-sketch.github.io/Khmelitsipeli/](https://mediterraneanco-sketch.github.io/Khmelitsipeli/))
 
-* `https://mediterraneanco-sketch.github.io/my_ecosistem/`
+---
+
+## 🤝 Tourism Corridors & Partner
+
+- **Great Times Travel:** [https://greattimestravel.co.ke/](https://greattimestravel.co.ke/)
+- **Kenya–Georgia** tourism corridor
+- **Uganda–Armenia** tourism corridor
+- **Tanzania–United Arab Emirates** tourism corridor
+
+---
+
+## 📞 Contact
+
+- **WhatsApp:** [+995 599 426 782](https://wa.me/995599426782)
+- **Email:** [chargalilegacy@gmail.com](mailto:chargalilegacy@gmail.com)
+- **LinkedIn:** [Vakhtang Imerlishvili](https://www.linkedin.com/in/vakhtang-imerlishvili-africa/)
+- **Maps:** [Chargali](https://maps.app.goo.gl/KbPJifWnDAJzJuyC9) · [Nairobi](https://maps.app.goo.gl/ku9itt4rF3cHwhen6)
+
+---
+
+© 2026 **Vakhtang Imerlishvili**. All rights reserved.
