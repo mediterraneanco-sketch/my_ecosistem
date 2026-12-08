@@ -4,34 +4,34 @@
 
 პერსონალური და ეკოსისტემური პორტფოლიო ვებგვერდი (`index.html`), რომელიც აერთიანებს საერთაშორისო თანამშრომლობის, კულტურული დიპლომატიის, ტურიზმის, აგრო-ექსპორტისა და კულტურული მემკვიდრეობის პროექტებს **საქართველოს**, **ევროპის**, **აღმოსავლეთ აფრიკის**, **არაბული სამყაროსა** და **რუსულენოვანი ბაზრების** მიმართულებით.
 
-ვებგვერდი მხარს უჭერს ოთხ ენას: **ინგლისური (EN)**, **ქართული (ქარ)**, **არაბული (العربية — RTL განლაგებით)** და **რუსული (RU)**.
+ვებგვერდი ამჟამად მუშაობს **ორენოვან რეჟიმში** — **ინგლისური (EN)** და **ქართული (ქარ)** (არაბული და რუსული ენების გადამრთველები დროებით დამალულია სრული თარგმანების გამართვამდე).
 
 ---
 
 ## ძირითადი სექციები
 
-* **შესახებ (`#about`):** ინფორმაცია ვახტანგ იმერლიშვილის საქმიანობის, ენობრივი კომპეტენციებისა (Cairo University — არაბული, ინგლისური, რუსული, ქართული) და რეგიონული ქსელის შესახებ.
+* **ჰედერი და ენების გადამრთველი:** ლოგო, `EN` / `ქარ` გადამრთველი, სწრაფი WhatsApp და ელფოსტის კოპირების ღილაკი.
+* **მთავარი ეკრანი (Hero):** სწრაფი სამოქმედო ღილაკები (*ტურები და მარშრუტები*, *აგრო-ექსპორტი*, *კონტაქტი*) და რეგიონული მიმართულებები.
+* **შესახებ (`#about`):** ინფორმაცია ვახტანგ იმერლიშვილის საქმიანობის, ენობრივი კომპეტენციებისა (Cairo University) და საერთაშორისო ქსელის შესახებ.
 * **მიმართულებები (`#areas`):**
-  1. *African–Arab Relations & International Cooperation* — პარტნიორების გაცნობა, კულტურული შუამავლობა და მრავალენოვანი დიპლომატია.
-  2. *Tourism & Hospitality* — ქართული მთის ტურიზმი, ეკოტურიზმი და საერთაშორისო ტურისტული პარტნიორობა.
-  3. *Trade & Agri-export* — კენიური ექსპორტის მიმართულებები (ყავა, ავოკადო, ვარდები).
-  4. *Culture & Heritage* — ლიტერატურა, ტრადიციები და კულტურული მემკვიდრეობა.
-* **პროექტები (`#projects`):**
+  1. *African–Arab Relations & International Cooperation*
+  2. *Tourism & Hospitality*
+  3. *Trade & Agri-export*
+  4. *Culture & Heritage*
+* **პროექტები (`#projects`):** სტატუსის ბეიჯებითა და სწორი სექციური განაწილებით:
   * **Tourism:**
-    * [Chargali Legacy](https://chargali-legacy.blogspot.com/) — სამთო ტურიზმი, ეკოტურიზმი, ველნესი და რეგიონული განვითარება საქართველოში.
-    * [Host & Guest](https://hostandguest21.blogspot.com/) — სტუმარმასპინძლობა, სტუმრებთან ურთიერთობა და საერთაშორისო კავშირები.
-      * ყველა სამოგზაურო გამოცდილება: [Travel Two Roots Georgia](https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/)
+    * [Travel Two Roots Georgia](https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/) — კერძო მოგზაურობები საქართველოში და პირადად დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და ეგზოტიკურ აფრიკაში.
+    * [Chargali Legacy](https://chargali-legacy.blogspot.com/) — სამთო ტურიზმი, ეკოტურიზმი, ველნესი და მდგრადი რეგიონული განვითარება.
   * **Trade & Insights:**
     * [Africa Forward Insights](https://www.linkedin.com/company/africa-forward-insights/) — აღმოსავლეთ აფრიკის ბიზნესშესაძლებლობები და საერთაშორისო პერსპექტივები.
     * [Nandi Crest Coffee](https://nandicrestcoffee-dev.github.io/) — კენიური მაღალმთიანი არაბიკა ყავის ექსპორტი.
     * [Kenya RiftBloom Exports](https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/) — ჰას ავოკადოსა და ვარდების ექსპორტი კენიიდან.
   * **Culture:**
-    * [Stumar-Maspinzeli](https://stumar-maspinzeli21.blogspot.com/) — ქართული სტუმარმასპინძლობა და ტრადიციები.
-    * [The Fawn's Tale](https://the-fawns-tale.blogspot.com/) — ლიტერატურა, გარემოსდაცვითი ცნობიერება და ბუნება.
-    * [Khmelitsipeli](https://mediterraneanco-sketch.github.io/Khmelitsipeli/) — ლიტერატურული ადაპტაცია და კულტურული თხრობა.
-* **პარტნიორი (`#partners`):**
-  * [Great Times Travel](https://greattimestravel.co.ke/) — პარტნიორი აღმოსავლეთ აფრიკაში (კენია–საქართველო, უგანდა–სომხეთი და ტანზანია–UAE ტურისტული მიმართულებები).
-* **ხედვა (`#vision`) და კონტაქტი (`#contact`):** პირდაპირი საკონტაქტო არხები და ლოკაციები.
+    * **Host & Guest (სტუმარ-მასპინძელი)** — გაერთიანებული ციფრული გამოცემა: [English Edition](https://hostandguest21.blogspot.com/) და [Georgian Edition](https://stumar-maspinzeli21.blogspot.com/).
+    * [The Fawn's Tale](https://the-fawns-tale.blogspot.com/) — ლიტერატურა, გარემოსდაცვითი ცნობიერება და ადამიანის ურთიერთობა ბუნებასთან.
+    * [Khmelitsipeli](https://mediterraneanco-sketch.github.io/Khmelitsipeli/) — ლიტერატურული ადაპტაცია — მემკვიდრეობა, მეხსიერება და კულტურული თხრობა.
+* **პარტნიორი (`#partners`):** [Great Times Travel](https://greattimestravel.co.ke/) და რეგიონული ტურისტული მიმართულებები (კენია–საქართველო, უგანდა–სომხეთი, ტანზანია–UAE).
+* **ხედვა (`#vision`) და კონტაქტი (`#contact`):** საკონტაქტო არხები და რუკის ბმულები (ჩარგალი, ნაირობი).
 
 ---
 
