@@ -1,6 +1,6 @@
 # International Cooperation & Ecosystem Hub 2.1
 
-**Connecting Georgia, East Africa, the Arab World and international partners.**
+**Connecting Georgia, East Africa, the Arab World, Russian-speaking countries and international partners.**
 
 **Live Platform:** https://mediterraneanco-sketch.github.io/my_ecosistem/
 
@@ -11,10 +11,11 @@
 The **International Cooperation & Ecosystem Hub 2.1** is an independent, multilingual platform presenting a cross-sector portfolio of initiatives across **business**, **tourism**, **trade**, **business intelligence**, **culture**, and **literature**. It is structured to make cross-regional cooperation clear to explore and to provide a structured first point of contact for prospective partners.
 
 ### Geographic Focus
-* **Georgia** (Caucasus & regional development hub)
-* **East Africa** (Kenya & regional trade/travel networks)
-* **The Arab World**
-* **Wider International Partner Networks**
+* **Georgia**
+* **East Africa**
+* **Arab World**
+* **Russian-speaking countries**
+* **International partner networks**
 
 > **Independence & Representation Note:** Inclusion in this directory indicates that an initiative is presented within the ecosystem; it does not, by itself, imply common ownership, legal affiliation, formal representation, endorsement, or an existing contractual partnership.
 
@@ -32,11 +33,11 @@ The **International Cooperation & Ecosystem Hub 2.1** is an independent, multili
 
 ### 2. Trade, Export & Business Intelligence
 
-| Initiative | Focus & Summary | Public Page |
+| Initiative | Focus & Summary | Public Pages |
 | :--- | :--- | :--- |
 | **Kenya RiftBloom Exports** | A Kenyan fresh-produce export initiative featuring avocados, roses, and fresh culinary herbs for international markets. | https://kenyariftbloomexports.blogspot.com/?m=1 |
 | **Nandi Crest Coffee** | A Kenyan high-altitude Arabica coffee initiative highlighting single-origin coffee, sourcing, and international trade connections. | https://nandicrestcoffee.blogspot.com/?m=1 |
-| **Africa Forward Insights** | Independent analysis and editorial insights on African business, trade, logistics, tourism, and investment. | https://www.linkedin.com/company/africa-forward-insights |
+| **Africa Forward Insights** | Independent analysis and editorial insights on African business, trade, logistics, tourism, and investment. | LinkedIn: https://www.linkedin.com/company/africa-forward-insights<br>Web Hub: https://africaforwardinsights.github.io/africa-forward-insights/ |
 
 ### 3. Culture & Literature
 
@@ -87,10 +88,11 @@ Any project-status indicators shown on the platform are editorial markers descri
 
 ---
 
-## Architecture & GitHub Pages Deployment
+## Architecture, Brand Asset & GitHub Pages Deployment
 
 * **Stack:** Static single-file HTML, CSS, and vanilla JavaScript (no server or database required).
-* **Localization:** Four interface languages — **English**, **ქართული (Georgian)**, **العربية (Arabic, RTL layout)**, and **Русский (Russian)** — plus category filtering and one-click URL copying.
+* **Brand Logo Asset:** `https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261130_091925_ChatGPT.jpg`
+* **Localization:** Four interface languages — **English**, **ქართული (Georgian)**, **العربية (Arabic)**, and **Русский (Russian)** (all rendered in standard LTR layout) — plus category filtering and one-click URL copying.
 * **Publishing on GitHub Pages:**
   1. Open the repository on GitHub (`mediterraneanco-sketch/my_ecosistem`).
   2. Open `index.html` and select **Edit**.
