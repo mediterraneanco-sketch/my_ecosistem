@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#080d16" />
   <title>International Cooperation & Ecosystem Hub 2.1 | Vakhtang Imerlishvili</title>
-  <meta name="description" content="Connecting Georgia, East Africa, the Arab World and international partners through business, tourism, culture, trade and institutional dialogue." />
+  <meta name="description" content="Connecting Georgia, East Africa, the Arab World, Russian-speaking countries and international partners through business, tourism, culture, trade and institutional dialogue." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+Georgian:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -77,20 +77,15 @@
       gap: 14px;
       color: var(--white);
     }
-    .brand-monogram {
-      width: 46px;
-      height: 46px;
-      flex: 0 0 46px;
+    .brand-logo {
+      width: 48px;
+      height: 48px;
+      flex: 0 0 48px;
       border-radius: 8px;
       border: 1px solid var(--gold);
-      background: linear-gradient(135deg, #132238, #09111e);
-      display: grid;
-      place-items: center;
-      font-family: var(--serif);
-      font-weight: 700;
-      font-size: 20px;
-      color: var(--gold-light);
-      letter-spacing: 1px;
+      object-fit: cover;
+      background: #1b3f39;
+      display: block;
     }
     .brand-text strong {
       display: block;
@@ -162,7 +157,7 @@
       cursor: pointer;
     }
 
-    /* Hero Section - Africa Forward Insights Executive Style */
+    /* Hero Section */
     .hero {
       position: relative;
       overflow: hidden;
@@ -198,7 +193,7 @@
       color: var(--gold-light);
       font-size: 11px;
       font-weight: 700;
-      letter-spacing: 2.4px;
+      letter-spacing: 2.2px;
       text-transform: uppercase;
     }
     .eyebrow::before {
@@ -297,10 +292,10 @@
     .hub-list {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
     }
     .hub-item {
-      padding: 12px 14px;
+      padding: 11px 14px;
       background: rgba(7, 11, 20, 0.55);
       border: 1px solid rgba(255, 255, 255, 0.06);
       border-radius: 6px;
@@ -330,9 +325,9 @@
     }
     .metric {
       padding: 8px 20px;
-      border-inline-end: 1px solid var(--border-light);
+      border-right: 1px solid var(--border-light);
     }
-    .metric:last-child { border-inline-end: 0; }
+    .metric:last-child { border-right: 0; }
     .metric strong {
       font-family: var(--serif);
       font-size: 38px;
@@ -360,7 +355,7 @@
     /* Sections Shared */
     section { padding: 88px 0; }
     .section-head {
-      max-width: 760px;
+      max-width: 780px;
       margin-bottom: 38px;
     }
     .section-head .eyebrow { color: #8b6930; }
@@ -470,9 +465,15 @@
       padding-top: 14px;
       border-top: 1px solid #f0ece3;
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
       gap: 10px;
+    }
+    .card-links-row {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
     }
     .card-link {
       font-size: 11.5px;
@@ -480,14 +481,14 @@
       color: #8b6930;
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 4px;
       transition: color 0.2s;
     }
     .card-link:hover { color: var(--bg-deep); }
     .card-domain {
       font-size: 10px;
       color: #8d97a8;
-      max-width: 175px;
+      max-width: 190px;
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
@@ -548,7 +549,7 @@
       margin-bottom: 44px;
     }
     .coop-card {
-      text-align: start;
+      text-align: left;
       background: rgba(255, 255, 255, 0.03);
       border: 1px solid rgba(201, 167, 105, 0.24);
       border-radius: 8px;
@@ -815,7 +816,7 @@
     .toast {
       position: fixed;
       bottom: 24px;
-      inset-inline-end: 24px;
+      right: 24px;
       background: var(--bg-deep);
       color: var(--gold-light);
       border: 1px solid var(--gold);
@@ -835,11 +836,11 @@
       transform: translateY(0);
     }
 
-    /* Language Specific Typography & RTL */
+    /* Language Specific Typography */
     [lang="ka"] body { font-family: 'Noto Sans Georgian', var(--sans); }
     [lang="ka"] h1, [lang="ka"] h2, [lang="ka"] h3, [lang="ka"] h4 { font-family: 'Noto Sans Georgian', var(--serif); }
-    [dir="rtl"] body { font-family: 'Tajawal', var(--sans); }
-    [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4 { font-family: 'Tajawal', var(--serif); }
+    [lang="ar"] body { font-family: 'Tajawal', var(--sans); }
+    [lang="ar"] h1, [lang="ar"] h2, [lang="ar"] h3, [lang="ar"] h4 { font-family: 'Tajawal', var(--serif); }
 
     @media (max-width: 1024px) {
       .hero-layout { grid-template-columns: 1fr; }
@@ -864,14 +865,14 @@
       }
       .nav-links.open { display: flex; }
       .metrics-grid { grid-template-columns: repeat(2, 1fr); }
-      .metric:nth-child(2) { border-inline-end: 0; }
+      .metric:nth-child(2) { border-right: 0; }
       .coop-cards { grid-template-columns: 1fr 1fr; }
       .notice-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 540px) {
       .portfolio-grid, .coop-cards, .dir-grid, .form-grid { grid-template-columns: 1fr; }
       .metrics-grid { grid-template-columns: 1fr; }
-      .metric { border-inline-end: 0; border-bottom: 1px solid var(--border-light); padding: 12px 0; }
+      .metric { border-right: 0; border-bottom: 1px solid var(--border-light); padding: 12px 0; }
       .metric:last-child { border-bottom: 0; }
     }
   </style>
@@ -882,7 +883,11 @@
   <header>
     <div class="container nav">
       <a href="#home" class="brand">
-        <div class="brand-monogram">VI</div>
+        <img
+          src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261130_091925_ChatGPT.jpg"
+          alt="Vakhtang Imerlishvili Logo"
+          class="brand-logo"
+        />
         <div class="brand-text">
           <strong>Vakhtang Imerlishvili</strong>
           <small data-i="brandSub">International Cooperation & Ecosystem Hub 2.1</small>
@@ -914,7 +919,7 @@
       <div class="hero-grid-bg"></div>
       <div class="container hero-layout">
         <div>
-          <div class="eyebrow" data-i="heroEyebrow">GEORGIA · EAST AFRICA · ARAB WORLD · INTERNATIONAL NETWORKS</div>
+          <div class="eyebrow" data-i="heroEyebrow">GEORGIA · EAST AFRICA · ARAB WORLD · RUSSIAN-SPEAKING COUNTRIES · INTERNATIONAL NETWORKS</div>
           <h1 data-i="heroTitle">Connecting <em>Regions</em>, Partnerships &amp; Possibilities.</h1>
           <p data-i="heroDesc">An independent, multilingual platform presenting a portfolio of business, tourism, trade, analytical, cultural and literary initiatives — designed to make cross-regional cooperation clear and accessible for potential partners.</p>
           <div class="hero-cta-group">
@@ -930,16 +935,20 @@
           </div>
           <div class="hub-list">
             <div class="hub-item">
-              <strong data-i="geo1Title">Georgia (Caucasus Hub)</strong>
+              <strong data-i="geo1Title">Georgia</strong>
               <small data-i="geo1Sub">Hospitality redevelopment, mountain tourism &amp; literary heritage</small>
             </div>
             <div class="hub-item">
-              <strong data-i="geo2Title">East Africa (Kenya &amp; Regional Network)</strong>
+              <strong data-i="geo2Title">East Africa</strong>
               <small data-i="geo2Sub">Fresh produce &amp; coffee export, business intelligence &amp; travel networks</small>
             </div>
             <div class="hub-item">
-              <strong data-i="geo3Title">Arab World &amp; International Partners</strong>
-              <small data-i="geo3Sub">Cross-border trade connections, Arabic literary editions &amp; institutional dialogue</small>
+              <strong data-i="geo3Title">Arab World</strong>
+              <small data-i="geo3Sub">Cross-border trade connections, Arabic literary editions &amp; dialogue</small>
+            </div>
+            <div class="hub-item">
+              <strong data-i="geo4Title">Russian-Speaking Countries</strong>
+              <small data-i="geo4Sub">Regional business dialogue, tourism &amp; international partner networks</small>
             </div>
           </div>
         </aside>
@@ -962,12 +971,12 @@
         <div class="metric">
           <strong>4</strong>
           <span data-i="stat3Label">Supported Languages</span>
-          <small data-i="stat3Sub">English, Georgian, Arabic (RTL) &amp; Russian</small>
+          <small data-i="stat3Sub">English, Georgian, Arabic &amp; Russian</small>
         </div>
         <div class="metric">
-          <strong>3+</strong>
+          <strong>4+</strong>
           <span data-i="stat4Label">Connected Regions</span>
-          <small data-i="stat4Sub">Georgia · East Africa · Arab World</small>
+          <small data-i="stat4Sub">Georgia · East Africa · Arab World · Russian-Speaking Countries</small>
         </div>
       </div>
     </div>
@@ -1068,8 +1077,11 @@
             <h3>Africa Forward Insights</h3>
             <p data-i="descAfi">Independent analysis and editorial insights on African business, trade, logistics, tourism and investment.</p>
             <div class="card-footer">
-              <a href="https://www.linkedin.com/company/africa-forward-insights" target="_blank" rel="noopener noreferrer" class="card-link" data-i="visitBtn">Open Public Page ↗</a>
-              <span class="card-domain">linkedin.com/company/africa-forward-insights</span>
+              <div class="card-links-row">
+                <a href="https://www.linkedin.com/company/africa-forward-insights" target="_blank" rel="noopener noreferrer" class="card-link">LinkedIn ↗</a>
+                <a href="https://africaforwardinsights.github.io/africa-forward-insights/" target="_blank" rel="noopener noreferrer" class="card-link">Web Hub ↗</a>
+              </div>
+              <span class="card-domain">africa-forward-insights</span>
             </div>
           </article>
 
@@ -1205,8 +1217,12 @@
                 <a href="https://mediterraneanco-sketch.github.io/my_ecosistem/" target="_blank" rel="noopener noreferrer">mediterraneanco-sketch.github.io/my_ecosistem/ ↗</a>
               </div>
               <div class="direct-link-item">
-                <span>Business Intelligence:</span>
-                <a href="https://www.linkedin.com/company/africa-forward-insights" target="_blank" rel="noopener noreferrer">Africa Forward Insights ↗</a>
+                <span>Africa Forward Insights:</span>
+                <a href="https://www.linkedin.com/company/africa-forward-insights" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              </div>
+              <div class="direct-link-item">
+                <span>AFI Web Hub:</span>
+                <a href="https://africaforwardinsights.github.io/africa-forward-insights/" target="_blank" rel="noopener noreferrer">africaforwardinsights.github.io ↗</a>
               </div>
             </div>
           </div>
@@ -1225,7 +1241,7 @@
 
               <div class="field">
                 <label for="partnerRegion" data-i="lblRegion">Country / Region</label>
-                <input type="text" id="partnerRegion" required placeholder="Georgia, Kenya, UAE, EU..." />
+                <input type="text" id="partnerRegion" required placeholder="Georgia, East Africa, Arab World, Russian-Speaking Countries..." />
               </div>
 
               <div class="field">
@@ -1248,7 +1264,7 @@
                   <option value="Travel Two Roots Georgia">Travel Two Roots Georgia (Inbound Travel)</option>
                   <option value="Kenya RiftBloom Exports">Kenya RiftBloom Exports (Fresh Produce Export)</option>
                   <option value="Nandi Crest Coffee">Nandi Crest Coffee (Kenyan Arabica Coffee)</option>
-                  <option value="Africa Forward Insights">Africa Forward Insights (Business Intelligence)</option>
+                  <option value="Africa Forward Insights">Africa Forward Insights (LinkedIn &amp; Web Hub)</option>
                   <option value="Cultural & Literary Projects">Cultural &amp; Literary Projects (Host &amp; Guest / The Fawn's Tale / Khmelitsipeli)</option>
                   <option value="Great Times Tours & Travel">Great Times Tours &amp; Travel (East Africa Travel Network)</option>
                 </select>
@@ -1297,11 +1313,13 @@
           </div>
 
           <div class="dir-item">
-            <small>BUSINESS INTELLIGENCE</small>
+            <small>BUSINESS INTELLIGENCE (LINKEDIN &amp; WEB)</small>
             <strong>Africa Forward Insights</strong>
             <a href="https://www.linkedin.com/company/africa-forward-insights" target="_blank" rel="noopener noreferrer" class="dir-url">https://www.linkedin.com/company/africa-forward-insights</a>
+            <a href="https://africaforwardinsights.github.io/africa-forward-insights/" target="_blank" rel="noopener noreferrer" class="dir-url">https://africaforwardinsights.github.io/africa-forward-insights/</a>
             <div class="dir-actions">
-              <button type="button" class="copy-btn" data-copy="https://www.linkedin.com/company/africa-forward-insights">Copy URL</button>
+              <button type="button" class="copy-btn" data-copy="https://www.linkedin.com/company/africa-forward-insights">Copy LinkedIn</button>
+              <button type="button" class="copy-btn" data-copy="https://africaforwardinsights.github.io/africa-forward-insights/">Copy Web Hub</button>
             </div>
           </div>
 
@@ -1430,26 +1448,28 @@
         navPortfolio: "Portfolio",
         navCoop: "Cooperation",
         navDirectory: "Verified Links",
-        heroEyebrow: "GEORGIA · EAST AFRICA · ARAB WORLD · INTERNATIONAL NETWORKS",
+        heroEyebrow: "GEORGIA · EAST AFRICA · ARAB WORLD · RUSSIAN-SPEAKING COUNTRIES · INTERNATIONAL NETWORKS",
         heroTitle: "Connecting <em>Regions</em>, Partnerships &amp; Possibilities.",
         heroDesc: "An independent, multilingual platform presenting a portfolio of business, tourism, trade, analytical, cultural and literary initiatives — designed to make cross-regional cooperation clear and accessible for potential partners.",
         heroBtnPrimary: "Select Cooperation Area →",
         heroBtnSecondary: "Explore Project Portfolio",
         panelTitle: "ECOSYSTEM GEOGRAPHIC FOCUS",
-        geo1Title: "Georgia (Caucasus Hub)",
+        geo1Title: "Georgia",
         geo1Sub: "Hospitality redevelopment, mountain tourism & literary heritage",
-        geo2Title: "East Africa (Kenya & Regional Network)",
+        geo2Title: "East Africa",
         geo2Sub: "Fresh produce & coffee export, business intelligence & travel networks",
-        geo3Title: "Arab World & International Partners",
-        geo3Sub: "Cross-border trade connections, Arabic literary editions & institutional dialogue",
+        geo3Title: "Arab World",
+        geo3Sub: "Cross-border trade connections, Arabic literary editions & dialogue",
+        geo4Title: "Russian-Speaking Countries",
+        geo4Sub: "Regional business dialogue, tourism & international partner networks",
         stat1Label: "Ecosystem Initiatives",
         stat1Sub: "Tourism, Trade, Insights & Literature",
         stat2Label: "Cooperation Areas",
         stat2Sub: "Structured partner intake channels",
         stat3Label: "Supported Languages",
-        stat3Sub: "English, Georgian, Arabic (RTL) & Russian",
+        stat3Sub: "English, Georgian, Arabic & Russian",
         stat4Label: "Connected Regions",
-        stat4Sub: "Georgia · East Africa · Arab World",
+        stat4Sub: "Georgia · East Africa · Arab World · Russian-Speaking Countries",
         portEyebrow: "PROJECT PORTFOLIO",
         portTitle: "Initiatives & Public Platforms",
         portDesc: "Filter initiatives by sector and inspect their verified public pages. Inclusion in the directory indicates presentation within the ecosystem and serves as a first point of contact.",
@@ -1519,26 +1539,28 @@
         navPortfolio: "პორტფელი",
         navCoop: "თანამშრომლობა",
         navDirectory: "ბმულები",
-        heroEyebrow: "საქართველო · აღმოსავლეთ აფრიკა · არაბული სამყარო · საერთაშორისო ქსელები",
+        heroEyebrow: "საქართველო · აღმოსავლეთ აფრიკა · არაბული სამყარო · რუსულენოვანი ქვეყნები · საერთაშორისო ქსელები",
         heroTitle: "ვაკავშირებთ <em>რეგიონებს</em>, პარტნიორებსა და შესაძლებლობებს.",
         heroDesc: "დამოუკიდებელი, მრავალენოვანი პლატფორმა, რომელიც აერთიანებს ბიზნესის, ტურიზმის, ვაჭრობის, ანალიტიკის, კულტურისა და ლიტერატურის ინიციატივებს — პოტენციურ პარტნიორებთან მკაფიო პირველადი კომუნიკაციისთვის.",
         heroBtnPrimary: "აირჩიეთ თანამშრომლობის სფერო →",
         heroBtnSecondary: "პროექტების პორტფელი",
         panelTitle: "პლატფორმის გეოგრაფიული ფოკუსი",
-        geo1Title: "საქართველო (კავკასიის ჰაბი)",
+        geo1Title: "საქართველო",
         geo1Sub: "სტუმარმასპინძლობის დეველოპმენტი, სამთო ტურიზმი და ლიტერატურული მემკვიდრეობა",
-        geo2Title: "აღმოსავლეთ აფრიკა (კენია და რეგიონული ქსელი)",
+        geo2Title: "აღმოსავლეთ აფრიკა",
         geo2Sub: "სასოფლო-სამეურნეო ექსპორტი, ყავა, ბიზნესანალიტიკა და ტურისტული ქსელი",
-        geo3Title: "არაბული სამყარო და საერთაშორისო პარტნიორები",
-        geo3Sub: "სავაჭრო კავშირები, არაბულენოვანი გამოცემები და ინსტიტუციური დიალოგი",
+        geo3Title: "არაბული სამყარო",
+        geo3Sub: "სავაჭრო კავშირები, არაბულენოვანი გამოცემები და დიალოგი",
+        geo4Title: "რუსულენოვანი ქვეყნები",
+        geo4Sub: "რეგიონული ბიზნესდიალოგი, ტურიზმი და საერთაშორისო პარტნიორული ქსელები",
         stat1Label: "ინიციატივა პორტფელში",
         stat1Sub: "ტურიზმი, ვაჭრობა, ანალიტიკა და ლიტერატურა",
         stat2Label: "თანამშრომლობის სფერო",
         stat2Sub: "სტრუქტურირებული საპარტნიორო არხები",
         stat3Label: "მხარდაჭერილი ენა",
-        stat3Sub: "ინგლისური, ქართული, არაბული (RTL) და რუსული",
-        stat4Label: "დაკავშირებული რეგიონი",
-        stat4Sub: "საქართველო · აღმოსავლეთ აფრიკა · არაბული სამყარო",
+        stat3Sub: "ინგლისური, ქართული, არაბული და რუსული",
+        stat4Label: "დაკავშირებული სივრცე",
+        stat4Sub: "საქართველო · აღმოსავლეთ აფრიკა · არაბული სამყარო · რუსულენოვანი ქვეყნები",
         portEyebrow: "პროექტების პორტფელი",
         portTitle: "ინიციატივები და საჯარო პლატფორმები",
         portDesc: "გაფილტრეთ ინიციატივები სექტორების მიხედვით და გადადით მათ ოფიციალურ გვერდებზე. კატალოგში არსებობა წარმოადგენს ეკოსისტემის ფარგლებში პრეზენტაციას და პირველადი კონტაქტის წერტილს.",
@@ -1608,18 +1630,20 @@
         navPortfolio: "المشاريع",
         navCoop: "مجالات التعاون",
         navDirectory: "الروابط الرسمية",
-        heroEyebrow: "جورجيا · شرق أفريقيا · العالم العربي · شبكات الشراكة الدولية",
+        heroEyebrow: "جورجيا · شرق أفريقيا · العالم العربي · الدول الناطقة بالروسية · شبكات الشراكة الدولية",
         heroTitle: "نربط <em>المناطق</em> والشراكات والفرص الواعدة.",
         heroDesc: "منصة مستقلة متعددة اللغات تعرض مجموعة من المبادرات في مجالات الأعمال والسياحة والتجارة والتحليل والثقافة والأدب — لتسهيل التعاون بين المناطق والتواصل الأولي مع الشركاء المحتملين.",
-        heroBtnPrimary: "اختر مجال التعاون ←",
+        heroBtnPrimary: "اختر مجال التعاون →",
         heroBtnSecondary: "استكشف محفظة المشاريع",
         panelTitle: "النطاق الجغرافي للمنظومة",
-        geo1Title: "جورجيا (مركز القوقاز)",
+        geo1Title: "جورجيا",
         geo1Sub: "تطوير الضيافة والسياحة الجبلية والتراث الأدبي",
-        geo2Title: "شرق أفريقيا (كينيا والشبكة الإقليمية)",
+        geo2Title: "شرق أفريقيا",
         geo2Sub: "تصدير المنتجات الطازجة والقهوة وتحليلات الأعمال وشبكات السفر",
-        geo3Title: "العالم العربي والشركاء الدوليون",
-        geo3Sub: "الروابط التجارية العابرة للحدود والإصدارات الأدبية العربية والحوار المؤسسي",
+        geo3Title: "العالم العربي",
+        geo3Sub: "الروابط التجارية العابرة للحدود والإصدارات الأدبية العربية والحوار",
+        geo4Title: "الدول الناطقة بالروسية",
+        geo4Sub: "حوار الأعمال الإقليمي والسياحة وشبكات الشركاء الدوليين",
         stat1Label: "مبادرات المنظومة",
         stat1Sub: "السياحة والتجارة والتحليل والأدب",
         stat2Label: "مجالات التعاون",
@@ -1627,7 +1651,7 @@
         stat3Label: "اللغات المدعومة",
         stat3Sub: "الإنجليزية والجورجية والعربية والروسية",
         stat4Label: "المناطق المترابطة",
-        stat4Sub: "جورجيا · شرق أفريقيا · العالم العربي",
+        stat4Sub: "جورجيا · شرق أفريقيا · العالم العربي · الدول الناطقة بالروسية",
         portEyebrow: "محفظة المشاريع",
         portTitle: "المبادرات والمنصات العامة",
         portDesc: "تصفية المبادرات حسب القطاع وزيارة صفحاتها الرسمية الموثقة. إدراج المبادرة في الدليل يمثل نقطة اتصال أولى ضمن المنظومة.",
@@ -1697,26 +1721,28 @@
         navPortfolio: "Портфель",
         navCoop: "Сотрудничество",
         navDirectory: "Ссылки",
-        heroEyebrow: "ГРУЗИЯ · ВОСТОЧНАЯ АФРИКА · АРАБСКИЙ МИР · МЕЖДУНАРОДНЫЕ СЕТИ",
+        heroEyebrow: "ГРУЗИЯ · ВОСТОЧНАЯ АФРИКА · АРАБСКИЙ МИР · РУССКОЯЗЫЧНЫЕ СТРАНЫ · МЕЖДУНАРОДНЫЕ СЕТИ",
         heroTitle: "Объединяем <em>регионы</em>, партнёрства и возможности.",
         heroDesc: "Независимая многоязычная платформа, представляющая инициативы в сферах бизнеса, туризма, торговли, аналитики, культуры и литературы для прозрачного первичного контакта с партнёрами.",
         heroBtnPrimary: "Выбрать сферу сотрудничества →",
         heroBtnSecondary: "Портфель проектов",
         panelTitle: "ГЕОГРАФИЧЕСКИЙ ФОКУС ЭКОСИСТЕМЫ",
-        geo1Title: "Грузия (Кавказский хаб)",
+        geo1Title: "Грузия",
         geo1Sub: "Развитие гостеприимства, горный туризм и литературное наследие",
-        geo2Title: "Восточная Африка (Кения и региональная сеть)",
+        geo2Title: "Восточная Африка",
         geo2Sub: "Экспорт сельхозпродукции и кофе, бизнес-аналитика и туристические сети",
-        geo3Title: "Арабский мир и международные партнёры",
-        geo3Sub: "Трансграничная торговля, арабские литературные издания и институциональный диалог",
+        geo3Title: "Арабский мир",
+        geo3Sub: "Трансграничная торговля, арабские литературные издания и диалог",
+        geo4Title: "Русскоязычные страны",
+        geo4Sub: "Региональный деловой диалог, туризм и международные партнёрские сети",
         stat1Label: "Инициатив в портфеле",
         stat1Sub: "Туризм, торговля, аналитика и литература",
         stat2Label: "Направлений сотрудничества",
         stat2Sub: "Структурированные каналы для партнёров",
         stat3Label: "Языка интерфейса",
-        stat3Sub: "Английский, грузинский, арабский (RTL) и русский",
-        stat4Label: "Связанных региона",
-        stat4Sub: "Грузия · Восточная Африка · Арабский мир",
+        stat3Sub: "Английский, грузинский, арабский и русский",
+        stat4Label: "Связанных направления",
+        stat4Sub: "Грузия · Восточная Африка · Арабский мир · Русскоязычные страны",
         portEyebrow: "ПОРТФЕЛЬ ПРОЕКТОВ",
         portTitle: "Инициативы и публичные платформы",
         portDesc: "Фильтруйте инициативы по направлениям и переходите на их официальные страницы. Размещение в каталоге служит точкой первичного контакта в рамках экосистемы.",
@@ -1782,12 +1808,12 @@
       }
     };
 
-    // Language Switching
+    // Language Switching (always LTR)
     const langButtons = document.querySelectorAll('.lang-switch button');
     function setLanguage(lang) {
       const dict = translations[lang] || translations.en;
       document.documentElement.lang = lang;
-      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.documentElement.dir = 'ltr';
 
       langButtons.forEach(btn => {
         btn.classList.toggle('active', btn.dataset.lang === lang);
@@ -1824,11 +1850,7 @@
         btn.classList.add('active');
 
         projectCards.forEach(card => {
-          if (filter === 'all' || card.dataset.category === filter) {
-            card.hidden = false;
-          } else {
-            card.hidden = true;
-          }
+          card.hidden = !(filter === 'all' || card.dataset.category === filter);
         });
       });
     });
@@ -1856,7 +1878,7 @@
       syncCooperationArea(e.target.value);
     });
 
-    // WhatsApp Form Submission (Exact URL from README: https://wa.me/995599426782)
+    // WhatsApp Form Submission
     const partnerForm = document.getElementById('partnerForm');
     partnerForm.addEventListener('submit', (e) => {
       e.preventDefault();
