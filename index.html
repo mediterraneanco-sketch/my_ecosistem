@@ -27,6 +27,7 @@ button,input,select,textarea{font:inherit}
 img{max-width:100%}
 .container{width:min(1160px,92%);margin:auto}
 .topline{height:3px;background:linear-gradient(90deg,var(--gold),#f0dfb7,var(--gold))}
+/* ---------- header ---------- */
 header{position:sticky;top:0;z-index:50;background:rgba(11,23,40,.96);backdrop-filter:blur(14px);border-bottom:1px solid rgba(200,166,106,.22)}
 .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}
 .brand{display:flex;align-items:center;gap:12px;color:#fff;min-width:230px}
@@ -41,6 +42,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(11,23,40,.96);backdrop-f
 .languages button{border:0;background:transparent;color:#e8edf3;padding:6px 8px;border-radius:20px;font-size:10px;cursor:pointer}
 .languages button.active{background:var(--gold);color:var(--navy);font-weight:700}
 .menu{display:none;background:none;border:1px solid #526074;color:#fff;border-radius:8px;padding:7px 11px;font-size:20px;cursor:pointer}
+/* ---------- hero ---------- */
 .hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 75% 20%,#254361 0,transparent 42%),linear-gradient(120deg,#091524,#142a43 70%,#0b1728);color:#fff;padding:112px 0 100px}
 .hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(200,166,106,.16);border-radius:50%;inset-inline-end:-130px;top:-210px;box-shadow:0 0 0 45px rgba(200,166,106,.025),0 0 0 90px rgba(200,166,106,.02)}
 .hero-inner{position:relative;z-index:1;max-width:850px}
@@ -55,11 +57,13 @@ header{position:sticky;top:0;z-index:50;background:rgba(11,23,40,.96);backdrop-f
 .btn-gold:hover{background:var(--gold2);transform:translateY(-2px)}
 .btn-outline{border-color:rgba(226,201,145,.55);color:#fff}
 .btn-outline:hover{background:rgba(255,255,255,.08)}
+/* ---------- sections ---------- */
 section{padding:84px 0}
 .section-head{max-width:760px;margin-bottom:34px}
 .section-head .eyebrow{color:#94723c}
 .section-head h2{font:600 clamp(30px,4vw,43px)/1.15 var(--serif);margin:10px 0 12px;color:var(--navy)}
 .section-head p{color:var(--muted);margin:0}
+/* ---------- stats ---------- */
 .stats{background:#fff;padding:30px 0;border-bottom:1px solid var(--line);border-top:1px solid var(--line)}
 .statgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .stat{padding:12px 20px;border-inline-end:1px solid var(--line)}
@@ -67,18 +71,21 @@ section{padding:84px 0}
 .stat strong{font:600 34px var(--serif);color:var(--navy);display:block}
 .stat span{font-size:10px;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted)}
 .stat small{display:block;color:#9a8c75;font-size:10px;margin-top:2px}
+/* ---------- about ---------- */
 .about{background:var(--paper)}
 .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
 .about-grid p{color:#4c5a6d;font-size:14.5px;margin:0 0 16px}
 .about-panel{background:#fff;border:1px solid var(--line);border-inline-start:3px solid var(--gold);border-radius:8px;padding:26px;box-shadow:0 8px 25px rgba(11,23,40,.04)}
 .about-panel h3{font:600 20px var(--serif);color:var(--navy);margin:0 0 10px}
 .about-panel p{font-size:12.5px;color:var(--muted);margin:0}
+/* ---------- regions ---------- */
 .regions{background:#f0eee8}
 .region-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .region{padding:22px;background:#fff;border:1px solid var(--line);border-radius:6px;transition:.2s}
 .region:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
 .region b{font:600 19px var(--serif);color:var(--navy)}
 .region p{font-size:11px;color:var(--muted);margin:7px 0 0}
+/* ---------- projects ---------- */
 .projects{background:#fff}
 .project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
 .project{border:1px solid var(--line);background:#fff;padding:24px;border-radius:8px;box-shadow:0 8px 25px rgba(11,23,40,.035);display:flex;flex-direction:column;min-height:250px;transition:.2s}
@@ -124,6 +131,7 @@ section{padding:84px 0}
 .partner-copy p{font-size:11px;color:var(--muted);margin:0}
 .partner-link{font-size:11px;font-weight:700;color:#8c6b35;white-space:nowrap}
 .partner-link:hover{color:var(--navy)}
+/* ---------- cooperation ---------- */
 .cooperation{background:var(--navy);color:#fff}
 .cooperation .section-head h2{color:#fff}
 .cooperation .section-head p{color:#bac5d2}
@@ -134,6 +142,7 @@ section{padding:84px 0}
 .coop .num{font:600 25px var(--serif);color:var(--gold2)}
 .coop h3{font:600 17px/1.25 var(--serif);margin:17px 0 7px;color:#fff}
 .coop p{font-size:11px;color:#b8c2cf;margin:0}
+/* ---------- opportunities & network ---------- */
 .opp,.network{background:var(--paper)}
 .opp-grid,.net-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .network .opp-grid{grid-template-columns:repeat(3,1fr)}
@@ -145,6 +154,7 @@ section{padding:84px 0}
 .net-card{background:#fff;border:1px solid var(--line);border-inline-start:3px solid var(--gold);border-radius:8px;padding:24px}
 .net-card h3{font:600 18px var(--serif);color:var(--navy);margin:0 0 8px}
 .net-card p{font-size:11.5px;color:var(--muted);margin:0}
+/* ---------- contact ---------- */
 .contact{background:#fff}
 .contact-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:45px;align-items:start}
 .contact-info{background:var(--navy);color:#fff;padding:30px;border-radius:7px}
@@ -162,6 +172,7 @@ section{padding:84px 0}
 .field textarea{min-height:112px;resize:vertical}
 .formnote{font-size:10px;color:#778292;margin:12px 0}
 .formstatus{font-size:12px;color:var(--green);margin-top:10px;min-height:18px}
+/* ---------- footer ---------- */
 footer{background:#081321;color:#aeb9c7;padding:44px 0 30px;font-size:11px}
 .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer strong{color:var(--gold2);letter-spacing:1.4px}
@@ -173,6 +184,7 @@ footer a{color:#e6d5b1}
 .foot-base{margin-top:24px;padding-top:16px;border-top:1px solid rgba(200,166,106,.18);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 .backtop{position:fixed;bottom:20px;inset-inline-end:20px;background:var(--gold);color:var(--navy);border:0;border-radius:50%;width:42px;height:42px;font-size:20px;cursor:pointer;box-shadow:var(--shadow);display:none;z-index:60}
 .backtop.show{display:block}
+/* ---------- language fonts / rtl ---------- */
 [lang="ka"] body{font-family:'Noto Sans Georgian',var(--sans)}
 [lang="ka"] h1,[lang="ka"] h2,[lang="ka"] h3{font-family:'Noto Sans Georgian',var(--serif)}
 [dir="rtl"] body{font-family:'Tajawal',var(--sans)}
@@ -188,13 +200,11 @@ footer a{color:#e6d5b1}
 <body>
 <div class="topline"></div>
 <header><div class="container nav">
-<a aria-label="Home" class="brand" href="#home"><img alt="Two Roots emblem" class="brandmark" src="data:image/webp;base64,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"/><span><strong>VAKHTANG IMERLISHVILI</strong><small data-i="brandSub">INTERNATIONAL COOPERATION</small></span></a>
+<a aria-label="Home" class="brand" href="#home"><img alt="Two Roots emblem" class="brandmark" src="data:image/webp;base64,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"/><span><strong>VAKHTANG IMERLISHVILI</strong><small data-i="brandSub">INTERNATIONAL COOPERATION</small></span></a>
 <nav class="navlinks" id="navlinks"><a data-i="navHome" href="#home">Home</a><a data-i="navAbout" href="#about">About</a><a data-i="navProjects" href="#projects">Projects</a><a data-i="navCoop" href="#cooperation">Cooperation</a><a data-i="navOpportunities" href="#opportunities">Opportunities</a><a data-i="navNetwork" href="#network">Network</a><a data-i="navContact" href="#contact">Contact</a></nav>
 <div class="navright"><div aria-label="Language selector" class="languages" role="group"><button class="active" data-lang="en" type="button">EN</button><button data-lang="ka" type="button">ქარ</button><button data-lang="ar" type="button">عربي</button><button data-lang="ru" type="button">РУ</button></div><button aria-label="Open menu" class="menu" id="menu">☰</button></div>
 </div></header>
 <main>
-<!-- ... (ყველა სექცია ზუსტად იგივე როგორც შენს ფაილში — hero, stats, about, regions, projects, cooperation, opportunities, network, contact, footer) ... -->
-<!-- გადმოტანილი ვარ ისე, როგორცაა შენს index.html-ში, ამიტომ აქ მოცემულია მხოლოდ შემდეგი ბლოკი — დანარჩენი ზუსტად იგივეა -->
 <section class="hero" id="home"><div class="container"><div class="hero-inner">
 <div class="eyebrow" data-i="heroEyebrow">GEORGIA · EAST AFRICA · ARAB WORLD · INTERNATIONAL NETWORKS</div>
 <h1 data-i="heroTitle" data-i-html="1">Connecting <em>Regions</em>, Partnerships &amp; Possibilities.</h1>
@@ -202,16 +212,466 @@ footer a{color:#e6d5b1}
 <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-gold" data-i="heroCta1" href="#cooperation">Explore Cooperation Areas ↗</a><a class="btn btn-outline" data-i="heroCta2" href="#projects">Discover the Ecosystem</a></div>
 <div class="hero-meta"><span data-i="meta1">Strategic Partnerships</span><span data-i="meta2">Cross-Regional Dialogue</span><span data-i="meta3">Project Development</span></div>
 </div></div></section>
-<!-- დანარჩენი სექციები ზუსტად იგივეა როგორც შენს ფაილში (stats, about, regions, projects, cooperation, opportunities, network, contact, footer) -->
+<section aria-label="Platform statistics" class="stats"><div class="container statgrid">
+<div class="stat"><strong id="statProjects">—</strong><span data-i="stat1">Listed Projects</span><small data-i="statNote1">Counted from the portfolio below</small></div>
+<div class="stat"><strong id="statCategories">—</strong><span data-i="stat2">Project Categories</span><small data-i="statNote2">Tourism · Trade · Insights · Culture</small></div>
+<div class="stat"><strong id="statRegions">—</strong><span data-i="stat3">Regional Focuses</span><small data-i="statNote3">Georgia · East Africa · Arab World</small></div>
+<div class="stat"><strong id="statCoop">—</strong><span data-i="stat4">Cooperation Areas</span><small data-i="statNote4">Open thematic categories</small></div>
+</div></section>
+<section class="about" id="about"><div class="container"><div class="section-head"><div class="eyebrow" data-i="aboutEyebrow">ABOUT THE PLATFORM</div><h2 data-i="aboutTitle">One Hub for International Cooperation</h2></div>
+<div class="about-grid">
+<div><p data-i="aboutP1"></p><p data-i="aboutP2"></p></div>
+<aside class="about-panel"><h3 data-i="aboutPanelTitle"></h3><p data-i="aboutPanelText"></p></aside>
+</div>
+</div></section>
+<section class="regions" id="regions"><div class="container"><div class="section-head"><div class="eyebrow" data-i="regionsEyebrow">GEOGRAPHIC FRAMEWORK</div><h2 data-i="regionsTitle">A Cross-Regional Perspective</h2><p data-i="regionsText">The platform is structured around regional connections, while remaining open to partners and opportunities beyond these focus areas.</p></div>
+<div class="region-grid"><div class="region" data-core="1"><b data-i="region1">Georgia</b><p data-i="region1d">Local initiatives, destination development, hospitality and cultural dialogue.</p></div><div class="region" data-core="1"><b data-i="region2">East Africa</b><p data-i="region2d">Business networks, trade opportunities, tourism and regional partnerships.</p></div><div class="region" data-core="1"><b data-i="region3">Arab World</b><p data-i="region3d">Cross-cultural connections, tourism flows and business engagement.</p></div><div class="region"><b data-i="region4">International</b><p data-i="region4d">Institutional dialogue and cooperation with partners in other markets.</p></div></div>
+</div></section>
+<section class="projects" id="projects"><div class="container"><div class="section-head"><div class="eyebrow" data-i="projectsEyebrow">THE ECOSYSTEM</div><h2 data-i="projectsTitle">Projects &amp; Initiatives</h2><p data-i="projectsText">A cross-sector portfolio of business, tourism, trade, analytical and cultural initiatives. Explore the dedicated platforms and published profiles.</p></div>
+<div aria-label="Filter projects" class="project-filters" role="group">
+<button class="filter-btn active" data-filter="all" data-i="filterAll" type="button">All initiatives</button>
+<button class="filter-btn" data-filter="tourism" data-i="filterTourism" type="button">Tourism</button>
+<button class="filter-btn" data-filter="trade" data-i="filterTrade" type="button">Trade &amp; Export</button>
+<button class="filter-btn" data-filter="insights" data-i="filterInsights" type="button">Business Insights</button>
+<button class="filter-btn" data-filter="culture" data-i="filterCulture" type="button">Culture &amp; Literature</button>
+</div><div class="project-grid" id="projectGrid">
+<article class="project" data-category="tourism" data-status="development"><div aria-hidden="true" class="project-visual visual-tree"><span>🌳</span></div><div class="project-top"><span class="project-type" data-i="typeHospitality">HOSPITALITY &amp; REGIONAL DEVELOPMENT</span><span class="status development" data-i="statusDevelopment">In Development</span></div><h3>Two Roots Natakhtari</h3><p data-i="natakhtariDesc">A hospitality and commercial-site redevelopment in Natakhtari, combining a café, a six-room guesthouse and retail space; partnership and investment enquiries are welcome.</p><div class="project-links"><a data-i="visitProject" href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" rel="noopener noreferrer" target="_blank">Visit project ↗</a></div></article>
+<article class="project" data-category="tourism" data-status="concept"><div aria-hidden="true" class="project-visual visual-mountain"><span>⛰️</span></div><div class="project-top"><span class="project-type" data-i="typeDestination">DESTINATION DEVELOPMENT</span><span class="status concept" data-i="statusConcept">Concept Stage</span></div><h3>Chargali Legacy</h3><p data-i="chargaliDesc">A place-based concept connecting mountain tourism, wellness, local identity and the landscape of Pshavi.</p><div class="project-links"><a data-i="visitProject" href="https://chargali-legacy.blogspot.com/?m=1" rel="noopener noreferrer" target="_blank">Visit project ↗</a></div></article>
+<article class="project" data-category="tourism" data-status="development"><div aria-hidden="true" class="project-visual visual-travel"><span>✈️</span></div><div class="project-top"><span class="project-type" data-i="typeTourism">TOURISM &amp; INBOUND TRAVEL</span><span class="status development" data-i="statusDevelopment">In Development</span></div><h3>Travel Two Roots Georgia</h3><p data-i="travelDesc">A travel platform presenting Georgia and connecting inbound experiences with international routes and partners.</p><div class="project-links"><a data-i="visitProject" href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" rel="noopener noreferrer" target="_blank">Visit project ↗</a></div></article>
+<article class="project" data-category="trade" data-status="development"><div aria-hidden="true" class="project-visual visual-export"><span>🥑</span></div><div class="project-top"><span class="project-type" data-i="typeExport">TRADE &amp; EXPORT</span><span class="status development" data-i="statusDevelopment">In Development</span></div><h3>Kenya RiftBloom Exports</h3><p data-i="riftbloomDesc">A Kenyan fresh-produce export initiative featuring avocados, roses and fresh culinary herbs for international markets.</p><div class="project-links"><a data-i="visitProject" href="https://kenyariftbloomexports.blogspot.com/?m=1" rel="noopener noreferrer" target="_blank">Visit project ↗</a></div></article>
+<article class="project" data-category="trade" data-status="development"><div aria-hidden="true" class="project-visual visual-coffee"><span>☕</span></div><div class="project-top"><span class="project-type" data-i="typeCoffee">COFFEE &amp; AGRICULTURAL TRADE</span><span class="status development" data-i="statusDevelopment">In Development</span></div><h3>Nandi Crest Coffee</h3><p data-i="nandiDesc">A Kenyan high-altitude Arabica coffee initiative highlighting single-origin coffee, sourcing and international trade connections.</p><div class="project-links"><a data-i="visitProject" href="https://nandicrestcoffee.blogspot.com/?m=1" rel="noopener noreferrer" target="_blank">Visit project ↗</a></div></article>
+<article class="project" data-category="insights" data-status="listed"><div aria-hidden="true" class="project-visual visual-insights"><span>🌍</span></div><div class="project-top"><span class="project-type" data-i="categoryInsights">BUSINESS INTELLIGENCE</span><span class="status listed" data-i="statusListed">Listed</span></div><h3>Africa Forward Insights</h3><p data-i="descAFI">Independent analysis and editorial insights on African business, trade, logistics, tourism and investment.</p><div class="project-links"><a data-i="visitProject" href="https://www.linkedin.com/company/africa-forward-insights/" rel="noopener noreferrer" target="_blank">Visit project ↗</a></div></article>
+<article class="project" data-category="culture" data-status="listed"><div aria-hidden="true" class="project-visual visual-literature"><span>📖</span></div><div class="project-top"><span class="project-type" data-i="categoryCulture">CULTURE &amp; LITERATURE</span><span class="status listed" data-i="statusListed">Listed</span></div><h3>Host &amp; Guest</h3><p data-i="descHost">A literary project presenting Georgian writing and the dialogue between host, guest, identity and human dignity.</p><div class="project-links"><a data-i="visitProject" href="https://stumar-maspinzeli21.blogspot.com/?m=1" rel="noopener noreferrer" target="_blank">Visit project ↗</a></div></article>
+<article class="project" data-category="culture" data-status="listed"><div aria-hidden="true" class="project-visual visual-fawn"><span>🦌</span></div><div class="project-top"><span class="project-type" data-i="categoryLiterature">LITERARY ADAPTATION</span><span class="status listed" data-i="statusListed">Listed</span></div><h3>The Fawn's Tale — English Edition</h3><p data-i="descFawnEN">The English edition of a literary adaptation inspired by Vazha-Pshavela, introducing Georgian humanist thought to international readers.</p><div class="project-links"><a data-i="linkEnglish" href="https://the-fawns-tale.blogspot.com/?m=1" rel="noopener noreferrer" target="_blank">English edition ↗</a></div></article>
+<article class="project" data-category="culture" data-status="listed"><div aria-hidden="true" class="project-visual visual-fawn"><span>🌙</span></div><div class="project-top"><span class="project-type" data-i="categoryLiterature">LITERARY ADAPTATION</span><span class="status listed" data-i="statusListed">Listed</span></div><h3>The Fawn's Tale — Arabic Edition</h3><p data-i="descFawnAR">The Arabic edition of the literary adaptation, bringing the story to Arabic-speaking readers.</p><div class="project-links"><a data-i="linkArabic" href="https://uyun-alghazal.blogspot.com/?m=1" rel="noopener noreferrer" target="_blank">Arabic edition ↗</a></div></article>
+<article class="project" data-category="culture" data-status="listed"><div aria-hidden="true" class="project-visual visual-khmel"><span>📚</span></div><div class="project-top"><span class="project-type" data-i="categoryCulture">CULTURE &amp; LITERATURE</span><span class="status listed" data-i="statusListed">Listed</span></div><h3>Khmelitsipeli</h3><p data-i="descKhmel">A multilingual narrative adaptation of Vazha-Pshavela's story "The Dry Beech", presented as part of the Chargali Legacy literary project.</p><div class="project-links"><a data-i="visitProject" href="https://mediterraneanco-sketch.github.io/Khmelitsipeli/" rel="noopener noreferrer" target="_blank">Visit project ↗</a></div></article>
+</div>
+<div class="status-legend"><b data-i="legendTitle">Project status</b><span class="status listed" data-i="statusListed">Listed</span><span class="status development" data-i="statusDevelopment">In Development</span><span class="status concept" data-i="statusConcept">Concept Stage</span></div>
+<p class="project-note" data-i="projectNote">Status labels are editorial indicators, not legal or certification claims.</p>
+<div class="partner-feature">
+<div aria-hidden="true" class="partner-mark">✦</div>
+<div class="partner-copy">
+<span class="partner-kicker" data-i="partnerKicker">STRATEGIC PARTNER · EAST AFRICA</span>
+<h3 data-i="partnerTitle">Great Times Tours &amp; Travel</h3>
+<p data-i="partnerText">A Kenya-based travel company with regional and international travel services. Presented here as a strategic travel-network partner.</p>
+</div>
+<a class="partner-link" data-i="partnerLink" href="https://greattimestravel.co.ke/" rel="noopener noreferrer" target="_blank">Visit partner website ↗</a>
+</div>
+</div></section>
+<section class="cooperation" id="cooperation"><div class="container"><div class="section-head"><div class="eyebrow" data-i="coopEyebrow">WORK WITH THE NETWORK</div><h2 data-i="coopTitle">International Cooperation</h2><p data-i="coopText">A dedicated gateway for organisations, businesses, tourism operators and cultural partners interested in building practical cross-border cooperation.</p></div>
+<div class="coop-grid">
+<div class="coop"><div class="num">01</div><h3 data-i="coop1">Business Partnerships</h3><p data-i="coop1d">Commercial connections, representation and joint initiatives.</p></div>
+<div class="coop"><div class="num">02</div><h3 data-i="coop2">Tourism Cooperation</h3><p data-i="coop2d">Destination partnerships, travel routes and visitor services.</p></div>
+<div class="coop"><div class="num">03</div><h3 data-i="coop3">Cultural Projects</h3><p data-i="coop3d">Cultural dialogue, literary initiatives and creative exchange.</p></div>
+<div class="coop"><div class="num">04</div><h3 data-i="coop4">Trade &amp; Export</h3><p data-i="coop4d">Market connections, sourcing and export collaboration.</p></div>
+<div class="coop"><div class="num">05</div><h3 data-i="coop5">Institutional Cooperation</h3><p data-i="coop5d">Dialogue with associations, institutions and public bodies.</p></div>
+</div></div></section>
+<section class="opp" id="opportunities"><div class="container"><div class="section-head"><div class="eyebrow" data-i="oppEyebrow">OPEN OPPORTUNITIES</div><h2 data-i="oppTitle">Partnership &amp; Investment Opportunities</h2><p data-i="oppText">The following directions are open for discussion. Each engagement is defined individually with the relevant initiative and is subject to due diligence — nothing on this platform constitutes a financial offer or guarantee.</p></div>
+<div class="opp-grid">
+<div class="opp-card"><div aria-hidden="true" class="ico">📈</div><h3 data-i="opp1">Investment Dialogue</h3><p data-i="opp1d">Discuss participation in the development of listed initiatives, on a case-by-case basis.</p></div>
+<div class="opp-card"><div aria-hidden="true" class="ico">🤝</div><h3 data-i="opp2">Trade &amp; Distribution</h3><p data-i="opp2d">Connect with export-oriented initiatives as buyers, distributors or market partners.</p></div>
+<div class="opp-card"><div aria-hidden="true" class="ico">🧭</div><h3 data-i="opp3">Tourism Cooperation</h3><p data-i="opp3d">Build routes, packages and destination partnerships with tourism projects and network partners.</p></div>
+<div class="opp-card"><div aria-hidden="true" class="ico">🏛️</div><h3 data-i="opp4">Institutional &amp; Cultural Programmes</h3><p data-i="opp4d">Cooperate on cultural, literary and institutional programmes across regions.</p></div>
+</div></div></section>
+<section class="network" id="network"><div class="container"><div class="section-head"><div class="eyebrow" data-i="netEyebrow">INTERNATIONAL NETWORK</div><h2 data-i="netTitle">A Network Across Regions</h2><p data-i="netText">The Hub connects people and organisations across three core regions and remains open to international partners worldwide. Cooperation is built on direct relationships, transparency and mutual interest.</p></div>
+<div class="opp-grid">
+<div class="net-card"><h3 data-i="net1">Georgia — Home Base</h3><p data-i="net1d">Local initiatives, destination development and cultural projects rooted in Georgian identity.</p></div>
+<div class="net-card"><h3 data-i="net2">East Africa — Trade &amp; Tourism Gateway</h3><p data-i="net2d">Export initiatives, coffee and fresh-produce trade, and travel-network partnerships in Kenya.</p></div>
+<div class="net-card"><h3 data-i="net3">Arab World &amp; International — Dialogue Bridge</h3><p data-i="net3d">Cross-cultural programmes, Arabic-language literary editions and engagement with international markets.</p></div>
+</div></div></section>
+<section class="contact" id="contact"><div class="container"><div class="section-head"><div class="eyebrow" data-i="contactEyebrow">START A CONVERSATION</div><h2 data-i="contactTitle">Propose a Cooperation</h2><p data-i="contactText">Share a brief outline of your organisation, area of interest and proposed collaboration. Your message will be prepared for direct WhatsApp submission.</p></div>
+<div class="contact-layout"><aside class="contact-info"><h3 data-i="contactAsideTitle">Let's build meaningful connections.</h3><p data-i="contactAsideText">Open to relevant enquiries from businesses, tourism professionals, cultural organisations, exporters and institutions.</p><div class="line"></div><p><b data-i="contactBase">Geographic focus</b><br/>Georgia · East Africa · Arab World</p><div class="line"></div><p><b data-i="contactChannel">Direct contact</b><br/><a href="https://wa.me/995599426782" rel="noopener" target="_blank">WhatsApp: +995 599 426 782 ↗</a></p><p data-i="contactDisclaimer" style="font-size:10px;color:#aeb9c7">This platform facilitates initial contact; each proposal is subject to review and does not imply a formal mandate or partnership.</p></aside>
+<form id="cooperationForm" novalidate=""><div class="formgrid">
+<div class="field"><label data-i="formName" for="name">Full name</label><input autocomplete="name" data-ph="phName" id="name" name="name" placeholder="Your name" required=""/></div>
+<div class="field"><label data-i="formOrg" for="organisation">Organisation</label><input data-ph="phOrg" id="organisation" name="organisation" placeholder="Company / Institution"/></div>
+<div class="field"><label data-i="formEmail" for="email">Email or WhatsApp</label><input autocomplete="email" data-ph="phContact" id="email" name="contact" placeholder="Your preferred contact" required=""/></div>
+<div class="field"><label data-i="formArea" for="area">Cooperation area</label><select id="area" name="area" required=""><option data-i="formChoose" value="">Select an area</option><option data-area="coop1" value="Business Partnerships">Business Partnerships</option><option data-area="coop2" value="Tourism Cooperation">Tourism Cooperation</option><option data-area="coop3" value="Cultural Projects">Cultural Projects</option><option data-area="coop4" value="Trade &amp; Export">Trade &amp; Export</option><option data-area="coop5" value="Institutional Cooperation">Institutional Cooperation</option></select></div>
+<div class="field full"><label data-i="formMessage" for="message">Proposal overview</label><textarea data-ph="phMessage" id="message" name="message" placeholder="Briefly describe your proposal, geography and potential next step..." required=""></textarea></div>
+<div class="field full"><button class="btn btn-gold" data-i="formSubmit" type="submit">Prepare WhatsApp Message ↗</button><p class="formnote" data-i="formNote">No information is stored on this website. Your messaging app opens with the details you entered so you can review and send them.</p><div aria-live="polite" class="formstatus" id="formStatus"></div></div>
+</div></form></div></div></section>
 </main>
 <footer><div class="container">
-<!-- footer ბლოკი ზუსტად იგივე -->
+<div class="foot"><div><strong data-i="footerTitle">INTERNATIONAL COOPERATION &amp; ECOSYSTEM HUB</strong><br/><span data-i="footerLine">Connecting regions. Building trust. Enabling cooperation.</span></div><div data-i="footerRights">All initiatives retain their own identity and ownership.<br/>© <span id="year">2026</span> Vakhtang Imerlishvili · <a data-i="backHome" href="#home">Back to top ↑</a></div></div>
+<div class="disclaimer"><h3 data-i="disclaimerTitle">Important disclaimers</h3><ul><li data-i="disc1">This platform is an independent information and cooperation hub.</li><li data-i="disc2">Listing an initiative does not automatically establish common ownership.</li><li data-i="disc3">Listing a project does not establish legal affiliation, formal representation or endorsement.</li><li data-i="disc4">A strategic partner listing does not imply exclusivity or authority to represent the company.</li><li data-i="disc5">Project-status labels are editorial indicators, not certifications or investment guarantees.</li><li data-i="disc6">Every proposed cooperation is subject to separate discussion and due diligence.</li></ul></div>
 </div></footer>
 <button aria-label="Back to top" class="backtop" id="backtop">↑</button>
 <script>
-const translations = { ... }; // ყველა თარგმანი ზუსტად იგივეა შენი ფაილიდან
-// ... ყველა სკრიპტი (filter, form, language, statistics) ზუსტად იგივე
+const translations = {
+en:{
+brandSub:'INTERNATIONAL COOPERATION',
+navHome:'Home',navAbout:'About',navProjects:'Projects',navCoop:'Cooperation',navOpportunities:'Opportunities',navNetwork:'Network',navContact:'Contact',
+heroEyebrow:'GEORGIA · EAST AFRICA · ARAB WORLD · INTERNATIONAL NETWORKS',
+heroTitle:'Connecting <em>Regions</em>, Partnerships &amp; Possibilities.',
+heroText:'An independent international cooperation platform bringing together business initiatives, tourism, cultural dialogue, trade opportunities and institutional connections across regions.',
+heroCta1:'Explore Cooperation Areas ↗',heroCta2:'Discover the Ecosystem',
+meta1:'Strategic Partnerships',meta2:'Cross-Regional Dialogue',meta3:'Project Development',
+stat1:'Listed Projects',statNote1:'Counted from the portfolio below',
+stat2:'Project Categories',statNote2:'Tourism · Trade · Insights · Culture',
+stat3:'Regional Focuses',statNote3:'Georgia · East Africa · Arab World',
+stat4:'Cooperation Areas',statNote4:'Open thematic categories',
+aboutEyebrow:'ABOUT THE PLATFORM',aboutTitle:'One Hub for International Cooperation',
+aboutP1:'The International Cooperation &amp; Ecosystem Hub is an independent platform that presents a diversified portfolio of initiatives across tourism and hospitality, trade and export, business intelligence and culture. It connects Georgia, East Africa and the Arab World with international partners, and serves as a single point of contact for exploring cooperation.',
+aboutP2:'Each initiative keeps its own identity, team and website. The Hub presents them side by side to make cross-border dialogue, partnerships and project development easier to start — without implying that the listed initiatives share common ownership.',
+aboutPanelTitle:'How the Hub works',aboutPanelText:'The platform is informational. It introduces initiatives and openings, and every proposed cooperation is then discussed directly, case by case, with due diligence on all sides.',
+regionsEyebrow:'GEOGRAPHIC FRAMEWORK',regionsTitle:'A Cross-Regional Perspective',regionsText:'The platform is structured around regional connections, while remaining open to partners and opportunities beyond these focus areas.',
+region1:'Georgia',region1d:'Local initiatives, destination development, hospitality and cultural dialogue.',
+region2:'East Africa',region2d:'Business networks, trade opportunities, tourism and regional partnerships.',
+region3:'Arab World',region3d:'Cross-cultural connections, tourism flows and business engagement.',
+region4:'International',region4d:'Institutional dialogue and cooperation with partners in other markets.',
+projectsEyebrow:'THE ECOSYSTEM',projectsTitle:'Projects &amp; Initiatives',projectsText:'A cross-sector portfolio of business, tourism, trade, analytical and cultural initiatives. Explore the dedicated platforms and published profiles.',
+filterAll:'All initiatives',filterTourism:'Tourism',filterTrade:'Trade &amp; Export',filterInsights:'Business Insights',filterCulture:'Culture &amp; Literature',
+typeHospitality:'HOSPITALITY &amp; REGIONAL DEVELOPMENT',typeDestination:'DESTINATION DEVELOPMENT',typeTourism:'TOURISM &amp; INBOUND TRAVEL',
+typeExport:'TRADE &amp; EXPORT',typeCoffee:'COFFEE &amp; AGRICULTURAL TRADE',categoryInsights:'BUSINESS INTELLIGENCE',categoryCulture:'CULTURE &amp; LITERATURE',categoryLiterature:'LITERARY ADAPTATION',
+statusListed:'Listed',statusDevelopment:'In Development',statusConcept:'Concept Stage',
+natakhtariDesc:'A hospitality and commercial-site redevelopment in Natakhtari, combining a café, a six-room guesthouse and retail space; partnership and investment enquiries are welcome.',
+chargaliDesc:'A place-based concept connecting mountain tourism, wellness, local identity and the landscape of Pshavi.',
+travelDesc:'A travel platform presenting Georgia and connecting inbound experiences with international routes and partners.',
+riftbloomDesc:'A Kenyan fresh-produce export initiative featuring avocados, roses and fresh culinary herbs for international markets.',
+nandiDesc:'A Kenyan high-altitude Arabica coffee initiative highlighting single-origin coffee, sourcing and international trade connections.',
+descAFI:'Independent analysis and editorial insights on African business, trade, logistics, tourism and investment.',
+descHost:'A literary project presenting Georgian writing and the dialogue between host, guest, identity and human dignity.',
+descFawnEN:'The English edition of a literary adaptation inspired by Vazha-Pshavela, introducing Georgian humanist thought to international readers.',
+descFawnAR:'The Arabic edition of the literary adaptation, bringing the story to Arabic-speaking readers.',
+descKhmel:"A multilingual narrative adaptation of Vazha-Pshavela's story \u201CThe Dry Beech\u201D, presented as part of the Chargali Legacy literary project.",
+visitProject:'Visit project ↗',linkEnglish:'English edition ↗',linkArabic:'Arabic edition ↗',
+legendTitle:'Project status:',
+projectNote:'Status labels are editorial indicators, not legal or certification claims. Every listed initiative keeps its own identity and ownership.',
+partnerKicker:'STRATEGIC PARTNER · EAST AFRICA',partnerTitle:'Great Times Tours &amp; Travel',
+partnerText:'A Kenya-based travel company with regional and international travel services. Presented here as a strategic travel-network partner.',
+partnerLink:'Visit partner website ↗',
+coopEyebrow:'WORK WITH THE NETWORK',coopTitle:'International Cooperation',coopText:'A dedicated gateway for organisations, businesses, tourism operators and cultural partners interested in building practical cross-border cooperation.',
+coop1:'Business Partnerships',coop1d:'Commercial connections, representation and joint initiatives.',
+coop2:'Tourism Cooperation',coop2d:'Destination partnerships, travel routes and visitor services.',
+coop3:'Cultural Projects',coop3d:'Cultural dialogue, literary initiatives and creative exchange.',
+coop4:'Trade &amp; Export',coop4d:'Market connections, sourcing and export collaboration.',
+coop5:'Institutional Cooperation',coop5d:'Dialogue with associations, institutions and public bodies.',
+oppEyebrow:'OPEN OPPORTUNITIES',oppTitle:'Partnership &amp; Investment Opportunities',oppText:'The following directions are open for discussion. Each engagement is defined individually with the relevant initiative and is subject to due diligence — nothing on this platform constitutes a financial offer or guarantee.',
+opp1:'Investment Dialogue',opp1d:'Discuss participation in the development of listed initiatives, on a case-by-case basis.',
+opp2:'Trade &amp; Distribution',opp2d:'Connect with export-oriented initiatives as buyers, distributors or market partners.',
+opp3:'Tourism Cooperation',opp3d:'Build routes, packages and destination partnerships with tourism projects and network partners.',
+opp4:'Institutional &amp; Cultural Programmes',opp4d:'Cooperate on cultural, literary and institutional programmes across regions.',
+netEyebrow:'INTERNATIONAL NETWORK',netTitle:'A Network Across Regions',netText:'The Hub connects people and organisations across three core regions and remains open to international partners worldwide. Cooperation is built on direct relationships, transparency and mutual interest.',
+net1:'Georgia — Home Base',net1d:'Local initiatives, destination development and cultural projects rooted in Georgian identity.',
+net2:'East Africa — Trade &amp; Tourism Gateway',net2d:'Export initiatives, coffee and fresh-produce trade, and travel-network partnerships in Kenya.',
+net3:'Arab World &amp; International — Dialogue Bridge',net3d:'Cross-cultural programmes, Arabic-language literary editions and engagement with international markets.',
+contactEyebrow:'START A CONVERSATION',contactTitle:'Propose a Cooperation',contactText:'Share a brief outline of your organisation, area of interest and proposed collaboration. Your message will be prepared for direct WhatsApp submission.',
+contactAsideTitle:"Let's build meaningful connections.",contactAsideText:'Open to relevant enquiries from businesses, tourism professionals, cultural organisations, exporters and institutions.',
+contactBase:'Geographic focus',contactChannel:'Direct contact',
+contactDisclaimer:'This platform facilitates initial contact; each proposal is subject to review and does not imply a formal mandate or partnership.',
+formName:'Full name',formOrg:'Organisation',formEmail:'Email or WhatsApp',formArea:'Cooperation area',formChoose:'Select an area',formMessage:'Proposal overview',
+formSubmit:'Prepare WhatsApp Message ↗',
+formNote:'No information is stored on this website — there is no server or database. Your messaging app opens with the details you entered so you can review and send them yourself.',
+phName:'Your name',phOrg:'Company / Institution',phContact:'Your preferred contact',phMessage:'Briefly describe your proposal, geography and potential next step...',
+formReady:'Your WhatsApp message is ready. Review it and press Send in WhatsApp.',formError:'Please fill in all required fields.',
+footerTitle:'INTERNATIONAL COOPERATION &amp; ECOSYSTEM HUB',footerLine:'Connecting regions. Building trust. Enabling cooperation.',
+footerRights:'All listed initiatives retain their own identity and ownership.<br/>© <span id="year"></span> Vakhtang Imerlishvili · ',
+backHome:'Back to top ↑',
+disclaimerTitle:'Important disclaimers',
+disc1:'This platform is an independent information and cooperation hub.',
+disc2:'Listing an initiative does not automatically establish common ownership.',
+disc3:'Listing a project does not establish legal affiliation, formal representation or endorsement.',
+disc4:'A strategic partner listing does not imply exclusivity or authority to represent the company.',
+disc5:'Project-status labels are editorial indicators, not certifications or investment guarantees.',
+disc6:'Every proposed cooperation is subject to separate discussion and due diligence.'
+},
+ka:{
+brandSub:'საერთაშორისო თანამშრომლობა',
+navHome:'მთავარი',navAbout:'ჩვენ შესახებ',navProjects:'პროექტები',navCoop:'თანამშრომლობა',navOpportunities:'შესაძლებლობები',navNetwork:'ქსელი',navContact:'კონტაქტი',
+heroEyebrow:'საქართველო · აღმოსავლეთ აფრიკა · არაბული სამყარო · საერთაშორისო ქსელები',
+heroTitle:'რეგიონების, პარტნიორობისა და <em>შესაძლებლობების</em> დამაკავშირებელი სივრცე.',
+heroText:'საერთაშორისო თანამშრომლობის დამოუკიდებელი პლატფორმა, რომელიც აერთიანებს ბიზნეს-ინიციატივებს, ტურიზმს, კულტურათაშორის დიალოგს, სავაჭრო შესაძლებლობებსა და ინსტიტუციურ კავშირებს რეგიონებს შორის.',
+heroCta1:'თანამშრომლობის მიმართულებები ↗',heroCta2:'ეკოსისტემის ნახვა',
+meta1:'სტრატეგიული პარტნიორობა',meta2:'რეგიონთაშორისი დიალოგი',meta3:'პროექტების განვითარება',
+stat1:'წარმოდგენილი პროექტი',statNote1:'დათვლილია ქვემოთ მოცემული პორტფელიდან',
+stat2:'პროექტების კატეგორია',statNote2:'ტურიზმი · ვაჭრობა · ანალიტიკა · კულტურა',
+stat3:'რეგიონული ფოკუსი',statNote3:'საქართველო · აღმოსავლეთ აფრიკა · არაბული სამყარო',
+stat4:'თანამშრომლობის სფერო',statNote4:'ძირითადი მიმართულებები',
+aboutEyebrow:'პლატფორმის შესახებ',aboutTitle:'ერთი ცენტრი საერთაშორისო თანამშრომლობისთვის',
+aboutP1:'საერთაშორისო თანამშრომლობისა და ეკოსისტემის ჰაბი დამოუკიდებელი პლატფორმაა, რომელიც წარმოაჩენს ინიციატივების მრავალმიმართულებიან პორტფელს: ტურიზმი და მასპინძლობა, ვაჭრობა და ექსპორტი, ბიზნესანალიტიკა და კულტურა. ის აკავშირებს საქართველოს, აღმოსავლეთ აფრიკასა და არაბულ სამყაროს საერთაშორისო პარტნიორებთან და ემსახურება თანამშრომლობის ერთიან საწყის წერტილს.',
+aboutP2:'თითოეულ ინიციატივას აქვს საკუთარი იდენტობა, გუნდი და ვებსაიტი. ჰაბი მათ ერთად წარმოაჩენს რეგიონთაშორისი დიალოგის, პარტნიორობისა და პროექტების განვითარების გასამარტივებლად — ამას არ გულისხმობს, რომ ჩამოთვლილი ინიციატივები საერთო მფლობელობაშია.',
+aboutPanelTitle:'როგორ მუშაობს ჰაბი',aboutPanelText:'პლატფორმა ინფორმაციულია. ის წარმოაჩენს ინიციატივებსა და შესაძლებლობებს, ხოლო თითოეული წინადადება შემდეგ პირდაპირ, ინდივიდუალურად განიხილება ყველა მხარის გამოკვლევით (due diligence).',
+regionsEyebrow:'გეოგრაფიული ჩარჩო',regionsTitle:'რეგიონთაშორისი ხედვა',regionsText:'პლატფორმა აგებულია რეგიონულ კავშირებზე, თუმცა ღიაა სხვა ბაზრების პარტნიორებისა და შესაძლებლობებისთვისაც.',
+region1:'საქართველო',region1d:'ადგილობრივი ინიციატივები, ტურისტული დანიშნულების ადგილების განვითარება, მასპინძლობა და კულტურული დიალოგი.',
+region2:'აღმოსავლეთ აფრიკა',region2d:'ბიზნეს-ქსელები, სავაჭრო შესაძლებლობები, ტურიზმი და რეგიონული პარტნიორობა.',
+region3:'არაბული სამყარო',region3d:'კულტურათაშორისი კავშირები, ტურისტული ნაკადები და ბიზნესთანამშრომლობა.',
+region4:'საერთაშორისო',region4d:'ინსტიტუციური დიალოგი და სხვა ბაზრების პარტნიორებთან თანამშრომლობა.',
+projectsEyebrow:'ეკოსისტემა',projectsTitle:'პროექტები და ინიციატივები',projectsText:'ბიზნესის, ტურიზმის, ვაჭრობის, ანალიტიკისა და კულტურის მიმართულებების ერთიანი პორტფელი. გაეცანით თითოეული ინიციატივის შესაბამის პლატფორმასა და გამოქვეყნებულ ინფორმაციას.',
+filterAll:'ყველა ინიციატივა',filterTourism:'ტურიზმი',filterTrade:'ვაჭრობა და ექსპორტი',filterInsights:'ბიზნესანალიტიკა',filterCulture:'კულტურა და ლიტერატურა',
+typeHospitality:'მასპინძლობა და რეგიონული განვითარება',typeDestination:'ტურისტული დანიშნულების განვითარება',typeTourism:'ტურიზმი და შემომავალი მოგზაურობა',
+typeExport:'ვაჭრობა და ექსპორტი',typeCoffee:'ყავა და აგრარული ვაჭრობა',categoryInsights:'ბიზნესანალიტიკა',categoryCulture:'კულტურა და ლიტერატურა',categoryLiterature:'ლიტერატურული ადაპტაცია',
+statusListed:'წარმოდგენილია',statusDevelopment:'განვითარების პროცესში',statusConcept:'კონცეფციის ეტაპი',
+natakhtariDesc:'ნატახტარში სტუმარმასპინძლობისა და კომერციული სივრცის განახლების პროექტი: კაფე, ექვსნომრიანი სასტუმრო და სავაჭრო ფართი. მიღებულია პარტნიორობისა და ინვესტიციის შეთავაზებები.',
+chargaliDesc:'ადგილზე დაფუძნებული კონცეფცია, რომელიც აერთიანებს სამთო ტურიზმს, ველნესს, ადგილობრივ იდენტობასა და ფშავის ლანდშაფტს.',
+travelDesc:'ტურისტული პლატფორმა, რომელიც წარმოაჩენს საქართველოს და აკავშირებს შემომავალ ტურისტულ გამოცდილებას საერთაშორისო მარშრუტებთან და პარტნიორებთან.',
+riftbloomDesc:'კენიური საექსპორტო ინიციატივა ახალი სასოფლო-სამეურნეო პროდუქციის მიმართულებით: ავოკადო, ვარდები და ახალი კულინარიული ბალახები საერთაშორისო ბაზრებისთვის.',
+nandiDesc:'კენიური მაღალმთიანი არაბიკას ყავის ინიციატივა, რომელიც წარმოაჩენს ერთწარმოშობიან ყავას, მომარაგებასა და საერთაშორისო სავაჭრო კავშირებს.',
+descAFI:'დამოუკიდებელი ანალიტიკური პლატფორმა აფრიკის ბიზნესის, ვაჭრობის, ლოგისტიკის, ტურიზმისა და ინვესტიციების შესახებ.',
+descHost:'ლიტერატურული პროექტი, რომელიც წარმოაჩენს ქართულ მწერლობას, მასპინძლისა და სტუმრის ურთიერთობას, იდენტობასა და ადამიანურ ღირსებას.',
+descFawnEN:'ვაჟა-ფშაველას შთაგონებით შექმნილი ლიტერატურული ადაპტაციის ინგლისური გამოცემა, რომელიც ქართულ ჰუმანისტურ აზრს საერთაშორისო მკითხველს აცნობს.',
+descFawnAR:'ლიტერატურული ადაპტაციის არაბული გამოცემა, რომელიც ამბავს არაბულენოვან მკითხველამდე მიაღწევს.',
+descKhmel:'ვაჟა-ფშაველას მოთხრობის „ხმელი წიფელი“ მრავალენოვანი ნარატიული ადაპტაცია, წარმოდგენილი Chargali Legacy-ის ლიტერატურული პროექტის ფარგლებში.',
+visitProject:'პროექტის ნახვა ↗',linkEnglish:'ინგლისური გამოცემა ↗',linkArabic:'არაბული გამოცემა ↗',
+legendTitle:'პროექტის სტატუსი:',
+projectNote:'სტატუსები სარედაქციო საორიენტაციო ნიშნებია და არ წარმოადგენს იურიდიულ სტატუსს ან სერტიფიცირებას. თითოეულ ინიციატივას აქვს საკუთარი იდენტობა და მფლობელი.',
+partnerKicker:'სტრატეგიული პარტნიორი · აღმოსავლეთ აფრიკა',partnerTitle:'Great Times Tours &amp; Travel',
+partnerText:'კენიაში დაფუძნებული ტურისტული კომპანია რეგიონული და საერთაშორისო სამოგზაურო მომსახურებით. წარმოდგენილია როგორც სტრატეგიული ტურისტული ქსელის პარტნიორი.',
+partnerLink:'პარტნიორის ვებსაიტი ↗',
+coopEyebrow:'ითანამშრომლეთ ქსელთან',coopTitle:'საერთაშორისო თანამშრომლობა',coopText:'სპეციალური სივრცე ორგანიზაციებისთვის, ბიზნესებისთვის, ტუროპერატორებისა და კულტურული პარტნიორებისთვის, რომლებსაც პრაქტიკული რეგიონთაშორისი თანამშრომლობა აინტერესებთ.',
+coop1:'ბიზნეს-პარტნიორობა',coop1d:'კომერციული კავშირები, წარმომადგენლობა და ერთობლივი ინიციატივები.',
+coop2:'ტურიზმის სფეროში თანამშრომლობა',coop2d:'ტურისტული დანიშნულების პარტნიორობა, მარშრუტები და ვიზიტორთა მომსახურება.',
+coop3:'კულტურული პროექტები',coop3d:'კულტურათაშორისი დიალოგი, ლიტერატურული ინიციატივები და შემოქმედებითი გაცვლა.',
+coop4:'ვაჭრობა და ექსპორტი',coop4d:'ბაზრებთან კავშირი, მომარაგება და საექსპორტო თანამშრომლობა.',
+coop5:'ინსტიტუციური თანამშრომლობა',coop5d:'დიალოგი ასოციაციებთან, ინსტიტუტებთან და საჯარო ორგანიზაციებთან.',
+oppEyebrow:'ღია შესაძლებლობები',oppTitle:'პარტნიორობისა და ინვესტიციის შესაძლებლობები',oppText:'ქვემოთ მოცემული მიმართულებები განხილვისთვის ღიაა. თითოეული თანამშრომლობა ინდივიდუალურად განისაზღვრება შესაბამის ინიციატივასთან და გამოკვლევას ექვემდებარება — ეს პლატფორმა არ წარმოადგენს ფინანსურ შემოთავაზებას ან გარანტიას.',
+opp1:'საინვესტიციო დიალოგი',opp1d:'მონაწილეობის განხილვა წარმოდგენილი ინიციატივების განვითარებაში, ინდივიდუალური მიდგომით.',
+opp2:'ვაჭრობა და დისტრიბუცია',opp2d:'დაკავშირება საექსპორტო ინიციატივებთან როგორც მყიდველს, დისტრიბუტორს ან საბაზრო პარტნიორს.',
+opp3:'ტურიზმის თანამშრომლობა',opp3d:'მარშრუტების, პაკეტებისა და დანიშნულების ადგილების პარტნიორობის შექმნა ტურისტულ პროექტებთან და ქსელის პარტნიორებთან.',
+opp4:'ინსტიტუციური და კულტურული პროგრამები',opp4d:'თანამშრომლობა კულტურულ, ლიტერატურულ და ინსტიტუციურ პროგრამებში რეგიონებს შორის.',
+netEyebrow:'საერთაშორისო ქსელი',netTitle:'ქსელი რეგიონებს შორის',netText:'ჰაბი აკავშირებს ადამიანებსა და ორგანიზაციებს სამი ძირითადი რეგიონიდან და ღიაა საერთაშორისო პარტნიორებისთვის მთელ მსოფლიოში. თანამშრომლობა ეყრდნობა პირდაპირ ურთიერთობებს, გამჭვირვალებასა და ურთიერთ ინტერესს.',
+net1:'საქართველო — საწყისი ბაზა',net1d:'ადგილობრივი ინიციატივები, ტურისტული დანიშნულების განვითარება და ქართულ იდენტობაზე დაფუძნებული კულტურული პროექტები.',
+net2:'აღმოსავლეთ აფრიკა — ვაჭრობისა და ტურიზმის კარიბჭე',net2d:'საექსპორტო ინიციატივები, ყავისა და ახალი პროდუქტის ვაჭრობა და ტურისტული ქსელის პარტნიორობა კენიაში.',
+net3:'არაბული სამყარო და საერთაშორისო — დიალოგის ხიდი',net3d:'კულტურათაშორისი პროგრამები, არაბულენოვანი ლიტერატურული გამოცემები და საერთაშორისო ბაზრებთან ურთიერთობა.',
+contactEyebrow:'დავიწყოთ საუბარი',contactTitle:'შემოგვთავაზეთ თანამშრომლობა',contactText:'მოკლედ მოგვაწოდეთ ინფორმაცია თქვენი ორგანიზაციის, ინტერესის სფეროსა და თანამშრომლობის იდეის შესახებ. შეტყობინება მომზადდება WhatsApp-ით გასაგზავნად.',
+contactAsideTitle:'შევქმნათ მნიშვნელოვანი კავშირები.',contactAsideText:'განვიხილავთ საქმიან წინადადებებს ბიზნესის, ტურიზმის, კულტურის, ექსპორტისა და ინსტიტუციური თანამშრომლობის სფეროებში.',
+contactBase:'გეოგრაფიული ფოკუსი',contactChannel:'პირდაპირი კავშირი',
+contactDisclaimer:'პლატფორმა უზრუნველყოფს პირველადი კომუნიკაციის შესაძლებლობას. თითოეული შეთავაზება განიხილება ინდივიდუალურად და არ გულისხმობს ფორმალურ მანდატს ან პარტნიორობას.',
+formName:'სახელი და გვარი',formOrg:'ორგანიზაცია',formEmail:'ელფოსტა ან WhatsApp',formArea:'თანამშრომლობის სფერო',formChoose:'აირჩიეთ მიმართულება',formMessage:'შეთავაზების აღწერა',
+formSubmit:'WhatsApp შეტყობინების მომზადება ↗',
+formNote:'ვებგვერდი ინფორმაციას არ ინახავს — არც სერვერზე, არც ბაზაში. WhatsApp გაიხსნება შევსებული ტექსტით, რომლის გადამოწმება და გაგზავნა თავად შეგიძლიათ.',
+phName:'თქვენი სახელი',phOrg:'კომპანია / ინსტიტუცია',phContact:'თქვენი სასურველი კონტაქტი',phMessage:'მოკლედ აღწერეთ იდეა, გეოგრაფია და თანამშრომლობის შესაძლო შემდეგი ნაბიჯი...',
+formReady:'შეტყობინება მზად არის. გადაამოწმეთ და გაგზავნეთ WhatsApp-ში.',formError:'გთხოვთ, შეავსოთ ყველა აუცილებელი ველი.',
+footerTitle:'საერთაშორისო თანამშრომლობისა და ეკოსისტემის ჰაბი',footerLine:'რეგიონების დაკავშირება. ნდობის გაძლიერება. თანამშრომლობის ხელშეწყობა.',
+footerRights:'თითოეულ ინიციატივას ინარჩუნებს საკუთარ იდენტობასა და მფლობელობას.<br/>© <span id="year"></span> ვახტანგ იმერლიშვილი · ',
+backHome:'ზემოთ დაბრუნება ↑',
+disclaimerTitle:'მნიშვნელოვანი გაფრთხილებები',
+disc1:'ეს პლატფორმა დამოუკიდებელი საინფორმაციო და სათანამშრომლო ჰაბია.',
+disc2:'ინიციატივის ჩამოთვლა ავტომატურად არ ნიშნავს საერთო მფლობელობას.',
+disc3:'პროექტის წარმოდგენა არ ქმნის იურიდიულ კუთვნილებას, ფორმალურ წარმომადგენლობას ან მხარდაჭერას.',
+disc4:'სტრატეგიული პარტნიორის წარდგენა არ გულისხმობს ექსკლუზივს ან უფლებას, წარადგინოს კომპანია.',
+disc5:'პროექტების სტატუსები სარედაქციო მაჩვენებლებია და არა სერტიფიკატები ან საინვესტიციო გარანტიები.',
+disc6:'თითოეული წინადადება განიხილება ცალკე, გამოკვლევით (due diligence).'
+}
+};
+</script>
+<script>
+Object.assign(translations.ar,{
+brandSub:'التعاون الدولي',
+navHome:'الرئيسية',navAbout:'عن المنصة',navProjects:'المشاريع',navCoop:'التعاون',navOpportunities:'الفرص',navNetwork:'الشبكة',navContact:'اتصل بنا',
+heroEyebrow:'جورجيا · شرق أفريقيا · العالم العربي · الشبكات الدولية',
+heroTitle:'نربط <em>المناطق</em> والشراكات والفرص.',
+heroText:'منصة مستقلة للتعاون الدولي تجمع مبادرات الأعمال والسياحة والحوار الثقافي وفرص التجارة والروابط المؤسسية بين المناطق.',
+heroCta1:'استكشف مجالات التعاون ↗',heroCta2:'اكتشف المنظومة',
+meta1:'شراكات استراتيجية',meta2:'حوار عابر للمناطق',meta3:'تطوير المشاريع',
+stat1:'المشاريع المدرجة',statNote1:'محسوبة من المحفظة أدناه',
+stat2:'فئات المشاريع',statNote2:'السياحة · التجارة · التحليلات · الثقافة',
+stat3:'المناطق الرئيسية',statNote3:'جورجيا · شرق أفريقيا · العالم العربي',
+stat4:'مجالات التعاون',statNote4:'فئات موضوعية مفتوحة',
+aboutEyebrow:'عن المنصة',aboutTitle:'مركز واحد للتعاون الدولي',
+aboutP1:'مركز التعاون الدولي والمنظومة منصة مستقلة تعرض محفظة متنوعة من المبادرات في السياحة والضيافة والتجارة والتصدير وتحليلات الأعمال والثقافة. تربط جورجيا وشرق أفريقيا والعالم العربي بالشركاء الدوليين، وتشكل نقطة اتصال واحدة لاستكشاف التعاون.',
+aboutP2:'تحتفظ كل مبادرة بهويتها وفريقها وموقعها الخاص. يعرض المركز هذه المبادرات جنباً إلى جنب لتسهيل الحوار العابر للحدود والشراكات وتطوير المشاريع — دون أن يعني ذلك أن المبادرات المدرجة تشترك في ملكية واحدة.',
+aboutPanelTitle:'كيف يعمل المركز',aboutPanelText:'المنصة معلوماتية. تتعرف بالمبادرات والفرص، ثم يُناقش كل مقترح تعاون مباشرةً وحالة بحالة مع العناية الواجبة من جميع الأطراف.',
+regionsEyebrow:'الإطار الجغرافي',regionsTitle:'منظور عابر للمناطق',regionsText:'تتمحور المنصة حول الروابط الإقليمية مع الانفتاح على الشركاء والفرص في أسواق أخرى.',
+region1:'جورجيا',region1d:'المبادرات المحلية وتطوير الوجهات والضيافة والحوار الثقافي.',
+region2:'شرق أفريقيا',region2d:'شبكات الأعمال وفرص التجارة والسياحة والشراكات الإقليمية.',
+region3:'العالم العربي',region3d:'الروابط الثقافية وتدفقات السياحة والتواصل التجاري.',
+region4:'دولي',region4d:'الحوار المؤسسي والتعاون مع شركاء في أسواق أخرى.',
+projectsEyebrow:'المنظومة',projectsTitle:'المشاريع والمبادرات',projectsText:'محفظة متنوعة من مبادرات الأعمال والسياحة والتجارة والتحليل والثقافة. استكشفوا المنصات والملفات المنشورة لكل مبادرة.',
+filterAll:'جميع المبادرات',filterTourism:'السياحة',filterTrade:'التجارة والتصدير',filterInsights:'رؤى الأعمال',filterCulture:'الثقافة والأدب',
+typeHospitality:'الضيافة والتنمية الإقليمية',typeDestination:'تطوير الوجهات',typeTourism:'السياحة والسفر إلى جورجيا',
+typeExport:'التجارة والتصدير',typeCoffee:'القهوة والتجارة الزراعية',categoryInsights:'معلومات وتحليلات الأعمال',categoryCulture:'الثقافة والأدب',categoryLiterature:'اقتباس أدبي',
+statusListed:'مُدرج',statusDevelopment:'قيد التطوير',statusConcept:'مرحلة المفهوم',
+natakhtariDesc:'مشروع لتطوير موقع للضيافة والتجارة في ناتاختاري، يضم مقهى ودار ضيافة من ست غرف ومساحة تجارية؛ ونرحب باستفسارات الشراكة والاستثمار.',
+chargaliDesc:'مفهوم قائم على المكان يربط السياحة الجبلية والعافية والهوية المحلية وطبيعة منطقة بشافي.',
+travelDesc:'منصة سفر تعرض جورجيا وتربط تجارب الزيارة بالمسارات والشركاء الدوليين.',
+riftbloomDesc:'مبادرة كينية لتصدير المنتجات الزراعية الطازجة، بما في ذلك الأفوكادو والورود والأعشاب الطهوية إلى الأسواق الدولية.',
+nandiDesc:'مبادرة للقهوة الكينية من نوع أرابيكا المزروعة في المرتفعات، تبرز القهوة أحادية المنشأ والتوريد والروابط التجارية الدولية.',
+descAFI:'منصة مستقلة للتحليلات والرؤى حول الأعمال والتجارة والخدمات اللوجستية والسياحة والاستثمار في أفريقيا.',
+descHost:'مشروع أدبي يعرض الكتابة الجورجية والحوار بين المضيف والضيف والهوية والكرامة الإنسانية.',
+descFawnEN:'النسخة الإنجليزية من اقتباس أدبي مستوحى من فازها-بشافِيلا، تقدم الفكر الإنساني الجورجي للقرّاء الدوليين.',
+descFawnAR:'النسخة العربية من الاقتباس الأدبي، تنقل الحكاية إلى القرّاء الناطقين بالعربية.',
+descKhmel:'صياغة سردية متعددة اللغات لقصة فازها-بشافِيلا «الزان الجاف»، ضمن المشروع الأدبي Chargali Legacy.',
+visitProject:'زيارة المشروع ↗',linkEnglish:'النسخة الإنجليزية ↗',linkArabic:'النسخة العربية ↗',
+legendTitle:'حالة المشروع:',
+projectNote:'حالات المشاريع مؤشرات تحريرية وليست أوضاعاً قانونية أو شهادات اعتماد. تحتفظ كل مبادرة بهويتها وملكيتها الخاصة.',
+partnerKicker:'شريك استراتيجي · شرق أفريقيا',partnerTitle:'Great Times Tours &amp; Travel',
+partnerText:'شركة سفر مقرها كينيا وتقدم خدمات سفر إقليمية ودولية. تُعرض هنا كشريك ضمن شبكة التعاون السياحي الاستراتيجية.',
+partnerLink:'زيارة موقع الشريك ↗',
+coopEyebrow:'تعاونوا مع الشبكة',coopTitle:'التعاون الدولي',coopText:'بوابة مخصصة للمؤسسات والشركات ومشغلي السياحة والشركاء الثقافيين الراغبين في بناء تعاون عملي عابر للحدود.',
+coop1:'شراكات الأعمال',coop1d:'روابط تجارية وتمثيل ومبادرات مشتركة.',
+coop2:'التعاون السياحي',coop2d:'شراكات الوجهات ومسارات السفر وخدمات الزوار.',
+coop3:'المشاريع الثقافية',coop3d:'الحوار الثقافي والمبادرات الأدبية والتبادل الإبداعي.',
+coop4:'التجارة والتصدير',coop4d:'روابط الأسواق والتوريد والتعاون في التصدير.',
+coop5:'التعاون المؤسسي',coop5d:'الحوار مع الجمعيات والمؤسسات والهيئات العامة.',
+oppEyebrow:'فرص مفتوحة',oppTitle:'فرص الشراكة والاستثمار',oppText:'المسارات التالية مفتوحة للنقاش. يُحدد كل تعاون individually مع المبادرة المعنية ويخضع للعناية الواجبة — لا تقدم هذه المنصة أي عرض مالي أو ضمان.',
+opp1:'حوار استثماري',opp1d:'مناقشة المشاركة في تطوير المبادرات المدرجة، على أساس كل حالة على حدة.',
+opp2:'التجارة والتوزيع',opp2d:'التواصل مع المبادرات التصديرية كمشترين أو موزعين أو شركاء أسواق.',
+opp3:'التعاون السياحي',opp3d:'بناء المسارات والبرامج وشراكات الوجهات مع المشاريع السياحية وشركاء الشبكة.',
+opp4:'البرامج المؤسسية والثقافية',opp4d:'التعاون في البرامج الثقافية والأدبية والمؤسسية عبر المناطق.',
+netEyebrow:'الشبكة الدولية',netTitle:'شبكة عبر المناطق',netText:'يربط المركز الأشخاص والمنظمات عبر ثلاث مناطق أساسية ويظل مفتوحاً للشركاء الدوليين حول العالم. يقوم التعاون على العلاقات المباشرة والشفافية والمصلحة المتبادلة.',
+net1:'جورجيا — القاعدة الأم',net1d:'مبادرات محلية وتطوير الوجهات ومشاريع ثقافية متجذرة في الهوية الجورجية.',
+net2:'شرق أفريقيا — بوابة التجارة والسياحة',net2d:'مبادرات التصدير وتجارة القهوة والمنتجات الطازجة وشراكات شبكة السفر في كينيا.',
+net3:'العالم العربي والدولي — جسر الحوار',net3d:'برامج ثقافية عابرة للثقافات وإصدارات أدبية باللغة العربية وتواصل مع الأسواق الدولية.',
+contactEyebrow:'ابدأ حواراً',contactTitle:'اقترح تعاوناً',contactText:'شارك نبذة عن مؤسستك ومجال اهتمامك وفكرة التعاون المقترحة. ستُجهز رسالتك للإرسال عبر واتساب.',
+contactAsideTitle:'لنبنِ روابط ذات معنى.',contactAsideText:'نرحب بالاستفسارات المناسبة من الشركات والعاملين في السياحة والمنظمات الثقافية والمصدرين والمؤسسات.',
+contactBase:'النطاق الجغرافي',contactChannel:'التواصل المباشر',
+contactDisclaimer:'تتيح المنصة التواصل الأولي؛ وتخضع كل مقترحات للمراجعة ولا تعني وجود تفويض أو شراكة رسمية.',
+formName:'الاسم الكامل',formOrg:'المؤسسة',formEmail:'البريد الإلكتروني أو واتساب',formArea:'مجال التعاون',formChoose:'اختر مجالاً',formMessage:'ملخص المقترح',
+formSubmit:'إعداد رسالة واتساب ↗',
+formNote:'لا يتم تخزين أي معلومات على هذا الموقع — لا يوجد خادم ولا قاعدة بيانات. يفتح تطبيق المراسلة بالبيانات المدخلة لمراجعتها وإرسالها بنفسك.',
+phName:'اسمك',phOrg:'شركة / مؤسسة',phContact:'وسيلة التواصل المفضلة',phMessage:'اشرح بإيجاز المقترح والمنطقة والخطوة التالية المحتملة...',
+formReady:'رسالتك جاهزة. راجعها ثم أرسلها عبر واتساب.',formError:'يرجى ملء جميع الحقول المطلوبة.',
+footerTitle:'مركز التعاون الدولي والمنظومة',footerLine:'ربط المناطق. بناء الثقة. تمكين التعاون.',
+footerRights:'تحتفظ كل مبادرة مدرجة بهويتها وملكيتها الخاصة.<br/>© <span id="year"></span> فاختانغ إميرليشفيلي · ',
+backHome:'العودة إلى الأعلى ↑',
+disclaimerTitle:'إخلاءات مسؤولية مهمة',
+disc1:'هذه المنصة مركز مستقل للمعلومات والتعاون.',
+disc2:'إدراج مبادرة لا يعني تلقائياً ملكية مشتركة.',
+disc3:'إدراج مشروع لا يُنشئ انتماءً قانونياً أو تمثيلاً رسمياً أو تأييداً.',
+disc4:'إدراج شريك استراتيجي لا يعني الحصرية ولا السلطة لتمثيل الشركة.',
+disc5:'ملصقات حالة المشاريع مؤشرات تحريرية وليست شهادات أو ضمانات استثمارية.',
+disc6:'كل تعاون مقترح يخضع لمناقشة منفصلة وعناية واجبة.'
+});
+Object.assign(translations.ru,{
+brandSub:'МЕЖДУНАРОДНОЕ СОТРУДНИЧЕСТВО',
+navHome:'Главная',navAbout:'О платформе',navProjects:'Проекты',navCoop:'Сотрудничество',navOpportunities:'Возможности',navNetwork:'Сеть',navContact:'Контакты',
+heroEyebrow:'ГРУЗИЯ · ВОСТОЧНАЯ АФРИКА · АРАБСКИЙ МИР · МЕЖДУНАРОДНЫЕ СЕТИ',
+heroTitle:'Объединяя <em>регионы</em>, партнёрства и возможности.',
+heroText:'Независимая платформа международного сотрудничества, объединяющая деловые инициативы, туризм, межкультурный диалог, торговые возможности и институциональные связи между регионами.',
+heroCta1:'Направления сотрудничества ↗',heroCta2:'Познакомьтесь с экосистемой',
+meta1:'Стратегическое партнёрство',meta2:'Межрегиональный диалог',meta3:'Развитие проектов',
+stat1:'Представленные проекты',statNote1:'Подсчитано по портфелю ниже',
+stat2:'Категории проектов',statNote2:'Туризм · Торговля · Аналитика · Культура',
+stat3:'Региональные направления',statNote3:'Грузия · Восточная Африка · Арабский мир',
+stat4:'Направления сотрудничества',statNote4:'Открытые тематические категории',
+aboutEyebrow:'О ПЛАТФОРМЕ',aboutTitle:'Один центр для международного сотрудничества',
+aboutP1:'Международный центр сотрудничества и экосистемы — независимая платформа, представляющая диверсифицированный портфель инициатив в сфере туризма и гостеприимства, торговли и экспорта, бизнес-аналитики и культуры. Она соединяет Грузию, Восточную Африку и арабский мир с международными партнёрами и служит единой точкой входа для развития сотрудничества.',
+aboutP2:'Каждая инициатива сохраняет собственную идентичность, команду и сайт. Центр представляет их вместе, чтобы упростить трансграничный диалог, партнёрства и развитие проектов — без какого-либо implication, что перечисленные инициативы находятся в общей собственности.',
+aboutPanelTitle:'Как работает центр',aboutPanelText:'Платформа носит информационный характер. Она представляет инициативы и возможности, после чего каждое предложение обсуждается напрямую, в индивидуальном порядке, с проведением due diligence всеми сторонами.',
+regionsEyebrow:'ГЕОГРАФИЧЕСКАЯ ОСНОВА',regionsTitle:'Межрегиональный взгляд',regionsText:'Платформа ориентирована на региональные связи, оставаясь открытой для партнёров и возможностей на других рынках.',
+region1:'Грузия',region1d:'Местные инициативы, развитие туристических направлений, гостеприимство и культурный диалог.',
+region2:'Восточная Африка',region2d:'Деловые сети, торговые возможности, туризм и региональные партнёрства.',
+region3:'Арабский мир',region3d:'Межкультурные связи, туристические потоки и деловое взаимодействие.',
+region4:'Международное направление',region4d:'Институциональный диалог и сотрудничество с партнёрами на других рынках.',
+projectsEyebrow:'ЭКОСИСТЕМА',projectsTitle:'Проекты и инициативы',projectsText:'Межотраслевой портфель деловых, туристических, торговых, аналитических и культурных инициатив. Ознакомьтесь с отдельными платформами и опубликованными профилями.',
+filterAll:'Все инициативы',filterTourism:'Туризм',filterTrade:'Торговля и экспорт',filterInsights:'Бизнес-аналитика',filterCulture:'Культура и литература',
+typeHospitality:'ГОСТЕПРИИМСТВО И РЕГИОНАЛЬНОЕ РАЗВИТИЕ',typeDestination:'РАЗВИТИЕ ТУРИСТИЧЕСКИХ НАПРАВЛЕНИЙ',typeTourism:'ТУРИЗМ И ПРИЁМ ТУРИСТОВ',
+typeExport:'ТОРГОВЛЯ И ЭКСПОРТ',typeCoffee:'КОФЕ И АГРАРНАЯ ТОРГОВЛЯ',categoryInsights:'БИЗНЕС-АНАЛИТИКА',categoryCulture:'КУЛЬТУРА И ЛИТЕРАТУРА',categoryLiterature:'ЛИТЕРАТУРНАЯ АДАПТАЦИЯ',
+statusListed:'Представлен',statusDevelopment:'В разработке',statusConcept:'На стадии концепции',
+natakhtariDesc:'Проект обновления объекта гостеприимства и коммерческой недвижимости в Натахтари: кафе, гостевой дом на шесть номеров и торговое помещение. Принимаются предложения о партнёрстве и инвестициях.',
+chargaliDesc:'Территориальная концепция, объединяющая горный туризм, оздоровление, местную идентичность и ландшафт Пшави.',
+travelDesc:'Туристическая платформа, представляющая Грузию и связывающая въездные маршруты с международными партнёрами.',
+riftbloomDesc:'Кенийская экспортная инициатива в сфере свежей сельскохозяйственной продукции: авокадо, розы и свежие кулинарные травы для международных рынков.',
+nandiDesc:'Инициатива по продвижению кенийского высокогорного кофе арабика, включая моносортовой кофе, закупки и международные торговые связи.',
+descAFI:'Независимая аналитическая платформа об африканском бизнесе, торговле, логистике, туризме и инвестициях.',
+descHost:'Литературный проект, представляющий грузинскую литературу и диалог между хозяином и гостем, идентичность и человеческое достоинство.',
+descFawnEN:'Английское издание литературной адаптации по мотивам Важи-Пшавелы, знакомящее международного читателя с грузинской гуманистической мыслью.',
+descFawnAR:'Арабское издание литературной адаптации, открывающее историю арабоязычному читателю.',
+descKhmel:'Многоязычная повествовательная адаптация рассказа Важи-Пшавелы «Сухой бук», представленная в рамках литературного проекта Chargali Legacy.',
+visitProject:'Перейти к проекту ↗',linkEnglish:'Английская версия ↗',linkArabic:'Арабская версия ↗',
+legendTitle:'Статус проекта:',
+projectNote:'Статусы являются редакционными ориентирами, а не юридическими статусами или сертификатами. Каждая инициатива сохраняет собственную идентичность и владельца.',
+partnerKicker:'СТРАТЕГИЧЕСКИЙ ПАРТНЁР · ВОСТОЧНАЯ АФРИКА',partnerTitle:'Great Times Tours &amp; Travel',
+partnerText:'Туристическая компания из Кении, предлагающая региональные и международные поездки. Представлена как партнёр стратегической туристической сети.',
+partnerLink:'Перейти на сайт партнёра ↗',
+coopEyebrow:'СОТРУДНИЧЕСТВО С СЕТЬЮ',coopTitle:'Международное сотрудничество',coopText:'Специальная площадка для организаций, компаний, туристических операторов и культурных партнёров, заинтересованных в практическом трансграничном сотрудничестве.',
+coop1:'Деловое партнёрство',coop1d:'Коммерческие связи, представительство и совместные инициативы.',
+coop2:'Сотрудничество в туризме',coop2d:'Партнёрства направлений, маршруты и услуги для путешественников.',
+coop3:'Культурные проекты',coop3d:'Межкультурный диалог, литературные инициативы и творческий обмен.',
+coop4:'Торговля и экспорт',coop4d:'Связи с рынками, закупки и экспортное сотрудничество.',
+coop5:'Институциональное сотрудничество',coop5d:'Диалог с ассоциациями, учреждениями и государственными структурами.',
+oppEyebrow:'ОТКРЫТЫЕ ВОЗМОЖНОСТИ',oppTitle:'Возможности партнёрства и инвестиций',oppText:'Следующие направления открыты для обсуждения. Каждое сотрудничество определяется индивидуально с соответствующей инициативой и подлежит проверке — данная платформа не представляет финансового предложения или гарантии.',
+opp1:'Инвестиционный диалог',opp1d:'Обсуждение участия в развитии представленных инициатив, в индивидуальном порядке.',
+opp2:'Торговля и дистрибуция',opp2d:'Связь с экспортными инициативами в качестве покупателя, дистрибьютора или рыночного партнёра.',
+opp3:'Туристическое сотрудничество',opp3d:'Создание маршрутов, программ и партнёрств с туристическими проектами и партнёрами сети.',
+opp4:'Институциональные и культурные программы',opp4d:'Сотрудничество в культурных, литературных и институциональных программах между регионами.',
+netEyebrow:'МЕЖДУНАРОДНАЯ СЕТЬ',netTitle:'Сеть между регионами',netText:'Центр соединяет людей и организации из трёх ключевых регионов и открыт для международных партнёров по всему миру. Сотрудничество строится на прямых отношениях, прозрачности и взаимном интересе.',
+net1:'Грузия — база',net1d:'Местные инициативы, развитие направлений и культурные проекты, основанные на грузинской идентичности.',
+net2:'Восточная Африка — ворота торговли и туризма',net2d:'Экспортные инициативы, торговля кофе и свежей продукцией, партнёрства туристической сети в Кении.',
+net3:'Арабский мир и международное — мост диалога',net3d:'Межкультурные программы, арабоязычные литературные издания и взаимодействие с международными рынками.',
+contactEyebrow:'НАЧАТЬ ДИАЛОГ',contactTitle:'Предложить сотрудничество',contactText:'Кратко расскажите об организации, сфере интересов и предлагаемом формате сотрудничества. Сообщение будет подготовлено для отправки через WhatsApp.',
+contactAsideTitle:'Создадим значимые связи.',contactAsideText:'Открыты к обращениям от компаний, специалистов в сфере туризма, культурных организаций, экспортёров и учреждений.',
+contactBase:'Географический фокус',contactChannel:'Прямая связь',
+contactDisclaimer:'Платформа обеспечивает первичный контакт; каждое предложение рассматривается отдельно и не означает наличия официального мандата или партнёрства.',
+formName:'Имя и фамилия',formOrg:'Организация',formEmail:'Электронная почта или WhatsApp',formArea:'Направление сотрудничества',formChoose:'Выберите направление',formMessage:'Краткое описание предложения',
+formSubmit:'Подготовить сообщение WhatsApp ↗',
+formNote:'Никакая информация не сохраняется на этом сайте — ни на сервере, ни в базе данных. Приложение для сообщений откроется с введёнными данными, чтобы вы сами проверили и отправили их.',
+phName:'Ваше имя',phOrg:'Компания / учреждение',phContact:'Удобный способ связи',phMessage:'Кратко опишите предложение, регион и возможный следующий шаг...',
+formReady:'Сообщение готово. Проверьте его и отправьте через WhatsApp.',formError:'Пожалуйста, заполните все обязательные поля.',
+footerTitle:'МЕЖДУНАРОДНЫЙ ЦЕНТР СОТРУДНИЧЕСТВА И ЭКОСИСТЕМЫ',footerLine:'Объединяем регионы. Укрепляем доверие. Развиваем сотрудничество.',
+footerRights:'Каждая представленная инициатива сохраняет собственную идентичность и владельца.<br/>© <span id="year"></span> Вахтанг Имерлишвили · ',
+backHome:'Наверх ↑',
+disclaimerTitle:'Важные оговорки',
+disc1:'Эта платформа — независимый информационный и кооперационный центр.',
+disc2:'Перечисление инициативы не означает автоматически общую собственность.',
+disc3:'Представление проекта не создаёт юридической принадлежности, официального представительства или одобрения.',
+disc4:'Представление стратегического партнёра не означает эксклюзивности или полномочий представлять компанию.',
+disc5:'Метки статусов проектов — редакционные указатели, а не сертификаты или инвестиционные гарантии.',
+disc6:'Каждое предложение о сотрудничестве подлежит отдельному обсуждению и проверке (due diligence).'
+});
+</script>
+<script>
+/* Language-consistency fixes and shared message labels */
+Object.assign(translations.ar,{oppText:'المسارات التالية مفتوحة للنقاش. يُحدد كل تعاون بشكل فردي مع المبادرة المعنية ويخضع للعناية الواجبة — لا تقدم هذه المنصة أي عرض مالي أو ضمان.'});
+Object.assign(translations.ru,{aboutP2:'Каждая инициатива сохраняет собственную идентичность, команду и сайт. Центр представляет их вместе, чтобы упростить трансграничный диалог, партнёрства и развитие проектов — без какого-либо предположения, что перечисленные инициативы находятся в общей собственности.'});
+Object.assign(translations.en,{formIntro:'International Cooperation Enquiry',msgName:'Name',msgOrg:'Organisation',msgContact:'Contact',msgArea:'Cooperation area',msgProposal:'Proposal'});
+Object.assign(translations.ka,{formIntro:'საერთაშორისო თანამშრომლობის მოთხოვნა',msgName:'სახელი',msgOrg:'ორგანიზაცია',msgContact:'კონტაქტი',msgArea:'თანამშრომლობის სფერო',msgProposal:'წინადადება'});
+Object.assign(translations.ar,{formIntro:'استفسار تعاون دولي',msgName:'الاسم',msgOrg:'المؤسسة',msgContact:'وسيلة التواصل',msgArea:'مجال التعاون',msgProposal:'المقترح'});
+Object.assign(translations.ru,{formIntro:'Запрос о международном сотрудничестве',msgName:'Имя',msgOrg:'Организация',msgContact:'Контакт',msgArea:'Направление сотрудничества',msgProposal:'Предложение'});
+</script>
+<script>
+let currentLang='en';
+function setLanguage(lang){
+  currentLang=lang;
+  const t=translations[lang]||translations.en;
+  document.documentElement.lang=lang;
+  document.documentElement.dir=(lang==='ar'?'rtl':'ltr');
+  document.querySelectorAll('[data-i]').forEach(el=>{const k=el.dataset.i;if(t[k]!==undefined)el.innerHTML=t[k];});
+  document.querySelectorAll('[data-ph]').forEach(el=>{const k=el.dataset.ph;if(t[k]!==undefined)el.placeholder=t[k];});
+  document.querySelectorAll('[data-area]').forEach(el=>{const k=el.dataset.area;if(t[k]!==undefined)el.textContent=t[k].replaceAll('&amp;','&');});
+  document.querySelectorAll('[data-lang]').forEach(b=>b.classList.toggle('active',b.dataset.lang===lang));
+  document.querySelectorAll('#year').forEach(y=>y.textContent=new Date().getFullYear());
+}
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.lang)));
+document.getElementById('menu').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
+document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+
+/* Category filters */
+document.querySelectorAll('.filter-btn').forEach(btn=>btn.addEventListener('click',()=>{
+  const c=btn.dataset.filter;
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.toggle('active',b===btn));
+  document.querySelectorAll('#projectGrid .project').forEach(card=>{
+    card.hidden=(c!=='all'&&card.dataset.category!==c);
+  });
+}));
+
+/* Statistics are calculated only from real DOM data attributes — no invented numbers. */
+const cards=[...document.querySelectorAll('#projectGrid .project')];
+document.getElementById('statProjects').textContent=cards.length;
+document.getElementById('statCategories').textContent=new Set(cards.map(c=>c.dataset.category)).size;
+document.getElementById('statRegions').textContent=document.querySelectorAll('.region[data-core]').length;
+document.getElementById('statCoop').textContent=document.querySelectorAll('.coop').length;
+
+/* Contact form: builds a WhatsApp message; nothing is stored anywhere. */
+document.getElementById('cooperationForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const form=e.currentTarget;
+  const t=translations[currentLang];
+  const f=new FormData(form);
+  const name=(f.get('name')||'').toString().trim();
+  const contact=(f.get('contact')||'').toString().trim();
+  const message=(f.get('message')||'').toString().trim();
+  const status=document.getElementById('formStatus');
+  if(!name||!contact||!message){status.textContent=t.formError;return;}
+  const body=[t.msgName+': '+name,t.msgOrg+': '+(f.get('organisation')||'—'),t.msgContact+': '+contact,t.msgArea+': '+f.get('area'),t.msgProposal+': '+message].join('\n');
+  const url='https://wa.me/995599426782?text='+encodeURIComponent(t.formIntro+'\n\n'+body);
+  status.textContent=t.formReady;
+  window.open(url,'_blank','noopener,noreferrer');
+});
+
+document.querySelectorAll('#year').forEach(y=>y.textContent=new Date().getFullYear());
+const back=document.getElementById('backtop');
+window.addEventListener('scroll',()=>back.classList.toggle('show',window.scrollY>500));
+back.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
 setLanguage('en');
 </script>
-</body>
-</html>
+</body></html>
