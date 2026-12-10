@@ -1,1091 +1,1909 @@
 <!DOCTYPE html>
-<html lang="ka" class="scroll-smooth">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vakhtang Imerlishvili | Strategic Ecosystem & International Advisory</title>
-    <meta name="description" content="Vakhtang Imerlishvili Strategic Ecosystem — Independent Mineral Verification in East Africa, Hospitality & Real Estate in Georgia, Cross-Border Advisory & Cultural Heritage.">
-    
-    <!-- Google Fonts: Georgian + Editorial Serif & Sans -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Georgian:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        obsidian: '#0B0E14',
-                        charcoal: '#121722',
-                        slatepanel: '#181F2E',
-                        gold: {
-                            DEFAULT: '#C8A96A',
-                            light: '#DFC58E',
-                            dark: '#9E8147',
-                            muted: 'rgba(200, 169, 106, 0.14)'
-                        },
-                        ivory: '#F4F1EA',
-                        silver: '#94A3B8'
-                    },
-                    fontFamily: {
-                        sans: ['"Noto Sans Georgian"', '"Plus Jakarta Sans"', 'sans-serif'],
-                        serif: ['"Cormorant Garamond"', '"Noto Sans Georgian"', 'serif'],
-                        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace']
-                    }
-                }
-            }
-        }
-    </script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080d16" />
+  <title>International Cooperation & Ecosystem Hub 2.1 | Vakhtang Imerlishvili</title>
+  <meta name="description" content="Connecting Georgia, East Africa, the Arab World and international partners through business, tourism, culture, trade and institutional dialogue." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+Georgian:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-deep: #070b14;
+      --bg-surface: #0e1624;
+      --bg-card: #121c2e;
+      --bg-paper: #f7f5f0;
+      --white: #ffffff;
+      --ink: #111827;
+      --muted: #5b667a;
+      --muted-light: #9aa7bd;
+      --gold: #c9a769;
+      --gold-light: #e5cb98;
+      --gold-dim: rgba(201, 167, 105, 0.16);
+      --border-dark: rgba(201, 167, 105, 0.2);
+      --border-light: #e4dfd5;
+      --green: #1d6f52;
+      --blue: #255785;
+      --amber: #8e6320;
+      --purple: #634482;
+      --shadow-lg: 0 24px 60px rgba(7, 11, 20, 0.12);
+      --shadow-card: 0 10px 30px rgba(7, 11, 20, 0.04);
+      --sans: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
+      --serif: 'Cormorant Garamond', 'Noto Sans Georgian', serif;
+    }
 
-    <style>
-        body {
-            background-color: #0B0E14;
-            color: #F4F1EA;
-            overflow-x: hidden;
-        }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      margin: 0;
+      background: var(--bg-paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
 
-        /* Subtle Architectural Grid Background */
-        .bg-architectural {
-            background-image: 
-                radial-gradient(circle at 80% 15%, rgba(200, 169, 106, 0.08) 0%, transparent 45%),
-                radial-gradient(circle at 15% 75%, rgba(30, 58, 138, 0.12) 0%, transparent 50%),
-                linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-            background-size: 100% 100%, 100% 100%, 64px 64px, 64px 64px;
-        }
+    .container { width: min(1220px, 92%); margin: 0 auto; }
 
-        /* Glassmorphic Card Styling */
-        .glass-card {
-            background: linear-gradient(145deg, rgba(24, 31, 46, 0.72) 0%, rgba(15, 20, 30, 0.88) 100%);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border: 1px solid rgba(200, 169, 106, 0.16);
-            transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-        }
+    /* Top Accent Bar */
+    .top-bar {
+      height: 3px;
+      background: linear-gradient(90deg, var(--bg-deep), var(--gold), var(--gold-light), var(--gold), var(--bg-deep));
+    }
 
-        .glass-card:hover {
-            border-color: rgba(200, 169, 106, 0.45);
-            transform: translateY(-3px);
-            box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7), 0 0 25px -5px rgba(200, 169, 106, 0.12);
-        }
+    /* Navigation Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(7, 11, 20, 0.94);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-dark);
+    }
+    .nav {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      color: var(--white);
+    }
+    .brand-monogram {
+      width: 46px;
+      height: 46px;
+      flex: 0 0 46px;
+      border-radius: 8px;
+      border: 1px solid var(--gold);
+      background: linear-gradient(135deg, #132238, #09111e);
+      display: grid;
+      place-items: center;
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--gold-light);
+      letter-spacing: 1px;
+    }
+    .brand-text strong {
+      display: block;
+      font-size: 12.5px;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      line-height: 1.25;
+    }
+    .brand-text small {
+      display: block;
+      font-size: 9.5px;
+      color: var(--gold-light);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
 
-        .glass-card.selected-sector {
-            border-color: #C8A96A;
-            background: linear-gradient(145deg, rgba(32, 40, 58, 0.92) 0%, rgba(18, 23, 34, 0.96) 100%);
-            box-shadow: 0 0 0 1px rgba(200, 169, 106, 0.5), 0 24px 48px -12px rgba(0, 0, 0, 0.8);
-        }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    .nav-links a {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #dbe3f0;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--gold-light); }
 
-        /* Gold Shimmer Text */
-        .text-gold-gradient {
-            background: linear-gradient(135deg, #F3E2BA 0%, #C8A96A 50%, #9E8147 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .lang-switch {
+      display: flex;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(201, 167, 105, 0.35);
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: #dbe3f0;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .lang-switch button.active {
+      background: var(--gold);
+      color: var(--bg-deep);
+      font-weight: 700;
+    }
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid rgba(201, 167, 105, 0.4);
+      color: var(--white);
+      border-radius: 6px;
+      padding: 6px 11px;
+      font-size: 18px;
+      cursor: pointer;
+    }
 
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #0B0E14;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #263042;
-            border-radius: 4px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #C8A96A;
-        }
-    </style>
+    /* Hero Section - Africa Forward Insights Executive Style */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 82% 18%, rgba(201, 167, 105, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 18% 85%, rgba(37, 87, 133, 0.22) 0%, transparent 50%),
+        linear-gradient(135deg, #060a12 0%, #0d1729 55%, #080e1a 100%);
+      color: var(--white);
+      padding: 108px 0 96px;
+      border-bottom: 1px solid var(--border-dark);
+    }
+    .hero-grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(201, 167, 105, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(201, 167, 105, 0.04) 1px, transparent 1px);
+      background-size: 56px 56px;
+      pointer-events: none;
+    }
+    .hero-layout {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--gold-light);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.4px;
+      text-transform: uppercase;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: var(--gold);
+    }
+    .hero h1 {
+      font-family: var(--serif);
+      font-weight: 600;
+      font-size: clamp(40px, 5.4vw, 68px);
+      line-height: 1.06;
+      margin: 20px 0 22px;
+      letter-spacing: -0.01em;
+    }
+    .hero h1 em {
+      color: var(--gold-light);
+      font-style: italic;
+    }
+    .hero p {
+      color: #c7d2e3;
+      font-size: 16px;
+      max-width: 650px;
+      margin: 0 0 32px;
+      line-height: 1.75;
+    }
+    .hero-cta-group {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 14px 22px;
+      border-radius: 5px;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      transition: all 0.22s ease;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+    .btn-gold {
+      background: var(--gold);
+      color: var(--bg-deep);
+    }
+    .btn-gold:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+    .btn-outline {
+      border-color: rgba(229, 203, 152, 0.45);
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.03);
+    }
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.09);
+      border-color: var(--gold-light);
+    }
+
+    /* Hero Executive Panel */
+    .hero-panel {
+      background: rgba(18, 28, 46, 0.78);
+      border: 1px solid var(--border-dark);
+      border-radius: 10px;
+      padding: 28px;
+      backdrop-filter: blur(12px);
+    }
+    .hero-panel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+    .hero-panel-head span {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1.8px;
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #34d399;
+      box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.18);
+    }
+    .hub-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .hub-item {
+      padding: 12px 14px;
+      background: rgba(7, 11, 20, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 6px;
+    }
+    .hub-item strong {
+      display: block;
+      font-size: 13px;
+      color: var(--white);
+      margin-bottom: 2px;
+    }
+    .hub-item small {
+      display: block;
+      font-size: 11px;
+      color: var(--muted-light);
+    }
+
+    /* Metrics Strip */
+    .metrics-strip {
+      background: var(--white);
+      border-bottom: 1px solid var(--border-light);
+      padding: 28px 0;
+    }
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .metric {
+      padding: 8px 20px;
+      border-inline-end: 1px solid var(--border-light);
+    }
+    .metric:last-child { border-inline-end: 0; }
+    .metric strong {
+      font-family: var(--serif);
+      font-size: 38px;
+      font-weight: 700;
+      color: var(--bg-deep);
+      line-height: 1.1;
+      display: block;
+    }
+    .metric span {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.3px;
+      color: var(--ink);
+      margin-top: 4px;
+    }
+    .metric small {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Sections Shared */
+    section { padding: 88px 0; }
+    .section-head {
+      max-width: 760px;
+      margin-bottom: 38px;
+    }
+    .section-head .eyebrow { color: #8b6930; }
+    .section-head h2 {
+      font-family: var(--serif);
+      font-weight: 600;
+      font-size: clamp(32px, 4.2vw, 46px);
+      line-height: 1.12;
+      color: var(--bg-deep);
+      margin: 12px 0 14px;
+    }
+    .section-head p {
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0;
+    }
+
+    /* Portfolio Section */
+    .portfolio-sec { background: var(--white); }
+    .filter-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+    .filter-btn {
+      border: 1px solid var(--border-light);
+      background: var(--bg-paper);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 9px 16px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .filter-btn:hover, .filter-btn.active {
+      background: var(--bg-deep);
+      border-color: var(--bg-deep);
+      color: var(--gold-light);
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .card[hidden] { display: none !important; }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--gold);
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .card-cat {
+      font-size: 9.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: #8b6930;
+    }
+    .badge {
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .badge-active { background: #e6f4ef; color: var(--green); }
+    .badge-dev { background: #e9f0f8; color: var(--blue); }
+    .badge-concept { background: #f6efe2; color: var(--amber); }
+    .badge-lit { background: #efeaf5; color: var(--purple); }
+
+    .card h3 {
+      font-family: var(--serif);
+      font-size: 25px;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--bg-deep);
+      margin: 0 0 10px;
+    }
+    .card p {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 22px;
+      line-height: 1.65;
+    }
+    .card-footer {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid #f0ece3;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .card-link {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #8b6930;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.2s;
+    }
+    .card-link:hover { color: var(--bg-deep); }
+    .card-domain {
+      font-size: 10px;
+      color: #8d97a8;
+      max-width: 175px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    /* Strategic Partner Banner */
+    .partner-banner {
+      margin-top: 32px;
+      background: linear-gradient(120deg, #0b1322, #142238);
+      border: 1px solid var(--border-dark);
+      border-radius: 10px;
+      padding: 26px 30px;
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .partner-banner-info {
+      max-width: 740px;
+    }
+    .partner-banner-info span {
+      display: block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 6px;
+    }
+    .partner-banner-info h3 {
+      font-family: var(--serif);
+      font-size: 26px;
+      margin: 0 0 6px;
+    }
+    .partner-banner-info p {
+      font-size: 12.5px;
+      color: #c5d0e0;
+      margin: 0;
+    }
+
+    /* Cooperation Areas & Interactive Selector */
+    .coop-sec {
+      background: var(--bg-deep);
+      color: var(--white);
+      border-top: 1px solid var(--border-dark);
+      border-bottom: 1px solid var(--border-dark);
+    }
+    .coop-sec .section-head .eyebrow { color: var(--gold-light); }
+    .coop-sec .section-head h2 { color: var(--white); }
+    .coop-sec .section-head p { color: #b7c3d6; }
+
+    .coop-cards {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+      margin-bottom: 44px;
+    }
+    .coop-card {
+      text-align: start;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(201, 167, 105, 0.24);
+      border-radius: 8px;
+      padding: 22px 18px;
+      color: var(--white);
+      cursor: pointer;
+      transition: all 0.22s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    .coop-card:hover {
+      background: rgba(255, 255, 255, 0.07);
+      border-color: var(--gold);
+      transform: translateY(-3px);
+    }
+    .coop-card.selected {
+      background: rgba(201, 167, 105, 0.14);
+      border-color: var(--gold-light);
+      box-shadow: 0 0 0 1px var(--gold-light);
+    }
+    .coop-num {
+      font-family: var(--serif);
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--gold-light);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .coop-check {
+      font-size: 11px;
+      font-family: var(--sans);
+      background: var(--gold);
+      color: var(--bg-deep);
+      padding: 2px 8px;
+      border-radius: 999px;
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+    .coop-card.selected .coop-check { opacity: 1; }
+    .coop-card h3 {
+      font-family: var(--serif);
+      font-size: 20px;
+      line-height: 1.2;
+      margin: 16px 0 8px;
+      color: var(--white);
+    }
+    .coop-card p {
+      font-size: 11.5px;
+      color: #b7c3d6;
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Interactive Partner Routing Form Box */
+    .routing-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-dark);
+      border-radius: 12px;
+      padding: 34px;
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 36px;
+      align-items: start;
+    }
+    .routing-summary h3 {
+      font-family: var(--serif);
+      font-size: 28px;
+      margin: 8px 0 12px;
+      color: var(--white);
+    }
+    .routing-summary p {
+      font-size: 13px;
+      color: #c2cde0;
+      margin: 0 0 20px;
+    }
+    .selected-pill {
+      display: inline-block;
+      background: rgba(201, 167, 105, 0.16);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .direct-links-list {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .direct-link-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      background: rgba(7, 11, 20, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 11px 14px;
+      border-radius: 6px;
+      font-size: 12px;
+    }
+    .direct-link-item span { color: var(--muted-light); }
+    .direct-link-item a { color: var(--gold-light); font-weight: 700; }
+    .direct-link-item a:hover { text-decoration: underline; }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .field.full { grid-column: 1 / -1; }
+    .field label {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--gold-light);
+    }
+    .field input, .field select, .field textarea {
+      background: rgba(7, 11, 20, 0.8);
+      border: 1px solid rgba(201, 167, 105, 0.3);
+      border-radius: 6px;
+      padding: 12px 14px;
+      color: var(--white);
+      font-size: 13px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      border-color: var(--gold-light);
+    }
+    .field textarea {
+      min-height: 105px;
+      resize: vertical;
+    }
+    .privacy-note {
+      font-size: 11px;
+      color: var(--muted-light);
+      margin: 12px 0 16px;
+      line-height: 1.5;
+    }
+
+    /* Directory & Verified Links Section */
+    .directory-sec { background: var(--bg-paper); }
+    .dir-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .dir-item {
+      background: var(--white);
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .dir-item small {
+      font-size: 9.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: #8b6930;
+    }
+    .dir-item strong {
+      font-size: 15px;
+      color: var(--bg-deep);
+    }
+    .dir-url {
+      font-size: 11.5px;
+      color: var(--blue);
+      word-break: break-all;
+      margin-top: 2px;
+    }
+    .dir-url:hover { text-decoration: underline; }
+    .dir-actions {
+      margin-top: auto;
+      padding-top: 10px;
+      display: flex;
+      gap: 10px;
+    }
+    .copy-btn {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-light);
+      color: var(--ink);
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .copy-btn:hover {
+      background: var(--bg-deep);
+      color: var(--gold-light);
+    }
+
+    /* Governance & Transparency Notice */
+    .notice-sec {
+      background: var(--white);
+      border-top: 1px solid var(--border-light);
+      padding: 56px 0;
+    }
+    .notice-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+    .notice-box {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 24px;
+    }
+    .notice-box h4 {
+      font-family: var(--serif);
+      font-size: 21px;
+      margin: 0 0 8px;
+      color: var(--bg-deep);
+    }
+    .notice-box p {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 0;
+      line-height: 1.65;
+    }
+
+    /* Footer */
+    footer {
+      background: #05080f;
+      color: #9aa7bd;
+      padding: 36px 0;
+      font-size: 12px;
+      border-top: 1px solid var(--border-dark);
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .footer-inner strong {
+      color: var(--gold-light);
+      letter-spacing: 1.4px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .footer-links a:hover { color: var(--gold-light); }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      inset-inline-end: 24px;
+      background: var(--bg-deep);
+      color: var(--gold-light);
+      border: 1px solid var(--gold);
+      padding: 12px 18px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: 0.25s ease;
+      z-index: 200;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Language Specific Typography & RTL */
+    [lang="ka"] body { font-family: 'Noto Sans Georgian', var(--sans); }
+    [lang="ka"] h1, [lang="ka"] h2, [lang="ka"] h3, [lang="ka"] h4 { font-family: 'Noto Sans Georgian', var(--serif); }
+    [dir="rtl"] body { font-family: 'Tajawal', var(--sans); }
+    [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4 { font-family: 'Tajawal', var(--serif); }
+
+    @media (max-width: 1024px) {
+      .hero-layout { grid-template-columns: 1fr; }
+      .coop-cards { grid-template-columns: repeat(3, 1fr); }
+      .routing-box { grid-template-columns: 1fr; }
+      .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+      .dir-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .menu-toggle { display: block; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        right: 0;
+        background: var(--bg-deep);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 4%;
+        border-bottom: 1px solid var(--border-dark);
+      }
+      .nav-links.open { display: flex; }
+      .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+      .metric:nth-child(2) { border-inline-end: 0; }
+      .coop-cards { grid-template-columns: 1fr 1fr; }
+      .notice-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 540px) {
+      .portfolio-grid, .coop-cards, .dir-grid, .form-grid { grid-template-columns: 1fr; }
+      .metrics-grid { grid-template-columns: 1fr; }
+      .metric { border-inline-end: 0; border-bottom: 1px solid var(--border-light); padding: 12px 0; }
+      .metric:last-child { border-bottom: 0; }
+    }
+  </style>
 </head>
-<body class="bg-architectural min-h-screen flex flex-col antialiased selection:bg-gold selection:text-obsidian">
+<body>
+  <div class="top-bar"></div>
 
-    <!-- Toast Notification Banner (Replaces alert()) -->
-    <div id="toast-notification" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
-        <div class="bg-slatepanel border border-gold/50 text-ivory px-5 py-3.5 rounded-xl shadow-2xl flex items-center gap-3 backdrop-blur-md">
-            <span class="w-2.5 h-2.5 rounded-full bg-gold animate-pulse"></span>
-            <span id="toast-message" class="text-sm font-medium">კოპირებულია ბუფერში</span>
+  <header>
+    <div class="container nav">
+      <a href="#home" class="brand">
+        <div class="brand-monogram">VI</div>
+        <div class="brand-text">
+          <strong>Vakhtang Imerlishvili</strong>
+          <small data-i="brandSub">International Cooperation & Ecosystem Hub 2.1</small>
         </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" data-i="navOverview">Overview</a>
+        <a href="#portfolio" data-i="navPortfolio">Portfolio</a>
+        <a href="#cooperation" data-i="navCoop">Cooperation</a>
+        <a href="#directory" data-i="navDirectory">Verified Links</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="active" data-lang="en">EN</button>
+          <button type="button" data-lang="ka">ქარ</button>
+          <button type="button" data-lang="ar">عربي</button>
+          <button type="button" data-lang="ru">РУ</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-grid-bg"></div>
+      <div class="container hero-layout">
+        <div>
+          <div class="eyebrow" data-i="heroEyebrow">GEORGIA · EAST AFRICA · ARAB WORLD · INTERNATIONAL NETWORKS</div>
+          <h1 data-i="heroTitle">Connecting <em>Regions</em>, Partnerships &amp; Possibilities.</h1>
+          <p data-i="heroDesc">An independent, multilingual platform presenting a portfolio of business, tourism, trade, analytical, cultural and literary initiatives — designed to make cross-regional cooperation clear and accessible for potential partners.</p>
+          <div class="hero-cta-group">
+            <a href="#cooperation" class="btn btn-gold" data-i="heroBtnPrimary">Select Cooperation Area →</a>
+            <a href="#portfolio" class="btn btn-outline" data-i="heroBtnSecondary">Explore Project Portfolio</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <div class="hero-panel-head">
+            <span data-i="panelTitle">ECOSYSTEM GEOGRAPHIC FOCUS</span>
+            <div class="pulse-dot" title="Active Hub"></div>
+          </div>
+          <div class="hub-list">
+            <div class="hub-item">
+              <strong data-i="geo1Title">Georgia (Caucasus Hub)</strong>
+              <small data-i="geo1Sub">Hospitality redevelopment, mountain tourism &amp; literary heritage</small>
+            </div>
+            <div class="hub-item">
+              <strong data-i="geo2Title">East Africa (Kenya &amp; Regional Network)</strong>
+              <small data-i="geo2Sub">Fresh produce &amp; coffee export, business intelligence &amp; travel networks</small>
+            </div>
+            <div class="hub-item">
+              <strong data-i="geo3Title">Arab World &amp; International Partners</strong>
+              <small data-i="geo3Sub">Cross-border trade connections, Arabic literary editions &amp; institutional dialogue</small>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Metrics Strip -->
+    <div class="metrics-strip">
+      <div class="container metrics-grid">
+        <div class="metric">
+          <strong>10</strong>
+          <span data-i="stat1Label">Ecosystem Initiatives</span>
+          <small data-i="stat1Sub">Tourism, Trade, Insights &amp; Literature</small>
+        </div>
+        <div class="metric">
+          <strong>5</strong>
+          <span data-i="stat2Label">Cooperation Areas</span>
+          <small data-i="stat2Sub">Structured partner intake channels</small>
+        </div>
+        <div class="metric">
+          <strong>4</strong>
+          <span data-i="stat3Label">Supported Languages</span>
+          <small data-i="stat3Sub">English, Georgian, Arabic (RTL) &amp; Russian</small>
+        </div>
+        <div class="metric">
+          <strong>3+</strong>
+          <span data-i="stat4Label">Connected Regions</span>
+          <small data-i="stat4Sub">Georgia · East Africa · Arab World</small>
+        </div>
+      </div>
     </div>
 
-    <!-- Top Executive Navigation -->
-    <header class="sticky top-0 z-40 bg-obsidian/85 backdrop-blur-xl border-b border-white/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20">
-                <!-- Brand Wordmark -->
-                <a href="#" class="flex items-center gap-3.5 group">
-                    <div class="w-10 h-10 rounded-lg border border-gold/50 bg-gold/10 flex items-center justify-center text-gold font-serif font-bold text-xl tracking-wider group-hover:bg-gold group-hover:text-obsidian transition-colors">
-                        VI
-                    </div>
-                    <div>
-                        <div class="text-sm sm:text-base font-semibold tracking-wider text-ivory uppercase">
-                            Vakhtang Imerlishvili
-                        </div>
-                        <div class="text-[11px] tracking-[0.22em] text-gold uppercase font-medium" data-i18n="nav_subtitle">
-                            სტრატეგიული ეკოსისტემა
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Desktop Navigation Anchors -->
-                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-silver">
-                    <a href="#portfolio" class="hover:text-gold transition-colors py-2" data-i18n="nav_portfolio">ეკოსისტემა და სფეროები</a>
-                    <a href="#cooperation" class="hover:text-gold transition-colors py-2" data-i18n="nav_cooperation">თანამშრომლობის პროტოკოლი</a>
-                    <a href="#contact" class="hover:text-gold transition-colors py-2" data-i18n="nav_contact">ოფიციალური კონტაქტები</a>
-                </nav>
-
-                <!-- Right Controls: Language Switcher & Quick Action -->
-                <div class="flex items-center gap-3">
-                    <!-- Language Toggle -->
-                    <div class="inline-flex items-center bg-charcoal border border-white/10 rounded-lg p-1" role="group" aria-label="Language Switcher">
-                        <button id="btn-lang-ka" onclick="setLanguage('ka')" class="px-2.5 py-1 text-xs font-semibold rounded-md bg-gold text-obsidian transition-all">
-                            KA
-                        </button>
-                        <button id="btn-lang-en" onclick="setLanguage('en')" class="px-2.5 py-1 text-xs font-semibold rounded-md text-silver hover:text-ivory transition-all">
-                            EN
-                        </button>
-                    </div>
-
-                    <a href="#cooperation" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-gold/15 hover:bg-gold text-gold hover:text-obsidian border border-gold/40 text-xs font-semibold tracking-wide transition-all">
-                        <span data-i18n="nav_cta">პარტნიორობა</span>
-                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-                    </a>
-                </div>
-            </div>
+    <!-- Portfolio Section -->
+    <section class="portfolio-sec" id="portfolio">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow" data-i="portEyebrow">PROJECT PORTFOLIO</div>
+          <h2 data-i="portTitle">Initiatives &amp; Public Platforms</h2>
+          <p data-i="portDesc">Filter initiatives by sector and inspect their verified public pages. Inclusion in the directory indicates presentation within the ecosystem and serves as a first point of contact.</p>
         </div>
-    </header>
 
-    <main class="flex-grow">
-        <!-- HERO SECTION -->
-        <section class="relative pt-14 pb-20 sm:pt-20 sm:pb-28 border-b border-white/5">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="max-w-4xl">
-                    <!-- Institutional Badge -->
-                    <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-gold/10 border border-gold/30 text-gold text-xs font-medium tracking-wider uppercase mb-7">
-                        <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
-                        <span data-i18n="hero_badge">აღმოსავლეთ აფრიკა • საქართველო • არაბთა გაერთიანებული საამიროები</span>
-                    </div>
-
-                    <!-- Main Headline -->
-                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.18] text-ivory mb-6">
-                        <span data-i18n="hero_title_1">სტრატეგიული ეკოსისტემა და</span>
-                        <span class="block text-gold-gradient mt-1" data-i18n="hero_title_2">საერთაშორისო პარტნიორობა</span>
-                    </h1>
-
-                    <!-- Subheadline -->
-                    <p class="text-base sm:text-lg text-silver leading-relaxed max-w-3xl mb-10 font-normal" data-i18n="hero_desc">
-                        ინსტიტუციური პლატფორმა, რომელიც აერთიანებს მინერალებისა და ნედლეულის დამოუკიდებელ ვერიფიკაციას აღმოსავლეთ აფრიკაში, ტურისტულ და კომერციულ დეველოპმენტს საქართველოში, საინვესტიციო აქტივების კონსოლიდაციასა და კულტურული მემკვიდრეობის საერთაშორისო პროექტებს.
-                    </p>
-
-                    <!-- Primary & Secondary CTAs -->
-                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-                        <a href="#portfolio" class="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-xl bg-gold hover:bg-gold-light text-obsidian font-semibold text-sm sm:text-base shadow-lg shadow-gold/15 transition-all">
-                            <span data-i18n="hero_cta_primary">აირჩიეთ თანამშრომლობის სფერო</span>
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-                        </a>
-                        <a href="#contact" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-charcoal hover:bg-slatepanel text-ivory border border-white/15 hover:border-gold/40 font-medium text-sm sm:text-base transition-all">
-                            <span data-i18n="hero_cta_secondary">პირდაპირი საკონტაქტო არხები</span>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Key Jurisdiction & Pillar Strip -->
-                <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-16 pt-10 border-t border-white/10">
-                    <div class="p-4 rounded-xl bg-charcoal/50 border border-white/5">
-                        <div class="text-xs text-gold uppercase tracking-wider font-semibold mb-1" data-i18n="stat_1_label">ნედლეულის ვერიფიკაცია</div>
-                        <div class="text-lg sm:text-xl font-bold text-ivory">Kenya • Uganda • Tanzania • DRC</div>
-                    </div>
-                    <div class="p-4 rounded-xl bg-charcoal/50 border border-white/5">
-                        <div class="text-xs text-gold uppercase tracking-wider font-semibold mb-1" data-i18n="stat_2_label">დეველოპმენტი და აქტივები</div>
-                        <div class="text-lg sm:text-xl font-bold text-ivory" data-i18n="stat_2_val">ჩარგალი • ნატახტარი • მცხეთა</div>
-                    </div>
-                    <div class="p-4 rounded-xl bg-charcoal/50 border border-white/5">
-                        <div class="text-xs text-gold uppercase tracking-wider font-semibold mb-1" data-i18n="stat_3_label">საერთაშორისო ვაჭრობა</div>
-                        <div class="text-lg sm:text-xl font-bold text-ivory">Nairobi • Tbilisi • Dubai (UAE)</div>
-                    </div>
-                    <div class="p-4 rounded-xl bg-charcoal/50 border border-white/5">
-                        <div class="text-xs text-gold uppercase tracking-wider font-semibold mb-1" data-i18n="stat_4_label">საგამომცემლო და მემკვიდრეობა</div>
-                        <div class="text-lg sm:text-xl font-bold text-ivory">Chargali Legacy Journal</div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SECTION 1: INTERACTIVE ECOSYSTEM & PORTFOLIO (#portfolio) -->
-        <section id="portfolio" class="py-20 sm:py-24 scroll-mt-16">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <!-- Section Header -->
-                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-                    <div>
-                        <div class="text-xs font-semibold tracking-[0.2em] text-gold uppercase mb-2" data-i18n="port_eyebrow">
-                            01 / ეკოსისტემის პორტფოლიო
-                        </div>
-                        <h2 class="text-2xl sm:text-4xl font-bold text-ivory" data-i18n="port_title">
-                            აირჩიეთ სტრატეგიული მიმართულება
-                        </h2>
-                    </div>
-                    <p class="text-sm text-silver max-w-md" data-i18n="port_hint">
-                        დააჭირეთ სასურველ სფეროს დეტალების სანახავად — თქვენი არჩევანი ავტომატურად აისახება ქვემოთ მოცემულ საპარტნიორო განაცხადში.
-                    </p>
-                </div>
-
-                <!-- 4 Sector Cards Grid -->
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8" id="sector-cards-container">
-                    
-                    <!-- SECTOR 1: Minerals & Raw Materials Verification -->
-                    <article onclick="selectSector('minerals')" id="card-minerals" class="glass-card selected-sector rounded-2xl p-6 sm:p-8 cursor-pointer flex flex-col justify-between relative group">
-                        <div>
-                            <div class="flex items-start justify-between gap-4 mb-5">
-                                <div class="w-12 h-12 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center text-gold">
-                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
-                                </div>
-                                <span class="sector-badge px-3 py-1 rounded-full text-xs font-semibold bg-gold text-obsidian" data-i18n="badge_selected">
-                                    არჩეული სფერო ✓
-                                </span>
-                            </div>
-
-                            <div class="text-xs font-semibold text-gold uppercase tracking-wider mb-1.5" data-i18n="sec1_tag">
-                                აღმოსავლეთ აფრიკა • ნაირობის ჰაბი
-                            </div>
-                            <h3 class="text-xl sm:text-2xl font-bold text-ivory mb-3 group-hover:text-gold transition-colors" data-i18n="sec1_title">
-                                მინერალებისა და ნედლეულის დამოუკიდებელი ვერიფიკაცია
-                            </h3>
-                            <p class="text-sm text-silver leading-relaxed mb-6" data-i18n="sec1_desc">
-                                ოქროსა და სტრატეგიული ნედლეულის წარმომავლობის, მოცულობის, XRF ლაბორატორიული სისუფთავისა და ექსპორტის ლეგალური დოკუმენტაციის სრული ინსპექტირება კენიაში, უგანდაში, ტანზანიასა და კონგოს დემოკრატიულ რესპუბლიკაში (Mountains Metals Limited).
-                            </p>
-                        </div>
-
-                        <div class="pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
-                            <div class="flex flex-wrap gap-2 text-xs text-ivory/80">
-                                <span class="px-2.5 py-1 rounded bg-white/5 border border-white/10">XRF Assay</span>
-                                <span class="px-2.5 py-1 rounded bg-white/5 border border-white/10">Due Diligence</span>
-                                <span class="px-2.5 py-1 rounded bg-white/5 border border-white/10">UAE / Global Export</span>
-                            </div>
-                            <span class="text-xs font-semibold text-gold inline-flex items-center gap-1">
-                                <span data-i18n="select_btn">სფეროს არჩევა</span> →
-                            </span>
-                        </div>
-                    </article>
-
-                    <!-- SECTOR 2: Real Estate & Hospitality Development -->
-                    <article onclick="selectSector('hospitality')" id="card-hospitality" class="glass-card rounded-2xl p-6 sm:p-8 cursor-pointer flex flex-col justify-between relative group">
-                        <div>
-                            <div class="flex items-start justify-between gap-4 mb-5">
-                                <div class="w-12 h-12 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center text-gold">
-                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
-                                </div>
-                                <span class="sector-badge px-3 py-1 rounded-full text-xs font-medium bg-white/5 text-silver border border-white/10" data-i18n="badge_select">
-                                    აირჩიეთ
-                                </span>
-                            </div>
-
-                            <div class="text-xs font-semibold text-gold uppercase tracking-wider mb-1.5" data-i18n="sec2_tag">
-                                საქართველო • ჩარგალი და ნატახტარი
-                            </div>
-                            <h3 class="text-xl sm:text-2xl font-bold text-ivory mb-3 group-hover:text-gold transition-colors" data-i18n="sec2_title">
-                                უძრავი ქონება და ჰოსპიტალიტი დეველოპმენტი
-                            </h3>
-                            <p class="text-sm text-silver leading-relaxed mb-6" data-i18n="sec2_desc">
-                                მაღალი კლასის ეკო-ტურისტული და კულტურული კომპლექსის — Chargali Heritage Resort-ის განვითარება ფშავში, ასევე სტრატეგიული სატრანსპორტო მაგისტრალის მიმდებარე კომერციული ტერიტორიების დეველოპმენტი ნატახტარში.
-                            </p>
-                        </div>
-
-                        <div class="pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
-                            <div class="flex flex-wrap gap-2 text-xs text-ivory/80">
-                                <span class="px-2.5 py-1 rounded bg-white/5 border border-white/10">Chargali Heritage Resort</span>
-                                <span class="px-2.5 py-1 rounded bg-white/5 border border-white/10">Natakhtari Hub</span>
-                            </div>
-                            <span class="text-xs font-semibold text-gold inline-flex items-center gap-1">
-                                <span data-i18n="select_btn">სფეროს არჩევა</span> →
-                            </span>
-                        </div>
-                    </article>
-
-                    <!-- SECTOR 3: Investment Holding & Asset Consolidation -->
-                    <article onclick="selectSector('holding')" id="card-holding" class="glass-card rounded-2xl p-6 sm:p-8 cursor-pointer flex flex-col justify-between relative group">
-                        <div>
-                            <div class="flex items-start justify-between gap-4 mb-5">
-                                <div class="w-12 h-12 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center text-gold">
-                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                                </div>
-                                <span class="sector-badge px-3 py-1 rounded-full text-xs font-medium bg-white/5 text-silver border border-white/10" data-i18n="badge_select">
-                                    აირჩიეთ
-                                </span>
-                            </div>
-
-                            <div class="text-xs font-semibold text-gold uppercase tracking-wider mb-1.5" data-i18n="sec3_tag">
-                                Chargali Legacy Holding • GCC / UAE კავშირები
-                            </div>
-                            <h3 class="text-xl sm:text-2xl font-bold text-ivory mb-3 group-hover:text-gold transition-colors" data-i18n="sec3_title">
-                                საინვესტიციო ჰოლდინგი და აქტივების კონსოლიდაცია
-                            </h3>
-                            <p class="text-sm text-silver leading-relaxed mb-6" data-i18n="sec3_desc">
-                                მიწისა და უძრავი ქონების სტრატეგიული აქტივების კონსოლიდაცია მცხეთის, მისაქციელისა და ჩარგლის ზონებში. საერთაშორისო ინვესტორებისა და GCC/UAE პარტნიორების სტრუქტურირებული დაკავშირება რეგიონულ პროექტებთან.
-                            </p>
-                        </div>
-
-                        <div class="pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
-                            <div class="flex flex-wrap gap-2 text-xs text-ivory/80">
-                                <span class="px-2.5 py-1 rounded bg-white/5 border border-white/10">Mtskheta & Misaktsieli</span>
-                                <span class="px-2.5 py-1 rounded bg-white/5 border border-white/10">JV Structuring</span>
-                            </div>
-                            <span class="text-xs font-semibold text-gold inline-flex items-center gap-1">
-                                <span data-i18n="select_btn">სფეროს არჩევა</span> →
-                            </span>
-                        </div>
-                    </article>
-
-                    <!-- SECTOR 4: Cultural Heritage & Publishing -->
-                    <article onclick="selectSector('culture')" id="card-culture" class="glass-card rounded-2xl p-6 sm:p-8 cursor-pointer flex flex-col justify-between relative group">
-                        <div>
-                            <div class="flex items-start justify-between gap-4 mb-5">
-                                <div class="w-12 h-12 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center text-gold">
-                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
-                                </div>
-                                <span class="sector-badge px-3 py-1 rounded-full text-xs font-medium bg-white/5 text-silver border border-white/10" data-i18n="badge_select">
-                                    აირჩიეთ
-                                </span>
-                            </div>
-
-                            <div class="text-xs font-semibold text-gold uppercase tracking-wider mb-1.5" data-i18n="sec4_tag">
-                                Chargali Legacy Journal • ვაჟა-ფშაველას მემკვიდრეობა
-                            </div>
-                            <h3 class="text-xl sm:text-2xl font-bold text-ivory mb-3 group-hover:text-gold transition-colors" data-i18n="sec4_title">
-                                კულტურული მემკვიდრეობა და საგამომცემლო პროექტები
-                            </h3>
-                            <p class="text-sm text-silver leading-relaxed mb-6" data-i18n="sec4_desc">
-                                Chargali Legacy Journal-ის გამოცემა, ვაჟა-ფშაველას შემოქმედების („შვლის ნუკრის ნაამბობი“, „სტუმარ-მასპინძელი“, „ხმელი წიფელი“) საერთაშორისო თარგმანები, ციფრული არქივაცია და კულტურული დიპლომატიის პროექტები.
-                            </p>
-                        </div>
-
-                        <div class="pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
-                            <div class="flex flex-wrap gap-2 text-xs text-ivory/80">
-                                <span class="px-2.5 py-1 rounded bg-white/5 border border-white/10">Global Translations</span>
-                                <span class="px-2.5 py-1 rounded bg-white/5 border border-white/10">Cultural Diplomacy</span>
-                            </div>
-                            <span class="text-xs font-semibold text-gold inline-flex items-center gap-1">
-                                <span data-i18n="select_btn">სფეროს არჩევა</span> →
-                            </span>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- SECTION 2: COOPERATION PROTOCOL & INTERACTIVE PARTNER ROUTING (#cooperation) -->
-        <section id="cooperation" class="py-20 sm:py-24 bg-charcoal/60 border-y border-white/10 scroll-mt-16">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                
-                <!-- Section Title -->
-                <div class="max-w-3xl mb-14">
-                    <div class="text-xs font-semibold tracking-[0.2em] text-gold uppercase mb-2" data-i18n="coop_eyebrow">
-                        02 / თანამშრომლობის პროტოკოლი
-                    </div>
-                    <h2 class="text-2xl sm:text-4xl font-bold text-ivory mb-4" data-i18n="coop_title">
-                        ინსტიტუციური ჩართულობისა და კომუნიკაციის სტანდარტი
-                    </h2>
-                    <p class="text-sm sm:text-base text-silver" data-i18n="coop_subtitle">
-                        პარტნიორობის პროცესი ეფუძნება გამჭვირვალობას, წინასწარ ვერიფიკაციას და მკაფიო მანდატს. აირჩიეთ სფერო ქვემოთ და დააგენერირეთ პირდაპირი შეტყობინება.
-                    </p>
-                </div>
-
-                <!-- 3-Step Protocol Cards -->
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14">
-                    <div class="p-6 rounded-2xl bg-obsidian/80 border border-white/10">
-                        <div class="font-serif text-3xl font-bold text-gold mb-3">01</div>
-                        <h3 class="text-lg font-bold text-ivory mb-2" data-i18n="step1_title">სფეროსა და მანდატის განსაზღვრა</h3>
-                        <p class="text-sm text-silver leading-relaxed" data-i18n="step1_desc">
-                            პოტენციური პარტნიორი აფიქსირებს კონკრეტულ მიმართულებას, ინტერესის მასშტაბსა და იურისდიქციას (საქართველო, აღმოსავლეთ აფრიკა ან UAE).
-                        </p>
-                    </div>
-                    <div class="p-6 rounded-2xl bg-obsidian/80 border border-white/10">
-                        <div class="font-serif text-3xl font-bold text-gold mb-3">02</div>
-                        <h3 class="text-lg font-bold text-ivory mb-2" data-i18n="step2_title">წინასწარი ვერიფიკაცია (KYC / DD)</h3>
-                        <p class="text-sm text-silver leading-relaxed" data-i18n="step2_desc">
-                            პროექტის სპეციფიკიდან გამომდინარე ხორციელდება დოკუმენტური შესაბამისობის, აქტივების სტატუსის ან სასაქონლო პარტიის წინასწარი შეფასება.
-                        </p>
-                    </div>
-                    <div class="p-6 rounded-2xl bg-obsidian/80 border border-white/10">
-                        <div class="font-serif text-3xl font-bold text-gold mb-3">03</div>
-                        <h3 class="text-lg font-bold text-ivory mb-2" data-i18n="step3_title">ოპერაციული განხორციელება</h3>
-                        <p class="text-sm text-silver leading-relaxed" data-i18n="step3_desc">
-                            ფორმდება ოფიციალური ხელშეკრულება ან ერთობლივი საწარმო (JV) ადგილობრივი წარმომადგენლობების მეშვეობით ნაირობიში, თბილისსა და დუბაიში.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Interactive Cooperation Builder Panel -->
-                <div class="glass-card rounded-3xl p-6 sm:p-10 border-gold/30">
-                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
-                        
-                        <!-- Left Column: Sector Selector Pills & Dynamic Scope Details -->
-                        <div class="lg:col-span-6 space-y-6">
-                            <div>
-                                <label class="block text-xs font-semibold uppercase tracking-wider text-gold mb-3" data-i18n="form_step1_label">
-                                    ნაბიჯი 1: დაადასტურეთ თანამშრომლობის სფერო
-                                </label>
-                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5" id="coop-pill-group">
-                                    <button type="button" onclick="selectSector('minerals')" id="pill-minerals" class="text-left px-4 py-3 rounded-xl border border-gold bg-gold/15 text-ivory text-xs sm:text-sm font-semibold transition-all">
-                                        1. <span data-i18n="pill_minerals">მინერალების ვერიფიკაცია</span>
-                                    </button>
-                                    <button type="button" onclick="selectSector('hospitality')" id="pill-hospitality" class="text-left px-4 py-3 rounded-xl border border-white/15 bg-obsidian/60 text-silver hover:text-ivory text-xs sm:text-sm font-medium transition-all">
-                                        2. <span data-i18n="pill_hospitality">უძრავი ქონება და რეზორტი</span>
-                                    </button>
-                                    <button type="button" onclick="selectSector('holding')" id="pill-holding" class="text-left px-4 py-3 rounded-xl border border-white/15 bg-obsidian/60 text-silver hover:text-ivory text-xs sm:text-sm font-medium transition-all">
-                                        3. <span data-i18n="pill_holding">საინვესტიციო ჰოლდინგი</span>
-                                    </button>
-                                    <button type="button" onclick="selectSector('culture')" id="pill-culture" class="text-left px-4 py-3 rounded-xl border border-white/15 bg-obsidian/60 text-silver hover:text-ivory text-xs sm:text-sm font-medium transition-all">
-                                        4. <span data-i18n="pill_culture">კულტურა და გამომცემლობა</span>
-                                    </button>
-                                </div>
-                            </div>
-
-                            <!-- Dynamic Sector Mandate Brief Box -->
-                            <div class="p-5 rounded-2xl bg-obsidian/90 border border-white/10 space-y-3">
-                                <div class="flex items-center justify-between">
-                                    <span class="text-xs font-semibold text-gold uppercase tracking-wider" data-i18n="mandate_box_title">
-                                        არჩეული მიმართულების მოთხოვნები:
-                                    </span>
-                                    <span id="dynamic-hub-tag" class="text-[11px] px-2.5 py-0.5 rounded bg-gold/15 text-gold font-mono">
-                                        Nairobi / Kampala / Dubai
-                                    </span>
-                                </div>
-                                <h4 id="dynamic-sector-heading" class="text-base sm:text-lg font-bold text-ivory">
-                                    მინერალებისა და ნედლეულის დამოუკიდებელი ვერიფიკაცია
-                                </h4>
-                                <ul id="dynamic-checklist" class="space-y-2 text-xs sm:text-sm text-silver">
-                                    <!-- Populated dynamically via JS -->
-                                </ul>
-                            </div>
-                        </div>
-
-                        <!-- Right Column: Partner Details & Direct Dispatch Buttons -->
-                        <div class="lg:col-span-6 space-y-5 bg-obsidian/60 p-6 rounded-2xl border border-white/10">
-                            <div class="text-xs font-semibold uppercase tracking-wider text-gold" data-i18n="form_step2_label">
-                                ნაბიჯი 2: პარტნიორის მონაცემები და პირდაპირი გაგზავნა
-                            </div>
-
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                <div>
-                                    <label for="partner-name" class="block text-xs text-silver mb-1.5" data-i18n="input_name_label">სახელი, გვარი / კომპანია</label>
-                                    <input type="text" id="partner-name" oninput="updateMessagePreview()" placeholder="მაგ: გიორგი ბერიძე / Apex Capital" class="w-full px-3.5 py-2.5 rounded-xl bg-charcoal border border-white/15 focus:border-gold focus:outline-none text-sm text-ivory placeholder-silver/40">
-                                </div>
-                                <div>
-                                    <label for="partner-region" class="block text-xs text-silver mb-1.5" data-i18n="input_region_label">ქვეყანა / იურისდიქცია</label>
-                                    <input type="text" id="partner-region" oninput="updateMessagePreview()" placeholder="მაგ: საქართველო / UAE / Kenya" class="w-full px-3.5 py-2.5 rounded-xl bg-charcoal border border-white/15 focus:border-gold focus:outline-none text-sm text-ivory placeholder-silver/40">
-                                </div>
-                            </div>
-
-                            <div>
-                                <label for="partner-note" class="block text-xs text-silver mb-1.5" data-i18n="input_note_label">მოკლე აღწერა ან შეთავაზების დეტალები</label>
-                                <textarea id="partner-note" rows="3" oninput="updateMessagePreview()" placeholder="მიუთითეთ პროექტის მოცულობა, ვადები ან კითხვა..." class="w-full px-3.5 py-2.5 rounded-xl bg-charcoal border border-white/15 focus:border-gold focus:outline-none text-sm text-ivory placeholder-silver/40"></textarea>
-                            </div>
-
-                            <!-- Live Generated Message Preview -->
-                            <div class="p-3.5 rounded-xl bg-charcoal/90 border border-white/10">
-                                <div class="flex items-center justify-between mb-1.5">
-                                    <span class="text-[11px] uppercase tracking-wider text-silver" data-i18n="preview_label">დაგენერირებული ოფიციალური ტექსტი:</span>
-                                    <button type="button" onclick="copyGeneratedMessage()" class="text-xs text-gold hover:text-gold-light font-medium underline underline-offset-2" data-i18n="copy_text_btn">
-                                        ტექსტის კოპირება
-                                    </button>
-                                </div>
-                                <p id="message-preview" class="text-xs text-ivory/90 font-mono leading-relaxed whitespace-pre-line"></p>
-                            </div>
-
-                            <!-- Instant Action Dispatch Buttons -->
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-                                <a id="btn-send-whatsapp" href="https://wa.me/254700000000" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-xl bg-[#1E8E5A] hover:bg-[#23A368] text-white font-semibold text-sm shadow-lg transition-all">
-                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
-                                    <span data-i18n="send_wa_btn">გაგზავნა WhatsApp-ით</span>
-                                </a>
-
-                                <a id="btn-send-email" href="mailto:vakhtang@chargalilegacy.com" class="flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-xl bg-gold hover:bg-gold-light text-obsidian font-semibold text-sm shadow-lg transition-all">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                                    <span data-i18n="send_email_btn">გაგზავნა Email-ით</span>
-                                </a>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SECTION 3: VERIFIED CONTACT CHANNELS & OFFICIAL LINKS MATRIX (#contact) -->
-        <section id="contact" class="py-20 sm:py-24 scroll-mt-16">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                
-                <!-- Attention Header for Verified Contacts & Links -->
-                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
-                    <div>
-                        <div class="text-xs font-semibold tracking-[0.2em] text-gold uppercase mb-2" data-i18n="contact_eyebrow">
-                            03 / ვერიფიცირებული საკონტაქტო არხები და ბმულები
-                        </div>
-                        <h2 class="text-2xl sm:text-4xl font-bold text-ivory" data-i18n="contact_title">
-                            ოფიციალური დამაკავშირებელი მისამართები
-                        </h2>
-                    </div>
-                    <div class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-gold/10 border border-gold/30 text-xs text-ivory">
-                        <svg class="w-4 h-4 text-gold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                        <span data-i18n="contact_notice">უსაფრთხოების მიზნით გამოიყენეთ მხოლოდ ქვემოთ მითითებული ოფიციალური URL ბმულები.</span>
-                    </div>
-                </div>
-
-                <!-- Direct Contact & Verified URL Directory Grid -->
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    
-                    <!-- 1. Official Email -->
-                    <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="text-xs font-semibold uppercase tracking-wider text-gold">Official Email</span>
-                                <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium">Verified</span>
-                            </div>
-                            <div class="text-base sm:text-lg font-bold text-ivory break-all mb-1">
-                                vakhtang@chargalilegacy.com
-                            </div>
-                            <p class="text-xs text-silver mb-5" data-i18n="card_email_desc">
-                                საინვესტიციო წინადადებების, მანდატებისა და ოფიციალური კორესპონდენციისთვის.
-                            </p>
-                        </div>
-                        <div class="flex items-center gap-2 pt-4 border-t border-white/10">
-                            <a href="mailto:vakhtang@chargalilegacy.com" class="flex-1 text-center py-2 px-3 rounded-lg bg-gold/15 hover:bg-gold text-gold hover:text-obsidian text-xs font-semibold transition-all" data-i18n="btn_open_link">
-                                მიწერა
-                            </a>
-                            <button type="button" onclick="copyToClipboard('vakhtang@chargalilegacy.com')" class="py-2 px-3 rounded-lg bg-white/5 hover:bg-white/10 text-silver hover:text-ivory text-xs font-medium border border-white/10 transition-all" data-i18n="btn_copy">
-                                კოპირება
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- 2. Direct WhatsApp Executive Line -->
-                    <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="text-xs font-semibold uppercase tracking-wider text-gold">WhatsApp Executive Line</span>
-                                <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium">Direct</span>
-                            </div>
-                            <div class="text-base sm:text-lg font-bold text-ivory font-mono mb-1">
-                                wa.me/254794922222
-                            </div>
-                            <p class="text-xs text-silver mb-5" data-i18n="card_wa_desc">
-                                სწრაფი კოორდინაცია ნაირობის, თბილისისა და დუბაის დროის სარტყელში.
-                            </p>
-                        </div>
-                        <div class="flex items-center gap-2 pt-4 border-t border-white/10">
-                            <a href="https://wa.me/254794922222" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 px-3 rounded-lg bg-gold/15 hover:bg-gold text-gold hover:text-obsidian text-xs font-semibold transition-all" data-i18n="btn_open_wa">
-                                WhatsApp გახსნა ↗
-                            </a>
-                            <button type="button" onclick="copyToClipboard('https://wa.me/254794922222')" class="py-2 px-3 rounded-lg bg-white/5 hover:bg-white/10 text-silver hover:text-ivory text-xs font-medium border border-white/10 transition-all" data-i18n="btn_copy">
-                                კოპირება
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- 3. LinkedIn Executive Profile -->
-                    <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="text-xs font-semibold uppercase tracking-wider text-gold">LinkedIn Profile</span>
-                                <span class="px-2 py-0.5 rounded bg-blue-500/15 text-blue-300 text-[11px] font-medium">Network</span>
-                            </div>
-                            <div class="text-sm sm:text-base font-bold text-ivory font-mono break-all mb-1">
-                                linkedin.com/in/vakhtang-imerlishvili
-                            </div>
-                            <p class="text-xs text-silver mb-5" data-i18n="card_li_desc">
-                                პროფესიული პროფილი, საერთაშორისო ბიზნეს-კავშირები და პუბლიკაციები.
-                            </p>
-                        </div>
-                        <div class="flex items-center gap-2 pt-4 border-t border-white/10">
-                            <a href="https://www.linkedin.com/in/vakhtang-imerlishvili" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 px-3 rounded-lg bg-gold/15 hover:bg-gold text-gold hover:text-obsidian text-xs font-semibold transition-all" data-i18n="btn_visit_url">
-                                პროფილის ნახვა ↗
-                            </a>
-                            <button type="button" onclick="copyToClipboard('https://www.linkedin.com/in/vakhtang-imerlishvili')" class="py-2 px-3 rounded-lg bg-white/5 hover:bg-white/10 text-silver hover:text-ivory text-xs font-medium border border-white/10 transition-all" data-i18n="btn_copy">
-                                კოპირება
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- 4. Chargali Legacy Portal -->
-                    <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="text-xs font-semibold uppercase tracking-wider text-gold">Chargali Legacy Holding</span>
-                                <span class="px-2 py-0.5 rounded bg-gold/15 text-gold text-[11px] font-medium">Official Portal</span>
-                            </div>
-                            <div class="text-sm sm:text-base font-bold text-ivory font-mono break-all mb-1">
-                                chargalilegacy.com
-                            </div>
-                            <p class="text-xs text-silver mb-5" data-i18n="card_chargali_desc">
-                                ჰოლდინგის, ტურისტული რეზორტისა და საგამომცემლო ჟურნალის ოფიციალური პორტალი.
-                            </p>
-                        </div>
-                        <div class="flex items-center gap-2 pt-4 border-t border-white/10">
-                            <a href="https://chargalilegacy.com" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 px-3 rounded-lg bg-gold/15 hover:bg-gold text-gold hover:text-obsidian text-xs font-semibold transition-all" data-i18n="btn_visit_url">
-                                საიტზე გადასვლა ↗
-                            </a>
-                            <button type="button" onclick="copyToClipboard('https://chargalilegacy.com')" class="py-2 px-3 rounded-lg bg-white/5 hover:bg-white/10 text-silver hover:text-ivory text-xs font-medium border border-white/10 transition-all" data-i18n="btn_copy">
-                                კოპირება
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- 5. TikTok East Africa Insights -->
-                    <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="text-xs font-semibold uppercase tracking-wider text-gold">TikTok Field Channel</span>
-                                <span class="px-2 py-0.5 rounded bg-white/10 text-ivory text-[11px] font-medium">@expert.eastafrica</span>
-                            </div>
-                            <div class="text-sm sm:text-base font-bold text-ivory font-mono break-all mb-1">
-                                tiktok.com/@expert.eastafrica
-                            </div>
-                            <p class="text-xs text-silver mb-5" data-i18n="card_tiktok_desc">
-                                საველე რეპორტაჟები და ანალიტიკა აღმოსავლეთ აფრიკის მინერალების ბაზრიდან.
-                            </p>
-                        </div>
-                        <div class="flex items-center gap-2 pt-4 border-t border-white/10">
-                            <a href="https://www.tiktok.com/@expert.eastafrica" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 px-3 rounded-lg bg-gold/15 hover:bg-gold text-gold hover:text-obsidian text-xs font-semibold transition-all" data-i18n="btn_visit_url">
-                                არხის ნახვა ↗
-                            </a>
-                            <button type="button" onclick="copyToClipboard('https://www.tiktok.com/@expert.eastafrica')" class="py-2 px-3 rounded-lg bg-white/5 hover:bg-white/10 text-silver hover:text-ivory text-xs font-medium border border-white/10 transition-all" data-i18n="btn_copy">
-                                კოპირება
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- 6. Ecosystem Canonical URL -->
-                    <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <span class="text-xs font-semibold uppercase tracking-wider text-gold">Ecosystem Hub URL</span>
-                                <span class="px-2 py-0.5 rounded bg-gold/15 text-gold text-[11px] font-medium">GitHub Pages</span>
-                            </div>
-                            <div class="text-xs sm:text-sm font-bold text-ivory font-mono break-all mb-1">
-                                mediterraneanco-sketch.github.io/my_ecosistem/
-                            </div>
-                            <p class="text-xs text-silver mb-5" data-i18n="card_repo_desc">
-                                ეკოსისტემის ცენტრალური საინფორმაციო გვერდის პირდაპირი მისამართი.
-                            </p>
-                        </div>
-                        <div class="flex items-center gap-2 pt-4 border-t border-white/10">
-                            <a href="https://mediterraneanco-sketch.github.io/my_ecosistem/" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 px-3 rounded-lg bg-gold/15 hover:bg-gold text-gold hover:text-obsidian text-xs font-semibold transition-all" data-i18n="btn_visit_url">
-                                ბმულის გახსნა ↗
-                            </a>
-                            <button type="button" onclick="copyToClipboard('https://mediterraneanco-sketch.github.io/my_ecosistem/')" class="py-2 px-3 rounded-lg bg-white/5 hover:bg-white/10 text-silver hover:text-ivory text-xs font-medium border border-white/10 transition-all" data-i18n="btn_copy">
-                                კოპირება
-                            </button>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Institutional Footer -->
-    <footer class="bg-obsidian border-t border-white/10 py-10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-silver">
-            <div class="flex items-center gap-3">
-                <span class="font-serif font-bold text-gold text-base">VI</span>
-                <span>© 2026 Vakhtang Imerlishvili — Strategic Ecosystem. <span data-i18n="footer_rights">ყველა უფლება დაცულია.</span></span>
-            </div>
-            <div class="flex items-center gap-5">
-                <a href="#portfolio" class="hover:text-gold transition-colors" data-i18n="nav_portfolio">ეკოსისტემა</a>
-                <a href="#cooperation" class="hover:text-gold transition-colors" data-i18n="nav_cooperation">თანამშრომლობა</a>
-                <a href="#contact" class="hover:text-gold transition-colors" data-i18n="nav_contact">კონტაქტები</a>
-            </div>
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button type="button" class="filter-btn active" data-filter="all" data-i="filterAll">All Initiatives (10)</button>
+          <button type="button" class="filter-btn" data-filter="tourism" data-i="filterTourism">Tourism &amp; Hospitality</button>
+          <button type="button" class="filter-btn" data-filter="trade" data-i="filterTrade">Trade, Export &amp; Insights</button>
+          <button type="button" class="filter-btn" data-filter="culture" data-i="filterCulture">Culture &amp; Literature</button>
         </div>
-    </footer>
 
-    <!-- Interactive Logic & Bilingual Dictionary -->
-    <script>
-        let currentLang = 'ka';
-        let selectedSectorKey = 'minerals';
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- 1. Two Roots Natakhtari -->
+          <article class="card" data-category="tourism">
+            <div class="card-header">
+              <span class="card-cat" data-i="catTourism">TOURISM &amp; HOSPITALITY</span>
+              <span class="badge badge-dev" data-i="statusDev">In Development</span>
+            </div>
+            <h3>Two Roots Natakhtari</h3>
+            <p data-i="descNatakhtari">Hospitality and commercial-site redevelopment in Natakhtari, combining a café, a six-room guesthouse and retail space. Partnership and investment enquiries are welcome.</p>
+            <div class="card-footer">
+              <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener noreferrer" class="card-link" data-i="visitBtn">Open Public Page ↗</a>
+              <span class="card-domain">two-roots-mtskheta.github.io</span>
+            </div>
+          </article>
 
-        const WHATSAPP_NUMBER = '254794922222';
-        const OFFICIAL_EMAIL = 'vakhtang@chargalilegacy.com';
+          <!-- 2. Chargali Legacy -->
+          <article class="card" data-category="tourism">
+            <div class="card-header">
+              <span class="card-cat" data-i="catTourism">TOURISM &amp; HOSPITALITY</span>
+              <span class="badge badge-concept" data-i="statusConcept">Concept Stage</span>
+            </div>
+            <h3>Chargali Legacy</h3>
+            <p data-i="descChargali">A place-based concept connecting mountain tourism, wellness, local identity and the landscape of Pshavi.</p>
+            <div class="card-footer">
+              <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="card-link" data-i="visitBtn">Open Public Page ↗</a>
+              <span class="card-domain">chargali-legacy.blogspot.com</span>
+            </div>
+          </article>
 
-        const translations = {
-            ka: {
-                nav_subtitle: 'სტრატეგიული ეკოსისტემა',
-                nav_portfolio: 'ეკოსისტემა და სფეროები',
-                nav_cooperation: 'თანამშრომლობის პროტოკოლი',
-                nav_contact: 'ოფიციალური კონტაქტები',
-                nav_cta: 'პარტნიორობა',
-                hero_badge: 'აღმოსავლეთ აფრიკა • საქართველო • არაბთა გაერთიანებული საამიროები',
-                hero_title_1: 'სტრატეგიული ეკოსისტემა და',
-                hero_title_2: 'საერთაშორისო პარტნიორობა',
-                hero_desc: 'ინსტიტუციური პლატფორმა, რომელიც აერთიანებს მინერალებისა და ნედლეულის დამოუკიდებელ ვერიფიკაციას აღმოსავლეთ აფრიკაში, ტურისტულ და კომერციულ დეველოპმენტს საქართველოში, საინვესტიციო აქტივების კონსოლიდაციასა და კულტურული მემკვიდრეობის საერთაშორისო პროექტებს.',
-                hero_cta_primary: 'აირჩიეთ თანამშრომლობის სფერო',
-                hero_cta_secondary: 'პირდაპირი საკონტაქტო არხები',
-                stat_1_label: 'ნედლეულის ვერიფიკაცია',
-                stat_2_label: 'დეველოპმენტი და აქტივები',
-                stat_2_val: 'ჩარგალი • ნატახტარი • მცხეთა',
-                stat_3_label: 'საერთაშორისო ვაჭრობა',
-                stat_4_label: 'საგამომცემლო და მემკვიდრეობა',
-                port_eyebrow: '01 / ეკოსისტემის პორტფოლიო',
-                port_title: 'აირჩიეთ სტრატეგიული მიმართულება',
-                port_hint: 'დააჭირეთ სასურველ სფეროს დეტალების სანახავად — თქვენი არჩევანი ავტომატურად აისახება ქვემოთ მოცემულ საპარტნიორო განაცხადში.',
-                badge_selected: 'არჩეული სფერო ✓',
-                badge_select: 'აირჩიეთ',
-                select_btn: 'სფეროს არჩევა',
-                sec1_tag: 'აღმოსავლეთ აფრიკა • ნაირობის ჰაბი',
-                sec1_title: 'მინერალებისა და ნედლეულის დამოუკიდებელი ვერიფიკაცია',
-                sec1_desc: 'ოქროსა და სტრატეგიული ნედლეულის წარმომავლობის, მოცულობის, XRF ლაბორატორიული სისუფთავისა და ექსპორტის ლეგალური დოკუმენტაციის სრული ინსპექტირება კენიაში, უგანდაში, ტანზანიასა და კონგოს დემოკრატიულ რესპუბლიკაში (Mountains Metals Limited).',
-                sec2_tag: 'საქართველო • ჩარგალი და ნატახტარი',
-                sec2_title: 'უძრავი ქონება და ჰოსპიტალიტი დეველოპმენტი',
-                sec2_desc: 'მაღალი კლასის ეკო-ტურისტული და კულტურული კომპლექსის — Chargali Heritage Resort-ის განვითარება ფშავში, ასევე სტრატეგიული სატრანსპორტო მაგისტრალის მიმდებარე კომერციული ტერიტორიების დეველოპმენტი ნატახტარში.',
-                sec3_tag: 'Chargali Legacy Holding • GCC / UAE კავშირები',
-                sec3_title: 'საინვესტიციო ჰოლდინგი და აქტივების კონსოლიდაცია',
-                sec3_desc: 'მიწისა და უძრავი ქონების სტრატეგიული აქტივების კონსოლიდაცია მცხეთის, მისაქციელისა და ჩარგლის ზონებში. საერთაშორისო ინვესტორებისა და GCC/UAE პარტნიორების სტრუქტურირებული დაკავშირება რეგიონულ პროექტებთან.',
-                sec4_tag: 'Chargali Legacy Journal • ვაჟა-ფშაველას მემკვიდრეობა',
-                sec4_title: 'კულტურული მემკვიდრეობა და საგამომცემლო პროექტები',
-                sec4_desc: 'Chargali Legacy Journal-ის გამოცემა, ვაჟა-ფშაველას შემოქმედების („შვლის ნუკრის ნაამბობი“, „სტუმარ-მასპინძელი“, „ხმელი წიფელი“) საერთაშორისო თარგმანები, ციფრული არქივაცია და კულტურული დიპლომატიის პროექტები.',
-                coop_eyebrow: '02 / თანამშრომლობის პროტოკოლი',
-                coop_title: 'ინსტიტუციური ჩართულობისა და კომუნიკაციის სტანდარტი',
-                coop_subtitle: 'პარტნიორობის პროცესი ეფუძნება გამჭვირვალობას, წინასწარ ვერიფიკაციას და მკაფიო მანდატს. აირჩიეთ სფერო ქვემოთ და დააგენერირეთ პირდაპირი შეტყობინება.',
-                step1_title: 'სფეროსა და მანდატის განსაზღვრა',
-                step1_desc: 'პოტენციური პარტნიორი აფიქსირებს კონკრეტულ მიმართულებას, ინტერესის მასშტაბსა და იურისდიქციას (საქართველო, აღმოსავლეთ აფრიკა ან UAE).',
-                step2_title: 'წინასწარი ვერიფიკაცია (KYC / DD)',
-                step2_desc: 'პროექტის სპეციფიკიდან გამომდინარე ხორციელდება დოკუმენტური შესაბამისობის, აქტივების სტატუსის ან სასაქონლო პარტიის წინასწარი შეფასება.',
-                step3_title: 'ოპერაციული განხორციელება',
-                step3_desc: 'ფორმდება ოფიციალური ხელშეკრულება ან ერთობლივი საწარმო (JV) ადგილობრივი წარმომადგენლობების მეშვეობით ნაირობიში, თბილისსა და დუბაიში.',
-                form_step1_label: 'ნაბიჯი 1: დაადასტურეთ თანამშრომლობის სფერო',
-                pill_minerals: 'მინერალების ვერიფიკაცია',
-                pill_hospitality: 'უძრავი ქონება და რეზორტი',
-                pill_holding: 'საინვესტიციო ჰოლდინგი',
-                pill_culture: 'კულტურა და გამომცემლობა',
-                mandate_box_title: 'არჩეული მიმართულების მოთხოვნები:',
-                form_step2_label: 'ნაბიჯი 2: პარტნიორის მონაცემები და პირდაპირი გაგზავნა',
-                input_name_label: 'სახელი, გვარი / კომპანია',
-                input_region_label: 'ქვეყანა / იურისდიქცია',
-                input_note_label: 'მოკლე აღწერა ან შეთავაზების დეტალები',
-                preview_label: 'დაგენერირებული ოფიციალური ტექსტი:',
-                copy_text_btn: 'ტექსტის კოპირება',
-                send_wa_btn: 'გაგზავნა WhatsApp-ით',
-                send_email_btn: 'გაგზავნა Email-ით',
-                contact_eyebrow: '03 / ვერიფიცირებული საკონტაქტო არხები და ბმულები',
-                contact_title: 'ოფიციალური დამაკავშირებელი მისამართები',
-                contact_notice: 'უსაფრთხოების მიზნით გამოიყენეთ მხოლოდ ქვემოთ მითითებული ოფიციალური URL ბმულები.',
-                card_email_desc: 'საინვესტიციო წინადადებების, მანდატებისა და ოფიციალური კორესპონდენციისთვის.',
-                card_wa_desc: 'სწრაფი კოორდინაცია ნაირობის, თბილისისა და დუბაის დროის სარტყელში.',
-                card_li_desc: 'პროფესიული პროფილი, საერთაშორისო ბიზნეს-კავშირები და პუბლიკაციები.',
-                card_chargali_desc: 'ჰოლდინგის, ტურისტული რეზორტისა და საგამომცემლო ჟურნალის ოფიციალური პორტალი.',
-                card_tiktok_desc: 'საველე რეპორტაჟები და ანალიტიკა აღმოსავლეთ აფრიკის მინერალების ბაზრიდან.',
-                card_repo_desc: 'ეკოსისტემის ცენტრალური საინფორმაციო გვერდის პირდაპირი მისამართი.',
-                btn_open_link: 'მიწერა',
-                btn_open_wa: 'WhatsApp გახსნა ↗',
-                btn_visit_url: 'ბმულის გახსნა ↗',
-                btn_copy: 'კოპირება',
-                footer_rights: 'ყველა უფლება დაცულია.',
-                toast_copied: 'კოპირებულია ბუფერში: '
-            },
-            en: {
-                nav_subtitle: 'Strategic Ecosystem',
-                nav_portfolio: 'Ecosystem & Sectors',
-                nav_cooperation: 'Cooperation Protocol',
-                nav_contact: 'Official Contacts',
-                nav_cta: 'Partner With Us',
-                hero_badge: 'East Africa • Georgia • United Arab Emirates',
-                hero_title_1: 'Strategic Ecosystem &',
-                hero_title_2: 'International Partnerships',
-                hero_desc: 'An institutional platform integrating independent mineral & raw material verification in East Africa, hospitality and commercial real estate development in Georgia, strategic asset consolidation, and international cultural heritage publishing.',
-                hero_cta_primary: 'Select Cooperation Sector',
-                hero_cta_secondary: 'Verified Contact Channels',
-                stat_1_label: 'Mineral Verification',
-                stat_2_label: 'Development & Assets',
-                stat_2_val: 'Chargali • Natakhtari • Mtskheta',
-                stat_3_label: 'Cross-Border Trade',
-                stat_4_label: 'Publishing & Heritage',
-                port_eyebrow: '01 / Ecosystem Portfolio',
-                port_title: 'Select a Strategic Domain',
-                port_hint: 'Click any domain below to inspect scope details — your selection automatically synchronizes with the partner inquiry builder below.',
-                badge_selected: 'Selected Domain ✓',
-                badge_select: 'Select',
-                select_btn: 'Select Domain',
-                sec1_tag: 'East Africa • Nairobi Hub',
-                sec1_title: 'Independent Mineral & Raw Material Verification',
-                sec1_desc: 'On-ground verification of origin, volume, XRF laboratory purity assay, and export compliance documentation for gold and strategic minerals across Kenya, Uganda, Tanzania, and DRC (Mountains Metals Limited).',
-                sec2_tag: 'Georgia • Chargali & Natakhtari',
-                sec2_title: 'Real Estate & Hospitality Development',
-                sec2_desc: 'Development of Chargali Heritage Resort—a flagship eco-cultural destination in Pshavi—alongside strategic commercial highway territory development in Natakhtari.',
-                sec3_tag: 'Chargali Legacy Holding • GCC / UAE Links',
-                sec3_title: 'Investment Holding & Asset Consolidation',
-                sec3_desc: 'Strategic land and real estate asset consolidation across Mtskheta, Misaktsieli, and Chargali, connecting international and GCC/UAE investors with structured regional opportunities.',
-                sec4_tag: 'Chargali Legacy Journal • Vazha-Pshavela Heritage',
-                sec4_title: 'Cultural Heritage & Publishing Initiatives',
-                sec4_desc: 'Publication of Chargali Legacy Journal, international translations and digital preservation of Vazha-Pshavela’s literary works, and cross-border cultural diplomacy.',
-                coop_eyebrow: '02 / Cooperation Protocol',
-                coop_title: 'Institutional Engagement & Routing Standard',
-                coop_subtitle: 'Every partnership follows a transparent verification and mandate framework. Select your domain below to generate a structured direct inquiry.',
-                step1_title: 'Scope & Mandate Definition',
-                step1_desc: 'Prospective partners specify the target sector, transaction scale, and operating jurisdiction (Georgia, East Africa, or UAE).',
-                step2_title: 'Preliminary Verification (KYC / DD)',
-                step2_desc: 'Depending on sector requirements, preliminary compliance, asset title review, or commodity assay verification is conducted.',
-                step3_title: 'Operational Execution',
-                step3_desc: 'Formal mandate or Joint Venture execution supported by operational presence in Nairobi, Tbilisi, and Dubai.',
-                form_step1_label: 'Step 1: Confirm Cooperation Sector',
-                pill_minerals: 'Mineral Verification',
-                pill_hospitality: 'Real Estate & Resort',
-                pill_holding: 'Investment Holding',
-                pill_culture: 'Culture & Publishing',
-                mandate_box_title: 'Selected Sector Requirements:',
-                form_step2_label: 'Step 2: Partner Details & Direct Dispatch',
-                input_name_label: 'Full Name / Organization',
-                input_region_label: 'Country / Jurisdiction',
-                input_note_label: 'Brief Overview or Proposal Details',
-                preview_label: 'Generated Official Inquiry:',
-                copy_text_btn: 'Copy Text',
-                send_wa_btn: 'Send via WhatsApp',
-                send_email_btn: 'Send via Email',
-                contact_eyebrow: '03 / Verified Contact Channels & Links',
-                contact_title: 'Official Direct Addresses & URLs',
-                contact_notice: 'For security and authenticity, please use only the verified URLs and handles listed below.',
-                card_email_desc: 'For investment proposals, formal mandates, and institutional correspondence.',
-                card_wa_desc: 'Direct executive coordination across Nairobi, Tbilisi, and Dubai time zones.',
-                card_li_desc: 'Verified executive profile, international network, and strategic updates.',
-                card_chargali_desc: 'Official portal for Chargali Legacy Holding, Resort, and Publishing Journal.',
-                card_tiktok_desc: 'On-ground field insights and market intelligence from East Africa.',
-                card_repo_desc: 'Canonical direct web address for the Strategic Ecosystem portal.',
-                btn_open_link: 'Compose Email',
-                btn_open_wa: 'Open WhatsApp ↗',
-                btn_visit_url: 'Open Link ↗',
-                btn_copy: 'Copy URL',
-                footer_rights: 'All rights reserved.',
-                toast_copied: 'Copied to clipboard: '
-            }
-        };
+          <!-- 3. Travel Two Roots Georgia -->
+          <article class="card" data-category="tourism">
+            <div class="card-header">
+              <span class="card-cat" data-i="catTourism">TOURISM &amp; HOSPITALITY</span>
+              <span class="badge badge-dev" data-i="statusDev">In Development</span>
+            </div>
+            <h3>Travel Two Roots Georgia</h3>
+            <p data-i="descTravel">A tourism platform presenting Georgia and connecting inbound travel experiences with international routes and partners.</p>
+            <div class="card-footer">
+              <a href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer" class="card-link" data-i="visitBtn">Open Public Page ↗</a>
+              <span class="card-domain">chargalilegacy.github.io</span>
+            </div>
+          </article>
 
-        const sectorDetails = {
-            minerals: {
-                hub: 'Nairobi • Kampala • Dar es Salaam • Dubai',
-                ka: {
-                    heading: 'მინერალებისა და ნედლეულის დამოუკიდებელი ვერიფიკაცია',
-                    checklist: [
-                        '• სასაქონლო პარტიის ტიპი, სავარაუდო მოცულობა და ადგილმდებარეობა (KE / UG / TZ / DRC)',
-                        '• XRF სპექტრომეტრიული ანალიზისა და ექსპორტის ლიცენზიების შემოწმების საჭიროება',
-                        '• მიმღები იურისდიქცია (მაგ: DMCC Dubai, შვეიცარია ან სხვა რეფინერია)'
-                    ]
-                },
-                en: {
-                    heading: 'Independent Mineral & Raw Material Verification',
-                    checklist: [
-                        '• Commodity specification, estimated volume, and origin (KE / UG / TZ / DRC)',
-                        '• Requirement for on-site XRF assay testing and export documentation audit',
-                        '• Destination jurisdiction (e.g., DMCC Dubai, Switzerland, or accredited refinery)'
-                    ]
-                }
-            },
-            hospitality: {
-                hub: 'Chargali (Pshavi) • Natakhtari • Tbilisi',
-                ka: {
-                    heading: 'უძრავი ქონება და ჰოსპიტალიტი დეველოპმენტი',
-                    checklist: [
-                        '• თანამშრომლობის ფორმატი: თანაინვესტირება, ოპერირება ან სტრატეგიული პარტნიორობა',
-                        '• ობიექტი: Chargali Heritage Resort (ეკო-ტურიზმი) ან ნატახტარის კომერციული ზონა',
-                        '• საინვესტიციო ჰორიზონტი და პროექტის განვითარების სასურველი ეტაპი'
-                    ]
-                },
-                en: {
-                    heading: 'Real Estate & Hospitality Development',
-                    checklist: [
-                        '• Collaboration model: Co-investment, hospitality management, or strategic JV',
-                        '• Target asset: Chargali Heritage Resort or Natakhtari commercial highway hub',
-                        '• Investment horizon and preferred project development phase'
-                    ]
-                }
-            },
-            holding: {
-                hub: 'Mtskheta • Misaktsieli • Chargali • UAE',
-                ka: {
-                    heading: 'საინვესტიციო ჰოლდინგი და აქტივების კონსოლიდაცია',
-                    checklist: [
-                        '• ინტერესის სფერო: მიწის აქტივების კონსოლიდაცია ან ერთობლივი საწარმო (JV)',
-                        '• გეოგრაფიული ფოკუსი: მცხეთა, მისაქციელი, ჩარგალი ან GCC/UAE სავაჭრო ხიდი',
-                        '• კაპიტალის სტრუქტურა და საპარტნიორო მანდატის ძირითადი პირობები'
-                    ]
-                },
-                en: {
-                    heading: 'Investment Holding & Asset Consolidation',
-                    checklist: [
-                        '• Scope of interest: Land bank consolidation or structured Joint Venture (JV)',
-                        '• Geographic focus: Mtskheta, Misaktsieli, Chargali, or GCC/UAE trade facilitation',
-                        '• Capital structure and key terms of institutional mandate'
-                    ]
-                }
-            },
-            culture: {
-                hub: 'Chargali Legacy Journal • Global Editions',
-                ka: {
-                    heading: 'კულტურული მემკვიდრეობა და საგამომცემლო პროექტები',
-                    checklist: [
-                        '• პროექტის მიმართულება: Chargali Legacy Journal, თარგმანები ან საგამოფენო სივრცე',
-                        '• საერთაშორისო გამომცემლობებთან, ფონდებთან ან აკადემიურ წრეებთან კოოპერაცია',
-                        '• კულტურული დიპლომატიისა და ციფრული არქივაციის ერთობლივი ინიციატივები'
-                    ]
-                },
-                en: {
-                    heading: 'Cultural Heritage & Publishing Initiatives',
-                    checklist: [
-                        '• Focus area: Chargali Legacy Journal, literary translations, or heritage exhibitions',
-                        '• Cooperation with international publishers, cultural foundations, or academia',
-                        '• Joint cultural diplomacy and digital archival preservation initiatives'
-                    ]
-                }
-            }
-        };
+          <!-- 4. Kenya RiftBloom Exports -->
+          <article class="card" data-category="trade">
+            <div class="card-header">
+              <span class="card-cat" data-i="catTrade">TRADE &amp; EXPORT</span>
+              <span class="badge badge-dev" data-i="statusDev">In Development</span>
+            </div>
+            <h3>Kenya RiftBloom Exports</h3>
+            <p data-i="descRiftbloom">A Kenyan fresh-produce export initiative featuring avocados, roses and fresh culinary herbs for international markets.</p>
+            <div class="card-footer">
+              <a href="https://kenyariftbloomexports.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="card-link" data-i="visitBtn">Open Public Page ↗</a>
+              <span class="card-domain">kenyariftbloomexports.blogspot.com</span>
+            </div>
+          </article>
 
-        function setLanguage(lang) {
-            currentLang = lang;
-            document.documentElement.lang = lang;
+          <!-- 5. Nandi Crest Coffee -->
+          <article class="card" data-category="trade">
+            <div class="card-header">
+              <span class="card-cat" data-i="catTrade">TRADE &amp; EXPORT</span>
+              <span class="badge badge-dev" data-i="statusDev">In Development</span>
+            </div>
+            <h3>Nandi Crest Coffee</h3>
+            <p data-i="descNandi">A Kenyan high-altitude Arabica coffee initiative highlighting single-origin coffee, sourcing and international trade connections.</p>
+            <div class="card-footer">
+              <a href="https://nandicrestcoffee.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="card-link" data-i="visitBtn">Open Public Page ↗</a>
+              <span class="card-domain">nandicrestcoffee.blogspot.com</span>
+            </div>
+          </article>
 
-            // Update Toggle Button States
-            const btnKa = document.getElementById('btn-lang-ka');
-            const btnEn = document.getElementById('btn-lang-en');
-            if (lang === 'ka') {
-                btnKa.className = 'px-2.5 py-1 text-xs font-semibold rounded-md bg-gold text-obsidian transition-all';
-                btnEn.className = 'px-2.5 py-1 text-xs font-semibold rounded-md text-silver hover:text-ivory transition-all';
-            } else {
-                btnEn.className = 'px-2.5 py-1 text-xs font-semibold rounded-md bg-gold text-obsidian transition-all';
-                btnKa.className = 'px-2.5 py-1 text-xs font-semibold rounded-md text-silver hover:text-ivory transition-all';
-            }
+          <!-- 6. Africa Forward Insights -->
+          <article class="card" data-category="trade">
+            <div class="card-header">
+              <span class="card-cat" data-i="catInsights">BUSINESS INTELLIGENCE</span>
+              <span class="badge badge-active" data-i="statusActive">Active Platform</span>
+            </div>
+            <h3>Africa Forward Insights</h3>
+            <p data-i="descAfi">Independent analysis and editorial insights on African business, trade, logistics, tourism and investment.</p>
+            <div class="card-footer">
+              <a href="https://www.linkedin.com/company/africa-forward-insights" target="_blank" rel="noopener noreferrer" class="card-link" data-i="visitBtn">Open Public Page ↗</a>
+              <span class="card-domain">linkedin.com/company/africa-forward-insights</span>
+            </div>
+          </article>
 
-            // Translate all [data-i18n] elements
-            document.querySelectorAll('[data-i18n]').forEach(el => {
-                const key = el.getAttribute('data-i18n');
-                if (translations[lang] && translations[lang][key]) {
-                    el.textContent = translations[lang][key];
-                }
-            });
+          <!-- 7. Host & Guest -->
+          <article class="card" data-category="culture">
+            <div class="card-header">
+              <span class="card-cat" data-i="catCulture">CULTURE &amp; LITERATURE</span>
+              <span class="badge badge-lit" data-i="statusLit">Literary Edition</span>
+            </div>
+            <h3>Host &amp; Guest</h3>
+            <p data-i="descHost">A literary project presenting Georgian writing and the dialogue between host, guest, identity and human dignity.</p>
+            <div class="card-footer">
+              <a href="https://stumar-maspinzeli21.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="card-link" data-i="visitBtn">Open Public Page ↗</a>
+              <span class="card-domain">stumar-maspinzeli21.blogspot.com</span>
+            </div>
+          </article>
 
-            // Re-render active sector UI & message preview
-            selectSector(selectedSectorKey, false);
+          <!-- 8. The Fawn's Tale — English edition -->
+          <article class="card" data-category="culture">
+            <div class="card-header">
+              <span class="card-cat" data-i="catCulture">CULTURE &amp; LITERATURE</span>
+              <span class="badge badge-lit" data-i="statusLit">English Edition</span>
+            </div>
+            <h3>The Fawn's Tale — English Edition</h3>
+            <p data-i="descFawnEn">An English literary adaptation inspired by Vazha-Pshavela, introducing Georgian humanist thought to wider audiences.</p>
+            <div class="card-footer">
+              <a href="https://the-fawns-tale.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="card-link" data-i="visitBtn">Open Public Page ↗</a>
+              <span class="card-domain">the-fawns-tale.blogspot.com</span>
+            </div>
+          </article>
+
+          <!-- 9. The Fawn's Tale — Arabic edition -->
+          <article class="card" data-category="culture">
+            <div class="card-header">
+              <span class="card-cat" data-i="catCulture">CULTURE &amp; LITERATURE</span>
+              <span class="badge badge-lit" data-i="statusLit">Arabic Edition</span>
+            </div>
+            <h3>The Fawn's Tale — Arabic Edition</h3>
+            <p data-i="descFawnAr">The Arabic-language edition of the literary adaptation inspired by Vazha-Pshavela.</p>
+            <div class="card-footer">
+              <a href="https://uyun-alghazal.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="card-link" data-i="visitBtn">Open Public Page ↗</a>
+              <span class="card-domain">uyun-alghazal.blogspot.com</span>
+            </div>
+          </article>
+
+          <!-- 10. Khmelitsipeli -->
+          <article class="card" data-category="culture">
+            <div class="card-header">
+              <span class="card-cat" data-i="catCulture">CULTURE &amp; LITERATURE</span>
+              <span class="badge badge-lit" data-i="statusLit">Multilingual Edition</span>
+            </div>
+            <h3>Khmelitsipeli</h3>
+            <p data-i="descKhmel">A multilingual narrative adaptation of Vazha-Pshavela’s story “The Dry Beech”, presented as part of the Chargali Legacy literary project.</p>
+            <div class="card-footer">
+              <a href="https://mediterraneanco-sketch.github.io/Khmelitsipeli/" target="_blank" rel="noopener noreferrer" class="card-link" data-i="visitBtn">Open Public Page ↗</a>
+              <span class="card-domain">mediterraneanco-sketch.github.io/Khmelitsipeli</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Strategic Travel-Network Partner -->
+        <div class="partner-banner">
+          <div class="partner-banner-info">
+            <span data-i="partnerKicker">STRATEGIC TRAVEL-NETWORK PARTNER · EAST AFRICA</span>
+            <h3>Great Times Tours &amp; Travel</h3>
+            <p data-i="partnerDesc">Presented on the platform as a strategic partner within the East African travel network. Listing identifies a cooperation connection and does not imply exclusivity or legal agency beyond separately agreed arrangements.</p>
+          </div>
+          <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer" class="btn btn-gold" data-i="partnerBtn">Visit greattimestravel.co.ke ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cooperation Areas & Partner Selection Form -->
+    <section class="coop-sec" id="cooperation">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow" data-i="coopEyebrow">AREAS OF COOPERATION</div>
+          <h2 data-i="coopTitle">Select Your Area of Partnership</h2>
+          <p data-i="coopDesc">Choose one of the five cooperation areas below. Your selection automatically updates the partner enquiry form and prepares a direct WhatsApp message for review and sending.</p>
+        </div>
+
+        <!-- 5 Selectable Areas -->
+        <div class="coop-cards" id="coopCards">
+          <button type="button" class="coop-card selected" data-area="Business Partnerships">
+            <div class="coop-num">01 <span class="coop-check" data-i="selectedTag">Selected</span></div>
+            <h3 data-i="area1Title">Business Partnerships</h3>
+            <p data-i="area1Desc">Commercial connections, representation enquiries and joint initiatives.</p>
+          </button>
+
+          <button type="button" class="coop-card" data-area="Tourism Cooperation">
+            <div class="coop-num">02 <span class="coop-check" data-i="selectedTag">Selected</span></div>
+            <h3 data-i="area2Title">Tourism Cooperation</h3>
+            <p data-i="area2Desc">Destination partnerships, travel routes and visitor services.</p>
+          </button>
+
+          <button type="button" class="coop-card" data-area="Cultural Projects">
+            <div class="coop-num">03 <span class="coop-check" data-i="selectedTag">Selected</span></div>
+            <h3 data-i="area3Title">Cultural Projects</h3>
+            <p data-i="area3Desc">Intercultural dialogue, literary initiatives and creative exchange.</p>
+          </button>
+
+          <button type="button" class="coop-card" data-area="Trade & Export">
+            <div class="coop-num">04 <span class="coop-check" data-i="selectedTag">Selected</span></div>
+            <h3 data-i="area4Title">Trade &amp; Export</h3>
+            <p data-i="area4Desc">Market connections, sourcing and export cooperation.</p>
+          </button>
+
+          <button type="button" class="coop-card" data-area="Institutional Cooperation">
+            <div class="coop-num">05 <span class="coop-check" data-i="selectedTag">Selected</span></div>
+            <h3 data-i="area5Title">Institutional Cooperation</h3>
+            <p data-i="area5Desc">Dialogue with associations, institutions and public-sector organisations.</p>
+          </button>
+        </div>
+
+        <!-- Partner Routing Form -->
+        <div class="routing-box">
+          <div class="routing-summary">
+            <span class="eyebrow" data-i="formEyebrow">DIRECT PARTNER INTAKE</span>
+            <h3 data-i="formTitle">Initiate Cooperation Dialogue</h3>
+            <p data-i="formSubtitle">Complete the fields to format your structured partnership inquiry. Submitting opens WhatsApp directly so you can review and send your message.</p>
+
+            <div class="selected-pill">
+              <span data-i="activeAreaLabel">Active Sector:</span> <strong id="activeAreaDisplay">Business Partnerships</strong>
+            </div>
+
+            <div class="direct-links-list">
+              <div class="direct-link-item">
+                <span>WhatsApp Direct:</span>
+                <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer">wa.me/995599426782 ↗</a>
+              </div>
+              <div class="direct-link-item">
+                <span>Live Ecosystem Hub:</span>
+                <a href="https://mediterraneanco-sketch.github.io/my_ecosistem/" target="_blank" rel="noopener noreferrer">mediterraneanco-sketch.github.io/my_ecosistem/ ↗</a>
+              </div>
+              <div class="direct-link-item">
+                <span>Business Intelligence:</span>
+                <a href="https://www.linkedin.com/company/africa-forward-insights" target="_blank" rel="noopener noreferrer">Africa Forward Insights ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <form id="partnerForm">
+            <div class="form-grid">
+              <div class="field">
+                <label for="partnerName" data-i="lblName">Full Name / Representative</label>
+                <input type="text" id="partnerName" required placeholder="e.g. Giorgi Beridze / Sarah Kamau" />
+              </div>
+
+              <div class="field">
+                <label for="partnerOrg" data-i="lblOrg">Company / Organisation</label>
+                <input type="text" id="partnerOrg" required placeholder="Organisation or Institution Name" />
+              </div>
+
+              <div class="field">
+                <label for="partnerRegion" data-i="lblRegion">Country / Region</label>
+                <input type="text" id="partnerRegion" required placeholder="Georgia, Kenya, UAE, EU..." />
+              </div>
+
+              <div class="field">
+                <label for="partnerSector" data-i="lblSector">Selected Cooperation Area</label>
+                <select id="partnerSector">
+                  <option value="Business Partnerships">01 — Business Partnerships</option>
+                  <option value="Tourism Cooperation">02 — Tourism Cooperation</option>
+                  <option value="Cultural Projects">03 — Cultural Projects</option>
+                  <option value="Trade & Export">04 — Trade &amp; Export</option>
+                  <option value="Institutional Cooperation">05 — Institutional Cooperation</option>
+                </select>
+              </div>
+
+              <div class="field full">
+                <label for="partnerProject" data-i="lblProject">Specific Initiative of Interest (Optional)</label>
+                <select id="partnerProject">
+                  <option value="General Ecosystem Inquiry">General Ecosystem / Multi-Sector Inquiry</option>
+                  <option value="Two Roots Natakhtari">Two Roots Natakhtari (Hospitality &amp; Commercial)</option>
+                  <option value="Chargali Legacy">Chargali Legacy (Mountain Tourism &amp; Wellness)</option>
+                  <option value="Travel Two Roots Georgia">Travel Two Roots Georgia (Inbound Travel)</option>
+                  <option value="Kenya RiftBloom Exports">Kenya RiftBloom Exports (Fresh Produce Export)</option>
+                  <option value="Nandi Crest Coffee">Nandi Crest Coffee (Kenyan Arabica Coffee)</option>
+                  <option value="Africa Forward Insights">Africa Forward Insights (Business Intelligence)</option>
+                  <option value="Cultural & Literary Projects">Cultural &amp; Literary Projects (Host &amp; Guest / The Fawn's Tale / Khmelitsipeli)</option>
+                  <option value="Great Times Tours & Travel">Great Times Tours &amp; Travel (East Africa Travel Network)</option>
+                </select>
+              </div>
+
+              <div class="field full">
+                <label for="partnerMessage" data-i="lblMessage">Partnership Proposal / Inquiry Details</label>
+                <textarea id="partnerMessage" required placeholder="Briefly outline your objectives, proposed cooperation format, or timeline..."></textarea>
+              </div>
+            </div>
+
+            <p class="privacy-note" data-i="privacyNote">Privacy &amp; Technical Note: This form does not submit data to a website server or store entries in a database. Your entered details are formatted into a WhatsApp link (https://wa.me/995599426782) for you to review and send directly.</p>
+
+            <button type="submit" class="btn btn-gold" style="width:100%;" data-i="submitBtn">Prepare &amp; Open in WhatsApp (+995 599 426 782) ↗</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified URLs & Contact Directory -->
+    <section class="directory-sec" id="directory">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow" data-i="dirEyebrow">VERIFIED ECOSYSTEM DIRECTORY</div>
+          <h2 data-i="dirTitle">Official Links &amp; Direct Contact Channels</h2>
+          <p data-i="dirDesc">Verify exact URLs before initiating communication or reviewing public initiative profiles.</p>
+        </div>
+
+        <div class="dir-grid">
+          <div class="dir-item">
+            <small>PRIMARY WHATSAPP CONTACT</small>
+            <strong>Direct WhatsApp Line</strong>
+            <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer" class="dir-url">https://wa.me/995599426782</a>
+            <div class="dir-actions">
+              <button type="button" class="copy-btn" data-copy="https://wa.me/995599426782">Copy URL</button>
+            </div>
+          </div>
+
+          <div class="dir-item">
+            <small>MAIN ECOSYSTEM HUB</small>
+            <strong>International Cooperation Hub 2.1</strong>
+            <a href="https://mediterraneanco-sketch.github.io/my_ecosistem/" target="_blank" rel="noopener noreferrer" class="dir-url">https://mediterraneanco-sketch.github.io/my_ecosistem/</a>
+            <div class="dir-actions">
+              <button type="button" class="copy-btn" data-copy="https://mediterraneanco-sketch.github.io/my_ecosistem/">Copy URL</button>
+            </div>
+          </div>
+
+          <div class="dir-item">
+            <small>BUSINESS INTELLIGENCE</small>
+            <strong>Africa Forward Insights</strong>
+            <a href="https://www.linkedin.com/company/africa-forward-insights" target="_blank" rel="noopener noreferrer" class="dir-url">https://www.linkedin.com/company/africa-forward-insights</a>
+            <div class="dir-actions">
+              <button type="button" class="copy-btn" data-copy="https://www.linkedin.com/company/africa-forward-insights">Copy URL</button>
+            </div>
+          </div>
+
+          <div class="dir-item">
+            <small>HOSPITALITY &amp; DEVELOPMENT</small>
+            <strong>Two Roots Natakhtari</strong>
+            <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener noreferrer" class="dir-url">https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/</a>
+            <div class="dir-actions">
+              <button type="button" class="copy-btn" data-copy="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/">Copy URL</button>
+            </div>
+          </div>
+
+          <div class="dir-item">
+            <small>DESTINATION CONCEPT</small>
+            <strong>Chargali Legacy</strong>
+            <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="dir-url">https://chargali-legacy.blogspot.com/?m=1</a>
+            <div class="dir-actions">
+              <button type="button" class="copy-btn" data-copy="https://chargali-legacy.blogspot.com/?m=1">Copy URL</button>
+            </div>
+          </div>
+
+          <div class="dir-item">
+            <small>INBOUND TOURISM</small>
+            <strong>Travel Two Roots Georgia</strong>
+            <a href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer" class="dir-url">https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/</a>
+            <div class="dir-actions">
+              <button type="button" class="copy-btn" data-copy="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/">Copy URL</button>
+            </div>
+          </div>
+
+          <div class="dir-item">
+            <small>FRESH PRODUCE EXPORT</small>
+            <strong>Kenya RiftBloom Exports</strong>
+            <a href="https://kenyariftbloomexports.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="dir-url">https://kenyariftbloomexports.blogspot.com/?m=1</a>
+            <div class="dir-actions">
+              <button type="button" class="copy-btn" data-copy="https://kenyariftbloomexports.blogspot.com/?m=1">Copy URL</button>
+            </div>
+          </div>
+
+          <div class="dir-item">
+            <small>SPECIALTY COFFEE</small>
+            <strong>Nandi Crest Coffee</strong>
+            <a href="https://nandicrestcoffee.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="dir-url">https://nandicrestcoffee.blogspot.com/?m=1</a>
+            <div class="dir-actions">
+              <button type="button" class="copy-btn" data-copy="https://nandicrestcoffee.blogspot.com/?m=1">Copy URL</button>
+            </div>
+          </div>
+
+          <div class="dir-item">
+            <small>EAST AFRICA TRAVEL PARTNER</small>
+            <strong>Great Times Tours &amp; Travel</strong>
+            <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer" class="dir-url">https://greattimestravel.co.ke/</a>
+            <div class="dir-actions">
+              <button type="button" class="copy-btn" data-copy="https://greattimestravel.co.ke/">Copy URL</button>
+            </div>
+          </div>
+
+          <div class="dir-item">
+            <small>LITERATURE · GEORGIAN / ENGLISH</small>
+            <strong>Host &amp; Guest</strong>
+            <a href="https://stumar-maspinzeli21.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="dir-url">https://stumar-maspinzeli21.blogspot.com/?m=1</a>
+            <div class="dir-actions">
+              <button type="button" class="copy-btn" data-copy="https://stumar-maspinzeli21.blogspot.com/?m=1">Copy URL</button>
+            </div>
+          </div>
+
+          <div class="dir-item">
+            <small>LITERATURE · ENGLISH EDITION</small>
+            <strong>The Fawn's Tale (English)</strong>
+            <a href="https://the-fawns-tale.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="dir-url">https://the-fawns-tale.blogspot.com/?m=1</a>
+            <div class="dir-actions">
+              <button type="button" class="copy-btn" data-copy="https://the-fawns-tale.blogspot.com/?m=1">Copy URL</button>
+            </div>
+          </div>
+
+          <div class="dir-item">
+            <small>LITERATURE · ARABIC &amp; MULTILINGUAL</small>
+            <strong>The Fawn's Tale (AR) &amp; Khmelitsipeli</strong>
+            <a href="https://uyun-alghazal.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="dir-url">https://uyun-alghazal.blogspot.com/?m=1</a>
+            <a href="https://mediterraneanco-sketch.github.io/Khmelitsipeli/" target="_blank" rel="noopener noreferrer" class="dir-url">https://mediterraneanco-sketch.github.io/Khmelitsipeli/</a>
+            <div class="dir-actions">
+              <button type="button" class="copy-btn" data-copy="https://uyun-alghazal.blogspot.com/?m=1">Copy AR</button>
+              <button type="button" class="copy-btn" data-copy="https://mediterraneanco-sketch.github.io/Khmelitsipeli/">Copy Khmelitsipeli</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Governance & Status Disclaimers -->
+    <section class="notice-sec">
+      <div class="container notice-grid">
+        <div class="notice-box">
+          <h4 data-i="gov1Title">Platform Overview &amp; Independence</h4>
+          <p data-i="gov1Text">Inclusion in the directory indicates that an initiative is presented within the ecosystem; it does not, by itself, imply common ownership, legal affiliation, formal representation, endorsement or an existing contractual partnership.</p>
+        </div>
+        <div class="notice-box">
+          <h4 data-i="gov2Title">Project Status &amp; Due Diligence</h4>
+          <p data-i="gov2Text">Project-status labels are editorial indicators describing the presentation stage of an initiative. They are not legal classifications, certifications or investment guarantees. Each proposed cooperation is subject to separate discussion and due diligence.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>VAKHTANG IMERLISHVILI</strong> · International Cooperation &amp; Ecosystem Hub 2.1
+      </div>
+      <div class="footer-links">
+        <a href="#portfolio" data-i="navPortfolio">Portfolio</a>
+        <a href="#cooperation" data-i="navCoop">Cooperation</a>
+        <a href="#directory" data-i="navDirectory">Verified Links</a>
+        <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">Copied to clipboard</div>
+
+  <script>
+    const translations = {
+      en: {
+        brandSub: "International Cooperation & Ecosystem Hub 2.1",
+        navOverview: "Overview",
+        navPortfolio: "Portfolio",
+        navCoop: "Cooperation",
+        navDirectory: "Verified Links",
+        heroEyebrow: "GEORGIA · EAST AFRICA · ARAB WORLD · INTERNATIONAL NETWORKS",
+        heroTitle: "Connecting <em>Regions</em>, Partnerships &amp; Possibilities.",
+        heroDesc: "An independent, multilingual platform presenting a portfolio of business, tourism, trade, analytical, cultural and literary initiatives — designed to make cross-regional cooperation clear and accessible for potential partners.",
+        heroBtnPrimary: "Select Cooperation Area →",
+        heroBtnSecondary: "Explore Project Portfolio",
+        panelTitle: "ECOSYSTEM GEOGRAPHIC FOCUS",
+        geo1Title: "Georgia (Caucasus Hub)",
+        geo1Sub: "Hospitality redevelopment, mountain tourism & literary heritage",
+        geo2Title: "East Africa (Kenya & Regional Network)",
+        geo2Sub: "Fresh produce & coffee export, business intelligence & travel networks",
+        geo3Title: "Arab World & International Partners",
+        geo3Sub: "Cross-border trade connections, Arabic literary editions & institutional dialogue",
+        stat1Label: "Ecosystem Initiatives",
+        stat1Sub: "Tourism, Trade, Insights & Literature",
+        stat2Label: "Cooperation Areas",
+        stat2Sub: "Structured partner intake channels",
+        stat3Label: "Supported Languages",
+        stat3Sub: "English, Georgian, Arabic (RTL) & Russian",
+        stat4Label: "Connected Regions",
+        stat4Sub: "Georgia · East Africa · Arab World",
+        portEyebrow: "PROJECT PORTFOLIO",
+        portTitle: "Initiatives & Public Platforms",
+        portDesc: "Filter initiatives by sector and inspect their verified public pages. Inclusion in the directory indicates presentation within the ecosystem and serves as a first point of contact.",
+        filterAll: "All Initiatives (10)",
+        filterTourism: "Tourism & Hospitality",
+        filterTrade: "Trade, Export & Insights",
+        filterCulture: "Culture & Literature",
+        catTourism: "TOURISM & HOSPITALITY",
+        catTrade: "TRADE & EXPORT",
+        catInsights: "BUSINESS INTELLIGENCE",
+        catCulture: "CULTURE & LITERATURE",
+        statusDev: "In Development",
+        statusConcept: "Concept Stage",
+        statusActive: "Active Platform",
+        statusLit: "Literary Edition",
+        visitBtn: "Open Public Page ↗",
+        descNatakhtari: "Hospitality and commercial-site redevelopment in Natakhtari, combining a café, a six-room guesthouse and retail space. Partnership and investment enquiries are welcome.",
+        descChargali: "A place-based concept connecting mountain tourism, wellness, local identity and the landscape of Pshavi.",
+        descTravel: "A tourism platform presenting Georgia and connecting inbound travel experiences with international routes and partners.",
+        descRiftbloom: "A Kenyan fresh-produce export initiative featuring avocados, roses and fresh culinary herbs for international markets.",
+        descNandi: "A Kenyan high-altitude Arabica coffee initiative highlighting single-origin coffee, sourcing and international trade connections.",
+        descAfi: "Independent analysis and editorial insights on African business, trade, logistics, tourism and investment.",
+        descHost: "A literary project presenting Georgian writing and the dialogue between host, guest, identity and human dignity.",
+        descFawnEn: "An English literary adaptation inspired by Vazha-Pshavela, introducing Georgian humanist thought to wider audiences.",
+        descFawnAr: "The Arabic-language edition of the literary adaptation inspired by Vazha-Pshavela.",
+        descKhmel: "A multilingual narrative adaptation of Vazha-Pshavela’s story “The Dry Beech”, presented as part of the Chargali Legacy literary project.",
+        partnerKicker: "STRATEGIC TRAVEL-NETWORK PARTNER · EAST AFRICA",
+        partnerDesc: "Presented on the platform as a strategic partner within the East African travel network. Listing identifies a cooperation connection and does not imply exclusivity or legal agency beyond separately agreed arrangements.",
+        partnerBtn: "Visit greattimestravel.co.ke ↗",
+        coopEyebrow: "AREAS OF COOPERATION",
+        coopTitle: "Select Your Area of Partnership",
+        coopDesc: "Choose one of the five cooperation areas below. Your selection automatically updates the partner enquiry form and prepares a direct WhatsApp message for review and sending.",
+        selectedTag: "Selected",
+        area1Title: "Business Partnerships",
+        area1Desc: "Commercial connections, representation enquiries and joint initiatives.",
+        area2Title: "Tourism Cooperation",
+        area2Desc: "Destination partnerships, travel routes and visitor services.",
+        area3Title: "Cultural Projects",
+        area3Desc: "Intercultural dialogue, literary initiatives and creative exchange.",
+        area4Title: "Trade & Export",
+        area4Desc: "Market connections, sourcing and export cooperation.",
+        area5Title: "Institutional Cooperation",
+        area5Desc: "Dialogue with associations, institutions and public-sector organisations.",
+        formEyebrow: "DIRECT PARTNER INTAKE",
+        formTitle: "Initiate Cooperation Dialogue",
+        formSubtitle: "Complete the fields to format your structured partnership inquiry. Submitting opens WhatsApp directly so you can review and send your message.",
+        activeAreaLabel: "Active Sector:",
+        lblName: "Full Name / Representative",
+        lblOrg: "Company / Organisation",
+        lblRegion: "Country / Region",
+        lblSector: "Selected Cooperation Area",
+        lblProject: "Specific Initiative of Interest (Optional)",
+        lblMessage: "Partnership Proposal / Inquiry Details",
+        privacyNote: "Privacy & Technical Note: This form does not submit data to a website server or store entries in a database. Your entered details are formatted into a WhatsApp link (https://wa.me/995599426782) for you to review and send directly.",
+        submitBtn: "Prepare & Open in WhatsApp (+995 599 426 782) ↗",
+        dirEyebrow: "VERIFIED ECOSYSTEM DIRECTORY",
+        dirTitle: "Official Links & Direct Contact Channels",
+        dirDesc: "Verify exact URLs before initiating communication or reviewing public initiative profiles.",
+        gov1Title: "Platform Overview & Independence",
+        gov1Text: "Inclusion in the directory indicates that an initiative is presented within the ecosystem; it does not, by itself, imply common ownership, legal affiliation, formal representation, endorsement or an existing contractual partnership.",
+        gov2Title: "Project Status & Due Diligence",
+        gov2Text: "Project-status labels are editorial indicators describing the presentation stage of an initiative. They are not legal classifications, certifications or investment guarantees. Each proposed cooperation is subject to separate discussion and due diligence."
+      },
+      ka: {
+        brandSub: "საერთაშორისო თანამშრომლობისა და ეკოსისტემის ჰაბი 2.1",
+        navOverview: "მიმოხილვა",
+        navPortfolio: "პორტფელი",
+        navCoop: "თანამშრომლობა",
+        navDirectory: "ბმულები",
+        heroEyebrow: "საქართველო · აღმოსავლეთ აფრიკა · არაბული სამყარო · საერთაშორისო ქსელები",
+        heroTitle: "ვაკავშირებთ <em>რეგიონებს</em>, პარტნიორებსა და შესაძლებლობებს.",
+        heroDesc: "დამოუკიდებელი, მრავალენოვანი პლატფორმა, რომელიც აერთიანებს ბიზნესის, ტურიზმის, ვაჭრობის, ანალიტიკის, კულტურისა და ლიტერატურის ინიციატივებს — პოტენციურ პარტნიორებთან მკაფიო პირველადი კომუნიკაციისთვის.",
+        heroBtnPrimary: "აირჩიეთ თანამშრომლობის სფერო →",
+        heroBtnSecondary: "პროექტების პორტფელი",
+        panelTitle: "პლატფორმის გეოგრაფიული ფოკუსი",
+        geo1Title: "საქართველო (კავკასიის ჰაბი)",
+        geo1Sub: "სტუმარმასპინძლობის დეველოპმენტი, სამთო ტურიზმი და ლიტერატურული მემკვიდრეობა",
+        geo2Title: "აღმოსავლეთ აფრიკა (კენია და რეგიონული ქსელი)",
+        geo2Sub: "სასოფლო-სამეურნეო ექსპორტი, ყავა, ბიზნესანალიტიკა და ტურისტული ქსელი",
+        geo3Title: "არაბული სამყარო და საერთაშორისო პარტნიორები",
+        geo3Sub: "სავაჭრო კავშირები, არაბულენოვანი გამოცემები და ინსტიტუციური დიალოგი",
+        stat1Label: "ინიციატივა პორტფელში",
+        stat1Sub: "ტურიზმი, ვაჭრობა, ანალიტიკა და ლიტერატურა",
+        stat2Label: "თანამშრომლობის სფერო",
+        stat2Sub: "სტრუქტურირებული საპარტნიორო არხები",
+        stat3Label: "მხარდაჭერილი ენა",
+        stat3Sub: "ინგლისური, ქართული, არაბული (RTL) და რუსული",
+        stat4Label: "დაკავშირებული რეგიონი",
+        stat4Sub: "საქართველო · აღმოსავლეთ აფრიკა · არაბული სამყარო",
+        portEyebrow: "პროექტების პორტფელი",
+        portTitle: "ინიციატივები და საჯარო პლატფორმები",
+        portDesc: "გაფილტრეთ ინიციატივები სექტორების მიხედვით და გადადით მათ ოფიციალურ გვერდებზე. კატალოგში არსებობა წარმოადგენს ეკოსისტემის ფარგლებში პრეზენტაციას და პირველადი კონტაქტის წერტილს.",
+        filterAll: "ყველა ინიციატივა (10)",
+        filterTourism: "ტურიზმი და სტუმარმასპინძლობა",
+        filterTrade: "ვაჭრობა, ექსპორტი და ანალიტიკა",
+        filterCulture: "კულტურა და ლიტერატურა",
+        catTourism: "ტურიზმი და სტუმარმასპინძლობა",
+        catTrade: "ვაჭრობა და ექსპორტი",
+        catInsights: "ბიზნესანალიტიკა",
+        catCulture: "კულტურა და ლიტერატურა",
+        statusDev: "განვითარების ეტაპზე",
+        statusConcept: "კონცეფციის ეტაპი",
+        statusActive: "აქტიური პლატფორმა",
+        statusLit: "ლიტერატურული გამოცემა",
+        visitBtn: "გვერდის გახსნა ↗",
+        descNatakhtari: "ნატახტარში სტუმარმასპინძლობისა და კომერციული სივრცის განახლების პროექტი, რომელიც აერთიანებს კაფეს, ექვსნომრიან სასტუმროსა და სავაჭრო ფართს. განიხილება პარტნიორობისა და ინვესტიციის შეთავაზებები.",
+        descChargali: "ადგილმდებარეობაზე დაფუძნებული კონცეფცია, რომელიც აერთიანებს სამთო ტურიზმს, გამაჯანსაღებელ მიმართულებას, ადგილობრივ იდენტობასა და ფშავის ლანდშაფტს.",
+        descTravel: "ტურისტული პლატფორმა, რომელიც საქართველოს წარმოაჩენს და შემომყვან ტურისტულ გამოცდილებებს საერთაშორისო მარშრუტებსა და პარტნიორებს უკავშირებს.",
+        descRiftbloom: "კენიაში დაფუძნებული ახალი სასოფლო-სამეურნეო პროდუქციის საექსპორტო ინიციატივა: ავოკადო, ვარდები და ახალი კულინარიული ბალახები საერთაშორისო ბაზრებისთვის.",
+        descNandi: "კენიური მაღალმთიანი არაბიკას ყავის ინიციატივა, რომელიც წარმოაჩენს ერთწარმოშობის ყავას, მომარაგებასა და საერთაშორისო სავაჭრო კავშირებს.",
+        descAfi: "დამოუკიდებელი ანალიტიკური პლატფორმა აფრიკის ბიზნესის, ვაჭრობის, ლოგისტიკის, ტურიზმისა და ინვესტიციების შესახებ.",
+        descHost: "ლიტერატურული პროექტი, რომელიც ქართულ მწერლობას, მასპინძლისა და სტუმრის ურთიერთობას, იდენტობასა და ადამიანურ ღირსებას წარმოაჩენს.",
+        descFawnEn: "ვაჟა-ფშაველას შემოქმედებით შთაგონებული ინგლისურენოვანი ლიტერატურული ადაპტაცია, რომელიც ქართულ ჰუმანისტურ აზრს საერთაშორისო აუდიტორიას აცნობს.",
+        descFawnAr: "ლიტერატურული ადაპტაციის არაბულენოვანი გამოცემა.",
+        descKhmel: "ვაჟა-ფშაველას მოთხრობის „ხმელი წიფელი“ მრავალენოვანი ნარატიული ადაპტაცია, წარმოდგენილი Chargali Legacy-ის ლიტერატურული პროექტის ფარგლებში.",
+        partnerKicker: "სტრატეგიული ტურისტული ქსელის პარტნიორი · აღმოსავლეთ აფრიკა",
+        partnerDesc: "წარმოდგენილია როგორც აღმოსავლეთ აფრიკის ტურისტული ქსელის სტრატეგიული პარტნიორი. მითითება ასახავს თანამშრომლობით კავშირს და არ გულისხმობს ექსკლუზიურობას ან იურიდიულ სააგენტო ურთიერთობას ცალკე შეთანხმების გარეშე.",
+        partnerBtn: "გადასვლა greattimestravel.co.ke ↗",
+        coopEyebrow: "თანამშრომლობის მიმართულებები",
+        coopTitle: "აირჩიეთ პარტნიორობის სფერო",
+        coopDesc: "მონიშნეთ ხუთი მიმართულებიდან ერთ-ერთი. თქვენი არჩევანი ავტომატურად აისახება განაცხადის ფორმაში და მოამზადებს პირდაპირ WhatsApp შეტყობინებას.",
+        selectedTag: "არჩეულია",
+        area1Title: "ბიზნესპარტნიორობა",
+        area1Desc: "კომერციული კავშირები, წარმომადგენლობის საკითხები და ერთობლივი ინიციატივები.",
+        area2Title: "ტურიზმის სფეროში თანამშრომლობა",
+        area2Desc: "ტურისტული მიმართულებების პარტნიორობა, მარშრუტები და ვიზიტორთა მომსახურება.",
+        area3Title: "კულტურული პროექტები",
+        area3Desc: "კულტურათაშორისი დიალოგი, ლიტერატურული ინიციატივები და შემოქმედებითი გაცვლა.",
+        area4Title: "ვაჭრობა და ექსპორტი",
+        area4Desc: "ბაზრებთან კავშირები, მომარაგება და საექსპორტო თანამშრომლობა.",
+        area5Title: "ინსტიტუციური თანამშრომლობა",
+        area5Desc: "დიალოგი ასოციაციებთან, დაწესებულებებსა და საჯარო სექტორის ორგანიზაციებთან.",
+        formEyebrow: "პირდაპირი საპარტნიორო განაცხადი",
+        formTitle: "თანამშრომლობის დიალოგის დაწყება",
+        formSubtitle: "შეავსეთ ველები სტრუქტურირებული შეთავაზების მოსამზადებლად. გაგზავნის ღილაკი გახსნის WhatsApp-ს, სადაც თავად გადახედავთ და დაადასტურებთ ტექსტს.",
+        activeAreaLabel: "არჩეული სფერო:",
+        lblName: "სახელი, გვარი / წარმომადგენელი",
+        lblOrg: "კომპანია / ორგანიზაცია",
+        lblRegion: "ქვეყანა / რეგიონი",
+        lblSector: "თანამშრომლობის სფერო",
+        lblProject: "კონკრეტული ინიციატივა (არასავალდებულო)",
+        lblMessage: "შეთავაზების დეტალები / თანამშრომლობის ფორმატი",
+        privacyNote: "კონფიდენციალურობა: ფორმა მონაცემებს ვებგვერდის სერვერზე არ აგზავნის და ბაზაში არ ინახავს. შეყვანილი ინფორმაცია თავსდება WhatsApp ბმულში (https://wa.me/995599426782) და გაგზავნას თავად ადასტურებთ.",
+        submitBtn: "მომზადება და გახსნა WhatsApp-ში (+995 599 426 782) ↗",
+        dirEyebrow: "ვერიფიცირებული ბმულების კატალოგი",
+        dirTitle: "ოფიციალური მისამართები და საკონტაქტო არხები",
+        dirDesc: "კომუნიკაციის დაწყებამდე გადაამოწმეთ ზუსტი ოფიციალური URL ბმულები.",
+        gov1Title: "პლატფორმის მიმოხილვა და დამოუკიდებლობა",
+        gov1Text: "პროექტის კატალოგში არსებობა ნიშნავს, რომ ინიციატივა წარმოდგენილია ეკოსისტემის ფარგლებში; ეს თავისთავად არ ადასტურებს საერთო საკუთრებას, იურიდიულ კავშირს, ოფიციალურ წარმომადგენლობას ან ხელშეკრულებით გაფორმებულ პარტნიორობას.",
+        gov2Title: "პროექტების სტატუსი და შემოწმება",
+        gov2Text: "ვებგვერდზე მითითებული სტატუსები სარედაქციო საორიენტაციო ნიშნებია და არ წარმოადგენს იურიდიულ კლასიფიკაციას ან საინვესტიციო გარანტიას. თითოეული შეთავაზება ცალკე განხილვასა და სათანადო შემოწმებას საჭიროებს."
+      },
+      ar: {
+        brandSub: "منصة التعاون الدولي والمنظومة المتكاملة 2.1",
+        navOverview: "نظرة عامة",
+        navPortfolio: "المشاريع",
+        navCoop: "مجالات التعاون",
+        navDirectory: "الروابط الرسمية",
+        heroEyebrow: "جورجيا · شرق أفريقيا · العالم العربي · شبكات الشراكة الدولية",
+        heroTitle: "نربط <em>المناطق</em> والشراكات والفرص الواعدة.",
+        heroDesc: "منصة مستقلة متعددة اللغات تعرض مجموعة من المبادرات في مجالات الأعمال والسياحة والتجارة والتحليل والثقافة والأدب — لتسهيل التعاون بين المناطق والتواصل الأولي مع الشركاء المحتملين.",
+        heroBtnPrimary: "اختر مجال التعاون ←",
+        heroBtnSecondary: "استكشف محفظة المشاريع",
+        panelTitle: "النطاق الجغرافي للمنظومة",
+        geo1Title: "جورجيا (مركز القوقاز)",
+        geo1Sub: "تطوير الضيافة والسياحة الجبلية والتراث الأدبي",
+        geo2Title: "شرق أفريقيا (كينيا والشبكة الإقليمية)",
+        geo2Sub: "تصدير المنتجات الطازجة والقهوة وتحليلات الأعمال وشبكات السفر",
+        geo3Title: "العالم العربي والشركاء الدوليون",
+        geo3Sub: "الروابط التجارية العابرة للحدود والإصدارات الأدبية العربية والحوار المؤسسي",
+        stat1Label: "مبادرات المنظومة",
+        stat1Sub: "السياحة والتجارة والتحليل والأدب",
+        stat2Label: "مجالات التعاون",
+        stat2Sub: "قنوات منظمة لاستقبال الشركاء",
+        stat3Label: "اللغات المدعومة",
+        stat3Sub: "الإنجليزية والجورجية والعربية والروسية",
+        stat4Label: "المناطق المترابطة",
+        stat4Sub: "جورجيا · شرق أفريقيا · العالم العربي",
+        portEyebrow: "محفظة المشاريع",
+        portTitle: "المبادرات والمنصات العامة",
+        portDesc: "تصفية المبادرات حسب القطاع وزيارة صفحاتها الرسمية الموثقة. إدراج المبادرة في الدليل يمثل نقطة اتصال أولى ضمن المنظومة.",
+        filterAll: "جميع المبادرات (10)",
+        filterTourism: "السياحة والضيافة",
+        filterTrade: "التجارة والتصدير والتحليلات",
+        filterCulture: "الثقافة والأدب",
+        catTourism: "السياحة والضيافة",
+        catTrade: "التجارة والتصدير",
+        catInsights: "تحليلات الأعمال",
+        catCulture: "الثقافة والأدب",
+        statusDev: "قيد التطوير",
+        statusConcept: "مرحلة المفهوم",
+        statusActive: "منصة نشطة",
+        statusLit: "إصدار أدبي",
+        visitBtn: "زيارة الصفحة الرسمية ↗",
+        descNatakhtari: "مشروع لتطوير موقع للضيافة والتجارة في ناتاختاري، يضم مقهى ودار ضيافة من ست غرف ومساحة تجارية. تُرحب المبادرة باستفسارات الشراكة والاستثمار.",
+        descChargali: "مفهوم تنموي قائم على المكان يربط السياحة الجبلية والاستجمام والهوية المحلية ومشهد إقليم بشافي.",
+        descTravel: "منصة سياحية تعرض جورجيا وتربط تجارب السفر الوافد بالمسارات والشركاء الدوليين.",
+        descRiftbloom: "مبادرة كينية لتصدير المنتجات الزراعية الطازجة، بما في ذلك الأفوكادو والورود والأعشاب الطهوية إلى الأسواق الدولية.",
+        descNandi: "مبادرة للقهوة الكينية من نوع أرابيكا المزروعة في المرتفعات، تبرز القهوة أحادية المنشأ والتوريد والروابط التجارية الدولية.",
+        descAfi: "منصة مستقلة للتحليلات والرؤى حول الأعمال والتجارة والخدمات اللوجستية والسياحة والاستثمار في أفريقيا.",
+        descHost: "مشروع أدبي يعرض الكتابة الجورجية والحوار بين المضيف والضيف والهوية والكرامة الإنسانية.",
+        descFawnEn: "صياغة أدبية باللغة الإنجليزية مستوحاة من أعمال فازها-بشافِيلا، وتقدم الفكر الإنساني الجورجي لجمهور دولي.",
+        descFawnAr: "النسخة العربية من هذا العمل الأدبي المستوحى من فازها-بشافِيلا.",
+        descKhmel: "صياغة سردية متعددة اللغات لقصة فازها-بشافِيلا «الزان الجاف»، ضمن المشروع الأدبي Chargali Legacy.",
+        partnerKicker: "الشريك الاستراتيجي لشبكة السفر · شرق أفريقيا",
+        partnerDesc: "تُعرض شركة Great Times Tours & Travel كشريك استراتيجي ضمن شبكة السفر في شرق أفريقيا. يشير الإدراج إلى صلة تعاون ولا يعني الحصرية أو الوكالة القانونية.",
+        partnerBtn: "زيارة greattimestravel.co.ke ↗",
+        coopEyebrow: "مجالات التعاون",
+        coopTitle: "اختر مجال الشراكة المناسب",
+        coopDesc: "حدد أحد مجالات التعاون الخمسة أدناه. سيقوم اختيارك بتحديث نموذج الاستفسار تلقائياً وإعداد رسالة واتساب مباشرة للمراجعة والإرسال.",
+        selectedTag: "محدد",
+        area1Title: "شراكات الأعمال",
+        area1Desc: "الروابط التجارية والاستفسارات المتعلقة بالتمثيل والمبادرات المشتركة.",
+        area2Title: "التعاون السياحي",
+        area2Desc: "شراكات الوجهات ومسارات السفر وخدمات الزوار.",
+        area3Title: "المشاريع الثقافية",
+        area3Desc: "الحوار بين الثقافات والمبادرات الأدبية والتبادل الإبداعي.",
+        area4Title: "التجارة والتصدير",
+        area4Desc: "الروابط مع الأسواق والتوريد والتعاون في التصدير.",
+        area5Title: "التعاون المؤسسي",
+        area5Desc: "الحوار مع الجمعيات والمؤسسات ومنظمات القطاع العام.",
+        formEyebrow: "نموذج التواصل المباشر",
+        formTitle: "ابدأ حوار الشراكة",
+        formSubtitle: "أكمل الحقول لصياغة استفسارك. عند الإرسال سيتم فتح تطبيق واتساب مباشرة لمراجعة الرسالة وإرسالها.",
+        activeAreaLabel: "المجال المختار:",
+        lblName: "الاسم الكامل / الممثل",
+        lblOrg: "الشركة / المؤسسة",
+        lblRegion: "الدولة / المنطقة",
+        lblSector: "مجال التعاون المختار",
+        lblProject: "المبادرة المحددة (اختياري)",
+        lblMessage: "تفاصيل مقترح الشراكة",
+        privacyNote: "ملاحظة الخصوصية: لا يرسل النموذج البيانات إلى خادم الموقع ولا يخزنها في قاعدة بيانات. تُدرج المعلومات في رابط رسالة واتساب (https://wa.me/995599426782) لتأكيد إرسالها بنفسك.",
+        submitBtn: "إعداد الرسالة وفتح واتساب (+995 599 426 782) ↗",
+        dirEyebrow: "دليل الروابط الموثقة",
+        dirTitle: "العناوين الرسمية وقنوات الاتصال",
+        dirDesc: "يرجى التحقق من الروابط الرسمية الدقيقة قبل بدء التواصل.",
+        gov1Title: "نظرة عامة واستقلالية المنصة",
+        gov1Text: "إن إدراج مبادرة في الدليل يعني عرضها ضمن المنظومة، ولا يعني تلقائياً وجود ملكية مشتركة أو ارتباط قانوني أو تمثيل رسمي أو شراكة تعاقدية قائمة.",
+        gov2Title: "حالات المشاريع والفحص النافي للجهالة",
+        gov2Text: "حالات المشاريع المعروضة هي مؤشرات تحريرية توضح مرحلة عرض المبادرة وليست ضمانات استثمارية. يخضع كل اقتراح تعاون للمناقشة والفحص بشكل مستقل."
+      },
+      ru: {
+        brandSub: "Платформа международного сотрудничества и экосистемы 2.1",
+        navOverview: "Обзор",
+        navPortfolio: "Портфель",
+        navCoop: "Сотрудничество",
+        navDirectory: "Ссылки",
+        heroEyebrow: "ГРУЗИЯ · ВОСТОЧНАЯ АФРИКА · АРАБСКИЙ МИР · МЕЖДУНАРОДНЫЕ СЕТИ",
+        heroTitle: "Объединяем <em>регионы</em>, партнёрства и возможности.",
+        heroDesc: "Независимая многоязычная платформа, представляющая инициативы в сферах бизнеса, туризма, торговли, аналитики, культуры и литературы для прозрачного первичного контакта с партнёрами.",
+        heroBtnPrimary: "Выбрать сферу сотрудничества →",
+        heroBtnSecondary: "Портфель проектов",
+        panelTitle: "ГЕОГРАФИЧЕСКИЙ ФОКУС ЭКОСИСТЕМЫ",
+        geo1Title: "Грузия (Кавказский хаб)",
+        geo1Sub: "Развитие гостеприимства, горный туризм и литературное наследие",
+        geo2Title: "Восточная Африка (Кения и региональная сеть)",
+        geo2Sub: "Экспорт сельхозпродукции и кофе, бизнес-аналитика и туристические сети",
+        geo3Title: "Арабский мир и международные партнёры",
+        geo3Sub: "Трансграничная торговля, арабские литературные издания и институциональный диалог",
+        stat1Label: "Инициатив в портфеле",
+        stat1Sub: "Туризм, торговля, аналитика и литература",
+        stat2Label: "Направлений сотрудничества",
+        stat2Sub: "Структурированные каналы для партнёров",
+        stat3Label: "Языка интерфейса",
+        stat3Sub: "Английский, грузинский, арабский (RTL) и русский",
+        stat4Label: "Связанных региона",
+        stat4Sub: "Грузия · Восточная Африка · Арабский мир",
+        portEyebrow: "ПОРТФЕЛЬ ПРОЕКТОВ",
+        portTitle: "Инициативы и публичные платформы",
+        portDesc: "Фильтруйте инициативы по направлениям и переходите на их официальные страницы. Размещение в каталоге служит точкой первичного контакта в рамках экосистемы.",
+        filterAll: "Все инициативы (10)",
+        filterTourism: "Туризм и гостеприимство",
+        filterTrade: "Торговля, экспорт и аналитика",
+        filterCulture: "Культура и литература",
+        catTourism: "ТУРИЗМ И ГОСТЕПРИИМСТВО",
+        catTrade: "ТОРГОВЛЯ И ЭКСПОРТ",
+        catInsights: "БИЗНЕС-АНАЛИТИКА",
+        catCulture: "КУЛЬТУРА И ЛИТЕРАТУРА",
+        statusDev: "В разработке",
+        statusConcept: "Стадия концепции",
+        statusActive: "Активная платформа",
+        statusLit: "Литературное издание",
+        visitBtn: "Открыть страницу ↗",
+        descNatakhtari: "Проект развития объекта гостеприимства и коммерческой недвижимости в Натахтари: кафе, гостевой дом на шесть номеров и торговое помещение. Рассматриваются предложения о партнёрстве и инвестициях.",
+        descChargali: "Территориальная концепция, объединяющая горный туризм, оздоровление, местную идентичность и ландшафт Пшави.",
+        descTravel: "Туристическая платформа, представляющая Грузию и связывающая въездные туристические маршруты с международными партнёрами.",
+        descRiftbloom: "Кенийская экспортная инициатива в сфере свежей сельскохозяйственной продукции: авокадо, розы и свежие кулинарные травы для международных рынков.",
+        descNandi: "Инициатива по продвижению кенийского высокогорного кофе арабика, включая кофе одного происхождения, закупки и международные торговые связи.",
+        descAfi: "Независимая аналитическая платформа об африканском бизнесе, торговле, логистике, туризме и инвестициях.",
+        descHost: "Литературный проект, представляющий грузинскую литературу и диалог между хозяином и гостем, идентичность и человеческое достоинство.",
+        descFawnEn: "Литературная адаптация на английском языке по мотивам произведений Важи-Пшавелы, знакомящая международную аудиторию с грузинской гуманистической мыслью.",
+        descFawnAr: "Арабоязычное издание литературной адаптации по мотивам произведений Важи-Пшавелы.",
+        descKhmel: "Многоязычная повествовательная адаптация рассказа Важи-Пшавелы «Сухой бук», представленная в рамках литературного проекта Chargali Legacy.",
+        partnerKicker: "СТРАТЕГИЧЕСКИЙ ПАРТНЁР ТУРИСТИЧЕСКОЙ СЕТИ · ВОСТОЧНАЯ АФРИКА",
+        partnerDesc: "Компания Great Times Tours & Travel представлена как стратегический партнёр туристической сети в Восточной Африке. Указание отражает сотрудничество и не означает эксклюзивности или юридического агентирования.",
+        partnerBtn: "Перейти на greattimestravel.co.ke ↗",
+        coopEyebrow: "НАПРАВЛЕНИЯ СОТРУДНИЧЕСТВА",
+        coopTitle: "Выберите сферу партнёрства",
+        coopDesc: "Выберите одно из пяти направлений ниже. Ваш выбор автоматически обновит форму запроса и подготовит прямое сообщение для отправки в WhatsApp.",
+        selectedTag: "Выбрано",
+        area1Title: "Деловое партнёрство",
+        area1Desc: "Коммерческие связи, запросы о представительстве и совместные инициативы.",
+        area2Title: "Сотрудничество в туризме",
+        area2Desc: "Партнёрства туристических направлений, маршруты и услуги для путешественников.",
+        area3Title: "Культурные проекты",
+        area3Desc: "Межкультурный диалог, литературные инициативы и творческий обмен.",
+        area4Title: "Торговля и экспорт",
+        area4Desc: "Связи с рынками, закупки и экспортное сотрудничество.",
+        area5Title: "Институциональное сотрудничество",
+        area5Desc: "Диалог с ассоциациями, учреждениями и организациями государственного сектора.",
+        formEyebrow: "ПРЯМОЙ ЗАПРОС ПАРТНЁРА",
+        formTitle: "Начать диалог о сотрудничестве",
+        formSubtitle: "Заполните поля для формирования структурированного обращения. При отправке откроется WhatsApp для проверки и подтверждения текста.",
+        activeAreaLabel: "Выбранная сфера:",
+        lblName: "Имя и фамилия / Представитель",
+        lblOrg: "Компания / Организация",
+        lblRegion: "Страна / Регион",
+        lblSector: "Направление сотрудничества",
+        lblProject: "Конкретная инициатива (необязательно)",
+        lblMessage: "Детали предложения о сотрудничестве",
+        privacyNote: "Примечание о конфиденциальности: форма не отправляет данные на сервер сайта и не сохраняет их в базе данных. Введённая информация формирует ссылку WhatsApp (https://wa.me/995599426782) для самостоятельной отправки.",
+        submitBtn: "Подготовить и открыть в WhatsApp (+995 599 426 782) ↗",
+        dirEyebrow: "КАТАЛОГ ПРОВЕРЕННЫХ ССЫЛОК",
+        dirTitle: "Официальные адреса и каналы связи",
+        dirDesc: "Проверяйте точные официальные URL-адреса перед началом коммуникации.",
+        gov1Title: "Обзор и независимость платформы",
+        gov1Text: "Размещение инициативы в каталоге означает её представление в рамках экосистемы и само по себе не подтверждает общую собственность, юридическую связь или официальное представительство.",
+        gov2Title: "Статусы проектов и проверка (Due Diligence)",
+        gov2Text: "Статусы проектов являются редакционными индикаторами этапа представления инициативы и не являются инвестиционными гарантиями. Каждое предложение рассматривается отдельно."
+      }
+    };
+
+    // Language Switching
+    const langButtons = document.querySelectorAll('.lang-switch button');
+    function setLanguage(lang) {
+      const dict = translations[lang] || translations.en;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+
+      langButtons.forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.lang === lang);
+      });
+
+      document.querySelectorAll('[data-i]').forEach(el => {
+        const key = el.getAttribute('data-i');
+        if (dict[key]) {
+          el.innerHTML = dict[key];
         }
+      });
+    }
 
-        function selectSector(sectorKey, shouldScroll = false) {
-            selectedSectorKey = sectorKey;
-            const sectors = ['minerals', 'hospitality', 'holding', 'culture'];
+    langButtons.forEach(btn => {
+      btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+    });
 
-            sectors.forEach(key => {
-                const card = document.getElementById(`card-${key}`);
-                const pill = document.getElementById(`pill-${key}`);
-                const badge = card ? card.querySelector('.sector-badge') : null;
+    // Mobile Menu
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
 
-                if (key === sectorKey) {
-                    if (card) card.classList.add('selected-sector');
-                    if (badge) {
-                        badge.className = 'sector-badge px-3 py-1 rounded-full text-xs font-semibold bg-gold text-obsidian';
-                        badge.textContent = translations[currentLang].badge_selected;
-                    }
-                    if (pill) {
-                        pill.className = 'text-left px-4 py-3 rounded-xl border border-gold bg-gold/15 text-ivory text-xs sm:text-sm font-semibold transition-all';
-                    }
-                } else {
-                    if (card) card.classList.remove('selected-sector');
-                    if (badge) {
-                        badge.className = 'sector-badge px-3 py-1 rounded-full text-xs font-medium bg-white/5 text-silver border border-white/10';
-                        badge.textContent = translations[currentLang].badge_select;
-                    }
-                    if (pill) {
-                        pill.className = 'text-left px-4 py-3 rounded-xl border border-white/15 bg-obsidian/60 text-silver hover:text-ivory text-xs sm:text-sm font-medium transition-all';
-                    }
-                }
-            });
+    // Portfolio Filters
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('#portfolioGrid .card');
 
-            // Update Mandate Box
-            const data = sectorDetails[sectorKey];
-            document.getElementById('dynamic-hub-tag').textContent = data.hub;
-            document.getElementById('dynamic-sector-heading').textContent = data[currentLang].heading;
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
 
-            const checklistEl = document.getElementById('dynamic-checklist');
-            checklistEl.innerHTML = data[currentLang].checklist
-                .map(item => `<li class="leading-relaxed">${item}</li>`)
-                .join('');
-
-            updateMessagePreview();
-
-            if (shouldScroll) {
-                document.getElementById('cooperation').scrollIntoView({ behavior: 'smooth' });
-            }
-        }
-
-        function updateMessagePreview() {
-            const nameVal = document.getElementById('partner-name').value.trim();
-            const regionVal = document.getElementById('partner-region').value.trim();
-            const noteVal = document.getElementById('partner-note').value.trim();
-            const sectorTitle = sectorDetails[selectedSectorKey][currentLang].heading;
-
-            let message = '';
-            if (currentLang === 'ka') {
-                message = `გამარჯობა ბატონო ვახტანგ,\n` +
-                          `თანამშრომლობის სფერო: ${sectorTitle}\n` +
-                          (nameVal ? `პარტნიორი / კომპანია: ${nameVal}\n` : '') +
-                          (regionVal ? `იურისდიქცია: ${regionVal}\n` : '') +
-                          (noteVal ? `დეტალები: ${noteVal}` : `გვსურს განვიხილოთ პარტნიორობის შესაძლებლობა აღნიშნული მიმართულებით.`);
-            } else {
-                message = `Dear Mr. Vakhtang Imerlishvili,\n` +
-                          `Cooperation Sector: ${sectorTitle}\n` +
-                          (nameVal ? `Partner / Organization: ${nameVal}\n` : '') +
-                          (regionVal ? `Jurisdiction: ${regionVal}\n` : '') +
-                          (noteVal ? `Inquiry Details: ${noteVal}` : `We would like to initiate a strategic discussion regarding partnership in this domain.`);
-            }
-
-            document.getElementById('message-preview').textContent = message;
-
-            // Update WhatsApp & Email HREFs dynamically
-            const encodedMsg = encodeURIComponent(message);
-            const encodedSubj = encodeURIComponent(`Partnership Inquiry: ${sectorTitle}`);
-
-            document.getElementById('btn-send-whatsapp').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMsg}`;
-            document.getElementById('btn-send-email').href = `mailto:${OFFICIAL_EMAIL}?subject=${encodedSubj}&body=${encodedMsg}`;
-        }
-
-        function copyToClipboard(text) {
-            const tempInput = document.createElement('textarea');
-            tempInput.value = text;
-            tempInput.style.position = 'fixed';
-            tempInput.style.opacity = '0';
-            document.body.appendChild(tempInput);
-            tempInput.select();
-            try {
-                document.execCommand('copy');
-                showToast(translations[currentLang].toast_copied + text);
-            } catch (err) {
-                showToast(text);
-            }
-            document.body.removeChild(tempInput);
-        }
-
-        function copyGeneratedMessage() {
-            const msg = document.getElementById('message-preview').textContent;
-            copyToClipboard(msg);
-        }
-
-        let toastTimer = null;
-        function showToast(msg) {
-            const toast = document.getElementById('toast-notification');
-            const toastMsg = document.getElementById('toast-message');
-            toastMsg.textContent = msg.length > 68 ? msg.substring(0, 65) + '...' : msg;
-
-            toast.classList.remove('translate-y-24', 'opacity-0');
-            toast.classList.add('translate-y-0', 'opacity-100');
-
-            clearTimeout(toastTimer);
-            toastTimer = setTimeout(() => {
-                toast.classList.add('translate-y-24', 'opacity-0');
-                toast.classList.remove('translate-y-0', 'opacity-100');
-            }, 3200);
-        }
-
-        // Initialize on load (supports direct #cooperation or #portfolio hash links)
-        window.addEventListener('DOMContentLoaded', () => {
-            selectSector('minerals', false);
+        projectCards.forEach(card => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.hidden = false;
+          } else {
+            card.hidden = true;
+          }
         });
-    </script>
+      });
+    });
+
+    // Interactive Cooperation Area Selection Synchronized with Form
+    const coopCards = document.querySelectorAll('.coop-card');
+    const sectorSelect = document.getElementById('partnerSector');
+    const activeAreaDisplay = document.getElementById('activeAreaDisplay');
+
+    function syncCooperationArea(areaName) {
+      coopCards.forEach(card => {
+        card.classList.toggle('selected', card.dataset.area === areaName);
+      });
+      sectorSelect.value = areaName;
+      activeAreaDisplay.textContent = areaName;
+    }
+
+    coopCards.forEach(card => {
+      card.addEventListener('click', () => {
+        syncCooperationArea(card.dataset.area);
+      });
+    });
+
+    sectorSelect.addEventListener('change', (e) => {
+      syncCooperationArea(e.target.value);
+    });
+
+    // WhatsApp Form Submission (Exact URL from README: https://wa.me/995599426782)
+    const partnerForm = document.getElementById('partnerForm');
+    partnerForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('partnerName').value.trim();
+      const org = document.getElementById('partnerOrg').value.trim();
+      const region = document.getElementById('partnerRegion').value.trim();
+      const sector = sectorSelect.value;
+      const project = document.getElementById('partnerProject').value;
+      const details = document.getElementById('partnerMessage').value.trim();
+
+      const formattedMessage =
+`INTERNATIONAL COOPERATION & ECOSYSTEM HUB 2.1
+----------------------------------------
+Cooperation Area: ${sector}
+Initiative of Interest: ${project}
+Representative: ${name}
+Organisation: ${org}
+Country / Region: ${region}
+
+Proposal / Inquiry:
+${details}`;
+
+      const whatsappUrl = `https://wa.me/995599426782?text=${encodeURIComponent(formattedMessage)}`;
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    });
+
+    // Copy URL Buttons with Toast
+    const toast = document.getElementById('toast');
+    let toastTimer;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+    }
+
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const url = btn.dataset.copy;
+        try {
+          await navigator.clipboard.writeText(url);
+          showToast(`Copied: ${url}`);
+        } catch {
+          showToast(url);
+        }
+      });
+    });
+  </script>
 </body>
 </html>
