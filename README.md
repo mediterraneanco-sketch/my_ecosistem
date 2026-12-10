@@ -93,7 +93,10 @@ Project-status labels are editorial indicators describing the presentation stage
   * Great Times Tours & Travel: `Screenshot_20261201_191014_Chrome.jpg`
   * Chargali Legacy: `ef9cefa7c0c8281086e5a288ccf3b814.jpg`
   * High-Class Mountain & Aviation Tourism: `Screenshot_20261201_192622_Gallery.jpg`
-  * Travel Two Roots Georgia: `file_0000000061748211abaed6011a8c3004.png`[cite: 1, 2, 3, 4, 5]
+  * Travel Two Roots Georgia: `file_0000000061748211abaed6011a8c3004.png`
+  * Kenya RiftBloom Exports: `Screenshot_20261101_000727_Chrome.jpg`
+  * Nandi Crest Coffee: `grok_1793181873546.jpg`
+  * Africa Forward Insights: `2wwu5w.jpg`[cite: 1, 2, 3, 4, 5, 6, 7, 8]
 * **Publishing on GitHub Pages:**
   1. Open `mediterraneanco-sketch/my_ecosistem` on GitHub.
   2. Open `index.html`, click **Edit**, and replace its contents with the updated HTML.
