@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#080d16" />
   <title>International Cooperation & Ecosystem Hub | Vakhtang Imerlishvili</title>
-  <meta name="description" content="Connecting Georgia, East Africa, the Arab World, Russian-speaking countries and international partners through business, tourism, culture, trade and institutional dialogue." />
+  <meta name="description" content="Connecting Georgia, Europe, East Africa, the Arab World, Russian-speaking countries and international partners through business, tourism, culture, trade and institutional dialogue." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+Georgian:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+Georgian:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg-deep: #070b14;
@@ -43,6 +43,7 @@
       font-family: var(--sans);
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
     }
     a { color: inherit; text-decoration: none; }
     button, input, select, textarea { font: inherit; }
@@ -67,44 +68,54 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
+      gap: 14px;
     }
     .brand {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
       color: var(--white);
+      min-width: 0;
     }
     .brand-logo {
-      width: 48px;
-      height: 48px;
-      flex: 0 0 48px;
+      width: 46px;
+      height: 46px;
+      flex: 0 0 46px;
       border-radius: 8px;
       border: 1px solid var(--gold);
       object-fit: cover;
       background: #1b3f39;
       display: block;
     }
+    .brand-text {
+      min-width: 0;
+    }
     .brand-text strong {
       display: block;
-      font-size: 12.5px;
-      letter-spacing: 1.8px;
+      font-size: 12px;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
       line-height: 1.25;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .brand-text small {
       display: block;
-      font-size: 9.5px;
+      font-size: 9px;
       color: var(--gold-light);
-      letter-spacing: 2px;
+      letter-spacing: 1.4px;
       text-transform: uppercase;
       margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 22px;
     }
     .nav-links a {
       font-size: 11.5px;
@@ -119,7 +130,8 @@
     .nav-actions {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
+      flex-shrink: 0;
     }
     .lang-switch {
       display: flex;
@@ -132,7 +144,7 @@
       border: 0;
       background: transparent;
       color: #dbe3f0;
-      padding: 5px 10px;
+      padding: 5px 9px;
       border-radius: 999px;
       font-size: 10.5px;
       font-weight: 600;
@@ -150,8 +162,8 @@
       border: 1px solid rgba(201, 167, 105, 0.4);
       color: var(--white);
       border-radius: 6px;
-      padding: 6px 11px;
-      font-size: 18px;
+      padding: 6px 10px;
+      font-size: 17px;
       cursor: pointer;
     }
 
@@ -163,7 +175,7 @@
         radial-gradient(circle at 18% 85%, rgba(37, 87, 133, 0.22) 0%, transparent 50%),
         linear-gradient(135deg, #060a12 0%, #0d1729 55%, #080e1a 100%);
       color: var(--white);
-      padding: 108px 0 96px;
+      padding: 96px 0 88px;
       border-bottom: 1px solid var(--border-dark);
     }
     .hero-grid-bg {
@@ -180,8 +192,11 @@
       z-index: 2;
       display: grid;
       grid-template-columns: 1.25fr 0.75fr;
-      gap: 48px;
+      gap: 44px;
       align-items: center;
+    }
+    .hero-main {
+      min-width: 0;
     }
     .eyebrow {
       display: inline-flex;
@@ -190,22 +205,27 @@
       color: var(--gold-light);
       font-size: 11px;
       font-weight: 700;
-      letter-spacing: 2.2px;
+      letter-spacing: 2px;
       text-transform: uppercase;
+      line-height: 1.5;
+      max-width: 100%;
     }
     .eyebrow::before {
       content: "";
-      width: 24px;
+      width: 22px;
+      flex: 0 0 22px;
       height: 1px;
       background: var(--gold);
     }
     .hero h1 {
       font-family: var(--serif);
       font-weight: 600;
-      font-size: clamp(40px, 5.4vw, 68px);
-      line-height: 1.06;
-      margin: 20px 0 22px;
+      font-size: clamp(32px, 5vw, 66px);
+      line-height: 1.1;
+      margin: 18px 0 20px;
       letter-spacing: -0.01em;
+      overflow-wrap: break-word;
+      word-wrap: break-word;
     }
     .hero h1 em {
       color: var(--gold-light);
@@ -213,9 +233,9 @@
     }
     .hero p {
       color: #c7d2e3;
-      font-size: 16px;
+      font-size: 15.5px;
       max-width: 650px;
-      margin: 0 0 32px;
+      margin: 0 0 30px;
       line-height: 1.75;
     }
     .hero-cta-group {
@@ -260,7 +280,7 @@
       background: rgba(18, 28, 46, 0.78);
       border: 1px solid var(--border-dark);
       border-radius: 10px;
-      padding: 28px;
+      padding: 24px;
       backdrop-filter: blur(12px);
     }
     .hero-panel-head {
@@ -268,8 +288,8 @@
       justify-content: space-between;
       align-items: center;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      padding-bottom: 14px;
-      margin-bottom: 18px;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
     }
     .hero-panel-head span {
       font-size: 10px;
@@ -288,10 +308,10 @@
     .hub-list {
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 10px;
     }
     .hub-item {
-      padding: 11px 14px;
+      padding: 10px 13px;
       background: rgba(7, 11, 20, 0.55);
       border: 1px solid rgba(255, 255, 255, 0.06);
       border-radius: 6px;
@@ -306,6 +326,7 @@
       display: block;
       font-size: 11px;
       color: var(--muted-light);
+      line-height: 1.45;
     }
 
     .metrics-strip {
@@ -347,7 +368,7 @@
       margin-top: 2px;
     }
 
-    section { padding: 88px 0; }
+    section { padding: 84px 0; }
     .section-head {
       max-width: 780px;
       margin-bottom: 38px;
@@ -356,10 +377,11 @@
     .section-head h2 {
       font-family: var(--serif);
       font-weight: 600;
-      font-size: clamp(32px, 4.2vw, 46px);
-      line-height: 1.12;
+      font-size: clamp(28px, 4.2vw, 46px);
+      line-height: 1.15;
       color: var(--bg-deep);
       margin: 12px 0 14px;
+      overflow-wrap: break-word;
     }
     .section-head p {
       color: var(--muted);
@@ -401,7 +423,7 @@
       background: var(--white);
       border: 1px solid var(--border-light);
       border-radius: 10px;
-      padding: 26px;
+      padding: 24px;
       display: flex;
       flex-direction: column;
       box-shadow: var(--shadow-card);
@@ -415,7 +437,7 @@
     }
     .card-photo {
       width: 100%;
-      height: 168px;
+      height: 172px;
       object-fit: cover;
       border-radius: 7px;
       margin-bottom: 16px;
@@ -428,6 +450,7 @@
       align-items: center;
       gap: 10px;
       margin-bottom: 14px;
+      flex-wrap: wrap;
     }
     .card-cat {
       font-size: 9.5px;
@@ -450,9 +473,9 @@
 
     .card h3 {
       font-family: var(--serif);
-      font-size: 25px;
+      font-size: 24px;
       font-weight: 600;
-      line-height: 1.2;
+      line-height: 1.25;
       color: var(--bg-deep);
       margin: 0 0 10px;
     }
@@ -496,7 +519,6 @@
       white-space: nowrap;
     }
 
-    /* High-Class Mountain & Aviation Tourism Spotlight */
     .aviation-spotlight {
       margin-top: 28px;
       background: var(--bg-paper);
@@ -527,7 +549,7 @@
     }
     .aviation-copy h3 {
       font-family: var(--serif);
-      font-size: 26px;
+      font-size: 25px;
       margin: 0 0 8px;
       color: var(--bg-deep);
     }
@@ -538,7 +560,6 @@
       line-height: 1.65;
     }
 
-    /* Strategic Partner Banner */
     .partner-banner {
       margin-top: 24px;
       background: linear-gradient(120deg, #0b1322, #142238);
@@ -578,7 +599,7 @@
     }
     .partner-banner-info h3 {
       font-family: var(--serif);
-      font-size: 25px;
+      font-size: 24px;
       margin: 0 0 4px;
     }
     .partner-banner-info p {
@@ -648,7 +669,7 @@
     .coop-card h3 {
       font-family: var(--serif);
       font-size: 20px;
-      line-height: 1.2;
+      line-height: 1.25;
       margin: 16px 0 8px;
       color: var(--white);
     }
@@ -671,7 +692,7 @@
     }
     .routing-summary h3 {
       font-family: var(--serif);
-      font-size: 28px;
+      font-size: 27px;
       margin: 8px 0 12px;
       color: var(--white);
     }
@@ -710,7 +731,7 @@
       font-size: 12px;
     }
     .direct-link-item span { color: var(--muted-light); }
-    .direct-link-item a { color: var(--gold-light); font-weight: 700; }
+    .direct-link-item a { color: var(--gold-light); font-weight: 700; word-break: break-all; }
     .direct-link-item a:hover { text-decoration: underline; }
 
     .form-grid {
@@ -782,7 +803,7 @@
       color: var(--bg-deep);
     }
     .dir-url {
-      font-size: 11.5px;
+      font-size: 12px;
       color: var(--blue);
       word-break: break-all;
       margin-top: 2px;
@@ -886,10 +907,35 @@
       transform: translateY(0);
     }
 
+    /* Georgian Mobile & Typography Fit */
     [lang="ka"] body { font-family: 'Noto Sans Georgian', var(--sans); }
     [lang="ka"] h1, [lang="ka"] h2, [lang="ka"] h3, [lang="ka"] h4 { font-family: 'Noto Sans Georgian', var(--serif); }
-    [lang="ar"] body { font-family: 'Tajawal', var(--sans); }
-    [lang="ar"] h1, [lang="ar"] h2, [lang="ar"] h3, [lang="ar"] h4 { font-family: 'Tajawal', var(--serif); }
+    [lang="ka"] .hero h1 {
+      font-size: clamp(23px, 4.2vw, 52px);
+      line-height: 1.22;
+      letter-spacing: 0;
+    }
+    [lang="ka"] .eyebrow {
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    /* Clean, Easy-to-Read Arabic Typography */
+    [lang="ar"] body {
+      font-family: 'IBM Plex Sans Arabic', var(--sans);
+      font-weight: 400;
+      line-height: 1.8;
+      letter-spacing: 0;
+    }
+    [lang="ar"] h1, [lang="ar"] h2, [lang="ar"] h3, [lang="ar"] h4 {
+      font-family: 'IBM Plex Sans Arabic', var(--sans);
+      font-weight: 600;
+      letter-spacing: 0;
+      line-height: 1.35;
+    }
+    [lang="ar"] .eyebrow, [lang="ar"] .card-cat, [lang="ar"] .brand-text small {
+      letter-spacing: 0;
+    }
 
     @media (max-width: 1024px) {
       .hero-layout { grid-template-columns: 1fr; }
@@ -901,6 +947,7 @@
     }
     @media (max-width: 768px) {
       .menu-toggle { display: block; }
+      .brand-text small { display: none; }
       .nav-links {
         display: none;
         position: absolute;
@@ -914,6 +961,11 @@
         border-bottom: 1px solid var(--border-dark);
       }
       .nav-links.open { display: flex; }
+      .hero { padding: 72px 0 64px; }
+      [lang="ka"] .hero h1 {
+        font-size: 24px;
+        line-height: 1.28;
+      }
       .metrics-grid { grid-template-columns: repeat(2, 1fr); }
       .metric:nth-child(2) { border-right: 0; }
       .coop-cards { grid-template-columns: 1fr 1fr; }
@@ -924,6 +976,7 @@
       .metrics-grid { grid-template-columns: 1fr; }
       .metric { border-right: 0; border-bottom: 1px solid var(--border-light); padding: 12px 0; }
       .metric:last-child { border-bottom: 0; }
+      .lang-switch button { padding: 4px 7px; font-size: 10px; }
     }
   </style>
 </head>
@@ -968,8 +1021,8 @@
     <section class="hero" id="home">
       <div class="hero-grid-bg"></div>
       <div class="container hero-layout">
-        <div>
-          <div class="eyebrow" data-i="heroEyebrow">GEORGIA · EAST AFRICA · ARAB WORLD · RUSSIAN-SPEAKING COUNTRIES · INTERNATIONAL NETWORKS</div>
+        <div class="hero-main">
+          <div class="eyebrow" data-i="heroEyebrow">GEORGIA · EUROPE · EAST AFRICA · ARAB WORLD · RUSSIAN-SPEAKING COUNTRIES</div>
           <h1 data-i="heroTitle">Connecting <em>Regions</em>, Partnerships &amp; Possibilities.</h1>
           <p data-i="heroDesc">An independent, multilingual platform presenting a portfolio of business, tourism, trade, analytical, cultural and literary initiatives — designed to make cross-regional cooperation clear and accessible for potential partners.</p>
           <div class="hero-cta-group">
@@ -985,8 +1038,8 @@
           </div>
           <div class="hub-list">
             <div class="hub-item">
-              <strong data-i="geo1Title">Georgia</strong>
-              <small data-i="geo1Sub">Hospitality redevelopment, mountain tourism &amp; literary heritage</small>
+              <strong data-i="geo1Title">Georgia &amp; Europe</strong>
+              <small data-i="geo1Sub">Hospitality redevelopment, inbound European &amp; mountain tourism, literary heritage</small>
             </div>
             <div class="hub-item">
               <strong data-i="geo2Title">East Africa</strong>
@@ -1024,9 +1077,9 @@
           <small data-i="stat3Sub">English, Georgian, Arabic &amp; Russian</small>
         </div>
         <div class="metric">
-          <strong>4+</strong>
+          <strong>5+</strong>
           <span data-i="stat4Label">Connected Regions</span>
-          <small data-i="stat4Sub">Georgia · East Africa · Arab World · Russian-Speaking Countries</small>
+          <small data-i="stat4Sub">Georgia · Europe · East Africa · Arab World · Russian-Speaking Countries</small>
         </div>
       </div>
     </div>
@@ -1062,7 +1115,7 @@
             </div>
           </article>
 
-          <!-- 2. Chargali Legacy (Second Photo) -->
+          <!-- 2. Chargali Legacy -->
           <article class="card" data-category="tourism">
             <img
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/ef9cefa7c0c8281086e5a288ccf3b814.jpg"
@@ -1081,14 +1134,19 @@
             </div>
           </article>
 
-          <!-- 3. Travel Two Roots Georgia -->
+          <!-- 3. Travel Two Roots Georgia (With Uploaded Photo) -->
           <article class="card" data-category="tourism">
+            <img
+              src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/file_0000000061748211abaed6011a8c3004.png"
+              alt="Travel Two Roots Georgia"
+              class="card-photo"
+            />
             <div class="card-header">
               <span class="card-cat" data-i="catTourism">TOURISM &amp; HOSPITALITY</span>
               <span class="badge badge-dev" data-i="statusDev">In Development</span>
             </div>
             <h3>Travel Two Roots Georgia</h3>
-            <p data-i="descTravel">A tourism platform presenting Georgia and connecting inbound travel experiences with international routes and partners.</p>
+            <p data-i="descTravel">A tourism platform presenting Georgia and connecting inbound travel experiences with European and international routes and partners.</p>
             <div class="card-footer">
               <a href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer" class="card-link" data-i="visitBtn">Open Page ↗</a>
               <span class="card-domain">https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/</span>
@@ -1197,7 +1255,7 @@
           </article>
         </div>
 
-        <!-- Third Photo: High-Class Mountain & Helicopter Tourism -->
+        <!-- High-Class Mountain & Helicopter Tourism -->
         <div class="aviation-spotlight">
           <img
             src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261201_192622_Gallery.jpg"
@@ -1211,7 +1269,7 @@
           </div>
         </div>
 
-        <!-- Strategic Travel-Network Partner (First Photo) -->
+        <!-- Strategic Travel-Network Partner -->
         <div class="partner-banner">
           <div class="partner-brand-box">
             <img
@@ -1284,7 +1342,7 @@
             <div class="direct-links-list">
               <div class="direct-link-item">
                 <span>WhatsApp:</span>
-                <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer">https://wa.me/995599426782</a>
+                <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer">+995 599 426 782</a>
               </div>
               <div class="direct-link-item">
                 <span>Ecosystem:</span>
@@ -1315,7 +1373,7 @@
 
               <div class="field">
                 <label for="partnerRegion" data-i="lblRegion">Country / Region</label>
-                <input type="text" id="partnerRegion" required placeholder="Georgia, East Africa, Arab World, Russian-Speaking Countries..." />
+                <input type="text" id="partnerRegion" required placeholder="Georgia, Europe, East Africa, Arab World, Russian-Speaking Countries..." />
               </div>
 
               <div class="field">
@@ -1350,9 +1408,9 @@
               </div>
             </div>
 
-            <p class="privacy-note" data-i="privacyNote">Privacy note: This form does not send data to a website server or store entries in a database. Your entered details are placed into a https://wa.me/995599426782 message link for you to review and send in WhatsApp.</p>
+            <p class="privacy-note" data-i="privacyNote">Privacy note: This form does not send data to a website server or store entries in a database. Your entered details are prepared for WhatsApp (+995 599 426 782) for you to review and send.</p>
 
-            <button type="submit" class="btn btn-gold" style="width:100%;" data-i="submitBtn">https://wa.me/995599426782 ↗</button>
+            <button type="submit" class="btn btn-gold" style="width:100%;" data-i="submitBtn">+995 599 426 782 ↗</button>
           </form>
         </div>
       </div>
@@ -1370,10 +1428,10 @@
         <div class="dir-grid">
           <div class="dir-item">
             <small>WHATSAPP</small>
-            <strong>WhatsApp Contact</strong>
-            <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer" class="dir-url">https://wa.me/995599426782</a>
+            <strong>WhatsApp</strong>
+            <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer" class="dir-url">+995 599 426 782</a>
             <div class="dir-actions">
-              <button type="button" class="copy-btn" data-copy="https://wa.me/995599426782">Copy</button>
+              <button type="button" class="copy-btn" data-copy="+995599426782">Copy</button>
             </div>
           </div>
 
@@ -1507,7 +1565,7 @@
         <a href="#portfolio" data-i="navPortfolio">Portfolio</a>
         <a href="#cooperation" data-i="navCoop">Cooperation</a>
         <a href="#directory" data-i="navDirectory">Links &amp; Contacts</a>
-        <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer">https://wa.me/995599426782</a>
+        <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer">+995 599 426 782</a>
       </div>
     </div>
   </footer>
@@ -1522,14 +1580,14 @@
         navPortfolio: "Portfolio",
         navCoop: "Cooperation",
         navDirectory: "Links & Contacts",
-        heroEyebrow: "GEORGIA · EAST AFRICA · ARAB WORLD · RUSSIAN-SPEAKING COUNTRIES · INTERNATIONAL NETWORKS",
+        heroEyebrow: "GEORGIA · EUROPE · EAST AFRICA · ARAB WORLD · RUSSIAN-SPEAKING COUNTRIES",
         heroTitle: "Connecting <em>Regions</em>, Partnerships &amp; Possibilities.",
         heroDesc: "An independent, multilingual platform presenting a portfolio of business, tourism, trade, analytical, cultural and literary initiatives — designed to make cross-regional cooperation clear and accessible for potential partners.",
         heroBtnPrimary: "Select Cooperation Area →",
         heroBtnSecondary: "Explore Project Portfolio",
         panelTitle: "ECOSYSTEM GEOGRAPHIC FOCUS",
-        geo1Title: "Georgia",
-        geo1Sub: "Hospitality redevelopment, mountain tourism & literary heritage",
+        geo1Title: "Georgia & Europe",
+        geo1Sub: "Hospitality redevelopment, inbound European & mountain tourism, literary heritage",
         geo2Title: "East Africa",
         geo2Sub: "Fresh produce & coffee export, business intelligence & travel networks",
         geo3Title: "Arab World",
@@ -1543,7 +1601,7 @@
         stat3Label: "Supported Languages",
         stat3Sub: "English, Georgian, Arabic & Russian",
         stat4Label: "Connected Regions",
-        stat4Sub: "Georgia · East Africa · Arab World · Russian-Speaking Countries",
+        stat4Sub: "Georgia · Europe · East Africa · Arab World · Russian-Speaking Countries",
         portEyebrow: "PROJECT PORTFOLIO",
         portTitle: "Initiatives & Public Platforms",
         portDesc: "Filter initiatives by sector and inspect their public pages. Inclusion in the directory indicates presentation within the ecosystem and serves as a first point of contact.",
@@ -1562,7 +1620,7 @@
         visitBtn: "Open Page ↗",
         descNatakhtari: "Hospitality and commercial-site redevelopment in Natakhtari, featuring a 10-room guesthouse format, café and commercial space. Partnership and investment enquiries are welcome.",
         descChargali: "A place-based Pshavi initiative advancing through land and documentation work, local territory coordination, walnut grove development and mountain hospitality planning.",
-        descTravel: "A tourism platform presenting Georgia and connecting inbound travel experiences with international routes and partners.",
+        descTravel: "A tourism platform presenting Georgia and connecting inbound travel experiences with European and international routes and partners.",
         descRiftbloom: "A Kenyan fresh-produce export initiative featuring avocados, roses and fresh culinary herbs for international markets.",
         descNandi: "A Kenyan high-altitude Arabica coffee initiative highlighting single-origin coffee, sourcing and international trade connections.",
         descAfi: "Independent analysis and editorial insights on African business, trade, logistics, tourism and investment.",
@@ -1600,8 +1658,8 @@
         lblSector: "Cooperation Area",
         lblProject: "Initiative of Interest (Optional)",
         lblMessage: "Inquiry Details",
-        privacyNote: "Privacy note: This form does not send data to a website server or store entries in a database. Your entered details are placed into a https://wa.me/995599426782 message link for you to review and send in WhatsApp.",
-        submitBtn: "https://wa.me/995599426782 ↗",
+        privacyNote: "Privacy note: This form does not send data to a website server or store entries in a database. Your entered details are prepared for WhatsApp (+995 599 426 782) for you to review and send.",
+        submitBtn: "+995 599 426 782 ↗",
         dirEyebrow: "LINKS & CONTACTS",
         dirTitle: "Addresses & Links",
         dirDesc: "Direct links to the platform, initiatives and WhatsApp contact.",
@@ -1616,14 +1674,14 @@
         navPortfolio: "პორტფელი",
         navCoop: "თანამშრომლობა",
         navDirectory: "მისამართები",
-        heroEyebrow: "საქართველო · აღმოსავლეთ აფრიკა · არაბული სამყარო · რუსულენოვანი ქვეყნები · საერთაშორისო ქსელები",
+        heroEyebrow: "საქართველო · ევროპა · აღმოსავლეთ აფრიკა · არაბული სამყარო · რუსულენოვანი ქვეყნები",
         heroTitle: "ვაკავშირებთ <em>რეგიონებს</em>, პარტნიორებსა და შესაძლებლობებს.",
         heroDesc: "დამოუკიდებელი, მრავალენოვანი პლატფორმა, რომელიც აერთიანებს ბიზნესის, ტურიზმის, ვაჭრობის, ანალიტიკის, კულტურისა და ლიტერატურის ინიციატივებს — პოტენციურ პარტნიორებთან მკაფიო პირველადი კომუნიკაციისთვის.",
         heroBtnPrimary: "აირჩიეთ თანამშრომლობის სფერო →",
         heroBtnSecondary: "პროექტების პორტფელი",
         panelTitle: "პლატფორმის გეოგრაფიული ფოკუსი",
-        geo1Title: "საქართველო",
-        geo1Sub: "სტუმარმასპინძლობის დეველოპმენტი, სამთო ტურიზმი და ლიტერატურული მემკვიდრეობა",
+        geo1Title: "საქართველო და ევროპა",
+        geo1Sub: "სტუმარმასპინძლობის დეველოპმენტი, ევროპული და სამთო ტურიზმი, ლიტერატურული მემკვიდრეობა",
         geo2Title: "აღმოსავლეთ აფრიკა",
         geo2Sub: "სასოფლო-სამეურნეო ექსპორტი, ყავა, ბიზნესანალიტიკა და ტურისტული ქსელი",
         geo3Title: "არაბული სამყარო",
@@ -1637,7 +1695,7 @@
         stat3Label: "მხარდაჭერილი ენა",
         stat3Sub: "ინგლისური, ქართული, არაბული და რუსული",
         stat4Label: "დაკავშირებული სივრცე",
-        stat4Sub: "საქართველო · აღმოსავლეთ აფრიკა · არაბული სამყარო · რუსულენოვანი ქვეყნები",
+        stat4Sub: "საქართველო · ევროპა · აღმოსავლეთ აფრიკა · არაბული სამყარო · რუსულენოვანი ქვეყნები",
         portEyebrow: "პროექტების პორტფელი",
         portTitle: "ინიციატივები და საჯარო პლატფორმები",
         portDesc: "გაფილტრეთ ინიციატივები სექტორების მიხედვით და გადადით მათ გვერდებზე. კატალოგში არსებობა წარმოადგენს ეკოსისტემის ფარგლებში პრეზენტაციას და პირველადი კონტაქტის წერტილს.",
@@ -1656,7 +1714,7 @@
         visitBtn: "გვერდის გახსნა ↗",
         descNatakhtari: "ნატახტარში სტუმარმასპინძლობისა და კომერციული სივრცის განვითარების პროექტი: 10-ნომრიანი სასტუმრო ფორმატი, კაფე და კომერციული სივრცე. განიხილება პარტნიორობისა და ინვესტიციის შეთავაზებები.",
         descChargali: "ფშავის ინიციატივა, რომელიც მიმდინარეობს მიწისა და დოკუმენტაციის საკითხების, ტერიტორიის კომუნიკაციის, კაკლის ბაღების განვითარებისა და სამთო მიმართულების მიმართულებით.",
-        descTravel: "ტურისტული პლატფორმა, რომელიც საქართველოს წარმოაჩენს და შემომყვან ტურისტულ გამოცდილებებს საერთაშორისო მარშრუტებსა და პარტნიორებს უკავშირებს.",
+        descTravel: "ტურისტული პლატფორმა, რომელიც საქართველოს წარმოაჩენს და შემომყვან ტურისტულ გამოცდილებებს ევროპულ და საერთაშორისო მარშრუტებსა და პარტნიორებს უკავშირებს.",
         descRiftbloom: "კენიაში დაფუძნებული ახალი სასოფლო-სამეურნეო პროდუქციის საექსპორტო ინიციატივა: ავოკადო, ვარდები და ახალი კულინარიული ბალახები საერთაშორისო ბაზრებისთვის.",
         descNandi: "კენიური მაღალმთიანი არაბიკას ყავის ინიციატივა, რომელიც წარმოაჩენს ერთწარმოშობის ყავას, მომარაგებასა და საერთაშორისო სავაჭრო კავშირებს.",
         descAfi: "დამოუკიდებელი ანალიტიკური პლატფორმა აფრიკის ბიზნესის, ვაჭრობის, ლოგისტიკის, ტურიზმისა და ინვესტიციების შესახებ.",
@@ -1694,8 +1752,8 @@
         lblSector: "თანამშრომლობის სფერო",
         lblProject: "ინიციატივა (არასავალდებულო)",
         lblMessage: "შეთავაზების დეტალები",
-        privacyNote: "კონფიდენციალურობა: ფორმა მონაცემებს ვებგვერდის სერვერზე არ აგზავნის და ბაზაში არ ინახავს. შეყვანილი ინფორმაცია თავსდება https://wa.me/995599426782 ბმულში და გაგზავნას თავად ადასტურებთ WhatsApp-ში.",
-        submitBtn: "https://wa.me/995599426782 ↗",
+        privacyNote: "კონფიდენციალურობა: ფორმა მონაცემებს ვებგვერდის სერვერზე არ აგზავნის და ბაზაში არ ინახავს. შეყვანილი ინფორმაცია მზადდება WhatsApp-ში (+995 599 426 782) გასაგზავნად.",
+        submitBtn: "+995 599 426 782 ↗",
         dirEyebrow: "მისამართები და ბმულები",
         dirTitle: "ბმულები და კონტაქტები",
         dirDesc: "პლატფორმის, ინიციატივებისა და WhatsApp-ის ბმულები.",
@@ -1710,14 +1768,14 @@
         navPortfolio: "المشاريع",
         navCoop: "مجالات التعاون",
         navDirectory: "الروابط",
-        heroEyebrow: "جورجيا · شرق أفريقيا · العالم العربي · الدول الناطقة بالروسية · شبكات الشراكة الدولية",
+        heroEyebrow: "جورجيا · أوروبا · شرق أفريقيا · العالم العربي · الدول الناطقة بالروسية",
         heroTitle: "نربط <em>المناطق</em> والشراكات والفرص الواعدة.",
         heroDesc: "منصة مستقلة متعددة اللغات تعرض مجموعة من المبادرات في مجالات الأعمال والسياحة والتجارة والتحليل والثقافة والأدب — لتسهيل التعاون بين المناطق والتواصل الأولي مع الشركاء المحتملين.",
         heroBtnPrimary: "اختر مجال التعاون →",
         heroBtnSecondary: "استكشف محفظة المشاريع",
         panelTitle: "النطاق الجغرافي للمنظومة",
-        geo1Title: "جورجيا",
-        geo1Sub: "تطوير الضيافة والسياحة الجبلية والتراث الأدبي",
+        geo1Title: "جورجيا وأوروبا",
+        geo1Sub: "تطوير الضيافة والسياحة الأوروبية والجبلية والتراث الأدبي",
         geo2Title: "شرق أفريقيا",
         geo2Sub: "تصدير المنتجات الطازجة والقهوة وتحليلات الأعمال وشبكات السفر",
         geo3Title: "العالم العربي",
@@ -1731,7 +1789,7 @@
         stat3Label: "اللغات المدعومة",
         stat3Sub: "الإنجليزية والجورجية والعربية والروسية",
         stat4Label: "المناطق المترابطة",
-        stat4Sub: "جورجيا · شرق أفريقيا · العالم العربي · الدول الناطقة بالروسية",
+        stat4Sub: "جورجيا · أوروبا · شرق أفريقيا · العالم العربي · الدول الناطقة بالروسية",
         portEyebrow: "محفظة المشاريع",
         portTitle: "المبادرات والمنصات العامة",
         portDesc: "تصفية المبادرات حسب القطاع وزيارة صفحاتها. إدراج المبادرة في الدليل يمثل نقطة اتصال أولى ضمن المنظومة.",
@@ -1750,7 +1808,7 @@
         visitBtn: "فتح الصفحة ↗",
         descNatakhtari: "مشروع لتطوير موقع للضيافة والتجارة في ناتاختاري بنظام 10 غرف ضيافة ومقهى ومساحة تجارية. تُرحب المبادرة باستفسارات الشراكة والاستثمار.",
         descChargali: "مبادرة في إقليم بشافي تشمل أعمال الأراضي والوثائق والتنسيق المحلي وتطوير بساتين الجوز والتخطيط السياحي الجبلي.",
-        descTravel: "منصة سياحية تعرض جورجيا وتربط تجارب السفر الوافد بالمسارات والشركاء الدوليين.",
+        descTravel: "منصة سياحية تعرض جورجيا وتربط تجارب السفر الوافد بالمسارات والشركاء في أوروبا والعالم.",
         descRiftbloom: "مبادرة كينية لتصدير المنتجات الزراعية الطازجة، بما في ذلك الأفوكادو والورود والأعشاب الطهوية إلى الأسواق الدولية.",
         descNandi: "مبادرة للقهوة الكينية من نوع أرابيكا المزروعة في المرتفعات، تبرز القهوة أحادية المنشأ والتوريد والروابط التجارية الدولية.",
         descAfi: "منصة مستقلة للتحليلات والرؤى حول الأعمال والتجارة والخدمات اللوجستية والسياحة والاستثمار في أفريقيا.",
@@ -1788,8 +1846,8 @@
         lblSector: "مجال التعاون",
         lblProject: "المبادرة (اختياري)",
         lblMessage: "تفاصيل الاستفسار",
-        privacyNote: "ملاحظة الخصوصية: لا يرسل النموذج البيانات إلى خادم الموقع ولا يخزنها في قاعدة بيانات. تُدرج المعلومات في رابط https://wa.me/995599426782 لتأكيد الإرسال في واتساب.",
-        submitBtn: "https://wa.me/995599426782 ↗",
+        privacyNote: "ملاحظة الخصوصية: لا يرسل النموذج البيانات إلى خادم الموقع ولا يخزنها في قاعدة بيانات. يتم تجهيز البيانات للإرسال عبر واتساب (+995 599 426 782).",
+        submitBtn: "+995 599 426 782 ↗",
         dirEyebrow: "الروابط والعناوين",
         dirTitle: "العناوين والروابط",
         dirDesc: "روابط المنصة والمبادرات وواتساب.",
@@ -1804,14 +1862,14 @@
         navPortfolio: "Портфель",
         navCoop: "Сотрудничество",
         navDirectory: "Ссылки",
-        heroEyebrow: "ГРУЗИЯ · ВОСТОЧНАЯ АФРИКА · АРАБСКИЙ МИР · РУССКОЯЗЫЧНЫЕ СТРАНЫ · МЕЖДУНАРОДНЫЕ СЕТИ",
+        heroEyebrow: "ГРУЗИЯ · ЕВРОПА · ВОСТОЧНАЯ АФРИКА · АРАБСКИЙ МИР · РУССКОЯЗЫЧНЫЕ СТРАНЫ",
         heroTitle: "Объединяем <em>регионы</em>, партнёрства и возможности.",
         heroDesc: "Независимая многоязычная платформа, представляющая инициативы в сферах бизнеса, туризма, торговли, аналитики, культуры и литературы для прозрачного первичного контакта с партнёрами.",
         heroBtnPrimary: "Выбрать сферу сотрудничества →",
         heroBtnSecondary: "Портфель проектов",
         panelTitle: "ГЕОГРАФИЧЕСКИЙ ФОКУС ЭКОСИСТЕМЫ",
-        geo1Title: "Грузия",
-        geo1Sub: "Развитие гостеприимства, горный туризм и литературное наследие",
+        geo1Title: "Грузия и Европа",
+        geo1Sub: "Развитие гостеприимства, европейский и горный туризм, литературное наследие",
         geo2Title: "Восточная Африка",
         geo2Sub: "Экспорт сельхозпродукции и кофе, бизнес-аналитика и туристические сети",
         geo3Title: "Арабский мир",
@@ -1825,7 +1883,7 @@
         stat3Label: "Языка интерфейса",
         stat3Sub: "Английский, грузинский, арабский и русский",
         stat4Label: "Связанных направления",
-        stat4Sub: "Грузия · Восточная Африка · Арабский мир · Русскоязычные страны",
+        stat4Sub: "Грузия · Европа · Восточная Африка · Арабский мир · Русскоязычные страны",
         portEyebrow: "ПОРТФЕЛЬ ПРОЕКТОВ",
         portTitle: "Инициативы и публичные платформы",
         portDesc: "Фильтруйте инициативы по направлениям и переходите на их страницы. Размещение в каталоге служит точкой первичного контакта в рамках экосистемы.",
@@ -1844,7 +1902,7 @@
         visitBtn: "Открыть страницу ↗",
         descNatakhtari: "Проект развития объекта гостеприимства и коммерческой недвижимости в Натахтари: формат на 10 номеров, кафе и коммерческие площади. Рассматриваются предложения о партнёрстве и инвестициях.",
         descChargali: "Инициатива в Пшави на этапе работы с земельными и документальными вопросами, координации территории, развития ореховых насаждений и горного туризма.",
-        descTravel: "Туристическая платформа, представляющая Грузию и связывающая въездные туристические маршруты с международными партнёрами.",
+        descTravel: "Туристическая платформа, представляющая Грузию и связывающая въездные туристические маршруты с европейскими и международными партнёрами.",
         descRiftbloom: "Кенийская экспортная инициатива в сфере свежей сельскохозяйственной продукции: авокадо, розы и свежие кулинарные травы для международных рынков.",
         descNandi: "Инициатива по продвижению кенийского высокогорного кофе арабика, включая кофе одного происхождения, закупки и международные торговые связи.",
         descAfi: "Независимая аналитическая платформа об африканском бизнесе, торговле, логистике, туризме и инвестициях.",
@@ -1882,8 +1940,8 @@
         lblSector: "Направление сотрудничества",
         lblProject: "Инициатива (необязательно)",
         lblMessage: "Детали запроса",
-        privacyNote: "Примечание о конфиденциальности: форма не отправляет данные на сервер сайта и не сохраняет их в базе данных. Введённая информация формирует ссылку https://wa.me/995599426782 для отправки в WhatsApp.",
-        submitBtn: "https://wa.me/995599426782 ↗",
+        privacyNote: "Примечание о конфиденциальности: форма не отправляет данные на сервер сайта и не сохраняет их в базе данных. Введённые данные подготавливаются для отправки в WhatsApp (+995 599 426 782).",
+        submitBtn: "+995 599 426 782 ↗",
         dirEyebrow: "ССЫЛКИ И КОНТАКТЫ",
         dirTitle: "Адреса и ссылки",
         dirDesc: "Ссылки на платформу, инициативы и WhatsApp.",
