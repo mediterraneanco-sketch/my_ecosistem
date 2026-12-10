@@ -1,6 +1,6 @@
 # International Cooperation & Ecosystem Hub
 
-**Connecting Georgia, East Africa, the Arab World, Russian-speaking countries and international partners.**
+**Connecting Georgia, Europe, East Africa, the Arab World, Russian-speaking countries and international partners.**
 
 **Live Platform:** https://mediterraneanco-sketch.github.io/my_ecosistem/
 
@@ -11,7 +11,7 @@
 The **International Cooperation & Ecosystem Hub** is an independent, multilingual platform presenting a portfolio of business, tourism, trade, business intelligence, cultural, and literary initiatives. It is structured to make cross-regional cooperation clear and accessible for prospective partners.
 
 ### Geographic Focus
-* **Georgia**
+* **Georgia & Europe**
 * **East Africa**
 * **Arab World**
 * **Russian-speaking countries**
@@ -29,7 +29,7 @@ The **International Cooperation & Ecosystem Hub** is an independent, multilingua
 | :--- | :--- | :--- |
 | **Two Roots Natakhtari** | *In Development* — Hospitality and commercial-site redevelopment in Natakhtari, featuring a 10-room guesthouse format, café, and commercial space. Partnership and investment enquiries are welcome. | https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/ |
 | **Chargali Legacy** | *Site & Asset Preparation* — A place-based Pshavi initiative advancing through land and documentation work, local territory coordination, walnut grove development, and mountain hospitality planning. | https://chargali-legacy.blogspot.com/?m=1 |
-| **Travel Two Roots Georgia** | *In Development* — A tourism platform presenting Georgia and connecting inbound travel experiences with international routes and partners. | https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/ |
+| **Travel Two Roots Georgia** | *In Development* — A tourism platform presenting Georgia and connecting inbound travel experiences with European and international routes and partners. | https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/ |
 
 ### 2. Trade, Export & Business Intelligence
 
@@ -49,7 +49,7 @@ The **International Cooperation & Ecosystem Hub** is an independent, multilingua
 | **Khmelitsipeli** | *Multilingual Edition* — A multilingual narrative adaptation of Vazha-Pshavela’s story *“The Dry Beech”*, presented as part of the Chargali Legacy literary project. | https://mediterraneanco-sketch.github.io/Khmelitsipeli/ |
 
 ### High-Class Mountain & Aviation Tourism
-Concepts combining highland retreats, helicopter transfers, and private mountain expeditions for international travellers.
+Concepts integrating highland retreats, helicopter transfers, and private mountain expeditions for international travellers.
 
 ### East Africa Travel Network
 * **Great Times Tours & Travel** — Regional travel network connection in East Africa.  
@@ -71,10 +71,10 @@ Prospective partners can select one of five cooperation areas directly on the pa
 
 ## Contact, Enquiry Flow & Privacy
 
-* **WhatsApp:** https://wa.me/995599426782
+* **WhatsApp:** +995 599 426 782 (https://wa.me/995599426782)
 * **Ecosystem Hub:** https://mediterraneanco-sketch.github.io/my_ecosistem/
 
-**Privacy Note:** The form does not send data to a website server or store entries in a database. Entered details are placed into a `https://wa.me/995599426782` message link for the visitor to review and send in WhatsApp.
+**Privacy Note:** The form does not send data to a website server or store entries in a database. Entered details are prepared for WhatsApp (+995 599 426 782) for the visitor to review and send.
 
 ---
 
@@ -87,12 +87,13 @@ Project-status labels are editorial indicators describing the presentation stage
 ## Visual Assets & GitHub Pages Deployment
 
 * **Stack:** Static single-file HTML, CSS, and vanilla JavaScript.
-* **Localization:** Four interface languages — **English**, **ქართული (Georgian)**, **العربية (Arabic)**, and **Русский (Russian)** — rendered in standard LTR layout, alongside sector filtering and one-click link copying.
+* **Localization:** Four interface languages — **English**, **ქართული (Georgian)**, **العربية (Arabic, using IBM Plex Sans Arabic)**, and **Русский (Russian)** — rendered in standard LTR layout with mobile-responsive Georgian display sizing, alongside sector filtering and one-click link copying.
 * **Repository Visual Assets (`main` branch):**
   * Header Brand Logo: `Screenshot_20261130_091925_ChatGPT.jpg`
   * Great Times Tours & Travel: `Screenshot_20261201_191014_Chrome.jpg`
   * Chargali Legacy: `ef9cefa7c0c8281086e5a288ccf3b814.jpg`
-  * High-Class Mountain & Aviation Tourism: `Screenshot_20261201_192622_Gallery.jpg`[cite: 1, 2, 3, 4]
+  * High-Class Mountain & Aviation Tourism: `Screenshot_20261201_192622_Gallery.jpg`
+  * Travel Two Roots Georgia: `file_0000000061748211abaed6011a8c3004.png`[cite: 1, 2, 3, 4, 5]
 * **Publishing on GitHub Pages:**
   1. Open `mediterraneanco-sketch/my_ecosistem` on GitHub.
   2. Open `index.html`, click **Edit**, and replace its contents with the updated HTML.
