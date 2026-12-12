@@ -769,11 +769,117 @@
       min-height: 105px;
       resize: vertical;
     }
-    .privacy-note {
+
+    /* NEWS WINDOW SECTION */
+    .news-sec {
+      background: var(--white);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+    .news-window {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 28px;
+      box-shadow: var(--shadow-card);
+    }
+    .news-layout {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .news-form-box {
+      background: var(--white);
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 22px;
+    }
+    .news-form-box h3 {
+      font-family: var(--serif);
+      font-size: 24px;
+      margin: 0 0 14px;
+      color: var(--bg-deep);
+    }
+    .news-form-box .field label {
+      color: #8b6930;
+    }
+    .news-form-box .field input,
+    .news-form-box .field select,
+    .news-form-box .field textarea {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-light);
+      color: var(--ink);
+    }
+    .news-form-box .field input:focus,
+    .news-form-box .field select:focus,
+    .news-form-box .field textarea:focus {
+      border-color: var(--gold);
+    }
+    .news-feed {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      max-height: 440px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+    .news-item {
+      background: var(--white);
+      border: 1px solid var(--border-light);
+      border-left: 4px solid var(--gold);
+      border-radius: 8px;
+      padding: 18px 20px;
+    }
+    .news-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
       font-size: 11px;
-      color: var(--muted-light);
-      margin: 12px 0 16px;
-      line-height: 1.5;
+      color: var(--muted);
+    }
+    .news-tag {
+      background: var(--gold-dim);
+      color: #8b6930;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+    .news-item h4 {
+      font-family: var(--serif);
+      font-size: 21px;
+      margin: 0 0 6px;
+      color: var(--bg-deep);
+    }
+    .news-item p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+      white-space: pre-line;
+    }
+    .news-item-foot {
+      margin-top: 10px;
+      display: flex;
+      justify-content: flex-end;
+    }
+    .news-del-btn {
+      background: transparent;
+      border: 1px solid var(--border-light);
+      color: var(--muted);
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .news-del-btn:hover {
+      background: var(--bg-deep);
+      color: var(--gold-light);
     }
 
     .directory-sec { background: var(--bg-paper); }
@@ -828,35 +934,6 @@
     .copy-btn:hover {
       background: var(--bg-deep);
       color: var(--gold-light);
-    }
-
-    .notice-sec {
-      background: var(--white);
-      border-top: 1px solid var(--border-light);
-      padding: 56px 0;
-    }
-    .notice-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 28px;
-    }
-    .notice-box {
-      background: var(--bg-paper);
-      border: 1px solid var(--border-light);
-      border-radius: 8px;
-      padding: 24px;
-    }
-    .notice-box h4 {
-      font-family: var(--serif);
-      font-size: 21px;
-      margin: 0 0 8px;
-      color: var(--bg-deep);
-    }
-    .notice-box p {
-      font-size: 12px;
-      color: var(--muted);
-      margin: 0;
-      line-height: 1.65;
     }
 
     footer {
@@ -939,6 +1016,7 @@
       .hero-layout { grid-template-columns: 1fr; }
       .coop-cards { grid-template-columns: repeat(3, 1fr); }
       .routing-box { grid-template-columns: 1fr; }
+      .news-layout { grid-template-columns: 1fr; }
       .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
       .dir-grid { grid-template-columns: repeat(2, 1fr); }
       .aviation-spotlight { grid-template-columns: 1fr; }
@@ -967,7 +1045,7 @@
       .metrics-grid { grid-template-columns: repeat(2, 1fr); }
       .metric:nth-child(2) { border-right: 0; }
       .coop-cards { grid-template-columns: 1fr 1fr; }
-      .notice-grid { grid-template-columns: 1fr; }
+      .news-window { padding: 18px; }
     }
     @media (max-width: 540px) {
       .portfolio-grid, .coop-cards, .dir-grid, .form-grid { grid-template-columns: 1fr; }
@@ -999,6 +1077,7 @@
         <a href="#home" data-i="navOverview">Overview</a>
         <a href="#portfolio" data-i="navPortfolio">Portfolio</a>
         <a href="#cooperation" data-i="navCoop">Cooperation</a>
+        <a href="#news" data-i="navNews">News</a>
         <a href="#directory" data-i="navDirectory">Links &amp; Contacts</a>
       </nav>
 
@@ -1361,14 +1440,6 @@
                 <span>Ecosystem:</span>
                 <a href="https://mediterraneanco-sketch.github.io/my_ecosistem/" target="_blank" rel="noopener noreferrer">https://mediterraneanco-sketch.github.io/my_ecosistem/</a>
               </div>
-              <div class="direct-link-item">
-                <span>Africa Forward Insights:</span>
-                <a href="https://www.linkedin.com/company/africa-forward-insights" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-              </div>
-              <div class="direct-link-item">
-                <span>Africa Forward Insights Web:</span>
-                <a href="https://africaforwardinsights.github.io/africa-forward-insights/" target="_blank" rel="noopener noreferrer">https://africaforwardinsights.github.io/africa-forward-insights/</a>
-              </div>
             </div>
           </div>
 
@@ -1422,10 +1493,51 @@
               </div>
             </div>
 
-            <p class="privacy-note" data-i="privacyNote">Privacy note: This form does not send data to a website server or store entries in a database. Your entered details are prepared for WhatsApp (+995 599 426 782) for you to review and send.</p>
-
-            <button type="submit" class="btn btn-gold" style="width:100%;" data-i="submitBtn">+995 599 426 782 ↗</button>
+            <button type="submit" class="btn btn-gold" style="width:100%;margin-top:16px;" data-i="submitBtn">+995 599 426 782 ↗</button>
           </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- News Window Section -->
+    <section class="news-sec" id="news">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow" data-i="newsEyebrow">NEWS WINDOW</div>
+          <h2 data-i="newsTitle">Latest News &amp; Updates</h2>
+          <p data-i="newsDesc">Publish updates and announcements across the ecosystem.</p>
+        </div>
+
+        <div class="news-window">
+          <div class="news-layout">
+            <div class="news-form-box">
+              <h3 data-i="newsFormTitle">Add News Item</h3>
+              <form id="newsForm" class="form-grid">
+                <div class="field full">
+                  <label for="newsTag" data-i="newsLblTag">Category</label>
+                  <select id="newsTag">
+                    <option value="NEWS">NEWS</option>
+                    <option value="TRADE">TRADE</option>
+                    <option value="TOURISM">TOURISM</option>
+                    <option value="CULTURE">CULTURE</option>
+                  </select>
+                </div>
+                <div class="field full">
+                  <label for="newsTitleInput" data-i="newsLblTitle">Headline</label>
+                  <input type="text" id="newsTitleInput" required placeholder="Headline..." />
+                </div>
+                <div class="field full">
+                  <label for="newsBodyInput" data-i="newsLblBody">Details</label>
+                  <textarea id="newsBodyInput" required placeholder="Write update..."></textarea>
+                </div>
+                <div class="field full">
+                  <button type="submit" class="btn btn-gold" data-i="newsSubmitBtn">Publish →</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="news-feed" id="newsFeed" aria-live="polite"></div>
+          </div>
         </div>
       </div>
     </section>
@@ -1563,20 +1675,6 @@
         </div>
       </div>
     </section>
-
-    <!-- Governance & Status Disclaimers -->
-    <section class="notice-sec">
-      <div class="container notice-grid">
-        <div class="notice-box">
-          <h4 data-i="gov1Title">Platform Overview</h4>
-          <p data-i="gov1Text">Inclusion in the directory indicates that an initiative is presented within the ecosystem; it does not, by itself, imply common ownership, legal affiliation, formal representation, endorsement or an existing contractual partnership.</p>
-        </div>
-        <div class="notice-box">
-          <h4 data-i="gov2Title">Project Status &amp; Representation</h4>
-          <p data-i="gov2Text">Project-status labels are editorial indicators describing the presentation stage of an initiative. They are not legal classifications, certifications or investment guarantees. Each proposed cooperation is subject to separate discussion and due diligence.</p>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer>
@@ -1587,6 +1685,7 @@
       <div class="footer-links">
         <a href="#portfolio" data-i="navPortfolio">Portfolio</a>
         <a href="#cooperation" data-i="navCoop">Cooperation</a>
+        <a href="#news" data-i="navNews">News</a>
         <a href="#directory" data-i="navDirectory">Links &amp; Contacts</a>
         <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer">+995 599 426 782</a>
       </div>
@@ -1602,6 +1701,7 @@
         navOverview: "Overview",
         navPortfolio: "Portfolio",
         navCoop: "Cooperation",
+        navNews: "News",
         navDirectory: "Links & Contacts",
         heroEyebrow: "GEORGIA · EUROPE · EAST AFRICA · ARAB WORLD · RUSSIAN-SPEAKING COUNTRIES",
         heroTitle: "Connecting <em>Regions</em>, Partnerships &amp; Possibilities.",
@@ -1681,21 +1781,26 @@
         lblSector: "Cooperation Area",
         lblProject: "Initiative of Interest (Optional)",
         lblMessage: "Inquiry Details",
-        privacyNote: "Privacy note: This form does not send data to a website server or store entries in a database. Your entered details are prepared for WhatsApp (+995 599 426 782) for you to review and send.",
         submitBtn: "+995 599 426 782 ↗",
+        newsEyebrow: "NEWS WINDOW",
+        newsTitle: "Latest News & Updates",
+        newsDesc: "Publish updates and announcements across the ecosystem.",
+        newsFormTitle: "Add News Item",
+        newsLblTag: "Category",
+        newsLblTitle: "Headline",
+        newsLblBody: "Details",
+        newsSubmitBtn: "Publish →",
+        newsDeleteBtn: "Delete",
         dirEyebrow: "LINKS & CONTACTS",
         dirTitle: "Addresses & Links",
-        dirDesc: "Direct links to the platform, initiatives and WhatsApp contact.",
-        gov1Title: "Platform Overview",
-        gov1Text: "Inclusion in the directory indicates that an initiative is presented within the ecosystem; it does not, by itself, imply common ownership, legal affiliation, formal representation, endorsement or an existing contractual partnership.",
-        gov2Title: "Project Status & Representation",
-        gov2Text: "Project-status labels are editorial indicators describing the presentation stage of an initiative. They are not legal classifications, certifications or investment guarantees. Each proposed cooperation is subject to separate discussion and due diligence."
+        dirDesc: "Direct links to the platform, initiatives and WhatsApp contact."
       },
       ka: {
         brandSub: "საერთაშორისო თანამშრომლობისა და ეკოსისტემის ჰაბი",
         navOverview: "მიმოხილვა",
         navPortfolio: "პორტფელი",
         navCoop: "თანამშრომლობა",
+        navNews: "სიახლეები",
         navDirectory: "მისამართები",
         heroEyebrow: "საქართველო · ევროპა · აღმოსავლეთ აფრიკა · არაბული სამყარო · რუსულენოვანი ქვეყნები",
         heroTitle: "ვაკავშირებთ <em>რეგიონებს</em>, პარტნიორებსა და შესაძლებლობებს.",
@@ -1775,21 +1880,26 @@
         lblSector: "თანამშრომლობის სფერო",
         lblProject: "ინიციატივა (არასავალდებულო)",
         lblMessage: "შეთავაზების დეტალები",
-        privacyNote: "კონფიდენციალურობა: ფორმა მონაცემებს ვებგვერდის სერვერზე არ აგზავნის და ბაზაში არ ინახავს. შეყვანილი ინფორმაცია მზადდება WhatsApp-ში (+995 599 426 782) გასაგზავნად.",
         submitBtn: "+995 599 426 782 ↗",
+        newsEyebrow: "სიახლეების ფანჯარა",
+        newsTitle: "ბოლო სიახლეები და განახლებები",
+        newsDesc: "გამოაქვეყნეთ სიახლეები და განცხადებები ეკოსისტემის შესახებ.",
+        newsFormTitle: "სიახლის დამატება",
+        newsLblTag: "კატეგორია",
+        newsLblTitle: "სათაური",
+        newsLblBody: "ტექსტი",
+        newsSubmitBtn: "გამოქვეყნება →",
+        newsDeleteBtn: "წაშლა",
         dirEyebrow: "მისამართები და ბმულები",
         dirTitle: "ბმულები და კონტაქტები",
-        dirDesc: "პლატფორმის, ინიციატივებისა და WhatsApp-ის ბმულები.",
-        gov1Title: "პლატფორმის მიმოხილვა",
-        gov1Text: "პროექტის კატალოგში არსებობა ნიშნავს, რომ ინიციატივა წარმოდგენილია ეკოსისტემის ფარგლებში; ეს თავისთავად არ ადასტურებს საერთო საკუთრებას, იურიდიულ კავშირს, ოფიციალურ წარმომადგენლობას ან ხელშეკრულებით გაფორმებულ პარტნიორობას.",
-        gov2Title: "პროექტების სტატუსი და წარმომადგენლობა",
-        gov2Text: "ვებგვერდზე მითითებული სტატუსები სარედაქციო საორიენტაციო ნიშნებია და არ წარმოადგენს იურიდიულ კლასიფიკაციას ან საინვესტიციო გარანტიას. თითოეული შეთავაზება ცალკე განხილვასა და სათანადო შემოწმებას საჭიროებს."
+        dirDesc: "პლატფორმის, ინიციატივებისა და WhatsApp-ის ბმულები."
       },
       ar: {
         brandSub: "منصة التعاون الدولي والمنظومة المتكاملة",
         navOverview: "نظرة عامة",
         navPortfolio: "المشاريع",
         navCoop: "مجالات التعاون",
+        navNews: "الأخبار",
         navDirectory: "الروابط",
         heroEyebrow: "جورجيا · أوروبا · شرق أفريقيا · العالم العربي · الدول الناطقة بالروسية",
         heroTitle: "نربط <em>المناطق</em> والشراكات والفرص الواعدة.",
@@ -1869,21 +1979,26 @@
         lblSector: "مجال التعاون",
         lblProject: "المبادرة (اختياري)",
         lblMessage: "تفاصيل الاستفسار",
-        privacyNote: "ملاحظة الخصوصية: لا يرسل النموذج البيانات إلى خادم الموقع ولا يخزنها في قاعدة بيانات. يتم تجهيز البيانات للإرسال عبر واتساب (+995 599 426 782).",
         submitBtn: "+995 599 426 782 ↗",
+        newsEyebrow: "نافذة الأخبار",
+        newsTitle: "أحدث الأخبار والتحديثات",
+        newsDesc: "انشر التحديثات والإعلانات ضمن المنظومة.",
+        newsFormTitle: "إضافة خبر",
+        newsLblTag: "الفئة",
+        newsLblTitle: "العنوان",
+        newsLblBody: "التفاصيل",
+        newsSubmitBtn: "نشر ←",
+        newsDeleteBtn: "حذف",
         dirEyebrow: "الروابط والعناوين",
         dirTitle: "العناوين والروابط",
-        dirDesc: "روابط المنصة والمبادرات وواتساب.",
-        gov1Title: "نظرة عامة على المنصة",
-        gov1Text: "إن إدراج مبادرة في الدليل يعني عرضها ضمن المنظومة، ولا يعني تلقائياً وجود ملكية مشتركة أو ارتباط قانوني أو تمثيل رسمي أو شراكة تعاقدية قائمة.",
-        gov2Title: "حالات المشاريع والتمثيل",
-        gov2Text: "حالات المشاريع المعروضة هي مؤشرات تحريرية توضح مرحلة عرض المبادرة وليست ضمانات استثمارية. يخضع كل اقتراح تعاون للمناقشة والفحص بشكل مستقل."
+        dirDesc: "روابط المنصة والمبادرات وواتساب."
       },
       ru: {
         brandSub: "Платформа международного сотрудничества и экосистемы",
         navOverview: "Обзор",
         navPortfolio: "Портфель",
         navCoop: "Сотрудничество",
+        navNews: "Новости",
         navDirectory: "Ссылки",
         heroEyebrow: "ГРУЗИЯ · ЕВРОПА · ВОСТОЧНАЯ АФРИКА · АРАБСКИЙ МИР · РУССКОЯЗЫЧНЫЕ СТРАНЫ",
         heroTitle: "Объединяем <em>регионы</em>, партнёрства и возможности.",
@@ -1963,20 +2078,26 @@
         lblSector: "Направление сотрудничества",
         lblProject: "Инициатива (необязательно)",
         lblMessage: "Детали запроса",
-        privacyNote: "Примечание о конфиденциальности: форма не отправляет данные на сервер сайта и не сохраняет их в базе данных. Введённые данные подготавливаются для отправки в WhatsApp (+995 599 426 782).",
         submitBtn: "+995 599 426 782 ↗",
+        newsEyebrow: "ОКНО НОВОСТЕЙ",
+        newsTitle: "Последние новости и обновления",
+        newsDesc: "Публикуйте новости и объявления экосистемы.",
+        newsFormTitle: "Добавить новость",
+        newsLblTag: "Категория",
+        newsLblTitle: "Заголовок",
+        newsLblBody: "Текст",
+        newsSubmitBtn: "Опубликовать →",
+        newsDeleteBtn: "Удалить",
         dirEyebrow: "ССЫЛКИ И КОНТАКТЫ",
         dirTitle: "Адреса и ссылки",
-        dirDesc: "Ссылки на платформу, инициативы и WhatsApp.",
-        gov1Title: "Обзор платформы",
-        gov1Text: "Размещение инициативы в каталоге означает её представление в рамках экосистемы и само по себе не подтверждает общую собственность, юридическую связь или официальное представительство.",
-        gov2Title: "Статусы проектов и представительство",
-        gov2Text: "Статусы проектов являются редакционными индикаторами этапа представления инициативы и не являются инвестиционными гарантиями. Каждое предложение рассматривается отдельно."
+        dirDesc: "Ссылки на платформу, инициативы и WhatsApp."
       }
     };
 
+    let currentLang = 'en';
     const langButtons = document.querySelectorAll('.lang-switch button');
     function setLanguage(lang) {
+      currentLang = lang;
       const dict = translations[lang] || translations.en;
       document.documentElement.lang = lang;
       document.documentElement.dir = 'ltr';
@@ -1991,6 +2112,7 @@
           el.innerHTML = dict[key];
         }
       });
+      renderNews();
     }
 
     langButtons.forEach(btn => {
@@ -2066,6 +2188,109 @@ ${details}`;
       const whatsappUrl = `https://wa.me/995599426782?text=${encodeURIComponent(formattedMessage)}`;
       window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
     });
+
+    const NEWS_STORAGE_KEY = 'ecosystemHubNewsItems';
+    const newsFeed = document.getElementById('newsFeed');
+    const newsForm = document.getElementById('newsForm');
+
+    const defaultNews = [
+      {
+        id: 'news-1',
+        tag: 'NEWS',
+        title: 'Ecosystem Hub Connects Regional Initiatives & Partners',
+        body: 'Cross-regional cooperation across Georgia, Europe, East Africa, the Arab World, and Russian-speaking countries.',
+        date: new Date().toISOString().slice(0, 10)
+      }
+    ];
+
+    function loadNews() {
+      try {
+        const raw = localStorage.getItem(NEWS_STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) return parsed;
+        }
+      } catch {}
+      return defaultNews.slice();
+    }
+
+    function saveNews(items) {
+      try {
+        localStorage.setItem(NEWS_STORAGE_KEY, JSON.stringify(items));
+      } catch {}
+    }
+
+    function renderNews() {
+      const items = loadNews();
+      const dict = translations[currentLang] || translations.en;
+      newsFeed.innerHTML = '';
+
+      items.forEach(item => {
+        const card = document.createElement('article');
+        card.className = 'news-item';
+
+        const meta = document.createElement('div');
+        meta.className = 'news-meta';
+
+        const tag = document.createElement('span');
+        tag.className = 'news-tag';
+        tag.textContent = item.tag || 'NEWS';
+
+        const dateEl = document.createElement('span');
+        dateEl.textContent = item.date || '';
+
+        meta.appendChild(tag);
+        meta.appendChild(dateEl);
+
+        const h4 = document.createElement('h4');
+        h4.textContent = item.title;
+
+        const p = document.createElement('p');
+        p.textContent = item.body;
+
+        const foot = document.createElement('div');
+        foot.className = 'news-item-foot';
+
+        const delBtn = document.createElement('button');
+        delBtn.type = 'button';
+        delBtn.className = 'news-del-btn';
+        delBtn.textContent = dict.newsDeleteBtn || 'Delete';
+        delBtn.addEventListener('click', () => {
+          const next = loadNews().filter(n => n.id !== item.id);
+          saveNews(next);
+          renderNews();
+        });
+
+        foot.appendChild(delBtn);
+        card.appendChild(meta);
+        card.appendChild(h4);
+        card.appendChild(p);
+        card.appendChild(foot);
+        newsFeed.appendChild(card);
+      });
+    }
+
+    newsForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const tag = document.getElementById('newsTag').value;
+      const title = document.getElementById('newsTitleInput').value.trim();
+      const body = document.getElementById('newsBodyInput').value.trim();
+      if (!title || !body) return;
+
+      const items = loadNews();
+      items.unshift({
+        id: 'news-' + Date.now(),
+        tag,
+        title,
+        body,
+        date: new Date().toISOString().slice(0, 10)
+      });
+      saveNews(items);
+      newsForm.reset();
+      renderNews();
+    });
+
+    renderNews();
 
     const toast = document.getElementById('toast');
     let toastTimer;
