@@ -15,7 +15,8 @@ Multilingual platform (`EN`, `ქარ`, `عربي`, `РУ`) presenting initiat
 * **Overview & Geographic Focus (`#home`)** — Hero overview, regional focus panel, and key hub metrics.
 * **Project Portfolio (`#portfolio`)** — Sector filter (`All Initiatives`, `Tourism & Hospitality`, `Trade, Export & Insights`, `Culture & Literature`), project cards, mountain/aviation tourism highlight, and East Africa travel network banner.
 * **Areas of Cooperation & Partner Inquiry (`#cooperation`)** — Five selectable cooperation areas synced with an inquiry form that formats and opens a WhatsApp message to `+995 599 426 782`.
-* **Links & Contacts (`#directory`)** — Direct links and one-click copy buttons for the hub, initiatives — including **Chargali Select** (`https://chargalilegacy.github.io/chargali-select/`) — and WhatsApp.
+* **News Window (`#news`)** — Interactive news creator and feed saved locally in the browser (`localStorage`) with category tags and deletion support.
+* **Links & Contacts (`#directory`)** — Direct links and one-click copy buttons for WhatsApp, the hub, **Chargali Select** (`https://chargalilegacy.github.io/chargali-select/`), **Africa Forward Insights**, and all ecosystem initiatives.
 
 ---
 
