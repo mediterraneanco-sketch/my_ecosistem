@@ -3,9 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Rent Car Two Roots Travel — Car rental, 4x4 mountain routes, airport delivery & transfers, and partner private jet charter requests." />
-  <meta name="theme-color" content="#082223" />
-  <title>Rent Car Two Roots Travel | საქართველო შენი ტემპით</title>
+  <title>My Ecosystem | ბიზნეს-პროექტები და პარტნიორობები</title>
   <style>
     :root {
       --bg: #F5F2EB;
@@ -26,154 +24,38 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Georgian", "Noto Sans Arabic", Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Georgian", Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
     }
     a { color: inherit; text-decoration: none; }
     img { display: block; max-width: 100%; }
-    .container { width: min(1160px, 92%); margin: 0 auto; }
+    .container { width: min(1140px, 92%); margin: 0 auto; }
 
-    .topbar {
+    header {
       position: sticky;
       top: 0;
-      z-index: 100;
+      z-index: 50;
       background: rgba(245, 242, 235, 0.96);
       border-bottom: 1px solid var(--border);
     }
-    .topbar-inner {
+    .header-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      min-height: 72px;
-      padding: 8px 0;
-      gap: 12px;
+      min-height: 70px;
+      gap: 16px;
     }
-    .brand-link { display: flex; align-items: center; gap: 12px; min-width: 0; }
-    .brand-logo {
-      height: 48px;
-      width: 48px;
-      object-fit: cover;
-      background: var(--teal-dark);
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      flex-shrink: 0;
-    }
-    .brand-title { display: block; font-size: 15.5px; font-weight: 700; color: var(--teal-dark); line-height: 1.2; }
-    .brand-sub { display: block; font-size: 11px; font-weight: 600; color: var(--copper); margin-top: 2px; }
-
-    .nav-desktop { display: flex; align-items: center; gap: 20px; }
-    .nav-links { display: flex; align-items: center; gap: 18px; font-size: 14px; font-weight: 600; white-space: nowrap; }
-    .nav-links a:hover { color: var(--copper); }
-
-    .lang-switch {
-      display: inline-flex;
-      background: var(--surface-soft);
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      padding: 2px;
-      flex-shrink: 0;
-    }
-    .lang-btn {
-      border: 0;
-      background: transparent;
-      color: var(--muted);
-      font-size: 12px;
-      font-weight: 700;
-      padding: 6px 10px;
-      border-radius: 7px;
-      cursor: pointer;
-    }
-    .lang-btn.active { background: var(--teal); color: #FFFFFF; }
-
-    .quick-lang-strip {
-      display: none;
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 8px 0;
-    }
-    .quick-lang-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-    .quick-lang-label {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--muted);
-    }
-
-    .menu-btn {
-      display: none;
-      align-items: center;
-      justify-content: center;
-      width: 42px;
-      height: 42px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--teal-dark);
-      font-size: 20px;
-      font-weight: 700;
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-    .mobile-menu {
-      display: none;
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 16px 0 22px;
-    }
-    .mobile-menu.open { display: block; }
-    .mobile-banner {
-      width: 100%;
-      height: 160px;
-      object-fit: cover;
-      border-radius: 12px;
-      margin-bottom: 14px;
-      border: 1px solid var(--border);
-    }
-    .mobile-links { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
-    .mobile-links a { padding: 10px 12px; border-radius: 9px; background: var(--bg); font-size: 14.5px; font-weight: 600; }
-    .mobile-actions {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-      padding-top: 12px;
-      border-top: 1px solid var(--border);
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 12px 20px;
-      border-radius: 10px;
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-      border: 1px solid transparent;
-    }
-    .btn-primary { background: var(--copper); color: #FFFFFF; border-color: var(--copper); }
-    .btn-primary:hover { background: var(--copper-dark); }
-    .btn-teal { background: var(--teal); color: #FFFFFF; border-color: var(--teal); }
-    .btn-teal:hover { background: var(--teal-dark); }
-    .btn-outline { background: var(--surface); color: var(--teal-dark); border-color: var(--border); }
-    .btn-outline:hover { border-color: var(--teal); background: var(--surface-soft); }
-    .btn-small { padding: 7px 12px; font-size: 12px; border-radius: 8px; }
-    .btn-danger { background: #9E2A2B; color: #FFFFFF; border-color: #9E2A2B; }
+    .brand { font-size: 18px; font-weight: 700; color: var(--teal-dark); }
+    .nav { display: flex; gap: 20px; font-size: 14px; font-weight: 600; flex-wrap: wrap; }
+    .nav a:hover { color: var(--copper); }
 
     .hero {
-      padding: 46px 0 52px;
+      padding: 54px 0 46px;
       border-bottom: 1px solid var(--border);
       background: linear-gradient(180deg, #F5F2EB 0%, #EDE8DD 100%);
     }
-    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
     .eyebrow {
       display: inline-block;
       font-size: 11.5px;
@@ -183,1336 +65,178 @@
       background: rgba(200, 109, 45, 0.12);
       padding: 5px 12px;
       border-radius: 999px;
-      margin-bottom: 14px;
-    }
-    .hero h1 { font-size: clamp(28px, 4.2vw, 46px); line-height: 1.15; color: var(--teal-dark); margin-bottom: 16px; }
-    .hero-desc { font-size: 16px; color: var(--muted); max-width: 560px; margin-bottom: 24px; }
-    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
-
-    .hero-card { background: var(--teal-dark); color: #FFFFFF; border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow); }
-    .hero-card-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.6px; color: var(--gold); display: block; margin-bottom: 8px; }
-    .hero-card h3 { font-size: 20px; margin-bottom: 10px; }
-    .hero-card p { font-size: 13.5px; color: rgba(255, 255, 255, 0.82); margin-bottom: 18px; }
-    .hero-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      padding-top: 16px;
-      border-top: 1px solid rgba(255, 255, 255, 0.14);
-      font-size: 13.5px;
-    }
-    .hero-list li::before { content: "✓ "; color: var(--gold); font-weight: 700; }
-
-    .pillars { background: var(--surface); border-bottom: 1px solid var(--border); padding: 20px 0; }
-    .pillars-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
-    .pillar strong { display: block; font-size: 14px; color: var(--teal-dark); }
-    .pillar span { font-size: 12.5px; color: var(--muted); }
-
-    .section { padding: 68px 0; }
-    .section-head-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 20px;
-      flex-wrap: wrap;
-      margin-bottom: 34px;
-    }
-    .section-head { max-width: 680px; margin-bottom: 34px; }
-    .section-head-row .section-head { margin-bottom: 0; }
-    .section-head h2 { font-size: clamp(24px, 3.2vw, 34px); line-height: 1.2; color: var(--teal-dark); margin-bottom: 8px; }
-    .section-head p { font-size: 15px; color: var(--muted); }
-
-    .fleet-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-    .fleet-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      box-shadow: var(--shadow);
-    }
-    .fleet-photo {
-      width: 100%;
-      height: 175px;
-      object-fit: cover;
-      border-radius: 12px;
-      margin-bottom: 14px;
-      border: 1px solid var(--border);
-    }
-    .fleet-badge {
-      align-self: flex-start;
-      font-size: 11.5px;
-      font-weight: 700;
-      color: var(--teal);
-      background: rgba(13, 53, 54, 0.08);
-      padding: 4px 11px;
-      border-radius: 999px;
       margin-bottom: 12px;
     }
-    .fleet-card h3 { font-size: 18.5px; color: var(--teal-dark); margin-bottom: 8px; }
-    .fleet-card p { font-size: 13.5px; color: var(--muted); margin-bottom: 16px; }
-    .specs {
-      list-style: none;
-      border-top: 1px solid var(--border);
-      padding-top: 12px;
-      margin-top: auto;
-      margin-bottom: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      font-size: 13px;
-    }
-    .specs li::before { content: "— "; color: var(--copper); font-weight: 700; }
-
-    .charter-band { background: var(--teal-dark); color: #FFFFFF; padding: 68px 0; }
-    .charter-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 32px; align-items: center; }
-    .charter-tag { display: inline-block; font-size: 11.5px; font-weight: 700; color: var(--gold); margin-bottom: 10px; }
-    .charter-band h2 { font-size: clamp(25px, 3.3vw, 35px); line-height: 1.2; margin-bottom: 12px; }
-    .charter-band p { font-size: 15px; color: rgba(255, 255, 255, 0.85); margin-bottom: 18px; }
-    .partner-box {
-      background: rgba(255, 255, 255, 0.07);
-      border-left: 3px solid var(--copper);
-      padding: 15px 16px;
-      border-radius: 0 10px 10px 0;
-      font-size: 13.5px;
-      color: rgba(255, 255, 255, 0.92);
-    }
-    html[dir="rtl"] .partner-box {
-      border-left: 0;
-      border-right: 3px solid var(--copper);
-      border-radius: 10px 0 0 10px;
-    }
-    .partner-box strong { display: block; color: var(--gold); margin-bottom: 4px; }
-    .charter-card {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: var(--radius);
-      padding: 24px;
-    }
-    .charter-photo {
-      width: 100%;
-      height: 170px;
-      object-fit: cover;
-      border-radius: 12px;
+    .hero h1 {
+      font-size: clamp(28px, 4vw, 44px);
+      line-height: 1.15;
+      color: var(--teal-dark);
       margin-bottom: 14px;
+      max-width: 780px;
     }
-    .charter-card h3 { font-size: 18px; margin-bottom: 12px; }
-    .charter-steps { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 13.5px; color: rgba(255, 255, 255, 0.85); margin-bottom: 20px; }
+    .hero p {
+      font-size: 15.5px;
+      color: var(--muted);
+      max-width: 720px;
+    }
 
-    .news-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-    .news-card {
+    .section { padding: 60px 0; }
+    .section-head { margin-bottom: 28px; max-width: 720px; }
+    .section-head h2 { font-size: clamp(24px, 3vw, 32px); color: var(--teal-dark); margin-bottom: 6px; }
+    .section-head p { font-size: 14.5px; color: var(--muted); }
+
+    .property-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 22px;
+      padding: 26px;
       box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
+      margin-bottom: 24px;
     }
-    .news-date { font-size: 12px; font-weight: 700; color: var(--copper); }
-    .news-card h3 { font-size: 17px; color: var(--teal-dark); }
-    .news-card p { font-size: 13.5px; color: var(--muted); }
-    .news-del-row { margin-top: auto; padding-top: 8px; }
+    .property-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--copper);
+      margin-bottom: 6px;
+    }
+    .property-card h3 { font-size: 22px; color: var(--teal-dark); margin-bottom: 8px; }
+    .property-desc { font-size: 14.5px; color: var(--muted); margin-bottom: 18px; }
 
-    .admin-box {
-      display: none;
-      margin-top: 24px;
-      background: var(--surface);
-      border: 2px solid var(--copper);
-      border-radius: var(--radius);
-      padding: 24px;
-      box-shadow: var(--shadow);
+    .sub-segment {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 22px;
+      align-items: center;
     }
-    .admin-box.open { display: block; }
-    .admin-header {
+    .sub-photo {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .sub-segment h4 { font-size: 19px; color: var(--teal); margin-bottom: 8px; }
+    .sub-segment p { font-size: 14px; color: var(--muted); margin-bottom: 14px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      background: var(--teal);
+      color: #FFFFFF;
+      border: 1px solid var(--teal);
+    }
+    .btn:hover { background: var(--teal-dark); }
+    .btn-copper {
+      background: var(--copper);
+      border-color: var(--copper);
+      margin-left: 8px;
+    }
+    .btn-copper:hover { background: var(--copper-dark); }
+
+    footer {
+      background: var(--teal-dark);
+      color: #FFFFFF;
+      padding: 36px 0;
+      margin-top: 24px;
+    }
+    .footer-inner {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
-      margin-bottom: 16px;
       flex-wrap: wrap;
+      gap: 14px;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.8);
     }
 
-    .quote-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 24px; align-items: start; }
-    .panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow); }
-    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
-    .field { margin-bottom: 14px; }
-    .field:last-child { margin-bottom: 0; }
-    label { display: block; font-size: 12.5px; font-weight: 600; color: var(--teal-dark); margin-bottom: 6px; }
-    input, select, textarea {
-      width: 100%;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      padding: 10px 12px;
-      font-size: 13.5px;
-      color: var(--text);
-      font-family: inherit;
-    }
-    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--copper); background: #FFFFFF; }
-    .dynamic-group { display: none; }
-    .dynamic-group.active { display: block; }
-    .submit-hint { font-size: 12.5px; color: var(--muted); margin-top: 10px; text-align: center; }
-
-    .terms-list { list-style: none; display: flex; flex-direction: column; gap: 13px; }
-    .terms-list li { border-bottom: 1px solid var(--border); padding-bottom: 12px; }
-    .terms-list li:last-child { border-bottom: 0; padding-bottom: 0; }
-    .terms-list strong { display: block; font-size: 13.5px; color: var(--teal-dark); margin-bottom: 3px; }
-    .terms-list span { font-size: 12.8px; color: var(--muted); }
-
-    footer { background: var(--teal-dark); color: #FFFFFF; padding: 46px 0 26px; }
-    .footer-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 24px;
-      flex-wrap: wrap;
-      padding-bottom: 24px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-    }
-    .footer-phone { font-size: 13.5px; color: rgba(255, 255, 255, 0.84); margin-top: 6px; }
-    .footer-url { display: inline-block; margin-top: 8px; font-size: 13px; color: var(--gold); border-bottom: 1px solid rgba(243, 198, 159, 0.45); padding-bottom: 1px; }
-    .footer-links { display: flex; gap: 20px; flex-wrap: wrap; font-size: 13.5px; }
-    .footer-links a:hover { color: var(--gold); }
-    .footer-bottom {
-      padding-top: 18px;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      font-size: 12.5px;
-      color: rgba(255, 255, 255, 0.72);
-    }
-
-    @media (max-width: 1024px) {
-      .nav-desktop { display: none; }
-      .menu-btn { display: inline-flex; }
-      .quick-lang-strip { display: block; }
-    }
-    @media (max-width: 920px) {
-      .hero-grid, .charter-grid, .quote-grid, .fleet-grid, .news-grid { grid-template-columns: 1fr; }
-      .pillars-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 540px) {
-      .form-row, .pillars-grid { grid-template-columns: 1fr; }
+    @media (max-width: 780px) {
+      .sub-segment { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
 
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a class="brand-link" href="#">
-        <img class="brand-logo" src="./Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots Travel logo" />
-        <div>
-          <span class="brand-title">Rent Car Two Roots Travel</span>
-          <span class="brand-sub" data-t="brandSub">ავტოგაქირავება · VIP ტრანსფერები · კერძო ჩარტერი</span>
-        </div>
-      </a>
-
-      <div class="nav-desktop">
-        <nav class="nav-links" aria-label="Primary navigation">
-          <a href="#vehicles" data-t="navVehicles">ავტოპარკი</a>
-          <a href="#aviation" data-t="navAviation">კერძო ჩარტერი</a>
-          <a href="#news" data-t="navNews">სიახლეები</a>
-          <a href="#quote" data-t="navQuote">მოთხოვნა</a>
-          <a href="#contact" data-t="navContact">კონტაქტი</a>
-        </nav>
-
-        <div class="lang-switch" role="group" aria-label="Language switcher">
-          <button id="btn-ka" class="lang-btn active" type="button" onclick="setLang('ka')">ქარ</button>
-          <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
-          <button id="btn-ar" class="lang-btn" type="button" onclick="setLang('ar')">العربية</button>
-        </div>
-      </div>
-
-      <button id="menuBtn" class="menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false" onclick="toggleMenu()">☰</button>
-    </div>
-
-    <div id="mobileMenu" class="mobile-menu">
-      <div class="container">
-        <img class="mobile-banner" src="./file_1796756075303.jpg" alt="Two Roots Travel fleet and charter view" />
-        <nav class="mobile-links" aria-label="Mobile navigation">
-          <a href="#vehicles" onclick="closeMenu()" data-t="navVehicles">ავტოპარკი</a>
-          <a href="#aviation" onclick="closeMenu()" data-t="navAviation">კერძო ჩარტერი</a>
-          <a href="#news" onclick="closeMenu()" data-t="navNews">სიახლეები</a>
-          <a href="#quote" onclick="closeMenu()" data-t="navQuote">მოთხოვნა</a>
-          <a href="#contact" onclick="closeMenu()" data-t="navContact">კონტაქტი</a>
-        </nav>
-        <div class="mobile-actions">
-          <div class="lang-switch" role="group" aria-label="Mobile language switcher">
-            <button id="m-btn-ka" class="lang-btn active" type="button" onclick="setLang('ka')">ქარ</button>
-            <button id="m-btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
-            <button id="m-btn-ar" class="lang-btn" type="button" onclick="setLang('ar')">العربية</button>
-          </div>
-          <a href="#quote" class="btn btn-primary" style="padding: 9px 15px; font-size: 13px;" onclick="closeMenu()" data-t="heroCta">მოითხოვე შეთავაზება</a>
-        </div>
-      </div>
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="#">My Ecosystem</a>
+      <nav class="nav">
+        <a href="#travel-two-roots">Travel Two Roots</a>
+        <a href="#rent-car-property">Rent Car</a>
+      </nav>
     </div>
   </header>
 
-  <div class="quick-lang-strip" aria-label="Quick language bar">
-    <div class="container quick-lang-inner">
-      <span class="quick-lang-label" data-t="quickLangLabel">ენა:</span>
-      <div class="lang-switch" role="group" aria-label="Quick language switcher">
-        <button id="q-btn-ka" class="lang-btn active" type="button" onclick="setLang('ka')">ქარ</button>
-        <button id="q-btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
-        <button id="q-btn-ar" class="lang-btn" type="button" onclick="setLang('ar')">العربية</button>
-      </div>
-    </div>
-  </div>
-
   <main>
     <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="eyebrow" data-t="heroEyebrow">TWO ROOTS TRAVEL · საქართველო</span>
-          <h1 data-t="heroTitle">საქართველო შენი ტემპითა და ბიზნეს-კომფორტით</h1>
-          <p class="hero-desc" data-t="heroDesc">
-            საიმედო ავტოგაქირავება ქალაქისა და მთის მარშრუტებისთვის, აეროპორტში მიწოდება და VIP ტრანსფერები, ასევე კერძო ჩარტერის კოორდინაცია პარტნიორ ოპერატორებთან.
-          </p>
-          <div class="hero-actions">
-            <a href="#quote" class="btn btn-primary" data-t="heroCta">მოითხოვე შეთავაზება</a>
-            <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-t="heroWa">მოგვწერე WhatsApp-ზე</a>
-          </div>
-        </div>
-
-        <aside class="hero-card">
-          <span class="hero-card-tag" data-t="cardTag">სწრაფი ორგანიზება</span>
-          <h3 data-t="heroCardTitle">მარტივი დაგეგმვა საქართველოში</h3>
-          <p data-t="heroCardDesc">
-            შეარჩიე სერვისი და ავტომობილის კატეგორია — ფორმა მოამზადებს მზა შეტყობინებას WhatsApp-ისთვის.
-          </p>
-          <ul class="hero-list">
-            <li data-t="heroH1">ავტოგაქირავება, 4×4 მთის მარშრუტი, ტრანსფერი და ჩარტერი</li>
-            <li data-t="heroH2">მძღოლით ან Self-Drive მომსახურება</li>
-            <li data-t="heroH3">აეროპორტში მიწოდება და შეხვედრა</li>
-          </ul>
-        </aside>
+      <div class="container">
+        <span class="eyebrow">MY ECOSYSTEM · ბიზნეს-პროექტები</span>
+        <h1>პროექტების ჩამონათვალი და ბიზნეს ფროფერთები</h1>
+        <p>
+          ერთიანი კატალოგი მოგზაურობის, ტრანსპორტირების, ავტოგაქირავებისა და საერთაშორისო პარტნიორობების მიმართულებებით.
+        </p>
       </div>
     </section>
 
-    <div class="pillars">
-      <div class="container pillars-grid">
-        <div class="pillar">
-          <strong data-t="p1T">ხელმისაწვდომობა</strong>
-          <span data-t="p1S">მოწმდება თარიღისა და მარშრუტის მიხედვით</span>
-        </div>
-        <div class="pillar">
-          <strong data-t="p2T">Self-Drive &amp; მძღოლი</strong>
-          <span data-t="p2S">მოქნილი ფორმატი სხვადასხვა მგზავრობისთვის</span>
-        </div>
-        <div class="pillar">
-          <strong data-t="p3T">აეროპორტში მიწოდება</strong>
-          <span data-t="p3S">წინასწარი შეთანხმებით აეროპორტში ან ქალაქში</span>
-        </div>
-        <div class="pillar">
-          <strong data-t="p4T">გამჭვირვალე პირობები</strong>
-          <span data-t="p4S">დაზღვევა, დეპოზიტი და გაუქმება წინასწარ</span>
-        </div>
-      </div>
-    </div>
-
-    <section id="vehicles" class="section">
+    <section id="travel-two-roots" class="section">
       <div class="container">
         <div class="section-head">
-          <h2 data-t="fleetTitle">ავტომობილების კატეგორიები</h2>
-          <p data-t="fleetSub">შეარჩიე მარშრუტის შესაბამისი ავტომობილი და გადადი პირდაპირ მოთხოვნის ფორმაზე.</p>
+          <h2>ბიზნეს ფროფერთები</h2>
+          <p>Travel Two Roots და მასთან დაკავშირებული სერვისები.</p>
         </div>
 
-        <div class="fleet-grid">
-          <article class="fleet-card">
-            <span class="fleet-badge" data-t="badge1">ქალაქი და რეგიონები</span>
-            <h3 data-t="cat1Title">სედანი / ჰიბრიდი</h3>
-            <p data-t="cat1Desc">მშვიდი და ეკონომიური მგზავრობა თბილისში, კახეთში, მცხეთასა და მთავარ გზებზე.</p>
-            <ul class="specs">
-              <li data-t="cat1S1">ტევადობა: 1–4 მგზავრი · 2–3 ჩემოდანი</li>
-              <li data-t="cat1S2">მართვა: მძღოლით ან Self-Drive</li>
-            </ul>
-            <button type="button" class="btn btn-outline" style="width:100%;" onclick="selectService('car', 'sedan')" data-t="catBtn">ამ კატეგორიაზე მოთხოვნა</button>
-          </article>
-
-          <article class="fleet-card">
-            <img class="fleet-photo" src="./file_1796755297349.jpg" alt="4x4 SUV mountain vehicle" />
-            <span class="fleet-badge" data-t="badge2">მთა და 4×4</span>
-            <h3 data-t="cat2Title">4×4 SUV / მთის გზები</h3>
-            <p data-t="cat2Desc">სრული ამძრავის ავტომობილები ყაზბეგის, ფშავ-ხევსურეთის (ჩარგალი), ტყის გზებისა და მთის მარშრუტებისთვის.</p>
-            <ul class="specs">
-              <li data-t="cat2S1">ტევადობა: 1–4 მგზავრი · 3–4 ჩემოდანი</li>
-              <li data-t="cat2S2">მართვა: მძღოლით ან Self-Drive</li>
-            </ul>
-            <button type="button" class="btn btn-teal" style="width:100%;" onclick="selectService('mountain', 'suv')" data-t="catBtn">ამ კატეგორიაზე მოთხოვნა</button>
-          </article>
-
-          <article class="fleet-card">
-            <span class="fleet-badge" data-t="badge3">ოჯახი და VIP</span>
-            <h3 data-t="cat3Title">VIP ავტომობილი / მინივენი</h3>
-            <p data-t="cat3Desc">ფართო სალონი და აეროპორტის დახვედრა-გაცილება ოჯახებისთვის, სტუმრებისა და დელეგაციებისთვის.</p>
-            <ul class="specs">
-              <li data-t="cat3S1">ტევადობა: 5–8 მგზავრი · დიდი ბარგის სივრცე</li>
-              <li data-t="cat3S2">მართვა: პირადი მძღოლით</li>
-            </ul>
-            <button type="button" class="btn btn-outline" style="width:100%;" onclick="selectService('transfer', 'vip')" data-t="catBtn">ამ კატეგორიაზე მოთხოვნა</button>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="aviation" class="charter-band">
-      <div class="container charter-grid">
-        <div>
-          <span class="charter-tag" data-t="jetTag">პარტნიორული საავიაციო სერვისი</span>
-          <h2 data-t="jetTitle">კერძო ჯეტის მოთხოვნა</h2>
-          <p data-t="jetDesc">
-            ინდივიდუალური ან ბიზნეს ფრენის სურვილის შემთხვევაში, შეგვიძლია მოვიძიოთ და შევათანხმოთ კერძო ჩარტერის ვარიანტი და დანიშნულების ადგილზე დახვედრის VIP ავტომობილი.
+        <!-- Travel Two Roots Property -->
+        <article class="property-card">
+          <span class="property-tag">ბიზნეს ფროფერთი · მოგზაურობა</span>
+          <h3>Travel Two Roots</h3>
+          <p class="property-desc">
+            Travel Two Roots — საქართველოსა და საერთაშორისო მოგზაურობის პლატფორმა, Great Times-თან სტრატეგიული პარტნიორობით აღმოსავლეთ აფრიკაში.
           </p>
-          <div class="partner-box">
-            <strong data-t="jetRoleTitle">პარტნიორი საავიაციო ოპერატორების როლი:</strong>
-            <span data-t="jetPartnerNote">
-              ჩარტერულ ფრენებს ასრულებენ პარტნიორი საავიაციო ოპერატორები — ბორტის ხელმისაწვდომობის, საავიაციო ნებართვებისა და ოპერატორის პირობების შესაბამისად.
-            </span>
-          </div>
-        </div>
 
-        <div class="charter-card">
-          <img class="charter-photo" src="./file_1796756075303.jpg" alt="Private charter and vehicles" />
-          <h3 data-t="jetCardTitle">კოორდინაციის პროცესი</h3>
-          <ul class="charter-steps">
-            <li data-t="jetS1">1. მიუთითებთ გაფრენის/ჩაფრენის პუნქტებს, თარიღსა და მგზავრებს.</li>
-            <li data-t="jetS2">2. პარტნიორი ოპერატორების მეშვეობით ვამოწმებთ ვარიანტებს.</li>
-            <li data-t="jetS3">3. საჭიროებისამებრ ვამატებთ სახმელეთო ტრანსფერს.</li>
-          </ul>
-          <button type="button" class="btn btn-primary" style="width:100%;" onclick="selectService('charter', 'vip')" data-t="jetCta">მოითხოვე ჩარტერის შეთავაზება</button>
-        </div>
-      </div>
-    </section>
-
-    <section id="news" class="section">
-      <div class="container">
-        <div class="section-head-row">
-          <div class="section-head">
-            <h2 data-t="newsTitle">სიახლეები და განახლებები</h2>
-            <p data-t="newsSub">მიმდინარე მარშრუტები, სეზონური განახლებები და სერვისის სიახლეები.</p>
-          </div>
-          <button type="button" class="btn btn-outline btn-small" onclick="openAdminModal()" data-t="adminBtn">
-            სიახლის დამატება (მფლობელი)
-          </button>
-        </div>
-
-        <div id="newsList" class="news-grid"></div>
-
-        <div id="adminPanel" class="admin-box">
-          <div class="admin-header">
-            <h3 style="color:var(--teal-dark); font-size:18px;" data-t="adminPanelTitle">სიახლის გამოქვეყნება (მხოლოდ ადმინისტრატორისთვის)</h3>
-            <button type="button" class="btn btn-outline btn-small" onclick="lockAdmin()" data-t="adminLockBtn">დახურვა</button>
-          </div>
-          <form id="newsForm" onsubmit="handleNewsAdd(event)">
-            <div class="form-row">
-              <div class="field">
-                <label for="newsTitleInput" data-t="lblNewsTitle">სათაური *</label>
-                <input id="newsTitleInput" type="text" required />
-              </div>
-              <div class="field">
-                <label for="newsDateInput" data-t="lblNewsDate">თარიღი</label>
-                <input id="newsDateInput" type="text" />
-              </div>
+          <div class="sub-segment">
+            <img class="sub-photo" src="./file_1796755297349.jpg" alt="Rent Car Two Roots Travel — 4x4 SUV" />
+            <div>
+              <h4>Rent Car Two Roots Travel</h4>
+              <p>
+                ავტოგაქირავება, 4×4 მთის მარშრუტები, აეროპორტში მიწოდება, VIP ტრანსფერები და პარტნიორ ოპერატორებთან კერძო ჩარტერის კოორდინაცია.
+              </p>
+              <a class="btn" href="https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/" target="_blank" rel="noopener noreferrer">
+                გვერდის გახსნა
+              </a>
             </div>
-            <div class="field">
-              <label for="newsBodyInput" data-t="lblNewsBody">ტექსტი *</label>
-              <textarea id="newsBodyInput" rows="3" required></textarea>
-            </div>
-            <button type="submit" class="btn btn-teal" data-t="publishNewsBtn">სიახლის დამატება</button>
-          </form>
-        </div>
-      </div>
-    </section>
-
-    <section id="quote" class="section">
-      <div class="container">
-        <div class="section-head">
-          <h2 data-t="formSectionTitle">მოითხოვე შეთავაზება</h2>
-          <p data-t="formSectionSub">აირჩიე სერვისი და ავტომობილის კატეგორია — ველები მოერგება არჩეულ სერვისს და მოამზადებს WhatsApp შეტყობინებას.</p>
-        </div>
-
-        <div class="quote-grid">
-          <div class="panel">
-            <form id="quoteForm" onsubmit="handleQuoteSubmit(event)">
-              <div class="form-row">
-                <div class="field">
-                  <label for="serviceKind" data-t="lblKind">სერვისი *</label>
-                  <select id="serviceKind" required onchange="onServiceChange()">
-                    <option value="car" data-t="optCar">1. ავტოგაქირავება</option>
-                    <option value="mountain" data-t="optMountain">2. 4×4 მთის მარშრუტი</option>
-                    <option value="transfer" data-t="optTransfer">3. აეროპორტის / ქალაქის ტრანსფერი</option>
-                    <option value="charter" data-t="optCharter">4. კერძო ჩარტერი (პარტნიორთან)</option>
-                  </select>
-                </div>
-
-                <div class="field">
-                  <label for="categorySelect" data-t="lblCategory">ავტომობილის კატეგორია *</label>
-                  <select id="categorySelect" required></select>
-                </div>
-              </div>
-
-              <div id="rentalFields" class="dynamic-group active">
-                <div class="form-row">
-                  <div class="field">
-                    <label for="pickupDate" data-t="lblPickupDate">აღების თარიღი</label>
-                    <input id="pickupDate" type="date" />
-                  </div>
-                  <div class="field">
-                    <label for="returnDate" data-t="lblReturnDate">დაბრუნების თარიღი</label>
-                    <input id="returnDate" type="date" />
-                  </div>
-                </div>
-                <div class="form-row">
-                  <div class="field">
-                    <label for="driverChoice" data-t="lblDriver">მართვის ფორმა</label>
-                    <select id="driverChoice">
-                      <option value="with" data-t="drvWith">მძღოლით</option>
-                      <option value="self" data-t="drvSelf">Self-Drive (მძღოლის გარეშე)</option>
-                    </select>
-                  </div>
-                  <div class="field">
-                    <label for="airportDelivery" data-t="lblDelivery">აეროპორტში მიწოდება</label>
-                    <select id="airportDelivery">
-                      <option value="no" data-t="delNo">არ არის საჭირო / ქალაქში</option>
-                      <option value="yes" data-t="delYes">დიახ, აეროპორტში მიწოდებით</option>
-                    </select>
-                  </div>
-                </div>
-              </div>
-
-              <div id="routeFields" class="dynamic-group">
-                <div class="form-row">
-                  <div class="field">
-                    <label for="originPlace" data-t="lblOrigin">აყვანის / გაფრენის ადგილი</label>
-                    <input id="originPlace" type="text" placeholder="მაგ: თბილისის აეროპორტი / სასტუმრო" />
-                  </div>
-                  <div class="field">
-                    <label for="destinationPlace" data-t="lblDest">დანიშნულების ადგილი</label>
-                    <input id="destinationPlace" type="text" placeholder="მაგ: ყაზბეგი / ბათუმი / ქალაქი" />
-                  </div>
-                </div>
-                <div class="form-row">
-                  <div class="field">
-                    <label for="tripDate" data-t="lblTripDate">მგზავრობის / ფრენის თარიღი</label>
-                    <input id="tripDate" type="date" />
-                  </div>
-                  <div class="field">
-                    <label for="passengers" data-t="lblPax">მგზავრების რაოდენობა</label>
-                    <input id="passengers" type="number" min="1" max="50" value="2" />
-                  </div>
-                </div>
-              </div>
-
-              <div class="field">
-                <label for="extraNote" data-t="lblNote">დამატებითი დეტალი (სურვილისამებრ)</label>
-                <textarea id="extraNote" rows="2" placeholder="მარშრუტი, ბარგი, ბავშვის სავარძელი ან სხვა სურვილი..."></textarea>
-              </div>
-
-              <button type="submit" class="btn btn-primary" style="width:100%; margin-top:6px;" data-t="submitBtn">გახსენი მოთხოვნა WhatsApp-ში</button>
-              <p class="submit-hint" data-t="submitHint">შეტყობინებას WhatsApp-ში გადაამოწმებ და თავად გაგზავნი.</p>
-            </form>
           </div>
+        </article>
 
-          <aside class="panel">
-            <h3 style="font-size:18px; margin-bottom:14px; color:var(--teal-dark);" data-t="termsTitle">ძირითადი პირობები</h3>
-            <ul class="terms-list">
-              <li>
-                <strong data-t="tPricingTitle">ტარიფი და ინდივიდუალური შეთანხმება</strong>
-                <span data-t="tPricingDesc">საბოლოო შეთავაზება დგება ინდივიდუალურად — ავტომობილის კატეგორიის, ვადების, მარშრუტისა და დამატებითი სერვისების მიხედვით.</span>
-              </li>
-              <li>
-                <strong data-t="tAvailTitle">ავტომობილების ხელმისაწვდომობა</strong>
-                <span data-t="tAvailDesc">კონკრეტული ავტომობილის ხელმისაწვდომობა დასტურდება მოთხოვნის მიღებისას შერჩეული თარიღებისა და მიმართულების მიხედვით.</span>
-              </li>
-              <li>
-                <strong data-t="tInsDepTitle">დაზღვევა და დეპოზიტი</strong>
-                <span data-t="tInsDepDesc">ავტომობილები გაიცემა მოქმედი დაზღვევითა და ტექნიკური შემოწმებით; დეპოზიტის პირობა დამოკიდებულია კლასზე, ვადასა და მართვის ფორმაზე.</span>
-              </li>
-              <li>
-                <strong data-t="tSelfTitle">Self-Drive პირობები</strong>
-                <span data-t="tSelfDesc">მძღოლის გარეშე მართვისას მოქმედებს მოქმედი მართვის მოწმობის, ასაკობრივი და დოკუმენტაციის სტანდარტული მოთხოვნები.</span>
-              </li>
-              <li>
-                <strong data-t="tDelTitle">აეროპორტში მიწოდების შესაძლებლობა</strong>
-                <span data-t="tDelDesc">შესაძლებელია ავტომობილის მიწოდება ან დახვედრა აეროპორტში დანიშნულ დროს — წინასწარი შეთანხმებით.</span>
-              </li>
-              <li>
-                <strong data-t="tCancelTitle">ჯავშნის გაუქმების პირობები</strong>
-                <span data-t="tCancelDesc">თარიღების ცვლილება ან გაუქმება განიხილება წინასწარი შეთანხმებით; დეტალები ფიქსირდება დაჯავშნამდე WhatsApp-ზე.</span>
-              </li>
-            </ul>
-          </aside>
-        </div>
+        <!-- Dedicated Rent Car Property Card -->
+        <article id="rent-car-property" class="property-card">
+          <span class="property-tag">ბიზნეს ფროფერთი · მანქანების გაქირავება</span>
+          <h3>Rent Car Two Roots Travel</h3>
+          <p class="property-desc">
+            მანქანების გაქირავების სერვისი — სედანი / ჰიბრიდი, 4×4 SUV მთის გზებისთვის (ყაზბეგი, ჩარგალი), VIP მინივენი და Self-Drive ან მძღოლით მომსახურება.
+          </p>
+          <a class="btn" href="https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/" target="_blank" rel="noopener noreferrer">
+            https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/
+          </a>
+        </article>
       </div>
     </section>
   </main>
 
-  <footer id="contact">
-    <div class="container">
-      <div class="footer-top">
-        <div>
-          <strong style="font-size:16px;">Rent Car Two Roots Travel</strong>
-          <div class="footer-phone" data-t="footerSub">პირდაპირი კონტაქტი: +995 599 426 782</div>
-          <a class="footer-url" href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer">
-            https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/
-          </a>
-        </div>
-
-        <nav class="footer-links" aria-label="Footer navigation">
-          <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-          <a href="https://www.facebook.com/share/1DpQSXnME1/" target="_blank" rel="noopener noreferrer">Facebook</a>
-          <a href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer">Two Roots Travel Georgia</a>
-        </nav>
-      </div>
-
-      <div class="footer-bottom">
-        <span data-t="copyright">© 2026 Rent Car Two Roots Travel. ყველა უფლება დაცულია.</span>
-        <span data-t="partnerFoot">კერძო ჩარტერი სრულდება პარტნიორი საავიაციო ოპერატორების მეშვეობით.</span>
-      </div>
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 My Ecosystem</span>
+      <a href="https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/" target="_blank" rel="noopener noreferrer">
+        Rent Car Two Roots Travel
+      </a>
     </div>
   </footer>
 
-  <script>
-    const ADMIN_PIN = "2026";
-    const NEWS_STORAGE_KEY = "two_roots_news_v2";
-
-    let currentLang = "ka";
-    let adminUnlocked = false;
-
-    const defaultNews = [
-      {
-        id: "n1",
-        date: "2026",
-        i18n: {
-          ka: {
-            title: "4×4 მთის მარშრუტები და ყაზბეგი / ჩარგალი",
-            body: "მთისა და ტყის გზებისთვის ხელმისაწვდომია 4×4 SUV კატეგორიის ავტომობილები — მძღოლით ან Self-Drive პირობებით."
-          },
-          en: {
-            title: "4×4 Mountain Routes: Kazbegi & Chargali",
-            body: "4×4 SUV vehicles are available for mountain and forest roads — with a driver or on Self-Drive terms."
-          },
-          ar: {
-            title: "مسارات جبلية 4×4: كازبيغي وشارغالي",
-            body: "تتوفر سيارات دفع رباعي 4×4 للطرق الجبلية والغابات — مع سائق أو بقيادة ذاتية (Self-Drive)."
-          }
-        }
-      },
-      {
-        id: "n2",
-        date: "2026",
-        i18n: {
-          ka: {
-            title: "აეროპორტში მიწოდება და VIP ტრანსფერები",
-            body: "წინასწარი შეთანხმებით შესაძლებელია ავტომობილის მიწოდება აეროპორტში ან სტუმრების დახვედრა დანიშნულების ადგილზე."
-          },
-          en: {
-            title: "Airport Delivery & VIP Transfers",
-            body: "By prior arrangement, vehicle delivery to the airport or guest meet-and-greet at your destination is available."
-          },
-          ar: {
-            title: "التوصيل إلى المطار ونقل VIP",
-            body: "يمكن ترتيب توصيل المركبة إلى المطار أو استقبال الضيوف في الوجهة المحددة باتفاق مسبق."
-          }
-        }
-      },
-      {
-        id: "n3",
-        date: "2026",
-        i18n: {
-          ka: {
-            title: "კერძო ჩარტერის მოთხოვნები პარტნიორ ოპერატორებთან",
-            body: "ინდივიდუალური და ბიზნეს ფრენების მოთხოვნები მუშავდება პარტნიორ საავიაციო ოპერატორებთან დამატებითი სახმელეთო ტრანსფერით."
-          },
-          en: {
-            title: "Private Charter Requests via Partner Operators",
-            body: "Private and business flight requests are coordinated with partner aviation operators, with optional ground transfer."
-          },
-          ar: {
-            title: "طلبات الطيران الخاص عبر المشغلين الشركاء",
-            body: "يتم تنسيق طلبات الرحلات الخاصة والأعمال عبر مشغلي طيران شركاء مع إمكانية إضافة نقل بري."
-          }
-        }
-      }
-    ];
-
-    const categoriesByKind = {
-      car: [
-        { id: "sedan", ka: "სედანი / ჰიბრიდი", en: "Sedan / Hybrid", ar: "سيدان / هايبرد" },
-        { id: "suv", ka: "4×4 SUV / მთის გზები", en: "4×4 SUV / Mountain Roads", ar: "دفع رباعي 4×4 / طرق جبلية" },
-        { id: "vip", ka: "VIP ავტომობილი / მინივენი", en: "VIP Vehicle / Minivan", ar: "سيارة VIP / ميني فان" }
-      ],
-      mountain: [
-        { id: "suv", ka: "4×4 SUV / მთის გზები", en: "4×4 SUV / Mountain Roads", ar: "دفع رباعي 4×4 / طرق جبلية" },
-        { id: "vip", ka: "VIP ავტომობილი / მინივენი", en: "VIP Vehicle / Minivan", ar: "سيارة VIP / ميني فان" }
-      ],
-      transfer: [
-        { id: "vip", ka: "VIP ავტომობილი / მინივენი", en: "VIP Vehicle / Minivan", ar: "سيارة VIP / ميني فان" },
-        { id: "sedan", ka: "სედანი / ჰიბრიდი", en: "Sedan / Hybrid", ar: "سيدان / هايبرد" },
-        { id: "suv", ka: "4×4 SUV / მთის გზები", en: "4×4 SUV / Mountain Roads", ar: "دفع رباعي 4×4 / طرق جبلية" }
-      ],
-      charter: [
-        { id: "vip", ka: "VIP ავტომობილი / მინივენი (დახვედრა)", en: "VIP Vehicle / Minivan (Arrival)", ar: "سيارة VIP / ميني فان (استقبال)" },
-        { id: "suv", ka: "4×4 SUV / მთის გზები (დახვედრა)", en: "4×4 SUV / Mountain Roads (Arrival)", ar: "دفع رباعي 4×4 / طرق جبلية (استقبال)" }
-      ]
-    };
-
-    const copy = {
-      ka: {
-        brandSub: "ავტოგაქირავება · VIP ტრანსფერები · კერძო ჩარტერი",
-        quickLangLabel: "ენა:",
-        navVehicles: "ავტოპარკი",
-        navAviation: "კერძო ჩარტერი",
-        navNews: "სიახლეები",
-        navQuote: "მოთხოვნა",
-        navContact: "კონტაქტი",
-        heroEyebrow: "TWO ROOTS TRAVEL · საქართველო",
-        heroTitle: "საქართველო შენი ტემპითა და ბიზნეს-კომფორტით",
-        heroDesc: "საიმედო ავტოგაქირავება ქალაქისა და მთის მარშრუტებისთვის, აეროპორტში მიწოდება და VIP ტრანსფერები, ასევე კერძო ჩარტერის კოორდინაცია პარტნიორ ოპერატორებთან.",
-        heroCta: "მოითხოვე შეთავაზება",
-        heroWa: "მოგვწერე WhatsApp-ზე",
-        cardTag: "სწრაფი ორგანიზება",
-        heroCardTitle: "მარტივი დაგეგმვა საქართველოში",
-        heroCardDesc: "შეარჩიე სერვისი და ავტომობილის კატეგორია — ფორმა მოამზადებს მზა შეტყობინებას WhatsApp-ისთვის.",
-        heroH1: "ავტოგაქირავება, 4×4 მთის მარშრუტი, ტრანსფერი და ჩარტერი",
-        heroH2: "მძღოლით ან Self-Drive მომსახურება",
-        heroH3: "აეროპორტში მიწოდება და შეხვედრა",
-        p1T: "ხელმისაწვდომობა",
-        p1S: "მოწმდება თარიღისა და მარშრუტის მიხედვით",
-        p2T: "Self-Drive & მძღოლი",
-        p2S: "მოქნილი ფორმატი სხვადასხვა მგზავრობისთვის",
-        p3T: "აეროპორტში მიწოდება",
-        p3S: "წინასწარი შეთანხმებით აეროპორტში ან ქალაქში",
-        p4T: "გამჭვირვალე პირობები",
-        p4S: "დაზღვევა, დეპოზიტი და გაუქმება წინასწარ",
-        fleetTitle: "ავტომობილების კატეგორიები",
-        fleetSub: "შეარჩიე მარშრუტის შესაბამისი ავტომობილი და გადადი პირდაპირ მოთხოვნის ფორმაზე.",
-        badge1: "ქალაქი და რეგიონები",
-        cat1Title: "სედანი / ჰიბრიდი",
-        cat1Desc: "მშვიდი და ეკონომიური მგზავრობა თბილისში, კახეთში, მცხეთასა და მთავარ გზებზე.",
-        cat1S1: "ტევადობა: 1–4 მგზავრი · 2–3 ჩემოდანი",
-        cat1S2: "მართვა: მძღოლით ან Self-Drive",
-        badge2: "მთა და 4×4",
-        cat2Title: "4×4 SUV / მთის გზები",
-        cat2Desc: "სრული ამძრავის ავტომობილები ყაზბეგის, ფშავ-ხევსურეთის (ჩარგალი), ტყის გზებისა და მთის მარშრუტებისთვის.",
-        cat2S1: "ტევადობა: 1–4 მგზავრი · 3–4 ჩემოდანი",
-        cat2S2: "მართვა: მძღოლით ან Self-Drive",
-        badge3: "ოჯახი და VIP",
-        cat3Title: "VIP ავტომობილი / მინივენი",
-        cat3Desc: "ფართო სალონი და აეროპორტის დახვედრა-გაცილება ოჯახებისთვის, სტუმრებისა და დელეგაციებისთვის.",
-        cat3S1: "ტევადობა: 5–8 მგზავრი · დიდი ბარგის სივრცე",
-        cat3S2: "მართვა: პირადი მძღოლით",
-        catBtn: "ამ კატეგორიაზე მოთხოვნა",
-        jetTag: "პარტნიორული საავიაციო სერვისი",
-        jetTitle: "კერძო ჯეტის მოთხოვნა",
-        jetDesc: "ინდივიდუალური ან ბიზნეს ფრენის სურვილის შემთხვევაში, შეგვიძლია მოვიძიოთ და შევათანხმოთ კერძო ჩარტერის ვარიანტი და დანიშნულების ადგილზე დახვედრის VIP ავტომობილი.",
-        jetRoleTitle: "პარტნიორი საავიაციო ოპერატორების როლი:",
-        jetPartnerNote: "ჩარტერულ ფრენებს ასრულებენ პარტნიორი საავიაციო ოპერატორები — ბორტის ხელმისაწვდომობის, საავიაციო ნებართვებისა და ოპერატორის პირობების შესაბამისად.",
-        jetCardTitle: "კოორდინაციის პროცესი",
-        jetS1: "1. მიუთითებთ გაფრენის/ჩაფრენის პუნქტებს, თარიღსა და მგზავრებს.",
-        jetS2: "2. პარტნიორი ოპერატორების მეშვეობით ვამოწმებთ ვარიანტებს.",
-        jetS3: "3. საჭიროებისამებრ ვამატებთ სახმელეთო ტრანსფერს.",
-        jetCta: "მოითხოვე ჩარტერის შეთავაზება",
-        newsTitle: "სიახლეები და განახლებები",
-        newsSub: "მიმდინარე მარშრუტები, სეზონური განახლებები და სერვისის სიახლეები.",
-        adminBtn: "სიახლის დამატება (მფლობელი)",
-        adminPanelTitle: "სიახლის გამოქვეყნება (მხოლოდ ადმინისტრატორისთვის)",
-        adminLockBtn: "დახურვა",
-        lblNewsTitle: "სათაური *",
-        lblNewsDate: "თარიღი",
-        lblNewsBody: "ტექსტი *",
-        publishNewsBtn: "სიახლის დამატება",
-        delNewsBtn: "წაშლა",
-        formSectionTitle: "მოითხოვე შეთავაზება",
-        formSectionSub: "აირჩიე სერვისი და ავტომობილის კატეგორია — ველები მოერგება არჩეულ სერვისს და მოამზადებს WhatsApp შეტყობინებას.",
-        lblKind: "სერვისი *",
-        lblCategory: "ავტომობილის კატეგორია *",
-        optCar: "1. ავტოგაქირავება",
-        optMountain: "2. 4×4 მთის მარშრუტი",
-        optTransfer: "3. აეროპორტის / ქალაქის ტრანსფერი",
-        optCharter: "4. კერძო ჩარტერი (პარტნიორთან)",
-        lblPickupDate: "აღების თარიღი",
-        lblReturnDate: "დაბრუნების თარიღი",
-        lblDriver: "მართვის ფორმა",
-        drvWith: "მძღოლით",
-        drvSelf: "Self-Drive (მძღოლის გარეშე)",
-        lblDelivery: "აეროპორტში მიწოდება",
-        delNo: "არ არის საჭირო / ქალაქში",
-        delYes: "დიახ, აეროპორტში მიწოდებით",
-        lblOrigin: "აყვანის / გაფრენის ადგილი",
-        lblDest: "დანიშნულების ადგილი",
-        lblTripDate: "მგზავრობის / ფრენის თარიღი",
-        lblPax: "მგზავრების რაოდენობა",
-        lblNote: "დამატებითი დეტალი (სურვილისამებრ)",
-        submitBtn: "გახსენი მოთხოვნა WhatsApp-ში",
-        submitHint: "შეტყობინებას WhatsApp-ში გადაამოწმებ და თავად გაგზავნი.",
-        termsTitle: "ძირითადი პირობები",
-        tPricingTitle: "ტარიფი და ინდივიდუალური შეთანხმება",
-        tPricingDesc: "საბოლოო შეთავაზება დგება ინდივიდუალურად — ავტომობილის კატეგორიის, ვადების, მარშრუტისა და დამატებითი სერვისების მიხედვით.",
-        tAvailTitle: "ავტომობილების ხელმისაწვდომობა",
-        tAvailDesc: "კონკრეტული ავტომობილის ხელმისაწვდომობა დასტურდება მოთხოვნის მიღებისას შერჩეული თარიღებისა და მიმართულების მიხედვით.",
-        tInsDepTitle: "დაზღვევა და დეპოზიტი",
-        tInsDepDesc: "ავტომობილები გაიცემა მოქმედი დაზღვევითა და ტექნიკური შემოწმებით; დეპოზიტის პირობა დამოკიდებულია კლასზე, ვადასა და მართვის ფორმაზე.",
-        tSelfTitle: "Self-Drive პირობები",
-        tSelfDesc: "მძღოლის გარეშე მართვისას მოქმედებს მოქმედი მართვის მოწმობის, ასაკობრივი და დოკუმენტაციის სტანდარტული მოთხოვნები.",
-        tDelTitle: "აეროპორტში მიწოდების შესაძლებლობა",
-        tDelDesc: "შესაძლებელია ავტომობილის მიწოდება ან დახვედრა აეროპორტში დანიშნულ დროს — წინასწარი შეთანხმებით.",
-        tCancelTitle: "ჯავშნის გაუქმების პირობები",
-        tCancelDesc: "თარიღების ცვლილება ან გაუქმება განიხილება წინასწარი შეთანხმებით; დეტალები ფიქსირდება დაჯავშნამდე WhatsApp-ზე.",
-        footerSub: "პირდაპირი კონტაქტი: +995 599 426 782",
-        copyright: "© 2026 Rent Car Two Roots Travel. ყველა უფლება დაცულია.",
-        partnerFoot: "კერძო ჩარტერი სრულდება პარტნიორი საავიაციო ოპერატორების მეშვეობით."
-      },
-      en: {
-        brandSub: "CAR RENTAL · VIP TRANSFERS · PRIVATE CHARTER",
-        quickLangLabel: "Language:",
-        navVehicles: "Fleet",
-        navAviation: "Private Charter",
-        navNews: "News",
-        navQuote: "Request",
-        navContact: "Contact",
-        heroEyebrow: "TWO ROOTS TRAVEL · GEORGIA",
-        heroTitle: "Georgia at Your Pace & Business Comfort",
-        heroDesc: "Reliable car rental for city and mountain routes, airport delivery & transfers, and private charter coordination through partner operators.",
-        heroCta: "Request a Quote",
-        heroWa: "Message on WhatsApp",
-        cardTag: "FAST COORDINATION",
-        heroCardTitle: "Straightforward Planning in Georgia",
-        heroCardDesc: "Choose your service and vehicle category — the form prepares a structured message for WhatsApp.",
-        heroH1: "Car Rental, 4×4 Mountain Route, Transfer & Charter",
-        heroH2: "Chauffeur-driven or Self-Drive service",
-        heroH3: "Airport delivery & meet-and-greet",
-        p1T: "Availability",
-        p1S: "Confirmed per dates & route",
-        p2T: "Self-Drive & Driver",
-        p2S: "Flexible options for every trip",
-        p3T: "Airport Delivery",
-        p3S: "By prior arrangement at airport or city",
-        p4T: "Clear Terms",
-        p4S: "Insurance, deposit & cancellation upfront",
-        fleetTitle: "Vehicle Categories",
-        fleetSub: "Choose the vehicle that fits your route and jump straight into the request form.",
-        badge1: "City & Regions",
-        cat1Title: "Sedan / Hybrid",
-        cat1Desc: "Smooth, fuel-efficient travel around Tbilisi, Kakheti, Mtskheta, and main highways.",
-        cat1S1: "Capacity: 1–4 passengers · 2–3 bags",
-        cat1S2: "Driving: With driver or Self-Drive",
-        badge2: "Mountains & 4×4",
-        cat2Title: "4×4 SUV / Mountain Roads",
-        cat2Desc: "All-wheel-drive vehicles for Kazbegi, Pshavi-Khevsureti (Chargali), forest tracks, and mountain passes.",
-        cat2S1: "Capacity: 1–4 passengers · 3–4 bags",
-        cat2S2: "Driving: With driver or Self-Drive",
-        badge3: "Family & VIP",
-        cat3Title: "VIP Vehicle / Minivan",
-        cat3Desc: "Spacious cabin and airport meet-and-greet for families, guests, and delegations.",
-        cat3S1: "Capacity: 5–8 passengers · Generous luggage space",
-        cat3S2: "Driving: With private driver",
-        catBtn: "Request This Category",
-        jetTag: "Partner Aviation Service",
-        jetTitle: "Private Jet Request",
-        jetDesc: "If you need a private or business flight, we can source charter options through partner operators alongside destination pickup.",
-        jetRoleTitle: "Role of Partner Aviation Operators:",
-        jetPartnerNote: "Charter flights are operated by partner aviation operators — subject to aircraft availability, permits, and operator terms.",
-        jetCardTitle: "Coordination Process",
-        jetS1: "1. Share departure/arrival points, date, and passengers.",
-        jetS2: "2. We check charter options with partner operators.",
-        jetS3: "3. Ground VIP transfer can be added on arrival.",
-        jetCta: "Request Charter Quote",
-        newsTitle: "News & Updates",
-        newsSub: "Active routes, seasonal updates, and service announcements.",
-        adminBtn: "Add News (Owner)",
-        adminPanelTitle: "Publish News (Owner Only)",
-        adminLockBtn: "Close",
-        lblNewsTitle: "Title *",
-        lblNewsDate: "Date",
-        lblNewsBody: "Content *",
-        publishNewsBtn: "Publish News",
-        delNewsBtn: "Delete",
-        formSectionTitle: "Request a Quote",
-        formSectionSub: "Select service and vehicle category — fields adapt automatically and prepare your WhatsApp request.",
-        lblKind: "Service *",
-        lblCategory: "Vehicle Category *",
-        optCar: "1. Car Rental",
-        optMountain: "2. 4×4 Mountain Route",
-        optTransfer: "3. Airport / City Transfer",
-        optCharter: "4. Private Charter (Via Partner)",
-        lblPickupDate: "Pickup Date",
-        lblReturnDate: "Return Date",
-        lblDriver: "Driving Option",
-        drvWith: "With Driver",
-        drvSelf: "Self-Drive",
-        lblDelivery: "Airport Delivery",
-        delNo: "Not required / City pickup",
-        delYes: "Yes, deliver to airport",
-        lblOrigin: "Pickup / Departure Location",
-        lblDest: "Destination",
-        lblTripDate: "Travel / Flight Date",
-        lblPax: "Passengers",
-        lblNote: "Additional Notes (Optional)",
-        submitBtn: "Open Request in WhatsApp",
-        submitHint: "You will review and send the message yourself in WhatsApp.",
-        termsTitle: "Key Terms",
-        tPricingTitle: "Pricing & Tailored Quotes",
-        tPricingDesc: "Quotes are prepared individually based on vehicle category, rental duration, route, and requested services.",
-        tAvailTitle: "Vehicle Availability",
-        tAvailDesc: "Specific vehicle availability is confirmed upon inquiry for your requested dates and route.",
-        tInsDepTitle: "Insurance & Deposit",
-        tInsDepDesc: "Vehicles include active insurance and pre-trip inspection; deposit terms depend on class, duration, and driving option.",
-        tSelfTitle: "Self-Drive Terms",
-        tSelfDesc: "Self-drive rentals require a valid driver's license, age eligibility, and standard verification documents.",
-        tDelTitle: "Airport Delivery Option",
-        tDelDesc: "Airport delivery or meet-and-greet can be arranged in advance for your scheduled arrival or departure.",
-        tCancelTitle: "Cancellation Terms",
-        tCancelDesc: "Date changes or cancellations are coordinated in advance and confirmed prior to booking on WhatsApp.",
-        footerSub: "Direct contact: +995 599 426 782",
-        copyright: "© 2026 Rent Car Two Roots Travel. All rights reserved.",
-        partnerFoot: "Private charters are fulfilled through partner aviation operators."
-      },
-      ar: {
-        brandSub: "تأجير سيارات · نقل VIP · طيران خاص",
-        quickLangLabel: "اللغة:",
-        navVehicles: "الأسطول",
-        navAviation: "طيران خاص",
-        navNews: "الأخبار",
-        navQuote: "طلب عرض",
-        navContact: "تواصل معنا",
-        heroEyebrow: "TWO ROOTS TRAVEL · جورجيا",
-        heroTitle: "جورجيا بإيقاعك وراحة أعمالك",
-        heroDesc: "تأجير سيارات موثوق للمدن والطرق الجبلية، توصيل واستقبال في المطار، وتنسيق رحلات الطيران الخاص عبر مشغلين شركاء.",
-        heroCta: "اطلب عرض سعر",
-        heroWa: "راسلنا عبر واتساب",
-        cardTag: "تنسيق سريع",
-        heroCardTitle: "تخطيط سهل ومباشر في جورجيا",
-        heroCardDesc: "اختر الخدمة وفئة المركبة ليتم تجهيز رسالة منظمة للإرسال عبر واتساب.",
-        heroH1: "تأجير سيارات، مسار جبلي 4×4، نقل وطيران خاص",
-        heroH2: "مع سائق أو قيادة ذاتية (Self-Drive)",
-        heroH3: "توصيل إلى المطار واستقبال خاص",
-        p1T: "التوفر",
-        p1S: "يُؤكد حسب التواريخ والمسار",
-        p2T: "قيادة ذاتية أو سائق",
-        p2S: "خيارات مرنة لكل رحلة",
-        p3T: "توصيل للمطار",
-        p3S: "باتفاق مسبق في المطار أو المدينة",
-        p4T: "شروط واضحة",
-        p4S: "التأمين والوديعة والإلغاء بوضوح",
-        fleetTitle: "فئات المركبات",
-        fleetSub: "اختر الفئة المناسبة لرحلتك وانتقل مباشرة إلى نموذج الطلب.",
-        badge1: "المدن والمناطق",
-        cat1Title: "سيدان / هايبرد",
-        cat1Desc: "تنقل هادئ واقتصادي في تبليسي وكاخيتي وماتسخيتا والطرق الرئيسية.",
-        cat1S1: "السعة: 1–4 ركاب · 2–3 حقائب",
-        cat1S2: "القيادة: مع سائق أو قيادة ذاتية",
-        badge2: "الجبال و 4×4",
-        cat2Title: "دفع رباعي 4×4 / طرق جبلية",
-        cat2Desc: "مركبات دفع رباعي لكازبيغي وبشاف-خيفسوريتي (شارغالي) والطرق الجبلية.",
-        cat2S1: "السعة: 1–4 ركاب · 3–4 حقائب",
-        cat2S2: "القيادة: مع سائق أو قيادة ذاتية",
-        badge3: "عائلات و VIP",
-        cat3Title: "سيارة VIP / ميني فان",
-        cat3Desc: "مقصورة واسعة واستقبال في المطار للعائلات والضيوف والوفود.",
-        cat3S1: "السعة: 5–8 ركاب · مساحة أمتعة كبيرة",
-        cat3S2: "القيادة: مع سائق خاص",
-        catBtn: "اطلب هذه الفئة",
-        jetTag: "خدمة طيران عبر شركاء",
-        jetTitle: "طلب طائرة خاصة",
-        jetDesc: "للرحلات الخاصة أو رحلات الأعمال، يمكننا البحث وتنسيق خيارات الطيران الخاص مع توفير سيارة VIP للاستقبال في الوجهة.",
-        jetRoleTitle: "دور المشغلين الشركاء:",
-        jetPartnerNote: "تُنفذ رحلات الطيران العارض بواسطة مشغلي طيران شركاء مرخصين وفق توفر الطائرات والتصاريح وشروط المشغل.",
-        jetCardTitle: "آلية التنسيق",
-        jetS1: "1. حدد نقاط المغادرة والوصول والتاريخ وعدد الركاب.",
-        jetS2: "2. نتحقق من الخيارات المتاحة عبر المشغلين الشركاء.",
-        jetS3: "3. يمكن إضافة النقل البري VIP عند الوصول.",
-        jetCta: "اطلب عرض طيران خاص",
-        newsTitle: "الأخبار والتحديثات",
-        newsSub: "المسارات الحالية والتحديثات الموسمية وأخبار الخدمات.",
-        adminBtn: "إضافة خبر (المالك)",
-        adminPanelTitle: "نشر خبر (للمالك فقط)",
-        adminLockBtn: "إغلاق",
-        lblNewsTitle: "العنوان *",
-        lblNewsDate: "التاريخ",
-        lblNewsBody: "النص *",
-        publishNewsBtn: "نشر الخبر",
-        delNewsBtn: "حذف",
-        formSectionTitle: "اطلب عرض سعر",
-        formSectionSub: "اختر الخدمة وفئة المركبة لتتغير الحقول تلقائياً وتجهز رسالتك لواتساب.",
-        lblKind: "الخدمة *",
-        lblCategory: "فئة المركبة *",
-        optCar: "1. تأجير سيارات",
-        optMountain: "2. مسار جبلي 4×4",
-        optTransfer: "3. نقل من/إلى المطار أو المدينة",
-        optCharter: "4. طيران خاص (عبر شريك)",
-        lblPickupDate: "تاريخ الاستلام",
-        lblReturnDate: "تاريخ التسليم",
-        lblDriver: "نوع القيادة",
-        drvWith: "مع سائق",
-        drvSelf: "قيادة ذاتية (Self-Drive)",
-        lblDelivery: "التوصيل إلى المطار",
-        delNo: "غير مطلوب / استلام بالمدينة",
-        delYes: "نعم، توصيل إلى المطار",
-        lblOrigin: "نقطة الاستلام / المغادرة",
-        lblDest: "الوجهة",
-        lblTripDate: "تاريخ الرحلة",
-        lblPax: "عدد الركاب",
-        lblNote: "ملاحظات إضافية (اختياري)",
-        submitBtn: "فتح الطلب في واتساب",
-        submitHint: "ستقوم بمراجعة الرسالة وإرسالها بنفسك عبر واتساب.",
-        termsTitle: "الشروط الأساسية",
-        tPricingTitle: "التسعير والاتفاق الفردي",
-        tPricingDesc: "يتم إعداد العرض بشكل فردي حسب فئة المركبة ومدة التأجير والمسار والخدمات الإضافية.",
-        tAvailTitle: "توفر المركبات",
-        tAvailDesc: "يُؤكد توفر المركبة المحددة عند الطلب وفق التواريخ والوجهة المختارة.",
-        tInsDepTitle: "التأمين والوديعة",
-        tInsDepDesc: "تُسلّم المركبات بتأمين سارٍ وفحص فني؛ وتعتمد الوديعة على الفئة والمدة ونوع القيادة.",
-        tSelfTitle: "شروط القيادة الذاتية",
-        tSelfDesc: "تتطلب القيادة الذاتية رخصة قيادة سارية واستيفاء شروط العمر والمستندات المطلوبة.",
-        tDelTitle: "إمكانية التوصيل للمطار",
-        tDelDesc: "يمكن ترتيب توصيل المركبة أو الاستقبال في المطار في الموعد المحدد باتفاق مسبق.",
-        tCancelTitle: "شروط الإلغاء",
-        tCancelDesc: "يتم النظر في تعديل المواعيد أو الإلغاء باتفاق مسبق وتأكيد التفاصيل قبل الحجز عبر واتساب.",
-        footerSub: "تواصل مباشر / واتساب: +995 599 426 782",
-        copyright: "© 2026 Rent Car Two Roots Travel. جميع الحقوق محفوظة.",
-        partnerFoot: "تُنفذ رحلات الطيران الخاص عبر مشغلي طيران شركاء."
-      }
-    };
-
-    function getNewsItems() {
-      try {
-        const raw = localStorage.getItem(NEWS_STORAGE_KEY);
-        if (!raw) return defaultNews.slice();
-        const parsed = JSON.parse(raw);
-        return Array.isArray(parsed) && parsed.length ? parsed : defaultNews.slice();
-      } catch (e) {
-        return defaultNews.slice();
-      }
-    }
-
-    function saveNewsItems(items) {
-      try {
-        localStorage.setItem(NEWS_STORAGE_KEY, JSON.stringify(items));
-      } catch (e) {}
-    }
-
-    function getLocalizedNewsContent(item, lang) {
-      if (item.i18n) {
-        return item.i18n[lang] || item.i18n.ka || item.i18n.en;
-      }
-      return {
-        title: item.title || "",
-        body: item.body || ""
-      };
-    }
-
-    function renderNews() {
-      const listEl = document.getElementById("newsList");
-      const items = getNewsItems();
-      const delLabel = copy[currentLang].delNewsBtn;
-
-      listEl.innerHTML = "";
-      items.forEach((item) => {
-        const localized = getLocalizedNewsContent(item, currentLang);
-        const card = document.createElement("article");
-        card.className = "news-card";
-
-        const dateEl = document.createElement("span");
-        dateEl.className = "news-date";
-        dateEl.textContent = item.date || "";
-
-        const h3 = document.createElement("h3");
-        h3.textContent = localized.title;
-
-        const p = document.createElement("p");
-        p.textContent = localized.body;
-
-        card.appendChild(dateEl);
-        card.appendChild(h3);
-        card.appendChild(p);
-
-        if (adminUnlocked) {
-          const delWrap = document.createElement("div");
-          delWrap.className = "news-del-row";
-          const delBtn = document.createElement("button");
-          delBtn.type = "button";
-          delBtn.className = "btn btn-danger btn-small";
-          delBtn.textContent = delLabel;
-          delBtn.onclick = () => deleteNewsItem(item.id);
-          delWrap.appendChild(delBtn);
-          card.appendChild(delWrap);
-        }
-
-        listEl.appendChild(card);
-      });
-    }
-
-    function openAdminModal() {
-      if (adminUnlocked) {
-        document.getElementById("adminPanel").classList.add("open");
-        return;
-      }
-      const promptText = currentLang === "ar"
-        ? "أدخل رمز PIN الخاص بالمالك لإضافة أو حذف الأخبار:"
-        : currentLang === "en"
-          ? "Enter owner PIN to add or delete news:"
-          : "შეიყვანე მფლობელის PIN კოდი სიახლეების დასამატებლად:";
-      const entered = window.prompt(promptText);
-      if (entered === null) return;
-      if (entered.trim() === ADMIN_PIN) {
-        adminUnlocked = true;
-        document.getElementById("adminPanel").classList.add("open");
-        renderNews();
-      } else {
-        const errText = currentLang === "ar" ? "رمز PIN غير صحيح" : currentLang === "en" ? "Incorrect PIN" : "არასწორი PIN კოდი";
-        window.alert(errText);
-      }
-    }
-
-    function lockAdmin() {
-      adminUnlocked = false;
-      document.getElementById("adminPanel").classList.remove("open");
-      renderNews();
-    }
-
-    function handleNewsAdd(e) {
-      e.preventDefault();
-      if (!adminUnlocked) return;
-      const titleVal = document.getElementById("newsTitleInput").value.trim();
-      const dateVal = document.getElementById("newsDateInput").value.trim() || new Date().toISOString().slice(0, 10);
-      const bodyVal = document.getElementById("newsBodyInput").value.trim();
-      if (!titleVal || !bodyVal) return;
-
-      const items = getNewsItems();
-      items.unshift({
-        id: "n_" + Date.now(),
-        date: dateVal,
-        title: titleVal,
-        body: bodyVal
-      });
-      saveNewsItems(items);
-      document.getElementById("newsForm").reset();
-      renderNews();
-    }
-
-    function deleteNewsItem(id) {
-      if (!adminUnlocked) return;
-      const filtered = getNewsItems().filter((item) => item.id !== id);
-      saveNewsItems(filtered.length ? filtered : defaultNews.slice());
-      renderNews();
-    }
-
-    function toggleMenu() {
-      const menu = document.getElementById("mobileMenu");
-      const btn = document.getElementById("menuBtn");
-      const open = menu.classList.toggle("open");
-      btn.setAttribute("aria-expanded", String(open));
-    }
-
-    function closeMenu() {
-      const menu = document.getElementById("mobileMenu");
-      const btn = document.getElementById("menuBtn");
-      menu.classList.remove("open");
-      btn.setAttribute("aria-expanded", "false");
-    }
-
-    function populateCategories(preferredId) {
-      const kind = document.getElementById("serviceKind").value;
-      const select = document.getElementById("categorySelect");
-      const targetId = preferredId || select.value;
-      const list = categoriesByKind[kind] || [];
-
-      select.innerHTML = "";
-      list.forEach((item) => {
-        const option = document.createElement("option");
-        option.value = item.id;
-        option.textContent = item[currentLang] || item.en;
-        select.appendChild(option);
-      });
-
-      if (list.some((item) => item.id === targetId)) {
-        select.value = targetId;
-      }
-    }
-
-    function updateFields() {
-      const kind = document.getElementById("serviceKind").value;
-      const rentalFields = document.getElementById("rentalFields");
-      const routeFields = document.getElementById("routeFields");
-
-      if (kind === "car" || kind === "mountain") {
-        rentalFields.classList.add("active");
-        routeFields.classList.remove("active");
-        if (kind === "mountain") {
-          document.getElementById("driverChoice").value = "with";
-        }
-      } else {
-        rentalFields.classList.remove("active");
-        routeFields.classList.add("active");
-      }
-    }
-
-    function onServiceChange(preferredCategoryId) {
-      populateCategories(preferredCategoryId);
-      updateFields();
-    }
-
-    function selectService(kind, categoryId) {
-      document.getElementById("serviceKind").value = kind;
-      onServiceChange(categoryId);
-      document.getElementById("quote").scrollIntoView({ behavior: "smooth" });
-    }
-
-    function setLang(lang) {
-      currentLang = (lang === "en" || lang === "ar") ? lang : "ka";
-      document.documentElement.lang = currentLang;
-      document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
-      const t = copy[currentLang];
-
-      document.querySelectorAll("[data-t]").forEach((el) => {
-        const key = el.getAttribute("data-t");
-        if (t[key]) el.textContent = t[key];
-      });
-
-      ["ka", "en", "ar"].forEach((code) => {
-        ["btn-" + code, "m-btn-" + code, "q-btn-" + code].forEach((id) => {
-          const el = document.getElementById(id);
-          if (el) el.classList.toggle("active", currentLang === code);
-        });
-      });
-
-      populateCategories();
-      updateFields();
-      renderNews();
-    }
-
-    function getServiceLabel(kind, lang) {
-      const map = {
-        ka: {
-          car: "ავტოგაქირავება",
-          mountain: "4×4 მთის მარშრუტი",
-          transfer: "აეროპორტის / ქალაქის ტრანსფერი",
-          charter: "კერძო ჩარტერი (პარტნიორთან)"
-        },
-        en: {
-          car: "Car Rental",
-          mountain: "4×4 Mountain Route",
-          transfer: "Airport / City Transfer",
-          charter: "Private Charter (Via Partner)"
-        },
-        ar: {
-          car: "تأجير سيارات",
-          mountain: "مسار جبلي 4×4",
-          transfer: "نقل من/إلى المطار أو المدينة",
-          charter: "طيران خاص (عبر شريك)"
-        }
-      };
-      return (map[lang] && map[lang][kind]) || kind;
-    }
-
-    function handleQuoteSubmit(e) {
-      e.preventDefault();
-      const kind = document.getElementById("serviceKind").value;
-      const catSelect = document.getElementById("categorySelect");
-      const categoryText = catSelect.options[catSelect.selectedIndex]?.text || "";
-      const note = document.getElementById("extraNote").value.trim();
-
-      let message = "";
-
-      if (currentLang === "ka") {
-        message = "გამარჯობა Rent Car Two Roots Travel! მსურს შეთავაზება:\n";
-        message += "• სერვისი: " + getServiceLabel(kind, "ka") + "\n";
-        message += "• კატეგორია: " + categoryText + "\n";
-
-        if (kind === "car" || kind === "mountain") {
-          const pDate = document.getElementById("pickupDate").value || "მითითებული არ არის";
-          const rDate = document.getElementById("returnDate").value || "მითითებული არ არის";
-          const drv = document.getElementById("driverChoice").value === "with" ? "მძღოლით" : "Self-Drive";
-          const del = document.getElementById("airportDelivery").value === "yes" ? "დიახ" : "არა";
-          message += "• აღება: " + pDate + "\n";
-          message += "• დაბრუნება: " + rDate + "\n";
-          message += "• მართვა: " + drv + "\n";
-          message += "• აეროპორტში მიწოდება: " + del + "\n";
-        } else {
-          const orig = document.getElementById("originPlace").value.trim() || "მითითებული არ არის";
-          const dest = document.getElementById("destinationPlace").value.trim() || "მითითებული არ არის";
-          const tDate = document.getElementById("tripDate").value || "მითითებული არ არის";
-          const pax = document.getElementById("passengers").value || "1";
-          message += "• აყვანა/გაფრენა: " + orig + "\n";
-          message += "• დანიშნულება: " + dest + "\n";
-          message += "• თარიღი: " + tDate + "\n";
-          message += "• მგზავრები: " + pax + "\n";
-        }
-
-        if (note) {
-          message += "• დამატებით: " + note + "\n";
-        }
-      } else if (currentLang === "ar") {
-        message = "مرحباً Rent Car Two Roots Travel! أرغب في طلب عرض سعر:\n";
-        message += "• الخدمة: " + getServiceLabel(kind, "ar") + "\n";
-        message += "• الفئة: " + categoryText + "\n";
-
-        if (kind === "car" || kind === "mountain") {
-          const pDate = document.getElementById("pickupDate").value || "غير محدد";
-          const rDate = document.getElementById("returnDate").value || "غير محدد";
-          const drv = document.getElementById("driverChoice").value === "with" ? "مع سائق" : "قيادة ذاتية";
-          const del = document.getElementById("airportDelivery").value === "yes" ? "نعم" : "لا";
-          message += "• الاستلام: " + pDate + "\n";
-          message += "• التسليم: " + rDate + "\n";
-          message += "• القيادة: " + drv + "\n";
-          message += "• التوصيل للمطار: " + del + "\n";
-        } else {
-          const orig = document.getElementById("originPlace").value.trim() || "غير محدد";
-          const dest = document.getElementById("destinationPlace").value.trim() || "غير محدد";
-          const tDate = document.getElementById("tripDate").value || "غير محدد";
-          const pax = document.getElementById("passengers").value || "1";
-          message += "• نقطة الانطلاق: " + orig + "\n";
-          message += "• الوجهة: " + dest + "\n";
-          message += "• التاريخ: " + tDate + "\n";
-          message += "• عدد الركاب: " + pax + "\n";
-        }
-
-        if (note) {
-          message += "• ملاحظات: " + note + "\n";
-        }
-      } else {
-        message = "Hello Rent Car Two Roots Travel! I would like a quote:\n";
-        message += "• Service: " + getServiceLabel(kind, "en") + "\n";
-        message += "• Category: " + categoryText + "\n";
-
-        if (kind === "car" || kind === "mountain") {
-          const pDate = document.getElementById("pickupDate").value || "Not specified";
-          const rDate = document.getElementById("returnDate").value || "Not specified";
-          const drv = document.getElementById("driverChoice").value === "with" ? "With Driver" : "Self-Drive";
-          const del = document.getElementById("airportDelivery").value === "yes" ? "Yes" : "No";
-          message += "• Pickup date: " + pDate + "\n";
-          message += "• Return date: " + rDate + "\n";
-          message += "• Driving option: " + drv + "\n";
-          message += "• Airport delivery: " + del + "\n";
-        } else {
-          const orig = document.getElementById("originPlace").value.trim() || "Not specified";
-          const dest = document.getElementById("destinationPlace").value.trim() || "Not specified";
-          const tDate = document.getElementById("tripDate").value || "Not specified";
-          const pax = document.getElementById("passengers").value || "1";
-          message += "• Origin: " + orig + "\n";
-          message += "• Destination: " + dest + "\n";
-          message += "• Date: " + tDate + "\n";
-          message += "• Passengers: " + pax + "\n";
-        }
-
-        if (note) {
-          message += "• Notes: " + note + "\n";
-        }
-      }
-
-      const url = "https://wa.me/995599426782?text=" + encodeURIComponent(message.trim());
-      window.open(url, "_blank", "noopener");
-    }
-
-    setLang("ka");
-    onServiceChange("suv");
-  </script>
 </body>
 </html>
