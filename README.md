@@ -1,25 +1,38 @@
 # International Cooperation & Ecosystem Hub
 
-[![Ecosystem Hub](https://img.shields.io/badge/ECOSYSTEM_HUB-Vakhtang_Imerlishvili-c9a769?style=for-the-badge)](https://mediterraneanco-sketch.github.io/my_ecosistem/)
+[![Ecosystem Hub](https://img.shields.io/badge/ECOSYSTEM_HUB-Vakhtang_Imerlishvili-c9a769?style=for-the-badge)](https://mediterraneanco-sketch.github.io/my_ecosistem/#home)
 [![Chargali Select](https://img.shields.io/badge/CHARGALI_SELECT-B2B_Trade-070b14?style=for-the-badge)](https://chargalilegacy.github.io/chargali-select/)
 
 > **Connecting Regions, Partnerships & Possibilities.**  
 > **ვაკავშირებთ რეგიონებს, პარტნიორებსა და შესაძლებლობებს.**
 
-Multilingual platform (`EN`, `ქარ`, `عربي`, `РУ`) presenting initiatives across Georgia, Europe, East Africa, the Arab World, and Russian-speaking countries across tourism, hospitality, B2B trade, export, business intelligence, culture, and literature.
+Multilingual platform (`EN`, `ქარ`, `عربي`, `РУ`) presenting initiatives across Georgia, Europe, East Africa, the Arab World, and Russian-speaking countries across tourism, hospitality, investment & development, B2B trade, export, business intelligence, culture, and literature.
 
 ---
 
 ## Sections & Features
 
-* **Overview & Geographic Focus (`#home`)** — Hero overview, regional focus panel, and key hub metrics.
-* **Project Portfolio (`#portfolio`)** — Sector filter (`All Initiatives`, `Tourism & Hospitality`, `Trade, Export & Insights`, `Culture & Literature`), project cards — including **Chargali Select** (`https://chargalilegacy.github.io/chargali-select/`) placed ahead of **Two Roots Natakhtari** — mountain/aviation tourism highlight, and East Africa travel network banner.
-* **Areas of Cooperation & Partner Inquiry (`#cooperation`)** — Five selectable cooperation areas synced with an inquiry form that formats and opens a WhatsApp message to `+995 599 426 782`.
-* **News Window (`#news`)** — Interactive news creator and feed saved locally in the browser (`localStorage`) with category tags and deletion support.
-* **Links & Contacts (`#directory`)** — Direct links and one-click copy buttons for WhatsApp, the hub, **Chargali Select** (`https://chargalilegacy.github.io/chargali-select/`), **Africa Forward Insights**, and all ecosystem initiatives.
+* **Overview & Geographic Focus (`#home`)** — Hero overview, regional focus panel (`Georgia & Europe`, `East Africa`, `Arab World`, `Russian-Speaking Countries`), and key hub metrics (`10` initiatives, `5` cooperation areas, `4` languages, `5+` connected regions).
+* **Project Portfolio (`#portfolio`)** — Filters (`All Initiatives (10)`, `05 · INVESTMENT & DEVELOPMENT`, `06 · TOURISM & TRAVEL`, `Tourism & Hospitality`, `Trade, Export & Insights`, `Culture & Literature`), strategic focus cards (`05 · INVESTMENT & DEVELOPMENT` / `პროექტები და პარტნიორები`, `06 · TOURISM & TRAVEL` / `ტურიზმი და მოგზაურობა`, and `GLOBAL PARTNER NETWORK`), project cards, mountain/aviation tourism highlight, and East Africa travel network banner.
+* **Work With Us (`#cooperation` — `08 · WORK WITH US`)** — Five selectable cooperation areas (`Business Partnerships`, `Tourism Cooperation`, `Cultural Projects`, `Trade & Export`, `Institutional Cooperation`) synced with an inquiry form that formats and opens a WhatsApp message to `+995 599 426 782`.
+* **News Window (`#news`)** — Interactive news creator and feed saved locally in the browser (`localStorage`) with category tags (`NEWS`, `TRADE`, `TOURISM`, `CULTURE`) and deletion support.
+* **Contact & Links Directory (`#directory` — `09 · CONTACT`)** — Central contact channels, emails, and direct links with one-click copy buttons across all ecosystem initiatives.
 
 ---
 
-## Direct Contact
+## Strategic Focus & Brands
+
+* **Existing Business Brands:** `CHARGALI SELECT` · `Kenya RiftBloom Exports` · `Nandi Crest Coffee` · `Africa Forward Insights` · `Travel Two Roots` · `Great Times` · `Chargali Legacy` · `Two Roots Natakhtari`
+* **Strategic Purpose:** One Network. Multiple Revenue Streams. International Reach.
+* **Global Partner Network:** Manufacturers · Importers · Investors · Travel Operators · Distributors · Service Providers
+
+---
+
+## Direct Contact & Emails
 
 * **WhatsApp:** `+995 599 426 782` (`https://wa.me/995599426782`)
+* **Ecosystem Hub:** `https://mediterraneanco-sketch.github.io/my_ecosistem/#home`
+* **Emails:**
+  * `mediterranean.co@gmail.com`
+  * `chargalilegacy@gmail.com`
+  * `chargaliselect@gmail.com`
