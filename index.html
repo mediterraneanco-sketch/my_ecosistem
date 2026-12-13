@@ -455,6 +455,7 @@
       display: flex;
       gap: 10px;
       flex-wrap: wrap;
+      align-items: center;
     }
     .pillar-chip {
       font-size: 11px;
@@ -976,6 +977,11 @@
       font-size: 15px;
       color: var(--bg-deep);
     }
+    .dir-subnote {
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
     .dir-url {
       font-size: 12px;
       color: var(--blue);
@@ -1190,7 +1196,7 @@
             </div>
             <div class="hub-item">
               <strong data-i="geo2Title">East Africa</strong>
-              <small data-i="geo2Sub">Fresh produce &amp; coffee export, business intelligence &amp; travel networks</small>
+              <small data-i="geo2Sub">Fresh produce &amp; coffee export, business intelligence &amp; Travel Two Roots Georgia strategic partner network</small>
             </div>
             <div class="hub-item">
               <strong data-i="geo3Title">Arab World</strong>
@@ -1252,9 +1258,9 @@
         <!-- Strategic Pillars: 05 Investment & Development, 06 Tourism & Travel, Global Partner Network -->
         <div class="pillars-strip">
           <div class="pillar-box">
-            <span class="pillar-kicker" data-i="p05Kicker">05 · INVESTMENT &amp; DEVELOPMENT</span>
-            <h3 data-i="p05Title">პროექტები და პარტნიორები · Investment &amp; Development</h3>
-            <p data-i="p05Desc"><strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Travel Two Roots · Great Times · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.</p>
+            <span class="pillar-kicker" data-i="p05Kicker">05 · INVESTMENT &amp; DEVELOPMENT · პროექტები და პარტნიორები</span>
+            <h3 data-i="p05Title">Chargali Legacy · Two Roots</h3>
+            <p data-i="p05Desc"><strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.</p>
             <div class="pillar-links">
               <button type="button" class="pillar-chip" data-jump-filter="investment" data-i="p05FilterBtn">Filter 05 · Investment &amp; Development</button>
               <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="pillar-link-a">Chargali Legacy ↗</a>
@@ -1263,13 +1269,13 @@
           </div>
 
           <div class="pillar-box">
-            <span class="pillar-kicker" data-i="p06Kicker">06 · TOURISM &amp; TRAVEL</span>
-            <h3 data-i="p06Title">ტურიზმი და მოგზაურობა · Tourism &amp; Travel</h3>
-            <p data-i="p06Desc">Inbound Georgia routes, alpine &amp; aviation concepts, and East Africa travel network connections.</p>
+            <span class="pillar-kicker" data-i="p06Kicker">06 · TOURISM &amp; TRAVEL · ტურიზმი და მოგზაურობა</span>
+            <h3 data-i="p06Title">Travel Two Roots Georgia · Great Times</h3>
+            <p data-i="p06Desc">Inbound Georgia routes and mountain travel led by <strong>Travel Two Roots Georgia</strong>, connected in East Africa with strategic partner <strong>Great Times Tours &amp; Travel</strong>.</p>
             <div class="pillar-links">
               <button type="button" class="pillar-chip" data-jump-filter="tourism-travel" data-i="p06FilterBtn">Filter 06 · Tourism &amp; Travel</button>
-              <a href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer" class="pillar-link-a">Travel Two Roots ↗</a>
-              <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer" class="pillar-link-a">Great Times ↗</a>
+              <a href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer" class="pillar-link-a">Travel Two Roots Georgia ↗</a>
+              <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer" class="pillar-link-a">Great Times (East Africa Partner) ↗</a>
             </div>
           </div>
 
@@ -1286,7 +1292,7 @@
 
         <div class="portfolio-grid" id="portfolioGrid">
           <!-- Chargali Select -->
-          <article class="card" data-category="trade investment" data-blocks="investment">
+          <article class="card" data-category="trade investment">
             <img
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/file_000000009ab4821195c04e68b88fcc97.png"
               alt="Chargali Select"
@@ -1305,7 +1311,7 @@
           </article>
 
           <!-- 1. Two Roots Natakhtari -->
-          <article class="card" data-category="tourism investment" data-blocks="investment">
+          <article class="card" data-category="tourism investment">
             <div class="card-header">
               <span class="card-cat" data-i="catTourismInv">TOURISM &amp; HOSPITALITY · 05 INVESTMENT &amp; DEVELOPMENT</span>
               <span class="badge badge-dev" data-i="statusDev">In Development</span>
@@ -1319,7 +1325,7 @@
           </article>
 
           <!-- 2. Chargali Legacy -->
-          <article class="card" data-category="tourism investment" data-blocks="investment">
+          <article class="card" data-category="tourism investment">
             <img
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/ef9cefa7c0c8281086e5a288ccf3b814.jpg"
               alt="Chargali Legacy Mountain & Estate"
@@ -1338,26 +1344,29 @@
           </article>
 
           <!-- 3. Travel Two Roots Georgia -->
-          <article class="card" data-category="tourism tourism-travel" data-blocks="tourism-travel">
+          <article class="card" data-category="tourism tourism-travel">
             <img
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/file_0000000061748211abaed6011a8c3004.png"
               alt="Travel Two Roots Georgia"
               class="card-photo"
             />
             <div class="card-header">
-              <span class="card-cat" data-i="catTourismTT">TOURISM &amp; HOSPITALITY · 06 TOURISM &amp; TRAVEL</span>
+              <span class="card-cat" data-i="catTourismTT">TOURISM &amp; TRAVEL · 06 TOURISM &amp; TRAVEL</span>
               <span class="badge badge-dev" data-i="statusDev">In Development</span>
             </div>
             <h3>Travel Two Roots Georgia</h3>
-            <p data-i="descTravel">A tourism platform presenting Georgia and connecting inbound travel experiences with European and international routes and partners.</p>
+            <p data-i="descTravel">A tourism platform presenting Georgia and connecting inbound travel experiences with European and international routes — operating in strategic partnership with Great Times Tours &amp; Travel in East Africa.</p>
             <div class="card-footer">
-              <a href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer" class="card-link" data-i="visitBtn">Open Page ↗</a>
+              <div class="card-links-row">
+                <a href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer" class="card-link" data-i="visitBtn">Open Page ↗</a>
+                <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer" class="card-link" data-i="partnerShortLink">Great Times (East Africa) ↗</a>
+              </div>
               <span class="card-domain">https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/</span>
             </div>
           </article>
 
-          <!-- 4. Kenya RiftBloom Exports (First Photo) -->
-          <article class="card" data-category="trade investment" data-blocks="investment">
+          <!-- 4. Kenya RiftBloom Exports -->
+          <article class="card" data-category="trade investment">
             <img
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261101_000727_Chrome.jpg"
               alt="Kenya RiftBloom Exports"
@@ -1375,8 +1384,8 @@
             </div>
           </article>
 
-          <!-- 5. Nandi Crest Coffee (Second Photo) -->
-          <article class="card" data-category="trade investment" data-blocks="investment">
+          <!-- 5. Nandi Crest Coffee -->
+          <article class="card" data-category="trade investment">
             <img
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/grok_1793181873546.jpg"
               alt="Nandi Crest Coffee"
@@ -1394,8 +1403,8 @@
             </div>
           </article>
 
-          <!-- 6. Africa Forward Insights (Third Photo) -->
-          <article class="card" data-category="trade investment" data-blocks="investment">
+          <!-- 6. Africa Forward Insights -->
+          <article class="card" data-category="trade investment">
             <img
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/2wwu5w.jpg"
               alt="Africa Forward Insights"
@@ -1487,18 +1496,18 @@
           </div>
         </div>
 
-        <!-- Strategic Travel-Network Partner -->
+        <!-- Strategic Partner in East Africa for Travel Two Roots Georgia -->
         <div class="partner-banner" data-category="tourism-travel">
           <div class="partner-brand-box">
             <img
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261201_191014_Chrome.jpg"
-              alt="Great Times Tours & Travel"
+              alt="Great Times Tours & Travel — Strategic Partner in East Africa for Travel Two Roots Georgia"
               class="partner-logo-img"
             />
             <div class="partner-banner-info">
-              <span data-i="partnerKicker">06 · TOURISM &amp; TRAVEL · EAST AFRICA TRAVEL NETWORK</span>
+              <span data-i="partnerKicker">06 · TOURISM &amp; TRAVEL · STRATEGIC PARTNER IN EAST AFRICA FOR TRAVEL TWO ROOTS GEORGIA</span>
               <h3>Great Times Tours &amp; Travel</h3>
-              <p data-i="partnerDesc">Regional travel network connection in East Africa.</p>
+              <p data-i="partnerDesc">Strategic travel partner in East Africa for <strong>Travel Two Roots Georgia</strong> — connecting East African outbound and inbound travel networks with Georgia.</p>
             </div>
           </div>
           <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer" class="btn btn-gold" data-i="partnerBtn">https://greattimestravel.co.ke/ ↗</a>
@@ -1613,7 +1622,7 @@
                   <option value="Nandi Crest Coffee">Nandi Crest Coffee</option>
                   <option value="Africa Forward Insights">Africa Forward Insights</option>
                   <option value="Cultural & Literary Projects">Cultural &amp; Literary Projects</option>
-                  <option value="Great Times Tours & Travel">Great Times Tours &amp; Travel</option>
+                  <option value="Great Times Tours & Travel (East Africa Strategic Partner)">Great Times Tours &amp; Travel (East Africa Strategic Partner)</option>
                 </select>
               </div>
 
@@ -1763,6 +1772,16 @@
           </div>
 
           <div class="dir-item">
+            <small>06 · TOURISM &amp; TRAVEL · EAST AFRICA STRATEGIC PARTNER</small>
+            <strong>Great Times Tours &amp; Travel</strong>
+            <span class="dir-subnote" data-i="dirGreatTimesNote">Strategic partner in East Africa for Travel Two Roots Georgia</span>
+            <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer" class="dir-url">https://greattimestravel.co.ke/</a>
+            <div class="dir-actions">
+              <button type="button" class="copy-btn" data-copy="https://greattimestravel.co.ke/">Copy</button>
+            </div>
+          </div>
+
+          <div class="dir-item">
             <small>TRADE &amp; EXPORT</small>
             <strong>Kenya RiftBloom Exports</strong>
             <a href="https://kenyariftbloomexports.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="dir-url">https://kenyariftbloomexports.blogspot.com/?m=1</a>
@@ -1777,15 +1796,6 @@
             <a href="https://nandicrestcoffee.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="dir-url">https://nandicrestcoffee.blogspot.com/?m=1</a>
             <div class="dir-actions">
               <button type="button" class="copy-btn" data-copy="https://nandicrestcoffee.blogspot.com/?m=1">Copy</button>
-            </div>
-          </div>
-
-          <div class="dir-item">
-            <small>06 · TOURISM &amp; TRAVEL</small>
-            <strong>Great Times Tours &amp; Travel</strong>
-            <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer" class="dir-url">https://greattimestravel.co.ke/</a>
-            <div class="dir-actions">
-              <button type="button" class="copy-btn" data-copy="https://greattimestravel.co.ke/">Copy</button>
             </div>
           </div>
 
@@ -1858,7 +1868,7 @@
         geo1Title: "Georgia & Europe",
         geo1Sub: "Hospitality redevelopment, inbound European & mountain tourism, literary heritage",
         geo2Title: "East Africa",
-        geo2Sub: "Fresh produce & coffee export, business intelligence & travel networks",
+        geo2Sub: "Fresh produce & coffee export, business intelligence & Travel Two Roots Georgia strategic partner network",
         geo3Title: "Arab World",
         geo3Sub: "Cross-border trade connections, Arabic literary editions & dialogue",
         geo4Title: "Russian-Speaking Countries",
@@ -1880,13 +1890,13 @@
         filterTourism: "Tourism & Hospitality",
         filterTrade: "Trade, Export & Insights",
         filterCulture: "Culture & Literature",
-        p05Kicker: "05 · INVESTMENT & DEVELOPMENT",
-        p05Title: "პროექტები და პარტნიორები · Investment & Development",
-        p05Desc: "<strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Travel Two Roots · Great Times · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.",
+        p05Kicker: "05 · INVESTMENT & DEVELOPMENT · პროექტები და პარტნიორები",
+        p05Title: "Chargali Legacy · Two Roots",
+        p05Desc: "<strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.",
         p05FilterBtn: "Filter 05 · Investment & Development",
-        p06Kicker: "06 · TOURISM & TRAVEL",
-        p06Title: "ტურიზმი და მოგზაურობა · Tourism & Travel",
-        p06Desc: "Inbound Georgia routes, alpine & aviation concepts, and East Africa travel network connections.",
+        p06Kicker: "06 · TOURISM & TRAVEL · ტურიზმი და მოგზაურობა",
+        p06Title: "Travel Two Roots Georgia · Great Times",
+        p06Desc: "Inbound Georgia routes and mountain travel led by <strong>Travel Two Roots Georgia</strong>, connected in East Africa with strategic partner <strong>Great Times Tours &amp; Travel</strong>.",
         p06FilterBtn: "Filter 06 · Tourism & Travel",
         pNetKicker: "GLOBAL PARTNER NETWORK",
         pNetTitle: "Cross-Regional Ecosystem Network",
@@ -1894,7 +1904,7 @@
         pNetLink: "08 · Work With Us →",
         catB2BTrade: "B2B TRADE · 05 INVESTMENT & DEVELOPMENT",
         catTourismInv: "TOURISM & HOSPITALITY · 05 INVESTMENT & DEVELOPMENT",
-        catTourismTT: "TOURISM & HOSPITALITY · 06 TOURISM & TRAVEL",
+        catTourismTT: "TOURISM & TRAVEL · 06 TOURISM & TRAVEL",
         catTradeInv: "TRADE & EXPORT · 05 INVESTMENT & DEVELOPMENT",
         catInsightsInv: "BUSINESS INTELLIGENCE · 05 INVESTMENT & DEVELOPMENT",
         catCulture: "CULTURE & LITERATURE",
@@ -1903,10 +1913,11 @@
         statusActive: "Active Platform",
         statusLit: "Literary Edition",
         visitBtn: "Open Page ↗",
+        partnerShortLink: "Great Times (East Africa) ↗",
         descChargaliSelect: "International B2B trade platform connecting selected Georgian wine, brandy, chacha, and spirits producers with international importers, distributors, and commercial partners.",
         descNatakhtari: "Hospitality and commercial-site redevelopment in Natakhtari, featuring a 10-room guesthouse format, café and commercial space. Partnership and investment enquiries are welcome.",
         descChargali: "A place-based Pshavi initiative advancing through land and documentation work, local territory coordination, walnut grove development and mountain hospitality planning.",
-        descTravel: "A tourism platform presenting Georgia and connecting inbound travel experiences with European and international routes and partners.",
+        descTravel: "A tourism platform presenting Georgia and connecting inbound travel experiences with European and international routes — operating in strategic partnership with Great Times Tours &amp; Travel in East Africa.",
         descRiftbloom: "A Kenyan fresh-produce export initiative featuring avocados, roses and fresh culinary herbs for international markets.",
         descNandi: "A Kenyan high-altitude Arabica coffee initiative highlighting single-origin coffee, sourcing and international trade connections.",
         descAfi: "Independent analysis and editorial insights on African business, trade, logistics, tourism and investment.",
@@ -1917,9 +1928,10 @@
         avKicker: "06 · TOURISM & TRAVEL · HIGH-CLASS MOUNTAIN & AVIATION TOURISM",
         avTitle: "Alpine Access, Helipad & Bespoke Mountain Journeys",
         avDesc: "High-end mountain tourism concepts integrating scenic highland retreats, helicopter transfers and curated private expeditions for discerning international travellers.",
-        partnerKicker: "06 · TOURISM & TRAVEL · EAST AFRICA TRAVEL NETWORK",
-        partnerDesc: "Regional travel network connection in East Africa.",
+        partnerKicker: "06 · TOURISM & TRAVEL · STRATEGIC PARTNER IN EAST AFRICA FOR TRAVEL TWO ROOTS GEORGIA",
+        partnerDesc: "Strategic travel partner in East Africa for <strong>Travel Two Roots Georgia</strong> — connecting East African outbound and inbound travel networks with Georgia.",
         partnerBtn: "https://greattimestravel.co.ke/ ↗",
+        dirGreatTimesNote: "Strategic partner in East Africa for Travel Two Roots Georgia",
         coopEyebrow: "08 · WORK WITH US · თანამშრომლობის მოთხოვნის ფორმა",
         coopTitle: "Select Your Area of Partnership",
         coopDesc: "Choose one of the five cooperation areas below. Your selection automatically updates the partner enquiry form and prepares a WhatsApp message.",
@@ -1974,7 +1986,7 @@
         geo1Title: "საქართველო და ევროპა",
         geo1Sub: "სტუმარმასპინძლობის დეველოპმენტი, ევროპული და სამთო ტურიზმი, ლიტერატურული მემკვიდრეობა",
         geo2Title: "აღმოსავლეთ აფრიკა",
-        geo2Sub: "სასოფლო-სამეურნეო ექსპორტი, ყავა, ბიზნესანალიტიკა და ტურისტული ქსელი",
+        geo2Sub: "სასოფლო-სამეურნეო ექსპორტი, ყავა, ბიზნესანალიტიკა და Travel Two Roots Georgia-ს სტრატეგიული პარტნიორი",
         geo3Title: "არაბული სამყარო",
         geo3Sub: "სავაჭრო კავშირები, არაბულენოვანი გამოცემები და დიალოგი",
         geo4Title: "რუსულენოვანი ქვეყნები",
@@ -1998,11 +2010,11 @@
         filterCulture: "კულტურა და ლიტერატურა",
         p05Kicker: "05 · INVESTMENT & DEVELOPMENT · პროექტები და პარტნიორები",
         p05Title: "Chargali Legacy · Two Roots",
-        p05Desc: "<strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Travel Two Roots · Great Times · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.",
+        p05Desc: "<strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.",
         p05FilterBtn: "ფილტრი: 05 · INVESTMENT & DEVELOPMENT",
         p06Kicker: "06 · TOURISM & TRAVEL · ტურიზმი და მოგზაურობა",
-        p06Title: "Travel Two Roots · Great Times",
-        p06Desc: "შემომყვანი ტურიზმი საქართველოში, სამთო და ავია-ტურიზმი და აღმოსავლეთ აფრიკის ტურისტული ქსელი.",
+        p06Title: "Travel Two Roots Georgia · Great Times",
+        p06Desc: "<strong>Travel Two Roots Georgia</strong>-ს შემომყვანი და სამთო ტურიზმის მიმართულებები საქართველოში და მისი სტრატეგიული პარტნიორი აღმოსავლეთ აფრიკაში — <strong>Great Times Tours &amp; Travel</strong>.",
         p06FilterBtn: "ფილტრი: 06 · TOURISM & TRAVEL",
         pNetKicker: "GLOBAL PARTNER NETWORK",
         pNetTitle: "საერთაშორისო პარტნიორული ქსელი",
@@ -2010,7 +2022,7 @@
         pNetLink: "08 · WORK WITH US →",
         catB2BTrade: "B2B ვაჭრობა · 05 INVESTMENT & DEVELOPMENT",
         catTourismInv: "ტურიზმი და სტუმარმასპინძლობა · 05 INVESTMENT & DEVELOPMENT",
-        catTourismTT: "ტურიზმი და სტუმარმასპინძლობა · 06 TOURISM & TRAVEL",
+        catTourismTT: "ტურიზმი და მოგზაურობა · 06 TOURISM & TRAVEL",
         catTradeInv: "ვაჭრობა და ექსპორტი · 05 INVESTMENT & DEVELOPMENT",
         catInsightsInv: "ბიზნესანალიტიკა · 05 INVESTMENT & DEVELOPMENT",
         catCulture: "კულტურა და ლიტერატურა",
@@ -2019,10 +2031,11 @@
         statusActive: "აქტიური პლატფორმა",
         statusLit: "ლიტერატურული გამოცემა",
         visitBtn: "გვერდის გახსნა ↗",
+        partnerShortLink: "Great Times (აღმოსავლეთ აფრიკის პარტნიორი) ↗",
         descChargaliSelect: "საერთაშორისო B2B სავაჭრო პლატფორმა, რომელიც ქართული ღვინის, ბრენდის, ჭაჭისა და სპირტიანი სასმელების მწარმოებლებს საერთაშორისო იმპორტიორებთან, დისტრიბუტორებთან და კომერციულ პარტნიორებთან აკავშირებს.",
         descNatakhtari: "ნატახტარში სტუმარმასპინძლობისა და კომერციული სივრცის განვითარების პროექტი: 10-ნომრიანი სასტუმრო ფორმატი, კაფე და კომერციული სივრცე. განიხილება პარტნიორობისა და ინვესტიციის შეთავაზებები.",
         descChargali: "ფშავის ინიციატივა, რომელიც მიმდინარეობს მიწისა და დოკუმენტაციის საკითხების, ტერიტორიის კომუნიკაციის, კაკლის ბაღების განვითარებისა და სამთო მიმართულების მიმართულებით.",
-        descTravel: "ტურისტული პლატფორმა, რომელიც საქართველოს წარმოაჩენს და შემომყვან ტურისტულ გამოცდილებებს ევროპულ და საერთაშორისო მარშრუტებსა და პარტნიორებს უკავშირებს.",
+        descTravel: "ტურისტული პლატფორმა, რომელიც საქართველოს წარმოაჩენს, შემომყვან ტურისტულ გამოცდილებებს ევროპულ და საერთაშორისო მარშრუტებს უკავშირებს და აღმოსავლეთ აფრიკაში სტრატეგიულად პარტნიორობს Great Times Tours &amp; Travel-თან.",
         descRiftbloom: "კენიაში დაფუძნებული ახალი სასოფლო-სამეურნეო პროდუქციის საექსპორტო ინიციატივა: ავოკადო, ვარდები და ახალი კულინარიული ბალახები საერთაშორისო ბაზრებისთვის.",
         descNandi: "კენიური მაღალმთიანი არაბიკას ყავის ინიციატივა, რომელიც წარმოაჩენს ერთწარმოშობის ყავას, მომარაგებასა და საერთაშორისო სავაჭრო კავშირებს.",
         descAfi: "დამოუკიდებელი ანალიტიკური პლატფორმა აფრიკის ბიზნესის, ვაჭრობის, ლოგისტიკის, ტურიზმისა და ინვესტიციების შესახებ.",
@@ -2033,9 +2046,10 @@
         avKicker: "06 · TOURISM & TRAVEL · მაღალი კლასის სამთო და ავია-ტურიზმი",
         avTitle: "მაღალმთიანი წვდომა, ვერტმფრენის მოედანი და ინდივიდუალური ტურები",
         avDesc: "მაღალი კლასის სამთო ტურიზმის მიმართულება, რომელიც აერთიანებს მთის კომფორტულ სივრცეებს, ვერტმფრენით გადაადგილებასა და ინდივიდუალურ სამოგზაურო მარშრუტებს.",
-        partnerKicker: "06 · TOURISM & TRAVEL · აღმოსავლეთ აფრიკის ტურისტული ქსელი",
-        partnerDesc: "რეგიონული ტურისტული კავშირი აღმოსავლეთ აფრიკაში.",
+        partnerKicker: "06 · TOURISM & TRAVEL · TRAVEL TWO ROOTS GEORGIA-ს სტრატეგიული პარტნიორი აღმოსავლეთ აფრიკაში",
+        partnerDesc: "<strong>Travel Two Roots Georgia</strong>-ს სტრატეგიული ტურისტული პარტნიორი აღმოსავლეთ აფრიკაში — აკავშირებს აღმოსავლეთ აფრიკისა და საქართველოს ტურისტულ ნაკადებს.",
         partnerBtn: "https://greattimestravel.co.ke/ ↗",
+        dirGreatTimesNote: "Travel Two Roots Georgia-ს სტრატეგიული პარტნიორი აღმოსავლეთ აფრიკაში",
         coopEyebrow: "08 · WORK WITH US · თანამშრომლობის მოთხოვნის ფორმა",
         coopTitle: "აირჩიეთ პარტნიორობის სფერო",
         coopDesc: "მონიშნეთ ხუთი მიმართულებიდან ერთ-ერთი. არჩევანი ავტომატურად აისახება განაცხადის ფორმაში და მოამზადებს WhatsApp შეტყობინებას.",
@@ -2090,7 +2104,7 @@
         geo1Title: "جورجيا وأوروبا",
         geo1Sub: "تطوير الضيافة والسياحة الأوروبية والجبلية والتراث الأدبي",
         geo2Title: "شرق أفريقيا",
-        geo2Sub: "تصدير المنتجات الطازجة والقهوة وتحليلات الأعمال وشبكات السفر",
+        geo2Sub: "تصدير المنتجات الطازجة والقهوة وتحليلات الأعمال والشريك الاستراتيجي لـ Travel Two Roots Georgia",
         geo3Title: "العالم العربي",
         geo3Sub: "الروابط التجارية العابرة للحدود والإصدارات الأدبية العربية والحوار",
         geo4Title: "الدول الناطقة بالروسية",
@@ -2114,11 +2128,11 @@
         filterCulture: "الثقافة والأدب",
         p05Kicker: "05 · INVESTMENT & DEVELOPMENT",
         p05Title: "Chargali Legacy · Two Roots",
-        p05Desc: "<strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Travel Two Roots · Great Times · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.",
+        p05Desc: "<strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.",
         p05FilterBtn: "05 · INVESTMENT & DEVELOPMENT",
         p06Kicker: "06 · TOURISM & TRAVEL",
-        p06Title: "Travel Two Roots · Great Times",
-        p06Desc: "السياحة الوافدة في جورجيا والمفاهيم الجبلية وشبكة السفر في شرق أفريقيا.",
+        p06Title: "Travel Two Roots Georgia · Great Times",
+        p06Desc: "السياحة الوافدة في جورجيا عبر <strong>Travel Two Roots Georgia</strong> بالشراكة الاستراتيجية في شرق أفريقيا مع <strong>Great Times Tours &amp; Travel</strong>.",
         p06FilterBtn: "06 · TOURISM & TRAVEL",
         pNetKicker: "GLOBAL PARTNER NETWORK",
         pNetTitle: "شبكة الشركاء العالمية",
@@ -2126,7 +2140,7 @@
         pNetLink: "08 · WORK WITH US →",
         catB2BTrade: "تجارة B2B · 05 INVESTMENT & DEVELOPMENT",
         catTourismInv: "السياحة والضيافة · 05 INVESTMENT & DEVELOPMENT",
-        catTourismTT: "السياحة والضيافة · 06 TOURISM & TRAVEL",
+        catTourismTT: "السياحة والسفر · 06 TOURISM & TRAVEL",
         catTradeInv: "التجارة والتصدير · 05 INVESTMENT & DEVELOPMENT",
         catInsightsInv: "تحليلات الأعمال · 05 INVESTMENT & DEVELOPMENT",
         catCulture: "الثقافة والأدب",
@@ -2135,10 +2149,11 @@
         statusActive: "منصة نشطة",
         statusLit: "إصدار أدبي",
         visitBtn: "فتح الصفحة ↗",
+        partnerShortLink: "Great Times (شرق أفريقيا) ↗",
         descChargaliSelect: "منصة تجارة B2B دولية تربط منتجي النبيذ والبراندي والتشاشا والمشروبات الروحية الجورجية المختارة بالمستوردين والموزعين والشركاء التجاريين الدوليين.",
         descNatakhtari: "مشروع لتطوير موقع للضيافة والتجارة في ناتاختاري بنظام 10 غرف ضيافة ومقهى ومساحة تجارية. تُرحب المبادرة باستفسارات الشراكة والاستثمار.",
         descChargali: "مبادرة في إقليم بشافي تشمل أعمال الأراضي والوثائق والتنسيق المحلي وتطوير بساتين الجوز والتخطيط السياحي الجبلي.",
-        descTravel: "منصة سياحية تعرض جورجيا وتربط تجارب السفر الوافد بالمسارات والشركاء في أوروبا والعالم.",
+        descTravel: "منصة سياحية تعرض جورجيا وتربط تجارب السفر الوافد بالمسارات الدولية بالشراكة الاستراتيجية في شرق أفريقيا مع Great Times Tours &amp; Travel.",
         descRiftbloom: "مبادرة كينية لتصدير المنتجات الزراعية الطازجة، بما في ذلك الأفوكادو والورود والأعشاب الطهوية إلى الأسواق الدولية.",
         descNandi: "مبادرة للقهوة الكينية من نوع أرابيكا المزروعة في المرتفعات، تبرز القهوة أحادية المنشأ والتوريد والروابط التجارية الدولية.",
         descAfi: "منصة مستقلة للتحليلات والرؤى حول الأعمال والتجارة والخدمات اللوجستية والسياحة والاستثمار في أفريقيا.",
@@ -2149,9 +2164,10 @@
         avKicker: "06 · TOURISM & TRAVEL · السياحة الجبلية الراقية والطيران",
         avTitle: "الوصول إلى المرتفعات ومهبط المروحيات والرحلات الجبلية الخاصة",
         avDesc: "مفاهيم سياحية جبلية راقية تجمع بين الإقامة في المرتفعات ونقل المروحيات والرحلات الخاصة للمسافرين الدوليين.",
-        partnerKicker: "06 · TOURISM & TRAVEL · شبكة السفر في شرق أفريقيا",
-        partnerDesc: "ارتباط شبكة سفر إقليمية في شرق أفريقيا.",
+        partnerKicker: "06 · TOURISM & TRAVEL · الشريك الاستراتيجي في شرق أفريقيا لـ TRAVEL TWO ROOTS GEORGIA",
+        partnerDesc: "الشريك السياحي الاستراتيجي في شرق أفريقيا لـ <strong>Travel Two Roots Georgia</strong> — لربط شبكات السفر بين شرق أفريقيا وجورجيا.",
         partnerBtn: "https://greattimestravel.co.ke/ ↗",
+        dirGreatTimesNote: "الشريك الاستراتيجي في شرق أفريقيا لـ Travel Two Roots Georgia",
         coopEyebrow: "08 · WORK WITH US · مجالات التعاون",
         coopTitle: "اختر مجال الشراكة المناسب",
         coopDesc: "حدد أحد مجالات التعاون الخمسة أدناه لتحديث النموذج وإعداد رسالة واتساب.",
@@ -2206,7 +2222,7 @@
         geo1Title: "Грузия и Европа",
         geo1Sub: "Развитие гостеприимства, европейский и горный туризм, литературное наследие",
         geo2Title: "Восточная Африка",
-        geo2Sub: "Экспорт сельхозпродукции и кофе, бизнес-аналитика и туристические сети",
+        geo2Sub: "Экспорт сельхозпродукции и кофе, бизнес-аналитика и стратегический партнёр Travel Two Roots Georgia",
         geo3Title: "Арабский мир",
         geo3Sub: "Трансграничная торговля, арабские литературные издания и диалог",
         geo4Title: "Русскоязычные страны",
@@ -2230,11 +2246,11 @@
         filterCulture: "Культура и литература",
         p05Kicker: "05 · INVESTMENT & DEVELOPMENT",
         p05Title: "Chargali Legacy · Two Roots",
-        p05Desc: "<strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Travel Two Roots · Great Times · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.",
+        p05Desc: "<strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.",
         p05FilterBtn: "Фильтр: 05 · INVESTMENT & DEVELOPMENT",
         p06Kicker: "06 · TOURISM & TRAVEL",
-        p06Title: "Travel Two Roots · Great Times",
-        p06Desc: "Въездной туризм в Грузии, горные и авиационные концепции и туристическая сеть Восточной Африки.",
+        p06Title: "Travel Two Roots Georgia · Great Times",
+        p06Desc: "Въездной и горный туризм Грузии под руководством <strong>Travel Two Roots Georgia</strong> в стратегическом партнёрстве в Восточной Африке с <strong>Great Times Tours &amp; Travel</strong>.",
         p06FilterBtn: "Фильтр: 06 · TOURISM & TRAVEL",
         pNetKicker: "GLOBAL PARTNER NETWORK",
         pNetTitle: "Глобальная партнёрская сеть",
@@ -2242,7 +2258,7 @@
         pNetLink: "08 · WORK WITH US →",
         catB2BTrade: "B2B ТОРГОВЛЯ · 05 INVESTMENT & DEVELOPMENT",
         catTourismInv: "ТУРИЗМ И ГОСТЕПРИИМСТВО · 05 INVESTMENT & DEVELOPMENT",
-        catTourismTT: "ТУРИЗМ И ГОСТЕПРИИМСТВО · 06 TOURISM & TRAVEL",
+        catTourismTT: "ТУРИЗМ И ПУТЕШЕСТВИЯ · 06 TOURISM & TRAVEL",
         catTradeInv: "ТОРГОВЛЯ И ЭКСПОРТ · 05 INVESTMENT & DEVELOPMENT",
         catInsightsInv: "БИЗНЕС-АНАЛИТИКА · 05 INVESTMENT & DEVELOPMENT",
         catCulture: "КУЛЬТУРА И ЛИТЕРАТУРА",
@@ -2251,10 +2267,11 @@
         statusActive: "Активная платформа",
         statusLit: "Литературное издание",
         visitBtn: "Открыть страницу ↗",
+        partnerShortLink: "Great Times (Восточная Африка) ↗",
         descChargaliSelect: "Международная B2B торговая платформа, связывающая производителей грузинского вина, бренди, чачи и крепких напитков с международными импортёрами, дистрибьюторами и коммерческими партнёрами.",
         descNatakhtari: "Проект развития объекта гостеприимства и коммерческой недвижимости в Натахтари: формат на 10 номеров, кафе и коммерческие площади. Рассматриваются предложения о партнёрстве и инвестициях.",
         descChargali: "Инициатива в Пшави на этапе работы с земельными и документальными вопросами, координации территории, развития ореховых насаждений и горного туризма.",
-        descTravel: "Туристическая платформа, представляющая Грузию и связывающая въездные туристические маршруты с европейскими и международными партнёрами.",
+        descTravel: "Туристическая платформа, представляющая Грузию и связывающая въездные туристические маршруты с европейскими и международными направлениями в стратегическом партнёрстве в Восточной Африке с Great Times Tours &amp; Travel.",
         descRiftbloom: "Кенийская экспортная инициатива в сфере свежей сельскохозяйственной продукции: авокадо, розы и свежие кулинарные травы для международных рынков.",
         descNandi: "Инициатива по продвижению кенийского высокогорного кофе арабика, включая кофе одного происхождения, закупки и международные торговые связи.",
         descAfi: "Независимая аналитическая платформа об африканском бизнесе, торговле, логистике, туризме и инвестициях.",
@@ -2265,9 +2282,10 @@
         avKicker: "06 · TOURISM & TRAVEL · ВЫСОКОКЛАССНЫЙ ГОРНЫЙ И АВИАТУРИЗМ",
         avTitle: "Горные маршруты, вертолётная площадка и индивидуальные поездки",
         avDesc: "Концепции горного туризма высокого уровня, объединяющие размещение в горах, вертолётные перелёты и индивидуальные маршруты.",
-        partnerKicker: "06 · TOURISM & TRAVEL · ТУРИСТИЧЕСКАЯ СЕТЬ ВОСТОЧНОЙ АФРИКИ",
-        partnerDesc: "Связь в рамках туристической сети Восточной Африки.",
+        partnerKicker: "06 · TOURISM & TRAVEL · СТРАТЕГИЧЕСКИЙ ПАРТНЁР В ВОСТОЧНОЙ АФРИКЕ ДЛЯ TRAVEL TWO ROOTS GEORGIA",
+        partnerDesc: "Стратегический туристический партнёр в Восточной Африке для <strong>Travel Two Roots Georgia</strong> — связывает туристические потоки Восточной Африки и Грузии.",
         partnerBtn: "https://greattimestravel.co.ke/ ↗",
+        dirGreatTimesNote: "Стратегический партнёр в Восточной Африке для Travel Two Roots Georgia",
         coopEyebrow: "08 · WORK WITH US · НАПРАВЛЕНИЯ СОТРУДНИЧЕСТВА",
         coopTitle: "Выберите сферу партнёрства",
         coopDesc: "Выберите одно из пяти направлений ниже для обновления формы и подготовки сообщения в WhatsApp.",
