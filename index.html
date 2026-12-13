@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="ka" dir="ltr">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Ecosystem | ბიზნეს-პროექტები და პარტნიორობები</title>
+  <title>International Cooperation &amp; Ecosystem Hub | Georgia · East Africa · Global</title>
+  <meta name="description" content="An independent international cooperation and ecosystem hub presenting business, tourism, trade, analytical, cultural and literary initiatives linked with Georgia, East Africa, the Arab World and international networks." />
+  <meta name="theme-color" content="#082223" />
   <style>
     :root {
       --bg: #F5F2EB;
@@ -31,28 +33,89 @@
     }
     a { color: inherit; text-decoration: none; }
     img { display: block; max-width: 100%; }
-    .container { width: min(1140px, 92%); margin: 0 auto; }
+    .container { width: min(1160px, 92%); margin: 0 auto; }
 
-    header {
+    /* Header */
+    .topbar {
       position: sticky;
       top: 0;
-      z-index: 50;
+      z-index: 100;
       background: rgba(245, 242, 235, 0.96);
       border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(8px);
     }
-    .header-inner {
+    .topbar-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      min-height: 70px;
+      min-height: 76px;
+      padding: 10px 0;
       gap: 16px;
     }
-    .brand { font-size: 18px; font-weight: 700; color: var(--teal-dark); }
-    .nav { display: flex; gap: 20px; font-size: 14px; font-weight: 600; flex-wrap: wrap; }
-    .nav a:hover { color: var(--copper); }
+    .brand-block { display: flex; flex-direction: column; }
+    .brand-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      color: var(--copper);
+      text-transform: uppercase;
+    }
+    .brand-name {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--teal-dark);
+      line-height: 1.15;
+    }
+    .brand-regions {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
 
+    .nav-desktop {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 14px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .nav-desktop a:hover { color: var(--copper); }
+
+    .menu-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--teal-dark);
+      font-size: 20px;
+      cursor: pointer;
+    }
+    .mobile-menu {
+      display: none;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0 22px;
+    }
+    .mobile-menu.open { display: block; }
+    .mobile-links { display: flex; flex-direction: column; gap: 10px; }
+    .mobile-links a {
+      padding: 10px 12px;
+      border-radius: 9px;
+      background: var(--bg);
+      font-size: 14.5px;
+      font-weight: 600;
+    }
+
+    /* Hero */
     .hero {
-      padding: 54px 0 46px;
+      padding: 58px 0 48px;
       border-bottom: 1px solid var(--border);
       background: linear-gradient(180deg, #F5F2EB 0%, #EDE8DD 100%);
     }
@@ -65,178 +128,1068 @@
       background: rgba(200, 109, 45, 0.12);
       padding: 5px 12px;
       border-radius: 999px;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
     .hero h1 {
-      font-size: clamp(28px, 4vw, 44px);
-      line-height: 1.15;
+      font-size: clamp(32px, 4.8vw, 52px);
+      line-height: 1.1;
       color: var(--teal-dark);
-      margin-bottom: 14px;
+      margin-bottom: 16px;
       max-width: 780px;
     }
-    .hero p {
-      font-size: 15.5px;
+    .hero-desc {
+      font-size: 16px;
       color: var(--muted);
-      max-width: 720px;
-    }
-
-    .section { padding: 60px 0; }
-    .section-head { margin-bottom: 28px; max-width: 720px; }
-    .section-head h2 { font-size: clamp(24px, 3vw, 32px); color: var(--teal-dark); margin-bottom: 6px; }
-    .section-head p { font-size: 14.5px; color: var(--muted); }
-
-    .property-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 26px;
-      box-shadow: var(--shadow);
+      max-width: 740px;
       margin-bottom: 24px;
     }
-    .property-tag {
-      display: inline-block;
-      font-size: 11.5px;
-      font-weight: 700;
-      color: var(--copper);
-      margin-bottom: 6px;
-    }
-    .property-card h3 { font-size: 22px; color: var(--teal-dark); margin-bottom: 8px; }
-    .property-desc { font-size: 14.5px; color: var(--muted); margin-bottom: 18px; }
-
-    .sub-segment {
-      border-top: 1px solid var(--border);
-      padding-top: 20px;
-      display: grid;
-      grid-template-columns: 0.9fr 1.1fr;
-      gap: 22px;
-      align-items: center;
-    }
-    .sub-photo {
-      width: 100%;
-      height: 200px;
-      object-fit: cover;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-    }
-    .sub-segment h4 { font-size: 19px; color: var(--teal); margin-bottom: 8px; }
-    .sub-segment p { font-size: 14px; color: var(--muted); margin-bottom: 14px; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 28px; }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 10px 18px;
+      gap: 6px;
+      padding: 11px 20px;
       border-radius: 10px;
-      font-size: 13.5px;
+      font-size: 14px;
       font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+    .btn-primary { background: var(--copper); color: #FFFFFF; border-color: var(--copper); }
+    .btn-primary:hover { background: var(--copper-dark); }
+    .btn-teal { background: var(--teal); color: #FFFFFF; border-color: var(--teal); }
+    .btn-teal:hover { background: var(--teal-dark); }
+    .btn-outline { background: var(--surface); color: var(--teal-dark); border-color: var(--border); }
+    .btn-outline:hover { border-color: var(--teal); background: var(--surface-soft); }
+
+    .region-pills {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+    .region-pill {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--teal-dark);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+    }
+    .stat-num {
+      display: block;
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--teal-dark);
+      line-height: 1.15;
+      margin-bottom: 4px;
+    }
+    .stat-label { font-size: 13px; color: var(--muted); font-weight: 500; }
+
+    /* Sections */
+    .section { padding: 68px 0; border-bottom: 1px solid var(--border); }
+    .section-head { max-width: 740px; margin-bottom: 32px; }
+    .section-kicker {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin-bottom: 6px;
+    }
+    .section-head h2 {
+      font-size: clamp(25px, 3.4vw, 36px);
+      line-height: 1.18;
+      color: var(--teal-dark);
+      margin-bottom: 10px;
+    }
+    .section-head p { font-size: 15px; color: var(--muted); }
+
+    .two-col { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 24px; align-items: start; }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .panel p + p { margin-top: 12px; }
+
+    .approach-box {
+      background: var(--teal-dark);
+      color: #FFFFFF;
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .approach-kicker {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    .approach-box h3 { font-size: 20px; margin-bottom: 12px; line-height: 1.25; }
+    .approach-box p { font-size: 13.8px; color: rgba(255, 255, 255, 0.86); }
+
+    /* Geographic focus */
+    .geo-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .geo-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+    .geo-num {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--copper);
+      margin-bottom: 8px;
+    }
+    .geo-card h3 { font-size: 18px; color: var(--teal-dark); margin-bottom: 8px; }
+    .geo-card p { font-size: 13.5px; color: var(--muted); }
+
+    /* Portfolio */
+    .filter-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .filter-btn {
+      padding: 8px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--teal-dark);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .filter-btn.active {
       background: var(--teal);
       color: #FFFFFF;
-      border: 1px solid var(--teal);
+      border-color: var(--teal);
     }
-    .btn:hover { background: var(--teal-dark); }
-    .btn-copper {
-      background: var(--copper);
-      border-color: var(--copper);
-      margin-left: 8px;
-    }
-    .btn-copper:hover { background: var(--copper-dark); }
 
+    .initiatives-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .initiative-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .initiative-card.hidden { display: none; }
+    .initiative-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .status-badge {
+      background: var(--surface-soft);
+      color: var(--teal-dark);
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .card-photo {
+      width: 100%;
+      height: 165px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .initiative-card h3 { font-size: 18.5px; color: var(--teal-dark); line-height: 1.25; }
+    .initiative-card p { font-size: 13.5px; color: var(--muted); }
+    .initiative-link {
+      margin-top: auto;
+      padding-top: 8px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--teal);
+    }
+    .initiative-link:hover { color: var(--copper); }
+
+    .footnote {
+      margin-top: 22px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* Export products */
+    .disclaimer-note {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+    .product-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .product-card h3 { font-size: 17.5px; color: var(--teal-dark); margin-bottom: 6px; }
+    .product-card p { font-size: 13.5px; color: var(--muted); }
+
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+      box-shadow: var(--shadow);
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; text-align: left; }
+    th, td { padding: 14px 16px; border-bottom: 1px solid var(--border); }
+    th { background: var(--surface-soft); color: var(--teal-dark); font-weight: 700; }
+    tr:last-child td { border-bottom: 0; }
+    .enquiry-link { font-weight: 700; color: var(--copper); }
+    .enquiry-link:hover { text-decoration: underline; }
+
+    /* Travel network */
+    .partner-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+    .gt-badge {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: var(--teal-dark);
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .partner-content { flex: 1; min-width: 240px; }
+    .partner-content h3 { font-size: 19px; color: var(--teal-dark); margin: 4px 0 8px; }
+    .partner-content p { font-size: 13.8px; color: var(--muted); margin-bottom: 12px; }
+
+    /* Cooperation pathways & Who can connect */
+    .pathways-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+    .pathway-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .connect-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .connect-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .connect-symbol { font-size: 18px; color: var(--copper); font-weight: 800; display: block; margin-bottom: 6px; }
+    .connect-card h3 { font-size: 17.5px; color: var(--teal-dark); margin-bottom: 6px; }
+    .connect-card p { font-size: 13.5px; color: var(--muted); }
+    .arrow-btn { font-size: 18px; font-weight: 700; color: var(--teal); flex-shrink: 0; }
+
+    /* Contact */
+    .contact-grid { display: grid; grid-template-columns: 0.82fr 1.18fr; gap: 24px; align-items: start; }
+    .info-box {
+      background: var(--teal-dark);
+      color: #FFFFFF;
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .info-box h3 { font-size: 19px; margin-bottom: 10px; }
+    .info-box p { font-size: 13.8px; color: rgba(255, 255, 255, 0.85); margin-bottom: 18px; }
+    .info-meta {
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      padding-top: 14px;
+      font-size: 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .info-meta strong { display: block; color: var(--gold); font-size: 11.5px; text-transform: uppercase; }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+    .field { margin-bottom: 14px; }
+    label { display: block; font-size: 12.5px; font-weight: 700; color: var(--teal-dark); margin-bottom: 6px; }
+    input, select, textarea {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+      font-size: 13.5px;
+      color: var(--text);
+      font-family: inherit;
+    }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--copper); background: #FFFFFF; }
+    .form-note { font-size: 12.5px; color: var(--muted); margin-top: 10px; }
+
+    /* Footer */
     footer {
       background: var(--teal-dark);
       color: #FFFFFF;
-      padding: 36px 0;
-      margin-top: 24px;
+      padding: 48px 0 28px;
     }
-    .footer-inner {
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      flex-wrap: wrap;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .footer-nav { display: flex; gap: 20px; flex-wrap: wrap; font-size: 13.5px; }
+    .footer-nav a:hover { color: var(--gold); }
+
+    .legal-notes {
+      padding: 22px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.78);
+    }
+    .footer-bottom {
+      padding-top: 18px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 14px;
-      font-size: 13px;
-      color: rgba(255, 255, 255, 0.8);
+      gap: 12px;
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.72);
     }
+    .top-link { color: var(--gold); font-weight: 700; }
 
-    @media (max-width: 780px) {
-      .sub-segment { grid-template-columns: 1fr; }
+    @media (max-width: 1024px) {
+      .nav-desktop { display: none; }
+      .menu-btn { display: inline-flex; }
+      .stats-grid, .geo-grid, .products-grid { grid-template-columns: repeat(2, 1fr); }
+      .pathways-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 860px) {
+      .two-col, .initiatives-grid, .contact-grid, .connect-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 540px) {
+      .stats-grid, .geo-grid, .products-grid, .pathways-grid, .form-row { grid-template-columns: 1fr; }
     }
   </style>
 </head>
-<body>
+<body id="top">
 
-  <header>
-    <div class="container header-inner">
-      <a class="brand" href="#">My Ecosystem</a>
-      <nav class="nav">
-        <a href="#travel-two-roots">Travel Two Roots</a>
-        <a href="#rent-car-property">Rent Car</a>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand-block">
+        <span class="brand-kicker">INTERNATIONAL COOPERATION</span>
+        <span class="brand-name">&amp; ECOSYSTEM HUB</span>
+        <span class="brand-regions">GEORGIA · EAST AFRICA · GLOBAL</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#geographic-focus">Geographic focus</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#export-products">Export products</a>
+        <a href="#cooperation">Cooperation</a>
+        <a href="#contact">Contact</a>
       </nav>
+
+      <button id="menuBtn" class="menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false" onclick="toggleMenu()">☰</button>
+    </div>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <div class="container">
+        <nav class="mobile-links" aria-label="Mobile navigation">
+          <a href="#about" onclick="closeMenu()">About</a>
+          <a href="#geographic-focus" onclick="closeMenu()">Geographic focus</a>
+          <a href="#portfolio" onclick="closeMenu()">Portfolio</a>
+          <a href="#export-products" onclick="closeMenu()">Export products</a>
+          <a href="#cooperation" onclick="closeMenu()">Cooperation</a>
+          <a href="#contact" onclick="closeMenu()">Contact</a>
+        </nav>
+      </div>
     </div>
   </header>
 
   <main>
+    <!-- Hero -->
     <section class="hero">
       <div class="container">
-        <span class="eyebrow">MY ECOSYSTEM · ბიზნეს-პროექტები</span>
-        <h1>პროექტების ჩამონათვალი და ბიზნეს ფროფერთები</h1>
-        <p>
-          ერთიანი კატალოგი მოგზაურობის, ტრანსპორტირების, ავტოგაქირავებისა და საერთაშორისო პარტნიორობების მიმართულებებით.
+        <span class="eyebrow">An independent international platform</span>
+        <h1>Connecting regions.<br />Creating opportunities.</h1>
+        <p class="hero-desc">
+          A cross-regional cooperation hub presenting business, tourism, trade, analytical, cultural and literary initiatives linked with Georgia, East Africa, the Arab World and international networks.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn btn-teal">Explore the portfolio ↗</a>
+          <a href="#contact" class="btn btn-outline">Start a conversation</a>
+        </div>
+
+        <div class="region-pills" aria-label="Regions">
+          <span class="region-pill">Georgia</span>
+          <span class="region-pill">East Africa</span>
+          <span class="region-pill">Arab World</span>
+          <span class="region-pill">International networks</span>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-num">3</span>
+            <span class="stat-label">Core geographic regions</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">11</span>
+            <span class="stat-label">Presented initiatives</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">4</span>
+            <span class="stat-label">Core focus areas</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">5</span>
+            <span class="stat-label">Cooperation pathways</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / The Platform -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">The platform</span>
+          <h2>A meeting point for ideas, initiatives and partners.</h2>
+        </div>
+
+        <div class="two-col">
+          <div class="panel">
+            <p>
+              The International Cooperation &amp; Ecosystem Hub is an independent platform designed to make cross-regional initiatives easier to discover and explore.
+            </p>
+            <p>
+              It brings together a diverse portfolio spanning commercial opportunities, destination development, export connections, independent analysis and cultural exchange.
+            </p>
+            <p>
+              The platform provides a clear first point of contact for people and organisations interested in learning more, opening a dialogue or exploring a potential collaboration.
+            </p>
+          </div>
+
+          <aside class="approach-box">
+            <span class="approach-kicker">OUR APPROACH</span>
+            <h3>Visibility with clarity. Cooperation with integrity.</h3>
+            <p>
+              Each initiative is presented on its own merits. Inclusion in this ecosystem directory does not imply common ownership, legal affiliation, endorsement or an existing contractual relationship.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Geographic Focus -->
+    <section id="geographic-focus" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Geographic perspective</span>
+          <h2>Across regions and international networks.</h2>
+          <p>A platform built around connections between distinctive markets, places and communities.</p>
+        </div>
+
+        <div class="geo-grid">
+          <article class="geo-card">
+            <span class="geo-num">01</span>
+            <h3>Georgia</h3>
+            <p>Tourism, hospitality, regional development, culture and literary initiatives.</p>
+          </article>
+          <article class="geo-card">
+            <span class="geo-num">02</span>
+            <h3>East Africa</h3>
+            <p>Trade, fresh produce, coffee, tourism networks and business intelligence.</p>
+          </article>
+          <article class="geo-card">
+            <span class="geo-num">03</span>
+            <h3>The Arab World</h3>
+            <p>Cultural dialogue and opportunities for international commercial connections.</p>
+          </article>
+          <article class="geo-card">
+            <span class="geo-num">04</span>
+            <h3>Global networks</h3>
+            <p>International partners, institutions, buyers, suppliers and collaborators.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Selected initiatives</span>
+          <h2>A diverse portfolio. Distinct areas of focus.</h2>
+          <p>Explore the initiatives by category and visit their dedicated pages for further information.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter initiatives by category">
+          <button class="filter-btn active" type="button" onclick="filterInitiatives('all', this)">All initiatives</button>
+          <button class="filter-btn" type="button" onclick="filterInitiatives('tourism', this)">Tourism &amp; development</button>
+          <button class="filter-btn" type="button" onclick="filterInitiatives('trade', this)">Trade &amp; business</button>
+          <button class="filter-btn" type="button" onclick="filterInitiatives('culture', this)">Culture &amp; literature</button>
+          <button class="filter-btn" type="button" onclick="filterInitiatives('research', this)">Research &amp; insights</button>
+        </div>
+
+        <div class="initiatives-grid" id="initiativesGrid">
+          <article class="initiative-card" data-cat="tourism">
+            <div class="initiative-meta">
+              <span>Hospitality · Georgia</span>
+              <span>Tourism &amp; development</span>
+              <span class="status-badge">Concept</span>
+            </div>
+            <h3>Two Roots Natakhtari</h3>
+            <p>A hospitality and commercial-site redevelopment initiative in Natakhtari, combining a café, a six-room guesthouse and retail space.</p>
+            <a href="#contact" class="initiative-link" onclick="prefillArea('Investment and project development', 'Two Roots Natakhtari')">Explore initiative ↗</a>
+          </article>
+
+          <article class="initiative-card" data-cat="tourism">
+            <div class="initiative-meta">
+              <span>Mountain destination · Georgia</span>
+              <span>Tourism &amp; development</span>
+              <span class="status-badge">Concept</span>
+            </div>
+            <h3>Chargali Legacy</h3>
+            <p>A place-based concept connecting mountain tourism, wellness, local identity and the landscape of Pshavi.</p>
+            <a href="#contact" class="initiative-link" onclick="prefillArea('Tourism cooperation', 'Chargali Legacy')">Explore initiative ↗</a>
+          </article>
+
+          <article class="initiative-card" data-cat="tourism">
+            <div class="initiative-meta">
+              <span>Travel experiences · Georgia</span>
+              <span>Tourism &amp; development</span>
+              <span class="status-badge">Listed initiative</span>
+            </div>
+            <h3>Travel Two Roots Georgia</h3>
+            <p>A tourism platform presenting Georgia and connecting inbound travel experiences with international routes and strategic partner Great Times in East Africa.</p>
+            <a href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer" class="initiative-link">Explore initiative ↗</a>
+          </article>
+
+          <!-- New Business Property: Rent Car Two Roots Travel -->
+          <article class="initiative-card" data-cat="tourism trade" id="rent-car-two-roots-travel">
+            <div class="initiative-meta">
+              <span>Car rental &amp; transfers · Georgia</span>
+              <span>Tourism &amp; development</span>
+              <span class="status-badge">Listed initiative</span>
+            </div>
+            <img src="./file_1796755297349.jpg" alt="Rent Car Two Roots Travel — 4x4 SUV mountain vehicle" class="card-photo" />
+            <h3>Rent Car Two Roots Travel</h3>
+            <p>Car rental, 4×4 mountain routes, airport delivery, VIP transfers, and partner-coordinated private charter requests.</p>
+            <a href="https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/" target="_blank" rel="noopener noreferrer" class="initiative-link">Explore initiative ↗</a>
+          </article>
+
+          <article class="initiative-card" data-cat="trade">
+            <div class="initiative-meta">
+              <span>Fresh produce · Kenya</span>
+              <span>Trade &amp; export</span>
+              <span class="status-badge">Listed initiative</span>
+            </div>
+            <h3>Kenya RiftBloom Exports</h3>
+            <p>A Kenyan fresh-produce export initiative featuring avocados, roses and fresh culinary herbs for international markets.</p>
+            <a href="#export-products" class="initiative-link">Explore initiative ↗</a>
+          </article>
+
+          <article class="initiative-card" data-cat="trade">
+            <div class="initiative-meta">
+              <span>Arabica coffee · Kenya</span>
+              <span>Trade &amp; export</span>
+              <span class="status-badge">Listed initiative</span>
+            </div>
+            <h3>Nandi Crest Coffee</h3>
+            <p>A Kenyan high-altitude Arabica coffee initiative highlighting single-origin coffee, sourcing and international trade connections.</p>
+            <a href="#contact" class="initiative-link" onclick="prefillArea('Trade and export', 'Nandi Crest Coffee')">Explore initiative ↗</a>
+          </article>
+
+          <article class="initiative-card" data-cat="research">
+            <div class="initiative-meta">
+              <span>Analysis · Africa</span>
+              <span>Business intelligence</span>
+              <span class="status-badge">Listed initiative</span>
+            </div>
+            <h3>Africa Forward Insights</h3>
+            <p>Independent analysis and editorial insights on African business, trade, logistics, tourism and investment.</p>
+            <a href="#contact" class="initiative-link" onclick="prefillArea('Other enquiry', 'Africa Forward Insights')">Explore initiative ↗</a>
+          </article>
+
+          <article class="initiative-card" data-cat="culture">
+            <div class="initiative-meta">
+              <span>Literature · Georgia</span>
+              <span>Culture &amp; literature</span>
+              <span class="status-badge">Listed initiative</span>
+            </div>
+            <h3>Host &amp; Guest</h3>
+            <p>A literary project presenting Georgian writing and the dialogue between host, guest, identity and human dignity.</p>
+            <a href="#contact" class="initiative-link" onclick="prefillArea('Culture and literature', 'Host & Guest')">Explore initiative ↗</a>
+          </article>
+
+          <article class="initiative-card" data-cat="culture">
+            <div class="initiative-meta">
+              <span>English edition · Literature</span>
+              <span>Culture &amp; literature</span>
+              <span class="status-badge">Listed initiative</span>
+            </div>
+            <h3>The Fawn's Tale — English</h3>
+            <p>An English literary adaptation inspired by Vazha-Pshavela, introducing Georgian humanist thought to wider audiences.</p>
+            <a href="#contact" class="initiative-link" onclick="prefillArea('Culture and literature', \"The Fawn's Tale — English\")">Explore initiative ↗</a>
+          </article>
+
+          <article class="initiative-card" data-cat="culture">
+            <div class="initiative-meta">
+              <span>Arabic edition · Literature</span>
+              <span>Culture &amp; literature</span>
+              <span class="status-badge">Listed initiative</span>
+            </div>
+            <h3>The Fawn's Tale — Arabic</h3>
+            <p>The Arabic-language edition of the literary adaptation inspired by Georgian humanist writing.</p>
+            <a href="#contact" class="initiative-link" onclick="prefillArea('Culture and literature', \"The Fawn's Tale — Arabic\")">Explore initiative ↗</a>
+          </article>
+
+          <article class="initiative-card" data-cat="culture">
+            <div class="initiative-meta">
+              <span>Narrative adaptation · Georgia</span>
+              <span>Culture &amp; literature</span>
+              <span class="status-badge">Listed initiative</span>
+            </div>
+            <h3>Khmelitsipeli</h3>
+            <p>A multilingual narrative adaptation of Vazha-Pshavela's story "The Dry Beech", presented within the Chargali Legacy literary project.</p>
+            <a href="#contact" class="initiative-link" onclick="prefillArea('Culture and literature', 'Khmelitsipeli')">Explore initiative ↗</a>
+          </article>
+        </div>
+
+        <p class="footnote">
+          Project descriptions are concise editorial summaries. Visit each project page for its own information and updates.
         </p>
       </div>
     </section>
 
-    <section id="travel-two-roots" class="section">
+    <!-- Kenyan Export Portfolio -->
+    <section id="export-products" class="section">
       <div class="container">
         <div class="section-head">
-          <h2>ბიზნეს ფროფერთები</h2>
-          <p>Travel Two Roots და მასთან დაკავშირებული სერვისები.</p>
+          <span class="section-kicker">Kenyan export portfolio</span>
+          <h2>Products with international market potential.</h2>
+          <p>Fresh produce, flowers, herbs and coffee from Kenya, presented for buyer and importer enquiries.</p>
         </div>
 
-        <!-- Travel Two Roots Property -->
-        <article class="property-card">
-          <span class="property-tag">ბიზნეს ფროფერთი · მოგზაურობა</span>
-          <h3>Travel Two Roots</h3>
-          <p class="property-desc">
-            Travel Two Roots — საქართველოსა და საერთაშორისო მოგზაურობის პლატფორმა, Great Times-თან სტრატეგიული პარტნიორობით აღმოსავლეთ აფრიკაში.
-          </p>
+        <div class="disclaimer-note">
+          The images below are illustrative product photographs, not a claim that a specific pictured consignment is currently available. Product availability, grades, packing, volumes and shipment terms are confirmed individually.
+        </div>
 
-          <div class="sub-segment">
-            <img class="sub-photo" src="./file_1796755297349.jpg" alt="Rent Car Two Roots Travel — 4x4 SUV" />
-            <div>
-              <h4>Rent Car Two Roots Travel</h4>
-              <p>
-                ავტოგაქირავება, 4×4 მთის მარშრუტები, აეროპორტში მიწოდება, VIP ტრანსფერები და პარტნიორ ოპერატორებთან კერძო ჩარტერის კოორდინაცია.
-              </p>
-              <a class="btn" href="https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/" target="_blank" rel="noopener noreferrer">
-                გვერდის გახსნა
-              </a>
-            </div>
+        <div class="products-grid">
+          <article class="product-card">
+            <h3>Hass Avocados</h3>
+            <p>Fresh Kenyan produce for importers, wholesalers and distributors.</p>
+          </article>
+          <article class="product-card">
+            <h3>Fresh-Cut Roses</h3>
+            <p>Kenyan flowers for wholesale, floral and distribution markets.</p>
+          </article>
+          <article class="product-card">
+            <h3>Culinary Herbs</h3>
+            <p>Fresh herbs for food service, retail and specialist buyers.</p>
+          </article>
+          <article class="product-card">
+            <h3>Arabica Coffee</h3>
+            <p>Kenyan coffee for importers, roasters and specialty buyers.</p>
+          </article>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Category</th>
+                <th>Origin</th>
+                <th>Potential buyers</th>
+                <th>Enquiry</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Hass Avocados</strong></td>
+                <td>Fresh produce</td>
+                <td>Kenya</td>
+                <td>Importers · Wholesalers · Retailers</td>
+                <td><a href="#contact" class="enquiry-link" onclick="prefillArea('Buyer / importer enquiry', 'Hass Avocados')">Request details ↗</a></td>
+              </tr>
+              <tr>
+                <td><strong>Fresh-Cut Roses</strong></td>
+                <td>Cut flowers</td>
+                <td>Kenya</td>
+                <td>Flower importers · Wholesalers · Florists</td>
+                <td><a href="#contact" class="enquiry-link" onclick="prefillArea('Buyer / importer enquiry', 'Fresh-Cut Roses')">Request details ↗</a></td>
+              </tr>
+              <tr>
+                <td><strong>Culinary Herbs</strong></td>
+                <td>Fresh herbs</td>
+                <td>Kenya</td>
+                <td>Food distributors · Retail · Hospitality</td>
+                <td><a href="#contact" class="enquiry-link" onclick="prefillArea('Buyer / importer enquiry', 'Culinary Herbs')">Request details ↗</a></td>
+              </tr>
+              <tr>
+                <td><strong>Arabica Coffee</strong></td>
+                <td>Coffee</td>
+                <td>Kenya</td>
+                <td>Importers · Roasters · Specialty buyers</td>
+                <td><a href="#contact" class="enquiry-link" onclick="prefillArea('Buyer / importer enquiry', 'Arabica Coffee')">Request details ↗</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="footnote">
+          Specifications, crop calendars, certifications, prices, minimum order quantities and Incoterms are subject to supplier confirmation and the specific buyer enquiry.
+        </p>
+      </div>
+    </section>
+
+    <!-- Travel Network -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Travel network</span>
+          <h2>A strategic connection in East Africa.</h2>
+          <p>A partner listing presented to make a relevant travel-network connection visible.</p>
+        </div>
+
+        <article class="partner-card">
+          <div class="gt-badge">GT</div>
+          <div class="partner-content">
+            <span class="section-kicker" style="margin-bottom:2px;">Strategic travel-network partner</span>
+            <h3>Great Times Tours &amp; Travel</h3>
+            <p>Presented as a strategic partner within the East African travel network. The scope of any cooperation is subject to separate agreement.</p>
+            <a href="#contact" class="btn btn-outline" onclick="prefillArea('Tourism cooperation', 'Great Times Tours & Travel')">Visit website ↗</a>
           </div>
         </article>
+      </div>
+    </section>
 
-        <!-- Dedicated Rent Car Property Card -->
-        <article id="rent-car-property" class="property-card">
-          <span class="property-tag">ბიზნეს ფროფერთი · მანქანების გაქირავება</span>
-          <h3>Rent Car Two Roots Travel</h3>
-          <p class="property-desc">
-            მანქანების გაქირავების სერვისი — სედანი / ჰიბრიდი, 4×4 SUV მთის გზებისთვის (ყაზბეგი, ჩარგალი), VIP მინივენი და Self-Drive ან მძღოლით მომსახურება.
-          </p>
-          <a class="btn" href="https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/" target="_blank" rel="noopener noreferrer">
-            https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/
+    <!-- Cooperation Pathways & Who Can Connect -->
+    <section id="cooperation" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Ways to connect</span>
+          <h2>Five areas of cooperation.</h2>
+          <p>The platform welcomes relevant enquiries from businesses, organisations, institutions and individuals.</p>
+        </div>
+
+        <div class="pathways-grid">
+          <article class="pathway-card">
+            <span class="geo-num">01</span>
+            <h3 style="font-size:16.5px; color:var(--teal-dark); margin-bottom:6px;">Business partnerships</h3>
+            <p style="font-size:13px; color:var(--muted);">Commercial connections, representation enquiries and potential joint initiatives.</p>
+          </article>
+          <article class="pathway-card">
+            <span class="geo-num">02</span>
+            <h3 style="font-size:16.5px; color:var(--teal-dark); margin-bottom:6px;">Tourism cooperation</h3>
+            <p style="font-size:13px; color:var(--muted);">Destination partnerships, travel routes and visitor-service connections.</p>
+          </article>
+          <article class="pathway-card">
+            <span class="geo-num">03</span>
+            <h3 style="font-size:16.5px; color:var(--teal-dark); margin-bottom:6px;">Cultural projects</h3>
+            <p style="font-size:13px; color:var(--muted);">Intercultural dialogue, literary initiatives and creative exchange.</p>
+          </article>
+          <article class="pathway-card">
+            <span class="geo-num">04</span>
+            <h3 style="font-size:16.5px; color:var(--teal-dark); margin-bottom:6px;">Trade &amp; export</h3>
+            <p style="font-size:13px; color:var(--muted);">Market connections, sourcing discussions and export cooperation.</p>
+          </article>
+          <article class="pathway-card">
+            <span class="geo-num">05</span>
+            <h3 style="font-size:16.5px; color:var(--teal-dark); margin-bottom:6px;">Institutional dialogue</h3>
+            <p style="font-size:13px; color:var(--muted);">Dialogue with associations, institutions and public-sector organisations.</p>
+          </article>
+        </div>
+
+        <div class="section-head" style="margin-top:44px; margin-bottom:24px;">
+          <span class="section-kicker">Who can connect</span>
+          <h2>Open to purposeful conversations.</h2>
+          <p>Start with an introduction. Specific proposals can be explored separately and on their own terms.</p>
+        </div>
+
+        <div class="connect-grid">
+          <a href="#contact" class="connect-card" onclick="prefillArea('Investment and project development', 'Investors & project partners')">
+            <div>
+              <span class="connect-symbol">◆</span>
+              <h3>Investors &amp; project partners</h3>
+              <p>For those interested in reviewing selected development concepts and discussing potential participation.</p>
+            </div>
+            <span class="arrow-btn">↗</span>
           </a>
-        </article>
+
+          <a href="#contact" class="connect-card" onclick="prefillArea('Buyer / importer enquiry', 'Buyers & importers')">
+            <div>
+              <span class="connect-symbol">↗</span>
+              <h3>Buyers &amp; importers</h3>
+              <p>For organisations exploring supply, fresh produce, coffee and cross-border trade opportunities.</p>
+            </div>
+            <span class="arrow-btn">↗</span>
+          </a>
+
+          <a href="#contact" class="connect-card" onclick="prefillArea('Supplier / service provider enquiry', 'Suppliers & service providers')">
+            <div>
+              <span class="connect-symbol">◇</span>
+              <h3>Suppliers &amp; service providers</h3>
+              <p>For producers, suppliers and service companies seeking relevant market connections.</p>
+            </div>
+            <span class="arrow-btn">↗</span>
+          </a>
+
+          <a href="#contact" class="connect-card" onclick="prefillArea('Institutional dialogue', 'Institutions & networks')">
+            <div>
+              <span class="connect-symbol">◎</span>
+              <h3>Institutions &amp; networks</h3>
+              <p>For associations, cultural organisations and professional networks interested in dialogue.</p>
+            </div>
+            <span class="arrow-btn">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Contact</span>
+          <h2>Let's start a conversation.</h2>
+          <p>Introduce yourself and tell us what kind of cooperation you would like to explore.</p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="info-box">
+            <span class="approach-kicker">International enquiries</span>
+            <h3>A clear first point of contact.</h3>
+            <p>For project information, partnership enquiries or cross-regional cooperation, use the form to prepare a WhatsApp message.</p>
+
+            <div class="info-meta">
+              <div>
+                <strong>WhatsApp contact</strong>
+                <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer" style="color:var(--gold); font-weight:700;">+995 599 426 782 ↗</a>
+              </div>
+              <div>
+                <strong>Platform</strong>
+                <span>Georgia · East Africa · The Arab World · International networks</span>
+              </div>
+            </div>
+          </aside>
+
+          <div class="panel">
+            <form id="enquiryForm" onsubmit="handleEnquirySubmit(event)">
+              <div class="form-row">
+                <div class="field">
+                  <label for="fullName">Full name *</label>
+                  <input id="fullName" type="text" required />
+                </div>
+                <div class="field">
+                  <label for="organisation">Organisation (optional)</label>
+                  <input id="organisation" type="text" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="email">Email address *</label>
+                  <input id="email" type="email" required />
+                </div>
+                <div class="field">
+                  <label for="area">Area of interest *</label>
+                  <select id="area" required>
+                    <option value="">Choose an area</option>
+                    <option value="Business partnerships">Business partnerships</option>
+                    <option value="Tourism cooperation">Tourism cooperation</option>
+                    <option value="Trade and export">Trade and export</option>
+                    <option value="Buyer / importer enquiry">Buyer / importer enquiry</option>
+                    <option value="Supplier / service provider enquiry">Supplier / service provider enquiry</option>
+                    <option value="Investment and project development">Investment and project development</option>
+                    <option value="Culture and literature">Culture and literature</option>
+                    <option value="Institutional dialogue">Institutional dialogue</option>
+                    <option value="Other enquiry">Other enquiry</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="message">Your message *</label>
+                <textarea id="message" rows="4" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Prepare WhatsApp enquiry ↗</button>
+              <p class="form-note">
+                This form does not send data to a website server or store it in a database. It prepares a WhatsApp message for you to review and send yourself.
+              </p>
+            </form>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="container footer-inner">
-      <span>© 2026 My Ecosystem</span>
-      <a href="https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/" target="_blank" rel="noopener noreferrer">
-        Rent Car Two Roots Travel
-      </a>
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <strong style="font-size:16px;">INTERNATIONAL COOPERATION &amp; ECOSYSTEM HUB</strong>
+          <p style="font-size:13px; color:rgba(255,255,255,0.78); margin-top:6px;">
+            Connecting regions through dialogue and practical cooperation.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#cooperation">Cooperation</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+
+      <div class="legal-notes">
+        <p><strong>Important information</strong></p>
+        <p>This platform is an independent information and contact hub. Inclusion in the directory does not, by itself, imply common ownership, legal affiliation, formal representation, endorsement or an existing contractual partnership.</p>
+        <p>Partner references do not imply exclusivity, legal agency or authority to represent an organisation beyond a separately agreed arrangement. Each proposed cooperation is subject to separate discussion and due diligence.</p>
+        <p>Project-status labels are editorial indicators only. They are not legal classifications, certifications, investment guarantees or independent verification of operational status. Project information may change as initiatives develop.</p>
+        <p>Export product photographs are illustrative references. They do not represent a confirmed shipment, supplier allocation or guaranteed current availability.</p>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© International Cooperation &amp; Ecosystem Hub · Independent platform · Static website · GitHub Pages</span>
+        <a href="#top" class="top-link">↑</a>
+      </div>
     </div>
   </footer>
 
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("mobileMenu");
+      const btn = document.getElementById("menuBtn");
+      const open = menu.classList.toggle("open");
+      btn.setAttribute("aria-expanded", String(open));
+    }
+
+    function closeMenu() {
+      const menu = document.getElementById("mobileMenu");
+      const btn = document.getElementById("menuBtn");
+      menu.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+    }
+
+    function filterInitiatives(cat, btnEl) {
+      document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+      if (btnEl) btnEl.classList.add("active");
+
+      document.querySelectorAll(".initiative-card").forEach((card) => {
+        const cats = (card.getAttribute("data-cat") || "").split(" ");
+        const show = cat === "all" || cats.includes(cat);
+        card.classList.toggle("hidden", !show);
+      });
+    }
+
+    function prefillArea(areaVal, topicText) {
+      const select = document.getElementById("area");
+      if (select && areaVal) {
+        select.value = areaVal;
+      }
+      const msgEl = document.getElementById("message");
+      if (msgEl && topicText && !msgEl.value.trim()) {
+        msgEl.value = "Enquiry regarding: " + topicText;
+      }
+    }
+
+    function handleEnquirySubmit(e) {
+      e.preventDefault();
+      const fullName = document.getElementById("fullName").value.trim();
+      const org = document.getElementById("organisation").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const area = document.getElementById("area").value;
+      const msg = document.getElementById("message").value.trim();
+
+      let text = "Hello International Cooperation & Ecosystem Hub!\n";
+      text += "• Name: " + fullName + "\n";
+      if (org) text += "• Organisation: " + org + "\n";
+      text += "• Email: " + email + "\n";
+      text += "• Area of interest: " + area + "\n";
+      text += "• Message: " + msg;
+
+      const url = "https://wa.me/995599426782?text=" + encodeURIComponent(text);
+      window.open(url, "_blank", "noopener");
+    }
+  </script>
 </body>
 </html>
