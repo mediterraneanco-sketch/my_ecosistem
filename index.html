@@ -497,9 +497,7 @@
       box-shadow: var(--shadow-card);
       transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
     }
-    .card[hidden],
-    .aviation-spotlight[hidden],
-    .partner-banner[hidden] { display: none !important; }
+    .is-filtered-out { display: none !important; }
     .card:hover {
       transform: translateY(-4px);
       box-shadow: var(--shadow-lg);
@@ -1248,7 +1246,7 @@
           <p data-i="portDesc">Filter initiatives by category — Trade, Investment, Tourism, Research, or Culture — and inspect their public pages.</p>
         </div>
 
-        <div class="filter-bar" role="group" aria-label="Filter projects">
+        <div class="filter-bar" id="filterBar" role="group" aria-label="Filter projects">
           <button type="button" class="filter-btn active" data-filter="all" data-i="filterAll">All Initiatives (10)</button>
           <button type="button" class="filter-btn" data-filter="trade" data-i="filterTrade">Trade</button>
           <button type="button" class="filter-btn" data-filter="investment" data-i="filterInvestment">Investment</button>
@@ -1284,8 +1282,8 @@
 
           <div class="pillar-box">
             <span class="pillar-kicker" data-i="b03Kicker">03 · TOURISM</span>
-            <h3 data-i="b03Title">Travel Two Roots · Great Times</h3>
-            <p data-i="b03Desc"><strong>Travel Two Roots</strong> — with <strong>Great Times</strong> solely as strategic partner in East Africa for Travel Two Roots.</p>
+            <h3 data-i="b03Title">Travel Two Roots</h3>
+            <p data-i="b03Desc"><strong>Travel Two Roots</strong> — Georgia &amp; international travel platform, with <strong>Great Times</strong> as strategic partner in East Africa.</p>
             <div class="pillar-links">
               <button type="button" class="pillar-chip" data-jump-filter="tourism" data-i="filterTourism">Tourism</button>
               <a href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer" class="pillar-link-a">Travel Two Roots ↗</a>
@@ -1319,7 +1317,7 @@
           <div class="pillar-box">
             <span class="pillar-kicker" data-i="pNetKicker">GLOBAL PARTNER NETWORK</span>
             <h3 data-i="pNetTitle">Buyers · Suppliers · Investors · Distributors · Operators · Institutions</h3>
-            <p data-i="pNetDesc" data-i-fallback="Buyers · Suppliers · Investors · Distributors · Operators · Institutions">Buyers · Suppliers · Investors · Distributors · Operators · Institutions</p>
+            <p data-i="pNetDesc">Buyers · Suppliers · Investors · Distributors · Operators · Institutions</p>
             <div class="pillar-links">
               <a href="#cooperation" class="pillar-link-a" data-i="pNetLink">Work With Us →</a>
               <a href="https://mediterraneanco-sketch.github.io/my_ecosistem/#home" target="_blank" rel="noopener noreferrer" class="pillar-link-a">Ecosystem Home ↗</a>
@@ -1444,7 +1442,7 @@
               <span class="badge badge-dev" data-i="statusDev">In Development</span>
             </div>
             <h3>Travel Two Roots</h3>
-            <p data-i="descTravel">Tourism platform presenting Georgia and international travel routes, with Great Times serving as strategic partner in East Africa for Travel Two Roots.</p>
+            <p data-i="descTravel">Tourism platform presenting Georgia and international travel routes, connecting travellers across regions with Great Times as strategic partner in East Africa.</p>
             <div class="card-footer">
               <div class="card-links-row">
                 <a href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer" class="card-link" data-i="visitBtn">Open Page ↗</a>
@@ -1558,7 +1556,7 @@
             <div class="partner-banner-info">
               <span data-i="partnerKicker">STRATEGIC PARTNER IN EAST AFRICA FOR TRAVEL TWO ROOTS</span>
               <h3>Great Times</h3>
-              <p data-i="partnerDesc">Strategic partner in East Africa solely for <strong>Travel Two Roots</strong>.</p>
+              <p data-i="partnerDesc">Strategic partner in East Africa for <strong>Travel Two Roots</strong>.</p>
             </div>
           </div>
           <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer" class="btn btn-gold" data-i="partnerBtn">https://greattimestravel.co.ke/ ↗</a>
@@ -1936,8 +1934,8 @@
         b02Title: "Two Roots Natakhtari · Chargali Legacy · Project Development",
         b02Desc: "Hospitality redevelopment, site preparation, asset coordination and project development.",
         b03Kicker: "03 · TOURISM",
-        b03Title: "Travel Two Roots · Great Times",
-        b03Desc: "<strong>Travel Two Roots</strong> — with <strong>Great Times</strong> solely as strategic partner in East Africa for Travel Two Roots.",
+        b03Title: "Travel Two Roots",
+        b03Desc: "<strong>Travel Two Roots</strong> — Georgia &amp; international travel platform, with <strong>Great Times</strong> as strategic partner in East Africa.",
         b04Kicker: "04 · RESEARCH",
         b04Title: "Africa Forward Insights",
         b04Desc: "Analytical research and market intelligence across African trade, logistics, tourism and investment.",
@@ -1968,7 +1966,7 @@
         descNatakhtari: "Hospitality and commercial-site redevelopment in Natakhtari, featuring a 10-room guesthouse format, café and commercial space. Partnership and investment enquiries are welcome.",
         descChargali: "A place-based Pshavi initiative advancing through land and documentation work, local territory coordination, walnut grove development and mountain hospitality planning.",
         descProjDev: "Structuring, site coordination and cross-regional project development across hospitality, commercial sites and regional initiatives.",
-        descTravel: "Tourism platform presenting Georgia and international travel routes, with Great Times serving as strategic partner in East Africa for Travel Two Roots.",
+        descTravel: "Tourism platform presenting Georgia and international travel routes, connecting travellers across regions with Great Times as strategic partner in East Africa.",
         descAfi: "Independent research and editorial analysis on African business, trade, logistics, tourism and investment.",
         descHost: "A literary project presenting Georgian writing and the dialogue between host, guest, identity and human dignity.",
         descFawnEn: "An English literary adaptation inspired by Vazha-Pshavela, introducing Georgian humanist thought to wider audiences.",
@@ -1978,7 +1976,7 @@
         avTitle: "Alpine Access, Helipad & Bespoke Mountain Journeys",
         avDesc: "High-end mountain tourism concepts integrating scenic highland retreats, helicopter transfers and curated private expeditions for discerning international travellers.",
         partnerKicker: "STRATEGIC PARTNER IN EAST AFRICA FOR TRAVEL TWO ROOTS",
-        partnerDesc: "Strategic partner in East Africa solely for <strong>Travel Two Roots</strong>.",
+        partnerDesc: "Strategic partner in East Africa for <strong>Travel Two Roots</strong>.",
         partnerBtn: "https://greattimestravel.co.ke/ ↗",
         dirGreatTimesNote: "Strategic partner in East Africa for Travel Two Roots",
         coopEyebrow: "WORK WITH US",
@@ -2064,8 +2062,8 @@
         b02Title: "Two Roots Natakhtari · Chargali Legacy · Project Development",
         b02Desc: "სტუმარმასპინძლობის განვითარება, ადგილის მომზადება, აქტივების კოორდინაცია და პროექტების განვითარება.",
         b03Kicker: "03 · TOURISM",
-        b03Title: "Travel Two Roots · Great Times",
-        b03Desc: "<strong>Travel Two Roots</strong> — <strong>Great Times</strong> არის მხოლოდ Travel Two Roots-ის სტრატეგიული პარტნიორი აღმოსავლეთ აფრიკაში.",
+        b03Title: "Travel Two Roots",
+        b03Desc: "<strong>Travel Two Roots</strong> — საქართველოსა და საერთაშორისო მოგზაურობის პლატფორმა, <strong>Great Times</strong>-თან სტრატეგიული პარტნიორობით აღმოსავლეთ აფრიკაში.",
         b04Kicker: "04 · RESEARCH",
         b04Title: "Africa Forward Insights",
         b04Desc: "ანალიტიკური კვლევები და ბაზრის მიმოხილვები აფრიკის ვაჭრობის, ლოგისტიკის, ტურიზმისა და ინვესტიციების შესახებ.",
@@ -2096,7 +2094,7 @@
         descNatakhtari: "ნატახტარში სტუმარმასპინძლობისა და კომერციული სივრცის განვითარების პროექტი: 10-ნომრიანი სასტუმრო ფორმატი, კაფე და კომერციული სივრცე. განიხილება პარტნიორობისა და ინვესტიციის შეთავაზებები.",
         descChargali: "ფშავის ინიციატივა, რომელიც მიმდინარეობს მიწისა და დოკუმენტაციის საკითხების, ტერიტორიის კომუნიკაციის, კაკლის ბაღების განვითარებისა და სამთო მიმართულების მიმართულებით.",
         descProjDev: "პროექტების სტრუქტურირება, ადგილის კოორდინაცია და რეგიონული განვითარება სტუმარმასპინძლობის, კომერციული ობიექტებისა და სხვა ინიციატივების მიმართულებით.",
-        descTravel: "ტურისტული პლატფორმა საქართველოსა და საერთაშორისო მარშრუტებისთვის, სადაც Great Times არის მხოლოდ Travel Two Roots-ის სტრატეგიული პარტნიორი აღმოსავლეთ აფრიკაში.",
+        descTravel: "ტურისტული პლატფორმა საქართველოსა და საერთაშორისო მარშრუტებისთვის, რომელიც მოგზაურობის მიმართულებებს აკავშირებს და აღმოსავლეთ აფრიკაში Great Times-თან სტრატეგიულად პარტნიორობს.",
         descAfi: "დამოუკიდებელი კვლევითი და ანალიტიკური პლატფორმა აფრიკის ბიზნესის, ვაჭრობის, ლოგისტიკის, ტურიზმისა და ინვესტიციების შესახებ.",
         descHost: "ლიტერატურული პროექტი, რომელიც ქართულ მწერლობას, მასპინძლისა და სტუმრის ურთიერთობას, იდენტობასა და ადამიანურ ღირსებას წარმოაჩენს.",
         descFawnEn: "ვაჟა-ფშაველას შემოქმედებით შთაგონებული ინგლისურენოვანი ლიტერატურული ადაპტაცია, რომელიც ქართულ ჰუმანისტურ აზრს საერთაშორისო აუდიტორიას აცნობს.",
@@ -2106,7 +2104,7 @@
         avTitle: "მაღალმთიანი წვდომა, ვერტმფრენის მოედანი და ინდივიდუალური ტურები",
         avDesc: "მაღალი კლასის სამთო ტურიზმის მიმართულება, რომელიც აერთიანებს მთის კომფორტულ სივრცეებს, ვერტმფრენით გადაადგილებასა და ინდივიდუალურ სამოგზაურო მარშრუტებს.",
         partnerKicker: "TRAVEL TWO ROOTS-ის სტრატეგიული პარტნიორი აღმოსავლეთ აფრიკაში",
-        partnerDesc: "მხოლოდ <strong>Travel Two Roots</strong>-ის სტრატეგიული პარტნიორი აღმოსავლეთ აფრიკაში.",
+        partnerDesc: "<strong>Travel Two Roots</strong>-ის სტრატეგიული პარტნიორი აღმოსავლეთ აფრიკაში.",
         partnerBtn: "https://greattimestravel.co.ke/ ↗",
         dirGreatTimesNote: "Travel Two Roots-ის სტრატეგიული პარტნიორი აღმოსავლეთ აფრიკაში",
         coopEyebrow: "WORK WITH US",
@@ -2192,8 +2190,8 @@
         b02Title: "Two Roots Natakhtari · Chargali Legacy · Project Development",
         b02Desc: "تطوير الضيافة وإعداد المواقع وتنسيق الأصول وتطوير المشاريع.",
         b03Kicker: "03 · TOURISM",
-        b03Title: "Travel Two Roots · Great Times",
-        b03Desc: "<strong>Travel Two Roots</strong> — مع <strong>Great Times</strong> كشريك استراتيجي في شرق أفريقيا حصراً لـ Travel Two Roots.",
+        b03Title: "Travel Two Roots",
+        b03Desc: "<strong>Travel Two Roots</strong> — منصة السفر والوجهات، مع <strong>Great Times</strong> كشريك استراتيجي في شرق أفريقيا.",
         b04Kicker: "04 · RESEARCH",
         b04Title: "Africa Forward Insights",
         b04Desc: "أبحاث وتحليلات حول الأعمال والتجارة واللوجستيات والسياحة والاستثمار في أفريقيا.",
@@ -2224,7 +2222,7 @@
         descNatakhtari: "مشروع لتطوير موقع للضيافة والتجارة في ناتاختاري بنظام 10 غرف ضيافة ومقهى ومساحة تجارية. تُرحب المبادرة باستفسارات الشراكة والاستثمار.",
         descChargali: "مبادرة في إقليم بشافي تشمل أعمال الأراضي والوثائق والتنسيق المحلي وتطوير بساتين الجوز والتخطيط السياحي الجبلي.",
         descProjDev: "هيكلة المشاريع وتنسيق المواقع وتطوير المبادرات الإقليمية في الضيافة والمواقع التجارية.",
-        descTravel: "منصة سياحية تعرض جورجيا والمسارات الدولية، حيث تعمل Great Times كشريك استراتيجي في شرق أفريقيا لـ Travel Two Roots.",
+        descTravel: "منصة سياحية تعرض جورجيا والمسارات الدولية وتربط المسافرين عبر المناطق مع Great Times كشريك استراتيجي في شرق أفريقيا.",
         descAfi: "منصة مستقلة للبحث والتحليل حول الأعمال والتجارة والخدمات اللوجستية والسياحة والاستثمار في أفريقيا.",
         descHost: "مشروع أدبي يعرض الكتابة الجورجية والحوار بين المضيف والضيف والهوية والكرامة الإنسانية.",
         descFawnEn: "صياغة أدبية باللغة الإنجليزية مستوحاة من أعمال فازها-بشافِيلا، وتقدم الفكر الإنساني الجورجي لجمهور دولي.",
@@ -2234,7 +2232,7 @@
         avTitle: "الوصول إلى المرتفعات ومهبط المروحيات والرحلات الجبلية الخاصة",
         avDesc: "مفاهيم سياحية جبلية راقية تجمع بين الإقامة في المرتفعات ونقل المروحيات والرحلات الخاصة للمسافرين الدوليين.",
         partnerKicker: "الشريك الاستراتيجي في شرق أفريقيا لـ TRAVEL TWO ROOTS",
-        partnerDesc: "الشريك الاستراتيجي في شرق أفريقيا حصراً لـ <strong>Travel Two Roots</strong>.",
+        partnerDesc: "الشريك الاستراتيجي في شرق أفريقيا لـ <strong>Travel Two Roots</strong>.",
         partnerBtn: "https://greattimestravel.co.ke/ ↗",
         dirGreatTimesNote: "الشريك الاستراتيجي في شرق أفريقيا لـ Travel Two Roots",
         coopEyebrow: "WORK WITH US",
@@ -2320,8 +2318,8 @@
         b02Title: "Two Roots Natakhtari · Chargali Legacy · Project Development",
         b02Desc: "Развитие объектов гостеприимства, подготовка участков, координация активов и развитие проектов.",
         b03Kicker: "03 · TOURISM",
-        b03Title: "Travel Two Roots · Great Times",
-        b03Desc: "<strong>Travel Two Roots</strong> — <strong>Great Times</strong> выступает исключительно как стратегический партнёр в Восточной Африке для Travel Two Roots.",
+        b03Title: "Travel Two Roots",
+        b03Desc: "<strong>Travel Two Roots</strong> — платформа путешествий и направлений, в стратегическом партнёрстве в Восточной Африке с <strong>Great Times</strong>.",
         b04Kicker: "04 · RESEARCH",
         b04Title: "Africa Forward Insights",
         b04Desc: "Исследования и аналитика по бизнесу, торговле, логистике, туризму и инвестициям в Африке.",
@@ -2352,7 +2350,7 @@
         descNatakhtari: "Проект развития объекта гостеприимства и коммерческой недвижимости в Натахтари: формат на 10 номеров, кафе и коммерческие площади. Рассматриваются предложения о партнёрстве и инвестициях.",
         descChargali: "Инициатива в Пшави на этапе работы с земельными и документальными вопросами, координации территории, развития ореховых насаждений и горного туризма.",
         descProjDev: "Структурирование, координация площадок и развитие проектов в сфере гостеприимства, коммерции и региональных инициатив.",
-        descTravel: "Туристическая платформа, представляющая Грузию и международные маршруты, где Great Times выступает стратегическим партнёром в Восточной Африке для Travel Two Roots.",
+        descTravel: "Туристическая платформа, представляющая Грузию и международные маршруты, связывающая путешественников в стратегическом партнёрстве в Восточной Африке с Great Times.",
         descAfi: "Независимая исследовательская и аналитическая платформа об африканском бизнесе, торговле, логистике, туризме и инвестициях.",
         descHost: "Литературный проект, представляющий грузинскую литературу и диалог между хозяином и гостем, идентичность и человеческое достоинство.",
         descFawnEn: "Литературная адаптация на английском языке по мотивам произведений Важи-Пшавелы, знакомящая международную аудиторию с грузинской гуманистической мыслью.",
@@ -2362,7 +2360,7 @@
         avTitle: "Горные маршруты, вертолётная площадка и индивидуальные поездки",
         avDesc: "Концепции горного туризма высокого уровня, объединяющие размещение в горах, вертолётные перелёты и индивидуальные маршруты.",
         partnerKicker: "СТРАТЕГИЧЕСКИЙ ПАРТНЁР В ВОСТОЧНОЙ АФРИКЕ ДЛЯ TRAVEL TWO ROOTS",
-        partnerDesc: "Стратегический партнёр в Восточной Африке исключительно для <strong>Travel Two Roots</strong>.",
+        partnerDesc: "Стратегический партнёр в Восточной Африке для <strong>Travel Two Roots</strong>.",
         partnerBtn: "https://greattimestravel.co.ke/ ↗",
         dirGreatTimesNote: "Стратегический партнёр в Восточной Африке для Travel Two Roots",
         coopEyebrow: "WORK WITH US",
@@ -2419,7 +2417,7 @@
 
       document.querySelectorAll('[data-i]').forEach(el => {
         const key = el.getAttribute('data-i');
-        if (dict[key]) {
+        if (dict[key] !== undefined) {
           el.innerHTML = dict[key];
         }
       });
@@ -2437,39 +2435,55 @@
       link.addEventListener('click', () => navLinks.classList.remove('open'));
     });
 
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const projectCards = document.querySelectorAll('#portfolioGrid .card');
+    const filterBtns = Array.from(document.querySelectorAll('#filterBar .filter-btn'));
+    const projectCards = Array.from(document.querySelectorAll('#portfolioGrid .card'));
     const aviationSpotlight = document.getElementById('aviationSpotlight');
     const partnerBanner = document.getElementById('partnerBanner');
 
     function matchesFilter(rawCats, filter) {
-      if (filter === 'all') return true;
-      const cats = (rawCats || '').split(/\s+/);
+      if (!filter || filter === 'all') return true;
+      const cats = (rawCats || '').trim().split(/\s+/);
       return cats.includes(filter);
     }
 
     function applyPortfolioFilter(filter) {
-      filterBtns.forEach(b => b.classList.toggle('active', b.dataset.filter === filter));
-      projectCards.forEach(card => {
-        card.hidden = !matchesFilter(card.dataset.category, filter);
+      const targetFilter = (filter || 'all').trim();
+      filterBtns.forEach(b => {
+        b.classList.toggle('active', b.getAttribute('data-filter') === targetFilter);
       });
+
+      projectCards.forEach(card => {
+        const visible = matchesFilter(card.getAttribute('data-category'), targetFilter);
+        card.classList.toggle('is-filtered-out', !visible);
+      });
+
       if (aviationSpotlight) {
-        aviationSpotlight.hidden = !matchesFilter(aviationSpotlight.dataset.category, filter);
+        const avVisible = matchesFilter(aviationSpotlight.getAttribute('data-category'), targetFilter);
+        aviationSpotlight.classList.toggle('is-filtered-out', !avVisible);
       }
+
       if (partnerBanner) {
-        partnerBanner.hidden = !matchesFilter(partnerBanner.dataset.category, filter);
+        const pbVisible = matchesFilter(partnerBanner.getAttribute('data-category'), targetFilter);
+        partnerBanner.classList.toggle('is-filtered-out', !pbVisible);
       }
     }
 
     filterBtns.forEach(btn => {
-      btn.addEventListener('click', () => applyPortfolioFilter(btn.dataset.filter));
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        applyPortfolioFilter(btn.getAttribute('data-filter'));
+      });
     });
 
     document.querySelectorAll('[data-jump-filter]').forEach(chip => {
-      chip.addEventListener('click', () => {
-        const targetFilter = chip.dataset.jumpFilter;
+      chip.addEventListener('click', (e) => {
+        e.preventDefault();
+        const targetFilter = chip.getAttribute('data-jump-filter');
         applyPortfolioFilter(targetFilter);
-        document.getElementById('portfolioGrid').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        const gridEl = document.getElementById('portfolioGrid');
+        if (gridEl) {
+          gridEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
       });
     });
 
