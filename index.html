@@ -497,7 +497,9 @@
       box-shadow: var(--shadow-card);
       transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
     }
-    .card[hidden] { display: none !important; }
+    .card[hidden],
+    .aviation-spotlight[hidden],
+    .partner-banner[hidden] { display: none !important; }
     .card:hover {
       transform: translateY(-4px);
       box-shadow: var(--shadow-lg);
@@ -1483,7 +1485,7 @@
         </div>
 
         <!-- High-Class Mountain & Helicopter Tourism -->
-        <div class="aviation-spotlight" data-category="tourism-travel">
+        <div class="aviation-spotlight" id="aviationSpotlight" data-category="tourism tourism-travel">
           <img
             src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261201_192622_Gallery.jpg"
             alt="High-Class Mountain and Helicopter Tourism"
@@ -1497,7 +1499,7 @@
         </div>
 
         <!-- Strategic Partner in East Africa for Travel Two Roots Georgia -->
-        <div class="partner-banner" data-category="tourism-travel">
+        <div class="partner-banner" id="partnerBanner" data-category="tourism-travel">
           <div class="partner-brand-box">
             <img
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261201_191014_Chrome.jpg"
@@ -2010,7 +2012,7 @@
         filterCulture: "კულტურა და ლიტერატურა",
         p05Kicker: "05 · INVESTMENT & DEVELOPMENT · პროექტები და პარტნიორები",
         p05Title: "Chargali Legacy · Two Roots",
-        p05Desc: "<strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.",
+        p05Desc: "<strong>არსებული ბიზნესბრენდები:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Chargali Legacy · Two Roots Natakhtari<br /><strong>სტრატეგიული მიზანი:</strong> ერთი ქსელი. მრავალმხრივი შემოსავლები. საერთაშორისო მასშტაბი.",
         p05FilterBtn: "ფილტრი: 05 · INVESTMENT & DEVELOPMENT",
         p06Kicker: "06 · TOURISM & TRAVEL · ტურიზმი და მოგზაურობა",
         p06Title: "Travel Two Roots Georgia · Great Times",
@@ -2018,7 +2020,7 @@
         p06FilterBtn: "ფილტრი: 06 · TOURISM & TRAVEL",
         pNetKicker: "GLOBAL PARTNER NETWORK",
         pNetTitle: "საერთაშორისო პარტნიორული ქსელი",
-        pNetDesc: "Manufacturers · Importers · Investors · Travel Operators · Distributors · Service Providers",
+        pNetDesc: "მწარმოებლები · იმპორტიორები · ინვესტორები · ტურისტული ოპერატორები · დისტრიბუტორები · სერვისის მომწოდებლები",
         pNetLink: "08 · WORK WITH US →",
         catB2BTrade: "B2B ვაჭრობა · 05 INVESTMENT & DEVELOPMENT",
         catTourismInv: "ტურიზმი და სტუმარმასპინძლობა · 05 INVESTMENT & DEVELOPMENT",
@@ -2128,7 +2130,7 @@
         filterCulture: "الثقافة والأدب",
         p05Kicker: "05 · INVESTMENT & DEVELOPMENT",
         p05Title: "Chargali Legacy · Two Roots",
-        p05Desc: "<strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.",
+        p05Desc: "<strong>العلامات التجارية القائمة للأعمال:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Chargali Legacy · Two Roots Natakhtari<br /><strong>الهدف الاستراتيجي:</strong> شبكة واحدة. مصادر إيرادات متعددة. حضور دولي.",
         p05FilterBtn: "05 · INVESTMENT & DEVELOPMENT",
         p06Kicker: "06 · TOURISM & TRAVEL",
         p06Title: "Travel Two Roots Georgia · Great Times",
@@ -2136,7 +2138,7 @@
         p06FilterBtn: "06 · TOURISM & TRAVEL",
         pNetKicker: "GLOBAL PARTNER NETWORK",
         pNetTitle: "شبكة الشركاء العالمية",
-        pNetDesc: "Manufacturers · Importers · Investors · Travel Operators · Distributors · Service Providers",
+        pNetDesc: "المصنّعون · المستوردون · المستثمرون · مشغلو الرحلات · الموزعون · مزودو الخدمات",
         pNetLink: "08 · WORK WITH US →",
         catB2BTrade: "تجارة B2B · 05 INVESTMENT & DEVELOPMENT",
         catTourismInv: "السياحة والضيافة · 05 INVESTMENT & DEVELOPMENT",
@@ -2246,7 +2248,7 @@
         filterCulture: "Культура и литература",
         p05Kicker: "05 · INVESTMENT & DEVELOPMENT",
         p05Title: "Chargali Legacy · Two Roots",
-        p05Desc: "<strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.",
+        p05Desc: "<strong>ДЕЙСТВУЮЩИЕ БИЗНЕС-БРЕНДЫ:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Chargali Legacy · Two Roots Natakhtari<br /><strong>СТРАТЕГИЧЕСКАЯ ЦЕЛЬ:</strong> Одна сеть. Множество источников дохода. Международный охват.",
         p05FilterBtn: "Фильтр: 05 · INVESTMENT & DEVELOPMENT",
         p06Kicker: "06 · TOURISM & TRAVEL",
         p06Title: "Travel Two Roots Georgia · Great Times",
@@ -2254,7 +2256,7 @@
         p06FilterBtn: "Фильтр: 06 · TOURISM & TRAVEL",
         pNetKicker: "GLOBAL PARTNER NETWORK",
         pNetTitle: "Глобальная партнёрская сеть",
-        pNetDesc: "Manufacturers · Importers · Investors · Travel Operators · Distributors · Service Providers",
+        pNetDesc: "Производители · Импортёры · Инвесторы · Туроператоры · Дистрибьюторы · Поставщики услуг",
         pNetLink: "08 · WORK WITH US →",
         catB2BTrade: "B2B ТОРГОВЛЯ · 05 INVESTMENT & DEVELOPMENT",
         catTourismInv: "ТУРИЗМ И ГОСТЕПРИИМСТВО · 05 INVESTMENT & DEVELOPMENT",
@@ -2360,13 +2362,26 @@
 
     const filterBtns = document.querySelectorAll('.filter-btn');
     const projectCards = document.querySelectorAll('#portfolioGrid .card');
+    const aviationSpotlight = document.getElementById('aviationSpotlight');
+    const partnerBanner = document.getElementById('partnerBanner');
+
+    function matchesFilter(rawCats, filter) {
+      if (filter === 'all') return true;
+      const cats = (rawCats || '').split(/\s+/);
+      return cats.includes(filter);
+    }
 
     function applyPortfolioFilter(filter) {
       filterBtns.forEach(b => b.classList.toggle('active', b.dataset.filter === filter));
       projectCards.forEach(card => {
-        const cats = (card.dataset.category || '').split(/\s+/);
-        card.hidden = !(filter === 'all' || cats.includes(filter));
+        card.hidden = !matchesFilter(card.dataset.category, filter);
       });
+      if (aviationSpotlight) {
+        aviationSpotlight.hidden = !matchesFilter(aviationSpotlight.dataset.category, filter);
+      }
+      if (partnerBanner) {
+        partnerBanner.hidden = !matchesFilter(partnerBanner.dataset.category, filter);
+      }
     }
 
     filterBtns.forEach(btn => {
@@ -2375,7 +2390,8 @@
 
     document.querySelectorAll('[data-jump-filter]').forEach(chip => {
       chip.addEventListener('click', () => {
-        applyPortfolioFilter(chip.dataset.jumpFilter);
+        const targetFilter = chip.dataset.jumpFilter;
+        applyPortfolioFilter(targetFilter);
         document.getElementById('portfolioGrid').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       });
     });
