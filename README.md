@@ -14,7 +14,7 @@ Multilingual platform (`EN`, `ქარ`, `عربي`, `РУ`) presenting initiat
 
 * **01 · Trade:** `Chargali Select` · `Kenya RiftBloom Exports` · `Nandi Crest Coffee`
 * **02 · Investment:** `Two Roots Natakhtari` · `Chargali Legacy` · `Project Development`
-* **03 · Tourism:** `Travel Two Roots` — with **Great Times** solely as strategic partner in East Africa for Travel Two Roots
+* **03 · Tourism:** **Travel Two Roots** — Georgia & international travel platform, with **Great Times** as strategic partner in East Africa
 * **04 · Research:** `Africa Forward Insights`
 * **05 · Culture & Literature:** `Host & Guest` · `The Fawn's Tale` · `Khmelitsipeli`
 * **Global Partner Network:** `Buyers · Suppliers · Investors · Distributors · Operators · Institutions`
@@ -24,7 +24,7 @@ Multilingual platform (`EN`, `ქარ`, `عربي`, `РУ`) presenting initiat
 ## Sections & Features
 
 * **Overview & Geographic Focus (`#home`)** — Hero overview, regional focus panel (`Georgia & Europe`, `East Africa`, `Arab World`, `Russian-Speaking Countries`), and key hub metrics.
-* **Project Portfolio (`#portfolio`)** — Filters by category (`All Initiatives (10)`, `Trade`, `Investment`, `Tourism`, `Research`, `Culture`), structured focus blocks (`01 · TRADE` through `05 · CULTURE & LITERATURE` and `GLOBAL PARTNER NETWORK`), project cards, mountain/aviation tourism concept block, and the **Great Times** East Africa strategic partner block for **Travel Two Roots**.
+* **Project Portfolio (`#portfolio`)** — Working category filters (`All Initiatives (10)`, `Trade`, `Investment`, `Tourism`, `Research`, `Culture`), structured focus blocks (`01 · TRADE` through `05 · CULTURE & LITERATURE` and `GLOBAL PARTNER NETWORK`), project cards, mountain/aviation tourism spotlight, and the **Travel Two Roots** + **Great Times** East Africa strategic partner section.
 * **Work With Us (`#cooperation`)** — Five selectable cooperation areas (`01`–`05`) synced with an inquiry form that formats and opens a WhatsApp message to `+995 599 426 782`.
 * **News Window (`#news`)** — Interactive news creator and feed stored locally in the browser (`localStorage`) with category tags and deletion support.
 * **Contact & Links Directory (`#directory`)** — Central contact channels, emails, and direct links with one-click copy buttons.
@@ -47,8 +47,8 @@ Multilingual platform (`EN`, `ქარ`, `عربي`, `РУ`) presenting initiat
   * `Two Roots Natakhtari`: `https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/`
   * `Chargali Legacy`: `https://chargali-legacy.blogspot.com/?m=1`
 * **Tourism:**
-  * `Travel Two Roots`: `https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/`
-  * `Great Times` (Strategic partner in East Africa for Travel Two Roots): `https://greattimestravel.co.ke/`
+  * **Travel Two Roots**: `https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/`
+  * **Great Times** (Strategic partner in East Africa for Travel Two Roots): `https://greattimestravel.co.ke/`
 * **Research:**
   * `Africa Forward Insights`: `https://africaforwardinsights.github.io/africa-forward-insights/` (`https://www.linkedin.com/company/africa-forward-insights`)
 * **Culture & Literature:**
