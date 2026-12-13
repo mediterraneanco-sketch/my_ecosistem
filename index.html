@@ -115,14 +115,14 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 22px;
+      gap: 20px;
     }
     .nav-links a {
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 600;
       color: #dbe3f0;
       text-transform: uppercase;
-      letter-spacing: 1px;
+      letter-spacing: 0.9px;
       transition: color 0.2s;
     }
     .nav-links a:hover { color: var(--gold-light); }
@@ -370,7 +370,7 @@
 
     section { padding: 84px 0; }
     .section-head {
-      max-width: 780px;
+      max-width: 820px;
       margin-bottom: 38px;
     }
     .section-head .eyebrow { color: #8b6930; }
@@ -394,7 +394,7 @@
       display: flex;
       gap: 10px;
       flex-wrap: wrap;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
     .filter-btn {
       border: 1px solid var(--border-light);
@@ -412,6 +412,73 @@
       background: var(--bg-deep);
       border-color: var(--bg-deep);
       color: var(--gold-light);
+    }
+
+    /* Strategic Pillars & Global Partner Network Strip */
+    .pillars-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+    .pillar-box {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .pillar-kicker {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: #8b6930;
+    }
+    .pillar-box h3 {
+      font-family: var(--serif);
+      font-size: 22px;
+      margin: 0;
+      color: var(--bg-deep);
+    }
+    .pillar-box p {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin: 0;
+      line-height: 1.6;
+    }
+    .pillar-links {
+      margin-top: auto;
+      padding-top: 8px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .pillar-chip {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--bg-deep);
+      background: var(--white);
+      border: 1px solid var(--border-light);
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .pillar-chip:hover {
+      border-color: var(--gold);
+      background: var(--gold-dim);
+    }
+    .pillar-link-a {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #8b6930;
+    }
+    .pillar-link-a:hover {
+      color: var(--bg-deep);
+      text-decoration: underline;
     }
 
     .portfolio-grid {
@@ -717,7 +784,7 @@
       padding-top: 18px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 10px;
     }
     .direct-link-item {
       display: flex;
@@ -726,9 +793,10 @@
       gap: 10px;
       background: rgba(7, 11, 20, 0.6);
       border: 1px solid rgba(255, 255, 255, 0.08);
-      padding: 11px 14px;
+      padding: 10px 14px;
       border-radius: 6px;
       font-size: 12px;
+      flex-wrap: wrap;
     }
     .direct-link-item span { color: var(--muted-light); }
     .direct-link-item a { color: var(--gold-light); font-weight: 700; word-break: break-all; }
@@ -920,6 +988,7 @@
       padding-top: 10px;
       display: flex;
       gap: 10px;
+      flex-wrap: wrap;
     }
     .copy-btn {
       background: var(--bg-paper);
@@ -1017,6 +1086,7 @@
       .coop-cards { grid-template-columns: repeat(3, 1fr); }
       .routing-box { grid-template-columns: 1fr; }
       .news-layout { grid-template-columns: 1fr; }
+      .pillars-strip { grid-template-columns: 1fr; }
       .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
       .dir-grid { grid-template-columns: repeat(2, 1fr); }
       .aviation-spotlight { grid-template-columns: 1fr; }
@@ -1061,7 +1131,7 @@
 
   <header>
     <div class="container nav">
-      <a href="#home" class="brand">
+      <a href="https://mediterraneanco-sketch.github.io/my_ecosistem/#home" class="brand">
         <img
           src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261130_091925_ChatGPT.jpg"
           alt="Vakhtang Imerlishvili Logo"
@@ -1076,9 +1146,9 @@
       <nav class="nav-links" id="navLinks">
         <a href="#home" data-i="navOverview">Overview</a>
         <a href="#portfolio" data-i="navPortfolio">Portfolio</a>
-        <a href="#cooperation" data-i="navCoop">Cooperation</a>
+        <a href="#cooperation" data-i="navWorkWithUs">08 · Work With Us</a>
         <a href="#news" data-i="navNews">News</a>
-        <a href="#directory" data-i="navDirectory">Links &amp; Contacts</a>
+        <a href="#directory" data-i="navContact">09 · Contact</a>
       </nav>
 
       <div class="nav-actions">
@@ -1103,7 +1173,7 @@
           <h1 data-i="heroTitle">Connecting <em>Regions</em>, Partnerships &amp; Possibilities.</h1>
           <p data-i="heroDesc">An independent, multilingual platform presenting a portfolio of business, tourism, trade, analytical, cultural and literary initiatives — designed to make cross-regional cooperation clear and accessible for potential partners.</p>
           <div class="hero-cta-group">
-            <a href="#cooperation" class="btn btn-gold" data-i="heroBtnPrimary">Select Cooperation Area →</a>
+            <a href="#cooperation" class="btn btn-gold" data-i="heroBtnPrimary">08 · Work With Us →</a>
             <a href="#portfolio" class="btn btn-outline" data-i="heroBtnSecondary">Explore Project Portfolio</a>
           </div>
         </div>
@@ -1167,26 +1237,63 @@
         <div class="section-head">
           <div class="eyebrow" data-i="portEyebrow">PROJECT PORTFOLIO</div>
           <h2 data-i="portTitle">Initiatives &amp; Public Platforms</h2>
-          <p data-i="portDesc">Filter initiatives by sector and inspect their public pages. Inclusion in the directory indicates presentation within the ecosystem and serves as a first point of contact.</p>
+          <p data-i="portDesc">Filter initiatives by sector or focus block and inspect their public pages. Inclusion in the directory indicates presentation within the ecosystem and serves as a first point of contact.</p>
         </div>
 
         <div class="filter-bar" role="group" aria-label="Filter projects">
           <button type="button" class="filter-btn active" data-filter="all" data-i="filterAll">All Initiatives (10)</button>
+          <button type="button" class="filter-btn" data-filter="investment" data-i="filterInvestment">05 · INVESTMENT &amp; DEVELOPMENT</button>
+          <button type="button" class="filter-btn" data-filter="tourism-travel" data-i="filterTourismTravel">06 · TOURISM &amp; TRAVEL</button>
           <button type="button" class="filter-btn" data-filter="tourism" data-i="filterTourism">Tourism &amp; Hospitality</button>
           <button type="button" class="filter-btn" data-filter="trade" data-i="filterTrade">Trade, Export &amp; Insights</button>
           <button type="button" class="filter-btn" data-filter="culture" data-i="filterCulture">Culture &amp; Literature</button>
         </div>
 
+        <!-- Strategic Pillars: 05 Investment & Development, 06 Tourism & Travel, Global Partner Network -->
+        <div class="pillars-strip">
+          <div class="pillar-box">
+            <span class="pillar-kicker" data-i="p05Kicker">05 · INVESTMENT &amp; DEVELOPMENT</span>
+            <h3 data-i="p05Title">პროექტები და პარტნიორები · Investment &amp; Development</h3>
+            <p data-i="p05Desc"><strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Travel Two Roots · Great Times · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.</p>
+            <div class="pillar-links">
+              <button type="button" class="pillar-chip" data-jump-filter="investment" data-i="p05FilterBtn">Filter 05 · Investment &amp; Development</button>
+              <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="pillar-link-a">Chargali Legacy ↗</a>
+              <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener noreferrer" class="pillar-link-a">Two Roots Natakhtari ↗</a>
+            </div>
+          </div>
+
+          <div class="pillar-box">
+            <span class="pillar-kicker" data-i="p06Kicker">06 · TOURISM &amp; TRAVEL</span>
+            <h3 data-i="p06Title">ტურიზმი და მოგზაურობა · Tourism &amp; Travel</h3>
+            <p data-i="p06Desc">Inbound Georgia routes, alpine &amp; aviation concepts, and East Africa travel network connections.</p>
+            <div class="pillar-links">
+              <button type="button" class="pillar-chip" data-jump-filter="tourism-travel" data-i="p06FilterBtn">Filter 06 · Tourism &amp; Travel</button>
+              <a href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer" class="pillar-link-a">Travel Two Roots ↗</a>
+              <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer" class="pillar-link-a">Great Times ↗</a>
+            </div>
+          </div>
+
+          <div class="pillar-box">
+            <span class="pillar-kicker" data-i="pNetKicker">GLOBAL PARTNER NETWORK</span>
+            <h3 data-i="pNetTitle">Cross-Regional Ecosystem Network</h3>
+            <p data-i="pNetDesc">Manufacturers · Importers · Investors · Travel Operators · Distributors · Service Providers</p>
+            <div class="pillar-links">
+              <a href="#cooperation" class="pillar-link-a" data-i="pNetLink">08 · Work With Us →</a>
+              <a href="https://mediterraneanco-sketch.github.io/my_ecosistem/#home" target="_blank" rel="noopener noreferrer" class="pillar-link-a">Ecosystem Home ↗</a>
+            </div>
+          </div>
+        </div>
+
         <div class="portfolio-grid" id="portfolioGrid">
           <!-- Chargali Select -->
-          <article class="card" data-category="trade">
+          <article class="card" data-category="trade investment" data-blocks="investment">
             <img
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/file_000000009ab4821195c04e68b88fcc97.png"
               alt="Chargali Select"
               class="card-photo"
             />
             <div class="card-header">
-              <span class="card-cat" data-i="catB2BTrade">B2B TRADE</span>
+              <span class="card-cat" data-i="catB2BTrade">B2B TRADE · 05 INVESTMENT &amp; DEVELOPMENT</span>
               <span class="badge badge-active" data-i="statusActive">Active Platform</span>
             </div>
             <h3>Chargali Select</h3>
@@ -1198,9 +1305,9 @@
           </article>
 
           <!-- 1. Two Roots Natakhtari -->
-          <article class="card" data-category="tourism">
+          <article class="card" data-category="tourism investment" data-blocks="investment">
             <div class="card-header">
-              <span class="card-cat" data-i="catTourism">TOURISM &amp; HOSPITALITY</span>
+              <span class="card-cat" data-i="catTourismInv">TOURISM &amp; HOSPITALITY · 05 INVESTMENT &amp; DEVELOPMENT</span>
               <span class="badge badge-dev" data-i="statusDev">In Development</span>
             </div>
             <h3>Two Roots Natakhtari</h3>
@@ -1212,14 +1319,14 @@
           </article>
 
           <!-- 2. Chargali Legacy -->
-          <article class="card" data-category="tourism">
+          <article class="card" data-category="tourism investment" data-blocks="investment">
             <img
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/ef9cefa7c0c8281086e5a288ccf3b814.jpg"
               alt="Chargali Legacy Mountain & Estate"
               class="card-photo"
             />
             <div class="card-header">
-              <span class="card-cat" data-i="catTourism">TOURISM &amp; HOSPITALITY</span>
+              <span class="card-cat" data-i="catTourismInv">TOURISM &amp; HOSPITALITY · 05 INVESTMENT &amp; DEVELOPMENT</span>
               <span class="badge badge-concept" data-i="statusChargali">Site &amp; Asset Preparation</span>
             </div>
             <h3>Chargali Legacy</h3>
@@ -1231,14 +1338,14 @@
           </article>
 
           <!-- 3. Travel Two Roots Georgia -->
-          <article class="card" data-category="tourism">
+          <article class="card" data-category="tourism tourism-travel" data-blocks="tourism-travel">
             <img
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/file_0000000061748211abaed6011a8c3004.png"
               alt="Travel Two Roots Georgia"
               class="card-photo"
             />
             <div class="card-header">
-              <span class="card-cat" data-i="catTourism">TOURISM &amp; HOSPITALITY</span>
+              <span class="card-cat" data-i="catTourismTT">TOURISM &amp; HOSPITALITY · 06 TOURISM &amp; TRAVEL</span>
               <span class="badge badge-dev" data-i="statusDev">In Development</span>
             </div>
             <h3>Travel Two Roots Georgia</h3>
@@ -1250,14 +1357,14 @@
           </article>
 
           <!-- 4. Kenya RiftBloom Exports (First Photo) -->
-          <article class="card" data-category="trade">
+          <article class="card" data-category="trade investment" data-blocks="investment">
             <img
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261101_000727_Chrome.jpg"
               alt="Kenya RiftBloom Exports"
               class="card-photo"
             />
             <div class="card-header">
-              <span class="card-cat" data-i="catTrade">TRADE &amp; EXPORT</span>
+              <span class="card-cat" data-i="catTradeInv">TRADE &amp; EXPORT · 05 INVESTMENT &amp; DEVELOPMENT</span>
               <span class="badge badge-dev" data-i="statusDev">In Development</span>
             </div>
             <h3>Kenya RiftBloom Exports</h3>
@@ -1269,14 +1376,14 @@
           </article>
 
           <!-- 5. Nandi Crest Coffee (Second Photo) -->
-          <article class="card" data-category="trade">
+          <article class="card" data-category="trade investment" data-blocks="investment">
             <img
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/grok_1793181873546.jpg"
               alt="Nandi Crest Coffee"
               class="card-photo"
             />
             <div class="card-header">
-              <span class="card-cat" data-i="catTrade">TRADE &amp; EXPORT</span>
+              <span class="card-cat" data-i="catTradeInv">TRADE &amp; EXPORT · 05 INVESTMENT &amp; DEVELOPMENT</span>
               <span class="badge badge-dev" data-i="statusDev">In Development</span>
             </div>
             <h3>Nandi Crest Coffee</h3>
@@ -1288,14 +1395,14 @@
           </article>
 
           <!-- 6. Africa Forward Insights (Third Photo) -->
-          <article class="card" data-category="trade">
+          <article class="card" data-category="trade investment" data-blocks="investment">
             <img
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/2wwu5w.jpg"
               alt="Africa Forward Insights"
               class="card-photo"
             />
             <div class="card-header">
-              <span class="card-cat" data-i="catInsights">BUSINESS INTELLIGENCE</span>
+              <span class="card-cat" data-i="catInsightsInv">BUSINESS INTELLIGENCE · 05 INVESTMENT &amp; DEVELOPMENT</span>
               <span class="badge badge-active" data-i="statusActive">Active Platform</span>
             </div>
             <h3>Africa Forward Insights</h3>
@@ -1367,21 +1474,21 @@
         </div>
 
         <!-- High-Class Mountain & Helicopter Tourism -->
-        <div class="aviation-spotlight">
+        <div class="aviation-spotlight" data-category="tourism-travel">
           <img
             src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261201_192622_Gallery.jpg"
             alt="High-Class Mountain and Helicopter Tourism"
             class="aviation-img"
           />
           <div class="aviation-copy">
-            <span data-i="avKicker">HIGH-CLASS MOUNTAIN &amp; AVIATION TOURISM</span>
+            <span data-i="avKicker">06 · TOURISM &amp; TRAVEL · HIGH-CLASS MOUNTAIN &amp; AVIATION TOURISM</span>
             <h3 data-i="avTitle">Alpine Access, Helipad &amp; Bespoke Mountain Journeys</h3>
             <p data-i="avDesc">High-end mountain tourism concepts integrating scenic highland retreats, helicopter transfers and curated private expeditions for discerning international travellers.</p>
           </div>
         </div>
 
         <!-- Strategic Travel-Network Partner -->
-        <div class="partner-banner">
+        <div class="partner-banner" data-category="tourism-travel">
           <div class="partner-brand-box">
             <img
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261201_191014_Chrome.jpg"
@@ -1389,7 +1496,7 @@
               class="partner-logo-img"
             />
             <div class="partner-banner-info">
-              <span data-i="partnerKicker">EAST AFRICA TRAVEL NETWORK</span>
+              <span data-i="partnerKicker">06 · TOURISM &amp; TRAVEL · EAST AFRICA TRAVEL NETWORK</span>
               <h3>Great Times Tours &amp; Travel</h3>
               <p data-i="partnerDesc">Regional travel network connection in East Africa.</p>
             </div>
@@ -1399,11 +1506,11 @@
       </div>
     </section>
 
-    <!-- Cooperation Areas & Partner Selection Form -->
+    <!-- 08 WORK WITH US: Cooperation Areas & Partner Selection Form -->
     <section class="coop-sec" id="cooperation">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow" data-i="coopEyebrow">AREAS OF COOPERATION</div>
+          <div class="eyebrow" data-i="coopEyebrow">08 · WORK WITH US · თანამშრომლობის მოთხოვნის ფორმა</div>
           <h2 data-i="coopTitle">Select Your Area of Partnership</h2>
           <p data-i="coopDesc">Choose one of the five cooperation areas below. Your selection automatically updates the partner enquiry form and prepares a WhatsApp message.</p>
         </div>
@@ -1442,7 +1549,7 @@
 
         <div class="routing-box">
           <div class="routing-summary">
-            <span class="eyebrow" data-i="formEyebrow">PARTNER INQUIRY</span>
+            <span class="eyebrow" data-i="formEyebrow">08 · WORK WITH US · PARTNER INQUIRY</span>
             <h3 data-i="formTitle">Initiate Cooperation Dialogue</h3>
             <p data-i="formSubtitle">Complete the fields to prepare a structured inquiry and open WhatsApp for review and sending.</p>
 
@@ -1457,7 +1564,11 @@
               </div>
               <div class="direct-link-item">
                 <span>Ecosystem:</span>
-                <a href="https://mediterraneanco-sketch.github.io/my_ecosistem/" target="_blank" rel="noopener noreferrer">https://mediterraneanco-sketch.github.io/my_ecosistem/</a>
+                <a href="https://mediterraneanco-sketch.github.io/my_ecosistem/#home" target="_blank" rel="noopener noreferrer">https://mediterraneanco-sketch.github.io/my_ecosistem/#home</a>
+              </div>
+              <div class="direct-link-item">
+                <span>Email:</span>
+                <a href="mailto:mediterranean.co@gmail.com">mediterranean.co@gmail.com</a>
               </div>
             </div>
           </div>
@@ -1561,18 +1672,18 @@
       </div>
     </section>
 
-    <!-- Links & Contacts Directory -->
+    <!-- 09 CONTACT: Links & Contacts Directory -->
     <section class="directory-sec" id="directory">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow" data-i="dirEyebrow">LINKS &amp; CONTACTS</div>
+          <div class="eyebrow" data-i="dirEyebrow">09 · CONTACT · ცენტრალური საკონტაქტო არხი</div>
           <h2 data-i="dirTitle">Addresses &amp; Links</h2>
-          <p data-i="dirDesc">Direct links to the platform, initiatives and WhatsApp contact.</p>
+          <p data-i="dirDesc">Central contact channels, emails and direct links to the platform and initiatives.</p>
         </div>
 
         <div class="dir-grid">
           <div class="dir-item">
-            <small>WHATSAPP</small>
+            <small>09 · CONTACT · WHATSAPP</small>
             <strong>WhatsApp</strong>
             <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer" class="dir-url">+995 599 426 782</a>
             <div class="dir-actions">
@@ -1581,11 +1692,26 @@
           </div>
 
           <div class="dir-item">
+            <small>09 · CONTACT · EMAILS</small>
+            <strong>Direct Contact Emails</strong>
+            <a href="mailto:mediterranean.co@gmail.com" class="dir-url">mediterranean.co@gmail.com</a>
+            <a href="mailto:chargalilegacy@gmail.com" class="dir-url">chargalilegacy@gmail.com</a>
+            <a href="mailto:chargaliselect@gmail.com" class="dir-url">chargaliselect@gmail.com</a>
+            <div class="dir-actions">
+              <button type="button" class="copy-btn" data-copy="mediterranean.co@gmail.com">Copy mediterranean.co</button>
+              <button type="button" class="copy-btn" data-copy="chargalilegacy@gmail.com">Copy chargalilegacy</button>
+              <button type="button" class="copy-btn" data-copy="chargaliselect@gmail.com">Copy chargaliselect</button>
+            </div>
+          </div>
+
+          <div class="dir-item">
             <small>ECOSYSTEM HUB</small>
             <strong>International Cooperation &amp; Ecosystem Hub</strong>
             <a href="https://mediterraneanco-sketch.github.io/my_ecosistem/" target="_blank" rel="noopener noreferrer" class="dir-url">https://mediterraneanco-sketch.github.io/my_ecosistem/</a>
+            <a href="https://mediterraneanco-sketch.github.io/my_ecosistem/#home" target="_blank" rel="noopener noreferrer" class="dir-url">https://mediterraneanco-sketch.github.io/my_ecosistem/#home</a>
             <div class="dir-actions">
               <button type="button" class="copy-btn" data-copy="https://mediterraneanco-sketch.github.io/my_ecosistem/">Copy</button>
+              <button type="button" class="copy-btn" data-copy="https://mediterraneanco-sketch.github.io/my_ecosistem/#home">Copy #home</button>
             </div>
           </div>
 
@@ -1610,7 +1736,7 @@
           </div>
 
           <div class="dir-item">
-            <small>TOURISM &amp; HOSPITALITY</small>
+            <small>05 · INVESTMENT &amp; DEVELOPMENT</small>
             <strong>Two Roots Natakhtari</strong>
             <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener noreferrer" class="dir-url">https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/</a>
             <div class="dir-actions">
@@ -1619,7 +1745,7 @@
           </div>
 
           <div class="dir-item">
-            <small>TOURISM &amp; HOSPITALITY</small>
+            <small>05 · INVESTMENT &amp; DEVELOPMENT</small>
             <strong>Chargali Legacy</strong>
             <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="dir-url">https://chargali-legacy.blogspot.com/?m=1</a>
             <div class="dir-actions">
@@ -1628,7 +1754,7 @@
           </div>
 
           <div class="dir-item">
-            <small>TOURISM &amp; HOSPITALITY</small>
+            <small>06 · TOURISM &amp; TRAVEL</small>
             <strong>Travel Two Roots Georgia</strong>
             <a href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer" class="dir-url">https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/</a>
             <div class="dir-actions">
@@ -1655,7 +1781,7 @@
           </div>
 
           <div class="dir-item">
-            <small>TRAVEL NETWORK</small>
+            <small>06 · TOURISM &amp; TRAVEL</small>
             <strong>Great Times Tours &amp; Travel</strong>
             <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer" class="dir-url">https://greattimestravel.co.ke/</a>
             <div class="dir-actions">
@@ -1703,9 +1829,10 @@
       </div>
       <div class="footer-links">
         <a href="#portfolio" data-i="navPortfolio">Portfolio</a>
-        <a href="#cooperation" data-i="navCoop">Cooperation</a>
+        <a href="#cooperation" data-i="navWorkWithUs">08 · Work With Us</a>
         <a href="#news" data-i="navNews">News</a>
-        <a href="#directory" data-i="navDirectory">Links &amp; Contacts</a>
+        <a href="#directory" data-i="navContact">09 · Contact</a>
+        <a href="mailto:mediterranean.co@gmail.com">mediterranean.co@gmail.com</a>
         <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer">+995 599 426 782</a>
       </div>
     </div>
@@ -1719,13 +1846,13 @@
         brandSub: "International Cooperation & Ecosystem Hub",
         navOverview: "Overview",
         navPortfolio: "Portfolio",
-        navCoop: "Cooperation",
+        navWorkWithUs: "08 · Work With Us",
         navNews: "News",
-        navDirectory: "Links & Contacts",
+        navContact: "09 · Contact",
         heroEyebrow: "GEORGIA · EUROPE · EAST AFRICA · ARAB WORLD · RUSSIAN-SPEAKING COUNTRIES",
         heroTitle: "Connecting <em>Regions</em>, Partnerships &amp; Possibilities.",
         heroDesc: "An independent, multilingual platform presenting a portfolio of business, tourism, trade, analytical, cultural and literary initiatives — designed to make cross-regional cooperation clear and accessible for potential partners.",
-        heroBtnPrimary: "Select Cooperation Area →",
+        heroBtnPrimary: "08 · Work With Us →",
         heroBtnSecondary: "Explore Project Portfolio",
         panelTitle: "ECOSYSTEM GEOGRAPHIC FOCUS",
         geo1Title: "Georgia & Europe",
@@ -1746,15 +1873,30 @@
         stat4Sub: "Georgia · Europe · East Africa · Arab World · Russian-Speaking Countries",
         portEyebrow: "PROJECT PORTFOLIO",
         portTitle: "Initiatives & Public Platforms",
-        portDesc: "Filter initiatives by sector and inspect their public pages. Inclusion in the directory indicates presentation within the ecosystem and serves as a first point of contact.",
+        portDesc: "Filter initiatives by sector or focus block and inspect their public pages. Inclusion in the directory indicates presentation within the ecosystem and serves as a first point of contact.",
         filterAll: "All Initiatives (10)",
+        filterInvestment: "05 · INVESTMENT & DEVELOPMENT",
+        filterTourismTravel: "06 · TOURISM & TRAVEL",
         filterTourism: "Tourism & Hospitality",
         filterTrade: "Trade, Export & Insights",
         filterCulture: "Culture & Literature",
-        catB2BTrade: "B2B TRADE",
-        catTourism: "TOURISM & HOSPITALITY",
-        catTrade: "TRADE & EXPORT",
-        catInsights: "BUSINESS INTELLIGENCE",
+        p05Kicker: "05 · INVESTMENT & DEVELOPMENT",
+        p05Title: "პროექტები და პარტნიორები · Investment & Development",
+        p05Desc: "<strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Travel Two Roots · Great Times · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.",
+        p05FilterBtn: "Filter 05 · Investment & Development",
+        p06Kicker: "06 · TOURISM & TRAVEL",
+        p06Title: "ტურიზმი და მოგზაურობა · Tourism & Travel",
+        p06Desc: "Inbound Georgia routes, alpine & aviation concepts, and East Africa travel network connections.",
+        p06FilterBtn: "Filter 06 · Tourism & Travel",
+        pNetKicker: "GLOBAL PARTNER NETWORK",
+        pNetTitle: "Cross-Regional Ecosystem Network",
+        pNetDesc: "Manufacturers · Importers · Investors · Travel Operators · Distributors · Service Providers",
+        pNetLink: "08 · Work With Us →",
+        catB2BTrade: "B2B TRADE · 05 INVESTMENT & DEVELOPMENT",
+        catTourismInv: "TOURISM & HOSPITALITY · 05 INVESTMENT & DEVELOPMENT",
+        catTourismTT: "TOURISM & HOSPITALITY · 06 TOURISM & TRAVEL",
+        catTradeInv: "TRADE & EXPORT · 05 INVESTMENT & DEVELOPMENT",
+        catInsightsInv: "BUSINESS INTELLIGENCE · 05 INVESTMENT & DEVELOPMENT",
         catCulture: "CULTURE & LITERATURE",
         statusDev: "In Development",
         statusChargali: "Site & Asset Preparation",
@@ -1772,13 +1914,13 @@
         descFawnEn: "An English literary adaptation inspired by Vazha-Pshavela, introducing Georgian humanist thought to wider audiences.",
         descFawnAr: "The Arabic-language edition of the literary adaptation inspired by Vazha-Pshavela.",
         descKhmel: "A multilingual narrative adaptation of Vazha-Pshavela’s story “The Dry Beech”, presented as part of the Chargali Legacy literary project.",
-        avKicker: "HIGH-CLASS MOUNTAIN & AVIATION TOURISM",
+        avKicker: "06 · TOURISM & TRAVEL · HIGH-CLASS MOUNTAIN & AVIATION TOURISM",
         avTitle: "Alpine Access, Helipad & Bespoke Mountain Journeys",
         avDesc: "High-end mountain tourism concepts integrating scenic highland retreats, helicopter transfers and curated private expeditions for discerning international travellers.",
-        partnerKicker: "EAST AFRICA TRAVEL NETWORK",
+        partnerKicker: "06 · TOURISM & TRAVEL · EAST AFRICA TRAVEL NETWORK",
         partnerDesc: "Regional travel network connection in East Africa.",
         partnerBtn: "https://greattimestravel.co.ke/ ↗",
-        coopEyebrow: "AREAS OF COOPERATION",
+        coopEyebrow: "08 · WORK WITH US · თანამშრომლობის მოთხოვნის ფორმა",
         coopTitle: "Select Your Area of Partnership",
         coopDesc: "Choose one of the five cooperation areas below. Your selection automatically updates the partner enquiry form and prepares a WhatsApp message.",
         selectedTag: "Selected",
@@ -1792,7 +1934,7 @@
         area4Desc: "Market connections, sourcing and export cooperation.",
         area5Title: "Institutional Cooperation",
         area5Desc: "Dialogue with associations, institutions and public-sector organisations.",
-        formEyebrow: "PARTNER INQUIRY",
+        formEyebrow: "08 · WORK WITH US · PARTNER INQUIRY",
         formTitle: "Initiate Cooperation Dialogue",
         formSubtitle: "Complete the fields to prepare a structured inquiry and open WhatsApp for review and sending.",
         activeAreaLabel: "Selected Area:",
@@ -1812,21 +1954,21 @@
         newsLblBody: "Details",
         newsSubmitBtn: "Publish →",
         newsDeleteBtn: "Delete",
-        dirEyebrow: "LINKS & CONTACTS",
+        dirEyebrow: "09 · CONTACT · ცენტრალური საკონტაქტო არხი",
         dirTitle: "Addresses & Links",
-        dirDesc: "Direct links to the platform, initiatives and WhatsApp contact."
+        dirDesc: "Central contact channels, emails and direct links to the platform and initiatives."
       },
       ka: {
         brandSub: "საერთაშორისო თანამშრომლობისა და ეკოსისტემის ჰაბი",
         navOverview: "მიმოხილვა",
         navPortfolio: "პორტფელი",
-        navCoop: "თანამშრომლობა",
+        navWorkWithUs: "08 · WORK WITH US",
         navNews: "სიახლეები",
-        navDirectory: "მისამართები",
+        navContact: "09 · CONTACT",
         heroEyebrow: "საქართველო · ევროპა · აღმოსავლეთ აფრიკა · არაბული სამყარო · რუსულენოვანი ქვეყნები",
         heroTitle: "ვაკავშირებთ <em>რეგიონებს</em>, პარტნიორებსა და შესაძლებლობებს.",
         heroDesc: "დამოუკიდებელი, მრავალენოვანი პლატფორმა, რომელიც აერთიანებს ბიზნესის, ტურიზმის, ვაჭრობის, ანალიტიკის, კულტურისა და ლიტერატურის ინიციატივებს — პოტენციურ პარტნიორებთან მკაფიო პირველადი კომუნიკაციისთვის.",
-        heroBtnPrimary: "აირჩიეთ თანამშრომლობის სფერო →",
+        heroBtnPrimary: "08 · WORK WITH US →",
         heroBtnSecondary: "პროექტების პორტფელი",
         panelTitle: "პლატფორმის გეოგრაფიული ფოკუსი",
         geo1Title: "საქართველო და ევროპა",
@@ -1847,15 +1989,30 @@
         stat4Sub: "საქართველო · ევროპა · აღმოსავლეთ აფრიკა · არაბული სამყარო · რუსულენოვანი ქვეყნები",
         portEyebrow: "პროექტების პორტფელი",
         portTitle: "ინიციატივები და საჯარო პლატფორმები",
-        portDesc: "გაფილტრეთ ინიციატივები სექტორების მიხედვით და გადადით მათ გვერდებზე. კატალოგში არსებობა წარმოადგენს ეკოსისტემის ფარგლებში პრეზენტაციას და პირველადი კონტაქტის წერტილს.",
+        portDesc: "გაფილტრეთ ინიციატივები სექტორების ან მიმართულების ბლოკების მიხედვით და გადადით მათ გვერდებზე.",
         filterAll: "ყველა ინიციატივა (10)",
+        filterInvestment: "05 · INVESTMENT & DEVELOPMENT",
+        filterTourismTravel: "06 · TOURISM & TRAVEL",
         filterTourism: "ტურიზმი და სტუმარმასპინძლობა",
         filterTrade: "ვაჭრობა, ექსპორტი და ანალიტიკა",
         filterCulture: "კულტურა და ლიტერატურა",
-        catB2BTrade: "B2B ვაჭრობა",
-        catTourism: "ტურიზმი და სტუმარმასპინძლობა",
-        catTrade: "ვაჭრობა და ექსპორტი",
-        catInsights: "ბიზნესანალიტიკა",
+        p05Kicker: "05 · INVESTMENT & DEVELOPMENT · პროექტები და პარტნიორები",
+        p05Title: "Chargali Legacy · Two Roots",
+        p05Desc: "<strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Travel Two Roots · Great Times · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.",
+        p05FilterBtn: "ფილტრი: 05 · INVESTMENT & DEVELOPMENT",
+        p06Kicker: "06 · TOURISM & TRAVEL · ტურიზმი და მოგზაურობა",
+        p06Title: "Travel Two Roots · Great Times",
+        p06Desc: "შემომყვანი ტურიზმი საქართველოში, სამთო და ავია-ტურიზმი და აღმოსავლეთ აფრიკის ტურისტული ქსელი.",
+        p06FilterBtn: "ფილტრი: 06 · TOURISM & TRAVEL",
+        pNetKicker: "GLOBAL PARTNER NETWORK",
+        pNetTitle: "საერთაშორისო პარტნიორული ქსელი",
+        pNetDesc: "Manufacturers · Importers · Investors · Travel Operators · Distributors · Service Providers",
+        pNetLink: "08 · WORK WITH US →",
+        catB2BTrade: "B2B ვაჭრობა · 05 INVESTMENT & DEVELOPMENT",
+        catTourismInv: "ტურიზმი და სტუმარმასპინძლობა · 05 INVESTMENT & DEVELOPMENT",
+        catTourismTT: "ტურიზმი და სტუმარმასპინძლობა · 06 TOURISM & TRAVEL",
+        catTradeInv: "ვაჭრობა და ექსპორტი · 05 INVESTMENT & DEVELOPMENT",
+        catInsightsInv: "ბიზნესანალიტიკა · 05 INVESTMENT & DEVELOPMENT",
         catCulture: "კულტურა და ლიტერატურა",
         statusDev: "განვითარების ეტაპზე",
         statusChargali: "ტერიტორიისა და აქტივების მომზადება",
@@ -1873,13 +2030,13 @@
         descFawnEn: "ვაჟა-ფშაველას შემოქმედებით შთაგონებული ინგლისურენოვანი ლიტერატურული ადაპტაცია, რომელიც ქართულ ჰუმანისტურ აზრს საერთაშორისო აუდიტორიას აცნობს.",
         descFawnAr: "ლიტერატურული ადაპტაციის არაბულენოვანი გამოცემა.",
         descKhmel: "ვაჟა-ფშაველას მოთხრობის „ხმელი წიფელი“ მრავალენოვანი ნარატიული ადაპტაცია, წარმოდგენილი Chargali Legacy-ის ლიტერატურული პროექტის ფარგლებში.",
-        avKicker: "მაღალი კლასის სამთო და ავია-ტურიზმი",
+        avKicker: "06 · TOURISM & TRAVEL · მაღალი კლასის სამთო და ავია-ტურიზმი",
         avTitle: "მაღალმთიანი წვდომა, ვერტმფრენის მოედანი და ინდივიდუალური ტურები",
         avDesc: "მაღალი კლასის სამთო ტურიზმის მიმართულება, რომელიც აერთიანებს მთის კომფორტულ სივრცეებს, ვერტმფრენით გადაადგილებასა და ინდივიდუალურ სამოგზაურო მარშრუტებს.",
-        partnerKicker: "აღმოსავლეთ აფრიკის ტურისტული ქსელი",
+        partnerKicker: "06 · TOURISM & TRAVEL · აღმოსავლეთ აფრიკის ტურისტული ქსელი",
         partnerDesc: "რეგიონული ტურისტული კავშირი აღმოსავლეთ აფრიკაში.",
         partnerBtn: "https://greattimestravel.co.ke/ ↗",
-        coopEyebrow: "თანამშრომლობის მიმართულებები",
+        coopEyebrow: "08 · WORK WITH US · თანამშრომლობის მოთხოვნის ფორმა",
         coopTitle: "აირჩიეთ პარტნიორობის სფერო",
         coopDesc: "მონიშნეთ ხუთი მიმართულებიდან ერთ-ერთი. არჩევანი ავტომატურად აისახება განაცხადის ფორმაში და მოამზადებს WhatsApp შეტყობინებას.",
         selectedTag: "არჩეულია",
@@ -1893,7 +2050,7 @@
         area4Desc: "ბაზრებთან კავშირები, მომარაგება და საექსპორტო თანამშრომლობა.",
         area5Title: "ინსტიტუციური თანამშრომლობა",
         area5Desc: "დიალოგი ასოციაციებთან, დაწესებულებებსა და საჯარო სექტორის ორგანიზაციებთან.",
-        formEyebrow: "საპარტნიორო განაცხადი",
+        formEyebrow: "08 · WORK WITH US · თანამშრომლობის მოთხოვნის ფორმა",
         formTitle: "თანამშრომლობის დიალოგის დაწყება",
         formSubtitle: "შეავსეთ ველები შეტყობინების მოსამზადებლად და WhatsApp-ში გასახსნელად.",
         activeAreaLabel: "არჩეული სფერო:",
@@ -1913,21 +2070,21 @@
         newsLblBody: "ტექსტი",
         newsSubmitBtn: "გამოქვეყნება →",
         newsDeleteBtn: "წაშლა",
-        dirEyebrow: "მისამართები და ბმულები",
-        dirTitle: "ბმულები და კონტაქტები",
-        dirDesc: "პლატფორმის, ინიციატივებისა და WhatsApp-ის ბმულები."
+        dirEyebrow: "09 · CONTACT · ცენტრალური საკონტაქტო არხი",
+        dirTitle: "მისამართები, იმეილები და ბმულები",
+        dirDesc: "ცენტრალური საკონტაქტო არხი, იმეილები და პლატფორმის ბმულები."
       },
       ar: {
         brandSub: "منصة التعاون الدولي والمنظومة المتكاملة",
         navOverview: "نظرة عامة",
         navPortfolio: "المشاريع",
-        navCoop: "مجالات التعاون",
+        navWorkWithUs: "08 · WORK WITH US",
         navNews: "الأخبار",
-        navDirectory: "الروابط",
+        navContact: "09 · CONTACT",
         heroEyebrow: "جورجيا · أوروبا · شرق أفريقيا · العالم العربي · الدول الناطقة بالروسية",
         heroTitle: "نربط <em>المناطق</em> والشراكات والفرص الواعدة.",
         heroDesc: "منصة مستقلة متعددة اللغات تعرض مجموعة من المبادرات في مجالات الأعمال والسياحة والتجارة والتحليل والثقافة والأدب — لتسهيل التعاون بين المناطق والتواصل الأولي مع الشركاء المحتملين.",
-        heroBtnPrimary: "اختر مجال التعاون →",
+        heroBtnPrimary: "08 · WORK WITH US →",
         heroBtnSecondary: "استكشف محفظة المشاريع",
         panelTitle: "النطاق الجغرافي للمنظومة",
         geo1Title: "جورجيا وأوروبا",
@@ -1948,15 +2105,30 @@
         stat4Sub: "جورجيا · أوروبا · شرق أفريقيا · العالم العربي · الدول الناطقة بالروسية",
         portEyebrow: "محفظة المشاريع",
         portTitle: "المبادرات والمنصات العامة",
-        portDesc: "تصفية المبادرات حسب القطاع وزيارة صفحاتها. إدراج المبادرة في الدليل يمثل نقطة اتصال أولى ضمن المنظومة.",
+        portDesc: "تصفية المبادرات حسب القطاع أو المحور وزيارة صفحاتها.",
         filterAll: "جميع المبادرات (10)",
+        filterInvestment: "05 · INVESTMENT & DEVELOPMENT",
+        filterTourismTravel: "06 · TOURISM & TRAVEL",
         filterTourism: "السياحة والضيافة",
         filterTrade: "التجارة والتصدير والتحليلات",
         filterCulture: "الثقافة والأدب",
-        catB2BTrade: "تجارة B2B",
-        catTourism: "السياحة والضيافة",
-        catTrade: "التجارة والتصدير",
-        catInsights: "تحليلات الأعمال",
+        p05Kicker: "05 · INVESTMENT & DEVELOPMENT",
+        p05Title: "Chargali Legacy · Two Roots",
+        p05Desc: "<strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Travel Two Roots · Great Times · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.",
+        p05FilterBtn: "05 · INVESTMENT & DEVELOPMENT",
+        p06Kicker: "06 · TOURISM & TRAVEL",
+        p06Title: "Travel Two Roots · Great Times",
+        p06Desc: "السياحة الوافدة في جورجيا والمفاهيم الجبلية وشبكة السفر في شرق أفريقيا.",
+        p06FilterBtn: "06 · TOURISM & TRAVEL",
+        pNetKicker: "GLOBAL PARTNER NETWORK",
+        pNetTitle: "شبكة الشركاء العالمية",
+        pNetDesc: "Manufacturers · Importers · Investors · Travel Operators · Distributors · Service Providers",
+        pNetLink: "08 · WORK WITH US →",
+        catB2BTrade: "تجارة B2B · 05 INVESTMENT & DEVELOPMENT",
+        catTourismInv: "السياحة والضيافة · 05 INVESTMENT & DEVELOPMENT",
+        catTourismTT: "السياحة والضيافة · 06 TOURISM & TRAVEL",
+        catTradeInv: "التجارة والتصدير · 05 INVESTMENT & DEVELOPMENT",
+        catInsightsInv: "تحليلات الأعمال · 05 INVESTMENT & DEVELOPMENT",
         catCulture: "الثقافة والأدب",
         statusDev: "قيد التطوير",
         statusChargali: "إعداد الموقع والأصول",
@@ -1974,13 +2146,13 @@
         descFawnEn: "صياغة أدبية باللغة الإنجليزية مستوحاة من أعمال فازها-بشافِيلا، وتقدم الفكر الإنساني الجورجي لجمهور دولي.",
         descFawnAr: "النسخة العربية من هذا العمل الأدبي المستوحى من فازها-بشافِيلا.",
         descKhmel: "صياغة سردية متعددة اللغات لقصة فازها-بشافِيلا «الزان الجاف»، ضمن المشروع الأدبي Chargali Legacy.",
-        avKicker: "السياحة الجبلية الراقية والطيران",
+        avKicker: "06 · TOURISM & TRAVEL · السياحة الجبلية الراقية والطيران",
         avTitle: "الوصول إلى المرتفعات ومهبط المروحيات والرحلات الجبلية الخاصة",
         avDesc: "مفاهيم سياحية جبلية راقية تجمع بين الإقامة في المرتفعات ونقل المروحيات والرحلات الخاصة للمسافرين الدوليين.",
-        partnerKicker: "شبكة السفر في شرق أفريقيا",
+        partnerKicker: "06 · TOURISM & TRAVEL · شبكة السفر في شرق أفريقيا",
         partnerDesc: "ارتباط شبكة سفر إقليمية في شرق أفريقيا.",
         partnerBtn: "https://greattimestravel.co.ke/ ↗",
-        coopEyebrow: "مجالات التعاون",
+        coopEyebrow: "08 · WORK WITH US · مجالات التعاون",
         coopTitle: "اختر مجال الشراكة المناسب",
         coopDesc: "حدد أحد مجالات التعاون الخمسة أدناه لتحديث النموذج وإعداد رسالة واتساب.",
         selectedTag: "محدد",
@@ -1994,7 +2166,7 @@
         area4Desc: "الروابط مع الأسواق والتوريد والتعاون في التصدير.",
         area5Title: "التعاون المؤسسي",
         area5Desc: "الحوار مع الجمعيات والمؤسسات ومنظمات القطاع العام.",
-        formEyebrow: "استفسار الشريك",
+        formEyebrow: "08 · WORK WITH US · استفسار الشريك",
         formTitle: "ابدأ حوار الشراكة",
         formSubtitle: "أكمل الحقول لإعداد الرسالة وفتح واتساب للمراجعة والإرسال.",
         activeAreaLabel: "المجال المختار:",
@@ -2014,21 +2186,21 @@
         newsLblBody: "التفاصيل",
         newsSubmitBtn: "نشر ←",
         newsDeleteBtn: "حذف",
-        dirEyebrow: "الروابط والعناوين",
+        dirEyebrow: "09 · CONTACT · الروابط والعناوين",
         dirTitle: "العناوين والروابط",
-        dirDesc: "روابط المنصة والمبادرات وواتساب."
+        dirDesc: "روابط المنصة والمبادرات والبريد الإلكتروني وواتساب."
       },
       ru: {
         brandSub: "Платформа международного сотрудничества и экосистемы",
         navOverview: "Обзор",
         navPortfolio: "Портфель",
-        navCoop: "Сотрудничество",
+        navWorkWithUs: "08 · WORK WITH US",
         navNews: "Новости",
-        navDirectory: "Ссылки",
+        navContact: "09 · CONTACT",
         heroEyebrow: "ГРУЗИЯ · ЕВРОПА · ВОСТОЧНАЯ АФРИКА · АРАБСКИЙ МИР · РУССКОЯЗЫЧНЫЕ СТРАНЫ",
         heroTitle: "Объединяем <em>регионы</em>, партнёрства и возможности.",
         heroDesc: "Независимая многоязычная платформа, представляющая инициативы в сферах бизнеса, туризма, торговли, аналитики, культуры и литературы для прозрачного первичного контакта с партнёрами.",
-        heroBtnPrimary: "Выбрать сферу сотрудничества →",
+        heroBtnPrimary: "08 · WORK WITH US →",
         heroBtnSecondary: "Портфель проектов",
         panelTitle: "ГЕОГРАФИЧЕСКИЙ ФОКУС ЭКОСИСТЕМЫ",
         geo1Title: "Грузия и Европа",
@@ -2049,15 +2221,30 @@
         stat4Sub: "Грузия · Европа · Восточная Африка · Арабский мир · Русскоязычные страны",
         portEyebrow: "ПОРТФЕЛЬ ПРОЕКТОВ",
         portTitle: "Инициативы и публичные платформы",
-        portDesc: "Фильтруйте инициативы по направлениям и переходите на их страницы. Размещение в каталоге служит точкой первичного контакта в рамках экосистемы.",
+        portDesc: "Фильтруйте инициативы по направлениям или тематическим блокам и переходите на их страницы.",
         filterAll: "Все инициативы (10)",
+        filterInvestment: "05 · INVESTMENT & DEVELOPMENT",
+        filterTourismTravel: "06 · TOURISM & TRAVEL",
         filterTourism: "Туризм и гостеприимство",
         filterTrade: "Торговля, экспорт и аналитика",
         filterCulture: "Культура и литература",
-        catB2BTrade: "B2B ТОРГОВЛЯ",
-        catTourism: "ТУРИЗМ И ГОСТЕПРИИМСТВО",
-        catTrade: "ТОРГОВЛЯ И ЭКСПОРТ",
-        catInsights: "БИЗНЕС-АНАЛИТИКА",
+        p05Kicker: "05 · INVESTMENT & DEVELOPMENT",
+        p05Title: "Chargali Legacy · Two Roots",
+        p05Desc: "<strong>EXISTING BUSINESS BRANDS:</strong> CHARGALI SELECT · Kenya RiftBloom Exports · Nandi Crest Coffee · Africa Forward Insights · Travel Two Roots · Great Times · Chargali Legacy · Two Roots Natakhtari<br /><strong>STRATEGIC PURPOSE:</strong> One Network. Multiple Revenue Streams. International Reach.",
+        p05FilterBtn: "Фильтр: 05 · INVESTMENT & DEVELOPMENT",
+        p06Kicker: "06 · TOURISM & TRAVEL",
+        p06Title: "Travel Two Roots · Great Times",
+        p06Desc: "Въездной туризм в Грузии, горные и авиационные концепции и туристическая сеть Восточной Африки.",
+        p06FilterBtn: "Фильтр: 06 · TOURISM & TRAVEL",
+        pNetKicker: "GLOBAL PARTNER NETWORK",
+        pNetTitle: "Глобальная партнёрская сеть",
+        pNetDesc: "Manufacturers · Importers · Investors · Travel Operators · Distributors · Service Providers",
+        pNetLink: "08 · WORK WITH US →",
+        catB2BTrade: "B2B ТОРГОВЛЯ · 05 INVESTMENT & DEVELOPMENT",
+        catTourismInv: "ТУРИЗМ И ГОСТЕПРИИМСТВО · 05 INVESTMENT & DEVELOPMENT",
+        catTourismTT: "ТУРИЗМ И ГОСТЕПРИИМСТВО · 06 TOURISM & TRAVEL",
+        catTradeInv: "ТОРГОВЛЯ И ЭКСПОРТ · 05 INVESTMENT & DEVELOPMENT",
+        catInsightsInv: "БИЗНЕС-АНАЛИТИКА · 05 INVESTMENT & DEVELOPMENT",
         catCulture: "КУЛЬТУРА И ЛИТЕРАТУРА",
         statusDev: "В разработке",
         statusChargali: "Подготовка участка и активов",
@@ -2075,13 +2262,13 @@
         descFawnEn: "Литературная адаптация на английском языке по мотивам произведений Важи-Пшавелы, знакомящая международную аудиторию с грузинской гуманистической мыслью.",
         descFawnAr: "Арабоязычное издание литературной адаптации по мотивам произведений Важи-Пшавелы.",
         descKhmel: "Многоязычная повествовательная адаптация рассказа Важи-Пшавелы «Сухой бук», представленная в рамках литературного проекта Chargali Legacy.",
-        avKicker: "ВЫСОКОКЛАССНЫЙ ГОРНЫЙ И АВИАТУРИЗМ",
+        avKicker: "06 · TOURISM & TRAVEL · ВЫСОКОКЛАССНЫЙ ГОРНЫЙ И АВИАТУРИЗМ",
         avTitle: "Горные маршруты, вертолётная площадка и индивидуальные поездки",
         avDesc: "Концепции горного туризма высокого уровня, объединяющие размещение в горах, вертолётные перелёты и индивидуальные маршруты.",
-        partnerKicker: "ТУРИСТИЧЕСКАЯ СЕТЬ ВОСТОЧНОЙ АФРИКИ",
+        partnerKicker: "06 · TOURISM & TRAVEL · ТУРИСТИЧЕСКАЯ СЕТЬ ВОСТОЧНОЙ АФРИКИ",
         partnerDesc: "Связь в рамках туристической сети Восточной Африки.",
         partnerBtn: "https://greattimestravel.co.ke/ ↗",
-        coopEyebrow: "НАПРАВЛЕНИЯ СОТРУДНИЧЕСТВА",
+        coopEyebrow: "08 · WORK WITH US · НАПРАВЛЕНИЯ СОТРУДНИЧЕСТВА",
         coopTitle: "Выберите сферу партнёрства",
         coopDesc: "Выберите одно из пяти направлений ниже для обновления формы и подготовки сообщения в WhatsApp.",
         selectedTag: "Выбрано",
@@ -2095,7 +2282,7 @@
         area4Desc: "Связи с рынками, закупки и экспортное сотрудничество.",
         area5Title: "Институциональное сотрудничество",
         area5Desc: "Диалог с ассоциациями, учреждениями и организациями государственного сектора.",
-        formEyebrow: "ЗАПРОС ПАРТНЁРА",
+        formEyebrow: "08 · WORK WITH US · ЗАПРОС ПАРТНЁРА",
         formTitle: "Начать диалог о сотрудничестве",
         formSubtitle: "Заполните поля для подготовки сообщения и открытия WhatsApp.",
         activeAreaLabel: "Выбранная сфера:",
@@ -2115,9 +2302,9 @@
         newsLblBody: "Текст",
         newsSubmitBtn: "Опубликовать →",
         newsDeleteBtn: "Удалить",
-        dirEyebrow: "ССЫЛКИ И КОНТАКТЫ",
-        dirTitle: "Адреса и ссылки",
-        dirDesc: "Ссылки на платформу, инициативы и WhatsApp."
+        dirEyebrow: "09 · CONTACT · ССЫЛКИ И КОНТАКТЫ",
+        dirTitle: "Адреса, email и ссылки",
+        dirDesc: "Центральный контактный канал, email и ссылки на платформу и инициативы."
       }
     };
 
@@ -2156,15 +2343,22 @@
     const filterBtns = document.querySelectorAll('.filter-btn');
     const projectCards = document.querySelectorAll('#portfolioGrid .card');
 
-    filterBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        const filter = btn.dataset.filter;
-        filterBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
+    function applyPortfolioFilter(filter) {
+      filterBtns.forEach(b => b.classList.toggle('active', b.dataset.filter === filter));
+      projectCards.forEach(card => {
+        const cats = (card.dataset.category || '').split(/\s+/);
+        card.hidden = !(filter === 'all' || cats.includes(filter));
+      });
+    }
 
-        projectCards.forEach(card => {
-          card.hidden = !(filter === 'all' || card.dataset.category === filter);
-        });
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => applyPortfolioFilter(btn.dataset.filter));
+    });
+
+    document.querySelectorAll('[data-jump-filter]').forEach(chip => {
+      chip.addEventListener('click', () => {
+        applyPortfolioFilter(chip.dataset.jumpFilter);
+        document.getElementById('portfolioGrid').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       });
     });
 
