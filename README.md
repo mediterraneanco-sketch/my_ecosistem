@@ -7,7 +7,7 @@
 
 ## English Overview
 
-**Private Ecosystem Hub** is a centralized bilingual (`KA` / `EN`) digital hub built for GitHub Pages (`mediterraneanco-sketch/my_ecosistem`)[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span). It brings together private initiatives, B2B export platforms, travel and hospitality ventures, East African agro-export and market intelligence projects, literary adaptations, and social channels in one structured interface.
+**Private Ecosystem Hub** is a centralized bilingual (`KA` / `EN`) digital hub built for GitHub Pages (`mediterraneanco-sketch/my_ecosistem`)[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span). It brings together private initiatives, B2B export platforms, travel and hospitality ventures, East African agro-export and market intelligence projects, literary adaptations, and social channels in one structured interface[span_2](start_span)[span_2](end_span)[span_3](start_span)[span_3](end_span)[span_4](start_span)[span_4](end_span)[span_5](start_span)[span_5](end_span)[span_6](start_span)[span_6](end_span)[span_7](start_span)[span_7](end_span)[span_8](start_span)[span_8](end_span)[span_9](start_span)[span_9](end_span).
 
 ### Directory Structure & Order
 
@@ -16,7 +16,7 @@
    - **Channels:** Official Website, Main Blog, Blog Page, LinkedIn, Instagram (`@tradicioniheritagei.chargali`), TikTok (`@chargali.legacy`).
 
 2. **Chargali Select (B2B Wine & Spirits)**
-   - Commercial trade arm connecting Georgian wine, brandy, chacha, and craft spirit producers with international importers and distributors.
+   - Commercial trade arm connecting Georgian wine, brandy, chacha, and craft spirit producers with international importers and distributors[span_10](start_span)[span_10](end_span).
    - **Channels:** Main B2B Platform, Blogger Edition.
 
 3. **Travel & Two Roots (Georgia, East Africa & Hospitality)**
@@ -25,9 +25,9 @@
    - **Two Roots Locations:** Two Roots — Mtskheta Café (Main Page & Visit Section), Two Roots — Natakhtari (Georgian & International pages).
 
 4. **Africa Projects (Agro-Export & Market Intelligence)**
-   - **Nandi Crest Coffee:** High-altitude Kenyan Arabica from Nandi Hills (`EN`, `AR`, `RU`).
+   - **Nandi Crest Coffee:** High-altitude Kenyan Arabica from Nandi Hills (`EN`, `AR`, `RU`)[span_11](start_span)[span_11](end_span).
    - **Kenya RiftBloom Exports:** Kenyan avocados, roses, and fresh herbs (`EN`, `RU`, Blog).
-   - **Africa Forward Insights:** Independent market intelligence on African trade, logistics, and investment (Website, `X @AFIInsights`).
+   - **Africa Forward Insights:** Independent market intelligence on African trade, logistics, and investment (Website, `X @AFIInsights`)[span_12](start_span)[span_12](end_span).
 
 5. **Cultural Projects (Vazha-Pshavela Literary Adaptations)**
    - Multilingual digital editions in Georgian, English, and Arabic:
@@ -43,27 +43,29 @@
 
 - `index.html` — Main bilingual hub page with live search filtering.
 - `README.md` — Repository documentation.
-- `Screenshot_20261130_091925_ChatGPT.jpg` — Header circular emblem logo[span_2](start_span)[span_2](end_span).
-- `Screenshot_20261104_000131_Photo Editor.jpg` — Hero section portrait visual[span_3](start_span)[span_3](end_span).
-- `Screenshot_20261201_192622_Gallery.jpg` — Chargali Legacy / Pshavi section banner[span_4](start_span)[span_4](end_span).
-- `ef9cefa7c0c8281086e5a288ccf3b814.jpg` — Chargali Legacy Official Site card visual[span_5](start_span)[span_5](end_span).
-- `file_000000009ab4821195c04e68b88fcc97.png` — Chargali Select (02 B2B Export) banner[span_6](start_span)[span_6](end_span).
-- `grok_1793181873546.jpg` — Nandi Crest Coffee specialty coffee card visual[span_7](start_span)[span_7](end_span).
+- `Screenshot_20261130_091925_ChatGPT.jpg` — Header circular emblem logo[span_13](start_span)[span_13](end_span).
+- `Screenshot_20261104_000131_Photo Editor.jpg` — Hero section visual[span_14](start_span)[span_14](end_span).
+- `Screenshot_20261201_192622_Gallery.jpg` — Chargali Legacy / Pshavi section banner[span_15](start_span)[span_15](end_span).
+- `ef9cefa7c0c8281086e5a288ccf3b814.jpg` — Chargali Legacy Official Site card visual[span_16](start_span)[span_16](end_span).
+- `file_000000009ab4821195c04e68b88fcc97.png` — Chargali Select (02 B2B Export) banner[span_17](start_span)[span_17](end_span).
+- `grok_1793181873546.jpg` — Nandi Crest Coffee specialty coffee card visual[span_18](start_span)[span_18](end_span).
+- `2wwu5w.jpg` — Africa Forward Insights market intelligence card visual[span_19](start_span)[span_19](end_span).
+- `406d655bb8677b473126ff86981e140b.jpg` — Section 06 (Founder & Social Links) banner[span_20](start_span)[span_20](end_span).
 
 ---
 
 ## ქართული მიმოხილვა
 
-**Private Ecosystem Hub** არის ორენოვანი (`KA` / `EN`) ციფრული კატალოგი GitHub Pages-ისთვის (`mediterraneanco-sketch/my_ecosistem`), რომელიც ერთ სისტემაში აერთიანებს კერძო ინიციატივებს, საექსპორტო B2B პლატფორმებს, ტურისტულ და სტუმარმასპინძლობის მიმართულებებს, აღმოსავლეთ აფრიკის აგრო-ექსპორტისა და ანალიტიკის პროექტებს, ლიტერატურულ ადაპტაციებსა და სოციალურ არხებს[span_8](start_span)[span_8](end_span)[span_9](start_span)[span_9](end_span).
+**Private Ecosystem Hub** არის ორენოვანი (`KA` / `EN`) ციფრული კატალოგი GitHub Pages-ისთვის (`mediterraneanco-sketch/my_ecosistem`), რომელიც ერთ სისტემაში აერთიანებს კერძო ინიციატივებს, საექსპორტო B2B პლატფორმებს, ტურისტულ და სტუმარმასპინძლობის მიმართულებებს, აღმოსავლეთ აფრიკის აგრო-ექსპორტისა და ანალიტიკის პროექტებს, ლიტერატურულ ადაპტაციებსა და სოციალურ არხებს[span_21](start_span)[span_21](end_span)[span_22](start_span)[span_22](end_span)[span_23](start_span)[span_23](end_span)[span_24](start_span)[span_24](end_span)[span_25](start_span)[span_25](end_span)[span_26](start_span)[span_26](end_span)[span_27](start_span)[span_27](end_span)[span_28](start_span)[span_28](end_span).
 
 ### თანმიმდევრობა და სტრუქტურა
 
 1. **ჩარგალი ლეგასი — ჩარგალი / ფშავი**
-   - ოჯახურ საკუთრებაზე დაფუძნებული ინიციატივა ფშავის ბუნებრივი და კულტურული მემკვიდრეობის, მთის სტუმარმასპინძლობის ხედვისა და საკოტეჯე საინვესტიციო შეთავაზების გარშემო.
+   - ოჯახურ საკუთრებაზე დაფუძნებული ინიციატივა ფშავის ბუნებრივი და კულტურული მემკვიდრეობის, მთის სტუმარმასპინძლობის ხედვისა და საკოტეჯე საინვესტიციო შეთავაზების გარშემო[span_29](start_span)[span_29](end_span)[span_30](start_span)[span_30](end_span).
    - **არხები:** ოფიციალური ვებსაიტი, მთავარი ბლოგი, ბლოგის გვერდი, LinkedIn, Instagram (`@tradicioniheritagei.chargali`), TikTok (`@chargali.legacy`).
 
 2. **ჩარგალი სელექტი — Chargali Select**
-   - კომერციული B2B მიმართულება ქართული ღვინის, ბრენდის, ჭაჭისა და სპირტიანი სასმელების საერთაშორისო იმპორტიორებთან და დისტრიბუტორებთან დასაკავშირებლად.
+   - კომერციული B2B მიმართულება ქართული ღვინის, ბრენდის, ჭაჭისა და სპირტიანი სასმელების საერთაშორისო იმპორტიორებთან და დისტრიბუტორებთან დასაკავშირებლად[span_31](start_span)[span_31](end_span).
    - **არხები:** მთავარი პლატფორმა, Blogger ვერსია.
 
 3. **თრეველი — Two Roots Travel Georgia & ორი ფესვი**
@@ -72,9 +74,9 @@
    - **ორი ფესვი:** მცხეთის კაფე (მთავარი გვერდი და „გვეწვიეთ“), ნატახტარის პროექტი (ქართული და International გვერდები).
 
 4. **აფრიკის პროექტები — ექსპორტი და ბაზრების ანალიზი**
-   - **Nandi Crest Coffee:** ნანდის მაღალმთიანი რეგიონის კენიური არაბიკა (`EN`, `AR`, `RU`).
+   - **Nandi Crest Coffee:** ნანდის მაღალმთიანი რეგიონის კენიური არაბიკა (`EN`, `AR`, `RU`)[span_32](start_span)[span_32](end_span).
    - **Kenya RiftBloom Exports:** კენიური ავოკადოს, ვარდებისა და ახალი მწვანილის ექსპორტი (`EN`, `RU`, ბლოგი).
-   - **Africa Forward Insights:** დამოუკიდებელი ანალიტიკური პლატფორმა აფრიკის ბაზრებზე, ვაჭრობაზე, ლოგისტიკასა და ინვესტიციებზე (ვებსაიტი, `X @AFIInsights`).
+   - **Africa Forward Insights:** დამოუკიდებელი ანალიტიკური პლატფორმა აფრიკის ბაზრებზე, ვაჭრობაზე, ლოგისტიკასა და ინვესტიციებზე (ვებსაიტი, `X @AFIInsights`)[span_33](start_span)[span_33](end_span).
 
 5. **კულტურული პროექტები — ვაჟა-ფშაველას ნაწარმოებების ადაპტაციები**
    - მულტილინგვური ციფრული გამოცემები ქართულ, ინგლისურ და არაბულ ენებზე:
@@ -90,12 +92,14 @@
 
 - `index.html` — მთავარი ორენოვანი გვერდი ძიების ფუნქციით.
 - `README.md` — რეპოზიტორიის დოკუმენტაცია.
-- `Screenshot_20261130_091925_ChatGPT.jpg` — მრგვალი ემბლემა ზედა კუთხეში[span_10](start_span)[span_10](end_span).
-- `Screenshot_20261104_000131_Photo Editor.jpg` — მთავარი სექციის ფოტო[span_11](start_span)[span_11](end_span).
-- `Screenshot_20261201_192622_Gallery.jpg` — ჩარგალი ლეგასის ბანერი[span_12](start_span)[span_12](end_span).
-- `ef9cefa7c0c8281086e5a288ccf3b814.jpg` — Chargali Legacy მთავარი საიტის ბარათის ფოტო[span_13](start_span)[span_13](end_span).
-- `file_000000009ab4821195c04e68b88fcc97.png` — Chargali Select (B2B ექსპორტი) ბანერი[span_14](start_span)[span_14](end_span).
-- `grok_1793181873546.jpg` — Nandi Crest Coffee-ს ბარათის ფოტო[span_15](start_span)[span_15](end_span).
+- `Screenshot_20261130_091925_ChatGPT.jpg` — მრგვალი ემბლემა ზედა კუთხეში[span_34](start_span)[span_34](end_span).
+- `Screenshot_20261104_000131_Photo Editor.jpg` — მთავარი სექციის ფოტო[span_35](start_span)[span_35](end_span).
+- `Screenshot_20261201_192622_Gallery.jpg` — ჩარგალი ლეგასის ბანერი[span_36](start_span)[span_36](end_span).
+- `ef9cefa7c0c8281086e5a288ccf3b814.jpg` — Chargali Legacy მთავარი საიტის ბარათის ფოტო[span_37](start_span)[span_37](end_span).
+- `file_000000009ab4821195c04e68b88fcc97.png` — Chargali Select (B2B ექსპორტი) ბანერი[span_38](start_span)[span_38](end_span).
+- `grok_1793181873546.jpg` — Nandi Crest Coffee-ს ბარათის ფოტო[span_39](start_span)[span_39](end_span).
+- `2wwu5w.jpg` — Africa Forward Insights-ის ბარათის ფოტო[span_40](start_span)[span_40](end_span).
+- `406d655bb8677b473126ff86981e140b.jpg` — 06 სექციის (დამფუძნებელი და სოც. ბმულები) ბანერი[span_41](start_span)[span_41](end_span).
 
 ---
 
