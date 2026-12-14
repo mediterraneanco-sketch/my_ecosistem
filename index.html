@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Private Ecosystem Hub | Vakhtang Imerlishvili — UDP</title>
+  <title>Private Ecosystem Hub | Vakhtang Imerlishvili</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Georgian:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-main: #090b10;
@@ -38,7 +38,7 @@
     }
 
     body {
-      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', 'Noto Sans Arabic', sans-serif;
       background-color: var(--bg-main);
       background-image:
         radial-gradient(circle at 15% 10%, rgba(212, 175, 55, 0.08), transparent 35%),
@@ -49,19 +49,27 @@
       min-height: 100vh;
     }
 
+    html[dir="rtl"] .nav-links,
+    html[dir="rtl"] .link-group,
+    html[dir="rtl"] .filter-bar,
+    html[dir="rtl"] .footer-inner {
+      direction: rtl;
+    }
+
     .container {
       max-width: 1240px;
       margin: 0 auto;
       padding: 0 24px;
     }
 
+    /* Header & Top Bar */
     header {
       position: sticky;
       top: 0;
       z-index: 100;
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
-      background: rgba(9, 11, 16, 0.85);
+      background: rgba(9, 11, 16, 0.88);
       border-bottom: 1px solid var(--border-subtle);
     }
 
@@ -116,8 +124,8 @@
     .nav-links a {
       text-decoration: none;
       color: var(--text-secondary);
-      font-size: 0.84rem;
-      padding: 6px 12px;
+      font-size: 0.82rem;
+      padding: 6px 11px;
       border-radius: 999px;
       border: 1px solid transparent;
       transition: all 0.2s ease;
@@ -156,8 +164,9 @@
       color: #090b10;
     }
 
+    /* Hero & Search Section */
     .hero {
-      padding: 56px 0 44px;
+      padding: 52px 0 40px;
       border-bottom: 1px solid var(--border-subtle);
     }
 
@@ -214,7 +223,7 @@
     }
 
     .search-bar {
-      max-width: 520px;
+      max-width: 560px;
     }
 
     .search-bar input {
@@ -235,71 +244,7 @@
       background: rgba(255, 255, 255, 0.06);
     }
 
-    /* Central UDP Section */
-    .udp-banner-box {
-      padding: 18px 20px;
-      border-radius: var(--radius-md);
-      background: rgba(212, 175, 55, 0.06);
-      border: 1px solid var(--border-accent);
-      margin-bottom: 22px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .udp-formula {
-      font-weight: 700;
-      color: var(--accent-gold);
-      font-size: 0.96rem;
-    }
-
-    .udp-principle {
-      color: var(--text-secondary);
-      font-size: 0.88rem;
-    }
-
-    .udp-modules-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
-      gap: 14px;
-    }
-
-    .udp-module-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
-    }
-
-    .udp-module-card:hover {
-      transform: translateY(-2px);
-      background: var(--bg-card-hover);
-      border-color: rgba(255, 255, 255, 0.18);
-    }
-
-    .udp-mod-num {
-      font-size: 0.74rem;
-      font-weight: 700;
-      color: var(--accent-gold);
-    }
-
-    .udp-module-card h4 {
-      font-size: 0.98rem;
-      font-weight: 600;
-      color: var(--text-primary);
-    }
-
-    .udp-module-card p {
-      font-size: 0.84rem;
-      color: var(--text-secondary);
-    }
-
+    /* Section Styling */
     section {
       padding: 52px 0;
       border-bottom: 1px solid var(--border-subtle);
@@ -310,7 +255,7 @@
     }
 
     .section-header {
-      margin-bottom: 26px;
+      margin-bottom: 24px;
     }
 
     .section-num {
@@ -330,10 +275,114 @@
 
     .section-desc {
       color: var(--text-secondary);
-      max-width: 840px;
+      max-width: 860px;
       font-size: 0.96rem;
     }
 
+    /* Unified Live News Window */
+    .intelligence-shell {
+      background: var(--bg-card);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+    }
+
+    .intelligence-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 18px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-secondary);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--accent-gold);
+      color: #090b10;
+      border-color: var(--accent-gold);
+    }
+
+    .news-meta-note {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .news-card {
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .news-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .news-source {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent-sky);
+    }
+
+    .news-dates {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 8px;
+    }
+
+    .news-status-banner {
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: rgba(56, 189, 248, 0.07);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* Banners & Card Media */
     .section-banner {
       margin-bottom: 24px;
       border-radius: var(--radius-lg);
@@ -372,6 +421,7 @@
       margin-bottom: 0;
     }
 
+    /* Grid & Cards */
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -441,6 +491,8 @@
       border: 1px solid var(--border-subtle);
       padding: 8px 13px;
       border-radius: var(--radius-sm);
+      cursor: pointer;
+      font-family: inherit;
       transition: all 0.2s ease;
     }
 
@@ -502,6 +554,123 @@
       font-weight: 500;
     }
 
+    /* Contact & Partnerships Form */
+    .contact-shell {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-field--full {
+      grid-column: 1 / -1;
+    }
+
+    .form-field label {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .form-field select option {
+      background: #0f131c;
+      color: var(--text-primary);
+    }
+
+    .form-field input:focus,
+    .form-field select:focus,
+    .form-field textarea:focus {
+      border-color: var(--accent-gold);
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .hp-field {
+      position: absolute;
+      left: -9999px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .form-actions {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .btn-submit {
+      border: none;
+      background: var(--accent-gold);
+      color: #090b10;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 12px 24px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      font-family: inherit;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-submit:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .form-feedback {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      font-size: 0.88rem;
+      border: 1px solid transparent;
+    }
+
+    .form-feedback--error {
+      background: rgba(239, 68, 68, 0.12);
+      border-color: rgba(239, 68, 68, 0.35);
+      color: #fca5a5;
+    }
+
+    .form-feedback--info {
+      background: rgba(56, 189, 248, 0.1);
+      border-color: rgba(56, 189, 248, 0.3);
+      color: #bae6fd;
+    }
+
+    .form-feedback--success {
+      background: rgba(16, 185, 129, 0.12);
+      border-color: rgba(16, 185, 129, 0.35);
+      color: #6ee7b7;
+    }
+
     footer {
       padding: 40px 0 56px;
       border-top: 1px solid var(--border-subtle);
@@ -530,15 +699,23 @@
       }
     }
 
+    @media (max-width: 680px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
     @media (max-width: 640px) {
       .hero { padding: 40px 0 32px; }
       section { padding: 38px 0; }
+      .contact-shell, .intelligence-shell { padding: 18px; }
       .nav-links { display: none; }
     }
   </style>
 </head>
 <body>
 
+  <!-- 1. Header, Emblem & Language Selector -->
   <header>
     <div class="container nav-inner">
       <a href="#top" class="brand">
@@ -551,47 +728,62 @@
         </div>
         <div class="brand-text">
           <strong>Private Ecosystem Hub</strong>
-          <span data-ka="პროექტებისა და არხების ციფრული კატალოგი" data-en="Digital Directory of Projects & Channels">პროექტებისა და არხების ციფრული კატალოგი</span>
+          <span data-ka="პროექტებისა და არხების ციფრული კატალოგი"
+                data-en="Digital Directory of Projects & Channels"
+                data-ar="الدليل الرقمي للمشاريع والقنوات"
+                data-ru="Цифровой каталог проектов и каналов">პროექტებისა და არხების ციფრული კატალოგი</span>
         </div>
       </a>
 
-      <nav class="nav-links">
-        <a href="#chargali" data-ka="1. ჩარგალი" data-en="1. Chargali">1. ჩარგალი</a>
-        <a href="#chargali-select" data-ka="2. ჩარგალი სელექტი" data-en="2. Chargali Select">2. ჩარგალი სელექტი</a>
-        <a href="#travel" data-ka="3. თრეველი" data-en="3. Travel">3. თრეველი</a>
-        <a href="#africa" data-ka="4. აფრიკის პროექტები" data-en="4. Africa Projects">4. აფრიკის პროექტები</a>
-        <a href="#culture" data-ka="5. კულტურა" data-en="5. Culture">5. კულტურა</a>
-        <a href="#profiles" data-ka="პროფილები" data-en="Profiles">პროფილები</a>
-        <a href="#udp-core" data-ka="UDP (16)" data-en="UDP (16)">UDP (16)</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#intelligence" data-ka="ინტელექტი" data-en="Intelligence" data-ar="الاستخبارات" data-ru="Аналитика">ინტელექტი</a>
+        <a href="#chargali" data-ka="1. ჩარგალი" data-en="1. Chargali" data-ar="1. تشارغالي" data-ru="1. Чаргали">1. ჩარგალი</a>
+        <a href="#chargali-select" data-ka="2. ჩარგალი სელექტი" data-en="2. Chargali Select" data-ar="2. تشارغالي سيليكت" data-ru="2. Чаргали Селект">2. ჩარგალი სელექტი</a>
+        <a href="#travel" data-ka="3. თრეველი" data-en="3. Travel" data-ar="3. السفر" data-ru="3. Путешествия">3. თრეველი</a>
+        <a href="#africa" data-ka="4. აფრიკის პროექტები" data-en="4. Africa Projects" data-ar="4. مشاريع أفريقيا" data-ru="4. Проекты Африки">4. აფრიკის პროექტები</a>
+        <a href="#culture" data-ka="5. კულტურა" data-en="5. Culture" data-ar="5. الثقافة" data-ru="5. Культура">5. კულტურა</a>
+        <a href="#profiles" data-ka="6. პროფილები" data-en="6. Profiles" data-ar="6. الملفات" data-ru="6. Профили">6. პროფილები</a>
+        <a href="#contact-partnerships" data-ka="კონტაქტი" data-en="Contact" data-ar="تواصل" data-ru="Контакты">კონტაქტი</a>
       </nav>
 
       <div class="lang-switch" role="group" aria-label="Language Switcher">
-        <button class="lang-btn active" id="btn-ka" onclick="setLang('ka')">ქართული</button>
-        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
-        <button class="lang-btn" id="btn-ar" onclick="setLang('ar')">العربية</button>
-        <button class="lang-btn" id="btn-ru" onclick="setLang('ru')">Русский</button>
+        <button class="lang-btn active" id="btn-ka" onclick="setLang('ka')">KA</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" id="btn-ar" onclick="setLang('ar')">AR</button>
+        <button class="lang-btn" id="btn-ru" onclick="setLang('ru')">RU</button>
       </div>
     </div>
   </header>
 
   <main id="top" class="container">
-    <!-- Hero -->
+    <!-- 2. Main Introduction & 3. Project Search -->
     <div class="hero">
       <div class="hero-grid">
         <div>
-          <div class="hero-badge" data-ka="კერძო ეკოსისტემა · საქართველო & აღმოსავლეთ აფრიკა" data-en="Private Ecosystem · Georgia & East Africa">
+          <div class="hero-badge"
+               data-ka="კერძო ეკოსისტემა · საქართველო & აღმოსავლეთ აფრიკა"
+               data-en="Private Ecosystem · Georgia & East Africa"
+               data-ar="نظام بيئي خاص · جورجيا وشرق أفريقيا"
+               data-ru="Частная экосистема · Грузия и Восточная Африка">
             კერძო ეკოსისტემა · საქართველო & აღმოსავლეთ აფრიკა
           </div>
-          <h1 data-ka="Private Ecosystem Hub" data-en="Private Ecosystem Hub">Private Ecosystem Hub</h1>
+          <h1 data-ka="Private Ecosystem Hub"
+              data-en="Private Ecosystem Hub"
+              data-ar="Private Ecosystem Hub"
+              data-ru="Private Ecosystem Hub">Private Ecosystem Hub</h1>
           <p data-ka="ყველა პროექტი, ვებსაიტი, საექსპორტო პლატფორმა, კულტურული გამოცემა და სოციალური არხი ერთ სტრუქტურირებულ სივრცეში."
-             data-en="All projects, websites, export platforms, literary editions, and social channels unified in one structured digital hub.">
+             data-en="All projects, websites, export platforms, literary editions, and social channels unified in one structured digital hub."
+             data-ar="جميع المشاريع والمواقع ومنصات التصدير والإصدارات الثقافية والقنوات الاجتماعية موحدة في منصة رقمية منظمة."
+             data-ru="Все проекты, сайты, экспортные платформы, культурные издания и социальные каналы в едином структурированном пространстве.">
             ყველა პროექტი, ვებსაიტი, საექსპორტო პლატფორმა, კულტურული გამოცემა და სოციალური არხი ერთ სტრუქტურირებულ სივრცეში.
           </p>
           <div class="search-bar">
             <input type="text" id="searchInput" onkeyup="filterCards()"
                    placeholder="ძიება პროექტის, მიმართულების ან ენის მიხედვით..."
                    data-placeholder-ka="ძიება პროექტის, მიმართულების ან ენის მიხედვით..."
-                   data-placeholder-en="Search by project, sector, or language..." />
+                   data-placeholder-en="Search by project, sector, or language..."
+                   data-placeholder-ar="ابحث حسب المشروع أو القطاع أو اللغة..."
+                   data-placeholder-ru="Поиск по проекту, направлению или языку..." />
           </div>
         </div>
 
@@ -605,6 +797,68 @@
       </div>
     </div>
 
+    <!-- 4. GLOBAL ECONOMIC & TOURISM INTELLIGENCE — One Unified Live News Window -->
+    <section id="intelligence">
+      <div class="section-header">
+        <span class="section-num" style="color: var(--accent-sky);"
+              data-ka="საერთაშორისო მიმოხილვა · ეკონომიკა და ტურიზმი"
+              data-en="International Briefing · Economy & Tourism"
+              data-ar="النشرة الدولية · الاقتصاد والسياحة"
+              data-ru="Международный обзор · Экономика и туризм">საერთაშორისო მიმოხილვა · ეკონომიკა და ტურიზმი</span>
+        <h2 data-ka="GLOBAL ECONOMIC & TOURISM INTELLIGENCE"
+            data-en="GLOBAL ECONOMIC & TOURISM INTELLIGENCE"
+            data-ar="GLOBAL ECONOMIC & TOURISM INTELLIGENCE"
+            data-ru="GLOBAL ECONOMIC & TOURISM INTELLIGENCE">GLOBAL ECONOMIC & TOURISM INTELLIGENCE</h2>
+        <p class="section-desc"
+           data-ka="Live Economic, Business & Tourism Updates — ერთიანი საინფორმაციო ფანჯარა გლობალური ეკონომიკის, ვაჭრობის, ტურიზმის, აღმოსავლეთ აფრიკისა და საქართველოს მიმართულებით."
+           data-en="Live Economic, Business & Tourism Updates — a unified news window covering global economy, trade, tourism, East Africa, and Georgia."
+           data-ar="Live Economic, Business & Tourism Updates — نافذة إخبارية موحدة تغطي الاقتصاد العالمي والتجارة والسياحة وشرق أفريقيا وجورجيا."
+           data-ru="Live Economic, Business & Tourism Updates — единое новостное окно по мировой экономике, торговле, туризму, Восточной Африке и Грузии.">
+          Live Economic, Business & Tourism Updates — ერთიანი საინფორმაციო ფანჯარა გლობალური ეკონომიკის, ვაჭრობის, ტურიზმის, აღმოსავლეთ აფრიკისა და საქართველოს მიმართულებით.
+        </p>
+      </div>
+
+      <div class="intelligence-shell">
+        <div class="intelligence-toolbar">
+          <div class="filter-bar" role="group" aria-label="News Topic Filter">
+            <button type="button" class="filter-btn active" data-filter="all" onclick="setNewsFilter('all', this)"
+                    data-ka="ყველა" data-en="All" data-ar="الكل" data-ru="Все">ყველა</button>
+            <button type="button" class="filter-btn" data-filter="economy" onclick="setNewsFilter('economy', this)"
+                    data-ka="Economy" data-en="Economy" data-ar="الاقتصاد" data-ru="Экономика">Economy</button>
+            <button type="button" class="filter-btn" data-filter="tourism" onclick="setNewsFilter('tourism', this)"
+                    data-ka="Tourism" data-en="Tourism" data-ar="السياحة" data-ru="Туризм">Tourism</button>
+            <button type="button" class="filter-btn" data-filter="east-africa" onclick="setNewsFilter('east-africa', this)"
+                    data-ka="East Africa" data-en="East Africa" data-ar="شرق أفريقيا" data-ru="Восточная Африка">East Africa</button>
+            <button type="button" class="filter-btn" data-filter="georgia" onclick="setNewsFilter('georgia', this)"
+                    data-ka="Georgia" data-en="Georgia" data-ar="جورجيا" data-ru="Грузия">Georgia</button>
+          </div>
+
+          <span class="news-meta-note" id="newsScheduleNote"
+                data-ka="განახლების ციკლი: ყოველ 6 საათში · წყაროები: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური უწყებები"
+                data-en="Update cycle: every 6 hours · Sources: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC & official authorities"
+                data-ar="دورة التحديث: كل 6 ساعات · المصادر: UN Tourism وWorld Bank وAfDB وUNCTAD وUN وITC والجهات الرسمية"
+                data-ru="Цикл обновления: каждые 6 часов · Источники: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC и ведомства">
+            განახლების ციკლი: ყოველ 6 საათში · წყაროები: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური უწყებები
+          </span>
+        </div>
+
+        <div id="newsFeedGrid" class="news-grid" aria-live="polite"></div>
+
+        <div class="news-status-banner">
+          <span id="newsIntegrationStatus"
+                data-ka="სტატიკურ ჰოსტინგზე (GitHub Pages) ავტომატური 6-საათიანი შეგროვება, AI რეფერირება და ადმინისტრაციული დამტკიცება სერვერული Feed Endpoint-ის (feedUrl) მიერთებას მოითხოვს. მოგონილი სიახლეები არ იქმნება."
+                data-en="On static hosting (GitHub Pages), automated 6-hour ingestion, AI summaries/translations, and editorial approval require a server-side Feed Endpoint (feedUrl). No synthetic articles are generated."
+                data-ar="على الاستضافة الثابتة (GitHub Pages)، يتطلب الجمع التلقائي كل 6 ساعات والتلخيص والترجمة بالذكاء الاصطناعي والموافقة التحريرية ربط نقطة تغذية خادمية (feedUrl)."
+                data-ru="На статическом хостинге (GitHub Pages) автоматический сбор раз в 6 часов, AI-резюме/переводы и модерация требуют подключения серверного Feed Endpoint (feedUrl).">
+            სტატიკურ ჰოსტინგზე (GitHub Pages) ავტომატური 6-საათიანი შეგროვება, AI რეფერირება და ადმინისტრაციული დამტკიცება სერვერული Feed Endpoint-ის (feedUrl) მიერთებას მოითხოვს. მოგონილი სიახლეები არ იქმნება.
+          </span>
+          <button type="button" class="btn-link" id="archiveToggleBtn" onclick="toggleNewsArchive()"
+                  data-ka="არქივის ჩვენება" data-en="Show Archive" data-ar="عرض الأرشيف" data-ru="Показать архив">არქივის ჩვენება</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SIX EXISTING PROJECT CATEGORIES -->
     <!-- 1. CHARGALI LEGACY -->
     <section id="chargali">
       <div class="section-header">
@@ -1052,164 +1306,412 @@
       </div>
     </section>
 
-    <!-- CENTRAL UDP SECTION — 16 FUNCTIONAL MODULES -->
-    <section id="udp-core">
+    <!-- 6. CONTACT & INTERNATIONAL PARTNERSHIPS -->
+    <section id="contact-partnerships">
       <div class="section-header">
-        <span class="section-num" style="color: var(--accent-gold);"
-              data-ka="UDP · ცენტრალური უნივერსალური პლატფორმა"
-              data-en="UDP · Central Universal Platform">UDP · ცენტრალური უნივერსალური პლატფორმა</span>
-        <h2 data-ka="Universal Digital Platform — 16 ფუნქციური მოდული"
-            data-en="Universal Digital Platform — 16 Functional Modules">Universal Digital Platform — 16 ფუნქციური მოდული</h2>
+        <span class="section-num" style="color: var(--accent-emerald);"
+              data-ka="პირდაპირი კომუნიკაცია · პარტნიორობა და ვაჭრობა"
+              data-en="Direct Inquiry · Partnerships & Trade"
+              data-ar="تواصل مباشر · الشراكات والتجارة"
+              data-ru="Прямой запрос · Партнёрство и торговля">პირდაპირი კომუნიკაცია · პარტნიორობა და ვაჭრობა</span>
+        <h2>CONTACT &amp; INTERNATIONAL PARTNERSHIPS</h2>
         <p class="section-desc"
-           data-ka="არსებული ვებგვერდების ხელახლა შექმნა არ გვჭირდება: ვქმნით ერთ უნივერსალურ სისტემას, რომლის მოდულებიც ეტაპობრივად დაუკავშირდება თითოეულ არსებულ და მომავალ ვებგვერდს."
-           data-en="No need to rebuild existing websites: one universal system whose modules connect progressively to every current and future site.">
-          არსებული ვებგვერდების ხელახლა შექმნა არ გვჭირდება: ვქმნით ერთ უნივერსალურ სისტემას, რომლის მოდულებიც ეტაპობრივად დაუკავშირდება თითოეულ არსებულ და მომავალ ვებგვერდს.
+           data-ka="დაგვიკავშირდით საერთაშორისო თანამშრომლობის, ექსპორტის, ტურიზმის, ინვესტიციების ან კულტურული პროექტების საკითხებზე."
+           data-en="Reach out regarding international partnerships, exports, tourism, investments, or cultural initiatives."
+           data-ar="تواصل معنا بخصوص الشراكات الدولية والتصدير والسياحة والاستثمارات أو المشاريع الثقافية."
+           data-ru="Свяжитесь с нами по вопросам международного партнёрства, экспорта, туризма, инвестиций или культурных проектов.">
+          დაგვიკავშირდით საერთაშორისო თანამშრომლობის, ექსპორტის, ტურიზმის, ინვესტიციების ან კულტურული პროექტების საკითხებზე.
         </p>
       </div>
 
-      <div class="udp-banner-box">
-        <span class="udp-formula">UDP = CORE + CONFIGURATION + WEBSITE</span>
-        <span class="udp-principle"
-              data-ka="ერთიანი ტექნოლოგიური ბირთვი · ეტაპობრივი ინტეგრაცია · EN / KA / AR / RU"
-              data-en="Shared Tech Core · Gradual Integration · EN / KA / AR / RU">ერთიანი ტექნოლოგიური ბირთვი · ეტაპობრივი ინტეგრაცია · EN / KA / AR / RU</span>
-      </div>
+      <div class="contact-shell">
+        <form id="partnershipForm" onsubmit="handlePartnershipSubmit(event)" novalidate>
+          <!-- Anti-spam honeypot -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="websiteTrap">Website</label>
+            <input type="text" id="websiteTrap" name="websiteTrap" tabindex="-1" autocomplete="off" />
+          </div>
 
-      <div class="udp-modules-grid">
-        <div class="udp-module-card">
-          <span class="udp-mod-num">01 · A. Communication</span>
-          <h4>Smart Contact Form</h4>
-          <p data-ka="ჭკვიანი საკონტაქტო ფორმა მოთხოვნების მარშრუტიზაციით." data-en="Smart inquiry form with routing.">ჭკვიანი საკონტაქტო ფორმა მოთხოვნების მარშრუტიზაციით.</p>
-        </div>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="fullName"
+                     data-ka="Full Name *" data-en="Full Name *" data-ar="الاسم الكامل *" data-ru="Полное имя *">Full Name *</label>
+              <input type="text" id="fullName" name="fullName" required
+                     placeholder="Vakhtang Imerlishvili" />
+            </div>
 
-        <div class="udp-module-card">
-          <span class="udp-mod-num">02 · A. Communication</span>
-          <h4>Digital Assistant</h4>
-          <p data-ka="ციფრული ასისტენტი სწრაფი ნავიგაციისა და პასუხებისთვის." data-en="Digital assistant for guided navigation.">ციფრული ასისტენტი სწრაფი ნავიგაციისა და პასუხებისთვის.</p>
-        </div>
+            <div class="form-field">
+              <label for="emailAddress"
+                     data-ka="Email Address *" data-en="Email Address *" data-ar="البريد الإلكتروني *" data-ru="Электронная почта *">Email Address *</label>
+              <input type="email" id="emailAddress" name="emailAddress" required
+                     placeholder="name@organization.com" />
+            </div>
 
-        <div class="udp-module-card">
-          <span class="udp-mod-num">03 · A. Communication</span>
-          <h4>General AI</h4>
-          <p data-ka="ზოგადი AI ასისტენტი მრავალენოვანი კითხვებისთვის." data-en="General AI assistant across languages.">ზოგადი AI ასისტენტი მრავალენოვანი კითხვებისთვის.</p>
-        </div>
+            <div class="form-field">
+              <label for="country"
+                     data-ka="Country *" data-en="Country *" data-ar="الدولة *" data-ru="Страна *">Country *</label>
+              <input type="text" id="country" name="country" required
+                     placeholder="Georgia / Kenya / UAE / United Kingdom..." />
+            </div>
 
-        <div class="udp-module-card">
-          <span class="udp-mod-num">04 · A. Communication</span>
-          <h4>Business AI</h4>
-          <p data-ka="ბიზნესისა და პროექტის თემატური AI ასისტენტი." data-en="Project-specific business AI assistant.">ბიზნესისა და პროექტის თემატური AI ასისტენტი.</p>
-        </div>
+            <div class="form-field">
+              <label for="organization"
+                     data-ka="Organization / Company" data-en="Organization / Company" data-ar="المؤسسة / الشركة" data-ru="Организация / Компания">Organization / Company</label>
+              <input type="text" id="organization" name="organization"
+                     placeholder="Company or Institution Name" />
+            </div>
 
-        <div class="udp-module-card">
-          <span class="udp-mod-num">05 · A. Communication</span>
-          <h4>Automated Email</h4>
-          <p data-ka="ავტომატური წერილები, შეტყობინებები და პასუხები." data-en="Automated notifications and replies.">ავტომატური წერილები, შეტყობინებები და პასუხები.</p>
-        </div>
+            <div class="form-field">
+              <label for="projectSelect"
+                     data-ka="Project Selection *" data-en="Project Selection *" data-ar="اختيار المشروع *" data-ru="Выбор проекта *">Project Selection *</label>
+              <select id="projectSelect" name="projectSelect" required>
+                <option value="" disabled selected
+                        data-ka="აირჩიეთ პროექტი..." data-en="Select a project..." data-ar="اختر المشروع..." data-ru="Выберите проект...">აირჩიეთ პროექტი...</option>
+                <option value="Chargali Legacy">Chargali Legacy</option>
+                <option value="Chargali Select">Chargali Select</option>
+                <option value="Two Roots Travel">Two Roots Travel</option>
+                <option value="Private Aviation">Private Aviation</option>
+                <option value="Nandi Crest Coffee">Nandi Crest Coffee</option>
+                <option value="Kenya RiftBloom Exports">Kenya RiftBloom Exports</option>
+                <option value="Africa Forward Insights">Africa Forward Insights</option>
+                <option value="Cultural & Literary Projects">Cultural &amp; Literary Projects</option>
+                <option value="General Partnership Inquiry">General Partnership Inquiry</option>
+              </select>
+            </div>
 
-        <div class="udp-module-card">
-          <span class="udp-mod-num">06 · A. Communication</span>
-          <h4>Meeting Scheduler</h4>
-          <p data-ka="შეხვედრების დაგეგმვა და სინქრონული კალენდარი." data-en="Meeting booking and calendar scheduling.">შეხვედრების დაგეგმვა და სინქრონული კალენდარი.</p>
-        </div>
+            <div class="form-field">
+              <label for="subject"
+                     data-ka="Subject *" data-en="Subject *" data-ar="الموضوع *" data-ru="Тема *">Subject *</label>
+              <input type="text" id="subject" name="subject" required
+                     placeholder="Trade / Partnership / Advisory / Media" />
+            </div>
 
-        <div class="udp-module-card">
-          <span class="udp-mod-num">07 · B. Business &amp; CRM</span>
-          <h4>Smart CRM</h4>
-          <p data-ka="კონტაქტების, კლიენტებისა და პარტნიორების მართვა." data-en="Contacts, clients, and partner management.">კონტაქტების, კლიენტებისა და პარტნიორების მართვა.</p>
-        </div>
+            <div class="form-field form-field--full">
+              <label for="message"
+                     data-ka="Message *" data-en="Message *" data-ar="الرسالة *" data-ru="Сообщение *">Message *</label>
+              <textarea id="message" name="message" rows="5" required
+                        placeholder="Describe your inquiry, timeline, or partnership proposal..."></textarea>
+            </div>
+          </div>
 
-        <div class="udp-module-card">
-          <span class="udp-mod-num">08 · B. Business &amp; CRM</span>
-          <h4>Lead Management</h4>
-          <p data-ka="დაინტერესებული პირებისა და ბიზნესშესაძლებლობების აღრიცხვა." data-en="Lead tracking and deal pipeline.">დაინტერესებული პირებისა და ბიზნესშესაძლებლობების აღრიცხვა.</p>
-        </div>
+          <div class="form-actions">
+            <span style="font-size: 0.78rem; color: var(--text-muted);"
+                  data-ka="სპამისგან დაცვა ჩართულია · მოთხოვნები მარშრუტირდება არჩეული პროექტის მიხედვით"
+                  data-en="Spam protection active · Inquiries routed by selected project"
+                  data-ar="حماية البريد المزعج مفعلة · يتم توجيه الطلبات حسب المشروع"
+                  data-ru="Защита от спама активна · Запросы маршрутизируются по выбранному проекту">
+              სპამისგან დაცვა ჩართულია · მოთხოვნები მარშრუტირდება არჩეული პროექტის მიხედვით
+            </span>
+            <button type="submit" class="btn-submit"
+                    data-ka="Submit Message" data-en="Submit Message" data-ar="إرسال الرسالة" data-ru="Отправить сообщение">Submit Message</button>
+          </div>
+        </form>
 
-        <div class="udp-module-card">
-          <span class="udp-mod-num">09 · B. Business &amp; CRM</span>
-          <h4>Investor Room</h4>
-          <p data-ka="ინვესტორებისთვის დაცული საინფორმაციო სივრცე." data-en="Protected data room for investors.">ინვესტორებისთვის დაცული საინფორმაციო სივრცე.</p>
-        </div>
-
-        <div class="udp-module-card">
-          <span class="udp-mod-num">10 · B. Business &amp; CRM</span>
-          <h4>Partner Portal</h4>
-          <p data-ka="პარტნიორების პირადი სივრცე და რესურსები." data-en="Dedicated workspace for partners.">პარტნიორების პირადი სივრცე და რესურსები.</p>
-        </div>
-
-        <div class="udp-module-card">
-          <span class="udp-mod-num">11 · B. Business &amp; CRM</span>
-          <h4>Newsletter</h4>
-          <p data-ka="სიახლეებისა და საინფორმაციო წერილების გამოწერა." data-en="Subscription and digest newsletters.">სიახლეებისა და საინფორმაციო წერილების გამოწერა.</p>
-        </div>
-
-        <div class="udp-module-card">
-          <span class="udp-mod-num">12 · B. Business &amp; CRM</span>
-          <h4>Project Finder</h4>
-          <p data-ka="პროექტებისა და მომსახურებების ჭკვიანი საძიებო სისტემა." data-en="Smart discovery across projects and services.">პროექტებისა და მომსახურებების ჭკვიანი საძიებო სისტემა.</p>
-        </div>
-
-        <div class="udp-module-card">
-          <span class="udp-mod-num">13 · C. Intelligence</span>
-          <h4>Live Knowledge &amp; News Engine</h4>
-          <p data-ka="ავტომატურად განახლებადი სიახლეები, AI კვლევა და შეჯამება." data-en="Automated monitoring, AI research, and summaries.">ავტომატურად განახლებადი სიახლეები, AI კვლევა და შეჯამება.</p>
-        </div>
-
-        <div class="udp-module-card">
-          <span class="udp-mod-num">14 · D. Analytics</span>
-          <h4>Visitor, Geo &amp; Interest Analytics</h4>
-          <p data-ka="ვიზიტორების, გეოგრაფიისა და ინტერესების ანალიტიკა." data-en="Visitor, geographic, and topic interest tracking.">ვიზიტორების, გეოგრაფიისა და ინტერესების ანალიტიკა.</p>
-        </div>
-
-        <div class="udp-module-card">
-          <span class="udp-mod-num">15 · D. Administration</span>
-          <h4>Admin Dashboard</h4>
-          <p data-ka="ერთიანი ადმინისტრაციული მართვისა და დამტკიცების პანელი." data-en="Unified control and editorial approval dashboard.">ერთიანი ადმინისტრაციული მართვისა და დამტკიცების პანელი.</p>
-        </div>
-
-        <div class="udp-module-card">
-          <span class="udp-mod-num">16 · E. Security &amp; i18n</span>
-          <h4>Security, Auth &amp; Multilingual</h4>
-          <p data-ka="სპამისგან დაცვა, კონფიდენციალურობა, ავტორიზაცია და EN/KA/AR/RU." data-en="Spam protection, privacy, auth, and EN/KA/AR/RU.">სპამისგან დაცვა, კონფიდენციალურობა, ავტორიზაცია და EN/KA/AR/RU.</p>
-        </div>
+        <div id="formFeedback" class="form-feedback hidden" role="status" aria-live="polite"></div>
       </div>
     </section>
   </main>
 
+  <!-- 7. Footer -->
   <footer>
     <div class="container footer-inner">
       <span>© 2026 Private Ecosystem Hub — Vakhtang Imerlishvili</span>
-      <span data-ka="საქართველო · აღმოსავლეთ აფრიკა · საერთაშორისო პარტნიორობა" data-en="Georgia · East Africa · International Partnerships">საქართველო · აღმოსავლეთ აფრიკა · საერთაშორისო პარტნიორობა</span>
+      <span data-ka="საქართველო · აღმოსავლეთ აფრიკა · საერთაშორისო პარტნიორობა"
+            data-en="Georgia · East Africa · International Partnerships"
+            data-ar="جورجيا · شرق أفريقيا · شراكات دولية"
+            data-ru="Грузия · Восточная Африка · Международное партнёрство">საქართველო · აღმოსავლეთ აფრიკა · საერთაშორისო პარტნიორობა</span>
     </div>
   </footer>
 
   <script>
+    /**
+     * Backend & Feed Integration Configuration:
+     * - contactEndpoint: set your live server worker / form endpoint URL (e.g. Cloudflare Worker)
+     *   when ready so inquiries are sent to the administrator email and routed by project.
+     * - newsFeedEndpoint: set your approved JSON feed URL produced by your scheduled 6-hour
+     *   server worker (filtering approved items from UN Tourism, World Bank, AfDB, UNCTAD, UN,
+     *   ITC, and official Georgian & East African tourism authorities).
+     */
+    const ECOSYSTEM_INTEGRATION = {
+      contactEndpoint: "",
+      newsFeedEndpoint: "",
+      updateIntervalHours: 6,
+      projectRouting: {
+        "Chargali Legacy": "chargali-legacy",
+        "Chargali Select": "chargali-select",
+        "Two Roots Travel": "two-roots-travel",
+        "Private Aviation": "private-aviation",
+        "Nandi Crest Coffee": "nandi-crest-coffee",
+        "Kenya RiftBloom Exports": "kenya-riftbloom-exports",
+        "Africa Forward Insights": "africa-forward-insights",
+        "Cultural & Literary Projects": "cultural-literary",
+        "General Partnership Inquiry": "general-partnerships"
+      }
+    };
+
+    // Approved archive entries populated only when provided via external feed or local storage archive
+    let approvedNewsItems = [];
+    let activeNewsFilter = "all";
+    let showArchiveOnly = false;
+    let currentLang = "ka";
+
     function setLang(lang) {
+      currentLang = lang;
       document.documentElement.lang = lang;
-      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-      ['ka', 'en', 'ar', 'ru'].forEach(code => {
-        const btn = document.getElementById('btn-' + code);
-        if (btn) btn.classList.toggle('active', code === lang);
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+
+      ["ka", "en", "ar", "ru"].forEach(code => {
+        const btn = document.getElementById("btn-" + code);
+        if (btn) btn.classList.toggle("active", code === lang);
       });
 
-      document.querySelectorAll('[data-' + lang + ']').forEach(el => {
-        el.textContent = el.getAttribute('data-' + lang);
+      document.querySelectorAll("[data-" + lang + "]").forEach(el => {
+        const val = el.getAttribute("data-" + lang);
+        if (val) el.textContent = val;
       });
 
-      const searchInput = document.getElementById('searchInput');
-      searchInput.placeholder =
-        searchInput.getAttribute('data-placeholder-' + lang) ||
-        searchInput.getAttribute('data-placeholder-en') ||
-        searchInput.getAttribute('data-placeholder-ka');
+      const searchInput = document.getElementById("searchInput");
+      if (searchInput) {
+        searchInput.placeholder =
+          searchInput.getAttribute("data-placeholder-" + lang) ||
+          searchInput.getAttribute("data-placeholder-en") ||
+          searchInput.getAttribute("data-placeholder-ka");
+      }
+
+      renderNewsWindow();
     }
 
     function filterCards() {
-      const query = document.getElementById('searchInput').value.toLowerCase().trim();
-      const cards = document.querySelectorAll('.card, .udp-module-card');
+      const query = document.getElementById("searchInput").value.toLowerCase().trim();
+      const cards = document.querySelectorAll("#chargali .card, #chargali-select .card, #travel .card, #africa .card, #culture .card, #profiles .card");
 
       cards.forEach(card => {
         const text = card.textContent.toLowerCase();
-        card.classList.toggle('hidden', query !== '' && !text.includes(query));
+        card.classList.toggle("hidden", query !== "" && !text.includes(query));
       });
     }
+
+    function setNewsFilter(category, btnEl) {
+      activeNewsFilter = category;
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      if (btnEl) btnEl.classList.add("active");
+      renderNewsWindow();
+    }
+
+    function toggleNewsArchive() {
+      showArchiveOnly = !showArchiveOnly;
+      const btn = document.getElementById("archiveToggleBtn");
+      if (btn) {
+        const labels = {
+          ka: showArchiveOnly ? "აქტიურ სიახლეებზე დაბრუნება" : "არქივის ჩვენება",
+          en: showArchiveOnly ? "Back to Latest Feed" : "Show Archive",
+          ar: showArchiveOnly ? "العودة إلى الأخبار الحديثة" : "عرض الأرشيف",
+          ru: showArchiveOnly ? "К последним новостям" : "Показать архив"
+        };
+        btn.textContent = labels[currentLang] || labels.en;
+      }
+      renderNewsWindow();
+    }
+
+    function getLocalizedField(item, fieldPrefix) {
+      return (
+        item[fieldPrefix + "_" + currentLang] ||
+        item[fieldPrefix + "_en"] ||
+        item[fieldPrefix + "_ka"] ||
+        item[fieldPrefix] ||
+        ""
+      );
+    }
+
+    function renderNewsWindow() {
+      const grid = document.getElementById("newsFeedGrid");
+      if (!grid) return;
+
+      const filtered = approvedNewsItems.filter(item => {
+        if (item.approved === false) return false;
+        const matchesCategory =
+          activeNewsFilter === "all" ||
+          (Array.isArray(item.categories) && item.categories.includes(activeNewsFilter)) ||
+          item.category === activeNewsFilter;
+        const matchesArchive = showArchiveOnly ? Boolean(item.archived) : !item.archived;
+        return matchesCategory && matchesArchive;
+      });
+
+      if (filtered.length === 0) {
+        const emptyMessages = {
+          ka: "ამჟამად დამტკიცებული ჩანაწერები არ არის დატვირთული. სერვერული წყაროების (UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური ტურიზმის უწყებები) 6-საათიანი არხის მიერთების შემდეგ დადასტურებული პუბლიკაციები აქ გამოჩნდება.",
+          en: "No approved publications are currently loaded. Once your 6-hour server feed from official sources (UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC, and official tourism authorities) is connected, verified items will appear here.",
+          ar: "لا توجد مواد معتمدة معروضة حالياً. عند ربط مصدر التحديث الدوري كل 6 ساعات من الجهات الرسمية المعتمدة، ستظهر الأخبار الموثقة هنا.",
+          ru: "Одобренные публикации пока не загружены. После подключения серверного канала (раз в 6 часов) из официальных источников подтверждённые материалы появятся здесь."
+        };
+        grid.innerHTML = `
+          <div class="news-card" style="grid-column: 1 / -1;">
+            <div>
+              <span class="tag tag-sky">Unified Feed Stand-By</span>
+              <h3>${emptyMessages[currentLang] || emptyMessages.en}</h3>
+              <p>Categories: A. Global Economy &amp; Business · B. Tourism &amp; Travel · C. East Africa &amp; Georgia</p>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        const title = getLocalizedField(item, "title");
+        const summary = getLocalizedField(item, "summary");
+        const sourceName = item.source || "Official Source";
+        const catLabel = item.categoryLabel || item.category || "Intelligence";
+        const pubDate = item.publishedAt ? `Published: ${item.publishedAt}` : "";
+        const updDate = item.updatedAt ? `Updated: ${item.updatedAt}` : "";
+        const safeUrl = item.url && /^https?:\/\//i.test(item.url) ? item.url : null;
+        const imgHtml =
+          item.imagePermitted && item.imageUrl && /^https?:\/\//i.test(item.imageUrl)
+            ? `<img class="card-thumb" src="${item.imageUrl}" alt="${title}" loading="lazy" onerror="this.style.display='none'" />`
+            : "";
+
+        return `
+          <article class="news-card">
+            <div>
+              ${imgHtml}
+              <div class="news-card-top">
+                <span class="tag tag-sky">${catLabel}</span>
+                <span class="news-source">${sourceName}</span>
+              </div>
+              <h3>${title}</h3>
+              <p>${summary}</p>
+              <div class="news-dates">${[pubDate, updDate].filter(Boolean).join(" · ")}</div>
+            </div>
+            ${
+              safeUrl
+                ? `<div class="link-group"><a class="btn-link" href="${safeUrl}" target="_blank" rel="noopener noreferrer">Original Source ↗</a></div>`
+                : ""
+            }
+          </article>
+        `;
+      }).join("");
+    }
+
+    async function loadApprovedNewsFeed() {
+      if (!ECOSYSTEM_INTEGRATION.newsFeedEndpoint) {
+        renderNewsWindow();
+        return;
+      }
+      try {
+        const res = await fetch(ECOSYSTEM_INTEGRATION.newsFeedEndpoint, { cache: "no-store" });
+        if (!res.ok) throw new Error("Feed response not OK");
+        const data = await res.json();
+        if (Array.isArray(data.items)) {
+          approvedNewsItems = data.items;
+        }
+      } catch (err) {
+        // Keep empty verified list rather than inventing articles
+      }
+      renderNewsWindow();
+    }
+
+    function showFormFeedback(type, text) {
+      const box = document.getElementById("formFeedback");
+      if (!box) return;
+      box.className = "form-feedback form-feedback--" + type;
+      box.textContent = text;
+    }
+
+    async function handlePartnershipSubmit(event) {
+      event.preventDefault();
+
+      const honeypot = document.getElementById("websiteTrap").value.trim();
+      if (honeypot !== "") {
+        return;
+      }
+
+      const fullName = document.getElementById("fullName").value.trim();
+      const emailAddress = document.getElementById("emailAddress").value.trim();
+      const country = document.getElementById("country").value.trim();
+      const organization = document.getElementById("organization").value.trim();
+      const projectSelect = document.getElementById("projectSelect").value;
+      const subject = document.getElementById("subject").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+      if (!fullName || !emailAddress || !country || !projectSelect || !subject || !message) {
+        const msg = {
+          ka: "გთხოვთ შეავსოთ ყველა სავალდებულო ველი (*).",
+          en: "Please complete all required fields (*).",
+          ar: "يرجى تعبئة جميع الحقول المطلوبة (*).",
+          ru: "Пожалуйста, заполните все обязательные поля (*)."
+        };
+        showFormFeedback("error", msg[currentLang] || msg.en);
+        return;
+      }
+
+      if (!emailRegex.test(emailAddress)) {
+        const msg = {
+          ka: "გთხოვთ მიუთითოთ სწორი ელფოსტის მისამართი.",
+          en: "Please enter a valid email address.",
+          ar: "يرجى إدخال بريد إلكتروني صحيح.",
+          ru: "Пожалуйста, введите корректный адрес электронной почты."
+        };
+        showFormFeedback("error", msg[currentLang] || msg.en);
+        return;
+      }
+
+      const routeKey = ECOSYSTEM_INTEGRATION.projectRouting[projectSelect] || "general-partnerships";
+      const payload = {
+        fullName,
+        emailAddress,
+        country,
+        organization,
+        project: projectSelect,
+        routeKey,
+        subject,
+        message,
+        language: currentLang,
+        submittedAt: new Date().toISOString()
+      };
+
+      if (!ECOSYSTEM_INTEGRATION.contactEndpoint) {
+        const msg = {
+          ka: `მოთხოვნა („${projectSelect}“ · მარშრუტი: ${routeKey}) ვალიდირებულია, მაგრამ სერვერული საკონტაქტო Endpoint (contactEndpoint) ჯერ არ არის მიერთებული. გზავნილი გაგზავნილად არ ითვლება, სანამ არ დაკავშირდება რეალური ბექენდ სერვისი და ადმინისტრატორის ელფოსტა.`,
+          en: `Inquiry for "${projectSelect}" (route: ${routeKey}) is validated, but no backend contactEndpoint is configured yet. No message has been sent until a live backend endpoint and administrator email destination are connected.`,
+          ar: `تم التحقق من طلب "${projectSelect}" (المسار: ${routeKey})، ولكن لم يتم ربط نقطة نهاية الخادم (contactEndpoint) بعد. لن يتم إرسال الرسالة فعلياً حتى يتم ربط الخدمة الخلفية والبريد الإداري.`,
+          ru: `Запрос по направлению «${projectSelect}» (маршрут: ${routeKey}) проверен, но серверный contactEndpoint ещё не подключён. Сообщение не отправлено, пока не настроен реальный бэкенд и почта администратора.`
+        };
+        showFormFeedback("info", msg[currentLang] || msg.en);
+        return;
+      }
+
+      try {
+        const response = await fetch(ECOSYSTEM_INTEGRATION.contactEndpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+
+        if (!response.ok) {
+          throw new Error("Delivery failed with status " + response.status);
+        }
+
+        const okMsg = {
+          ka: `მადლობა, ${fullName}! თქვენი შეტყობინება („${projectSelect}“) წარმატებით გაიგზავნა და გადამისამართდა შესაბამის მიმართულებაზე.`,
+          en: `Thank you, ${fullName}. Your message regarding "${projectSelect}" has been submitted and routed to the corresponding team.`,
+          ar: `شكراً لك ${fullName}. تم إرسال رسالتك بخصوص "${projectSelect}" وتوجيهها إلى الجهة المختصة.`,
+          ru: `Спасибо, ${fullName}! Ваше сообщение по направлению «${projectSelect}» отправлено и направлено ответственному координатору.`
+        };
+        showFormFeedback("success", okMsg[currentLang] || okMsg.en);
+        document.getElementById("partnershipForm").reset();
+      } catch (error) {
+        const errMsg = {
+          ka: "შეტყობინების გაგზავნისას დაფიქსირდა ტექნიკური შეცდომა. გთხოვთ სცადოთ მოგვიანებით.",
+          en: "There was a problem sending your message. Please try again shortly.",
+          ar: "حدث خطأ أثناء إرسال الرسالة. يرجى المحاولة مرة أخرى لاحقاً.",
+          ru: "При отправке сообщения произошла ошибка. Пожалуйста, повторите попытку позже."
+        };
+        showFormFeedback("error", errMsg[currentLang] || errMsg.en);
+      }
+    }
+
+    loadApprovedNewsFeed();
   </script>
 </body>
 </html>
