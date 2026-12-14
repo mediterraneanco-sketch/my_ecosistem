@@ -69,7 +69,7 @@
       z-index: 100;
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
-      background: rgba(9, 11, 16, 0.88);
+      background: rgba(9, 11, 16, 0.9);
       border-bottom: 1px solid var(--border-subtle);
     }
 
@@ -128,7 +128,7 @@
       padding: 6px 11px;
       border-radius: 999px;
       border: 1px solid transparent;
-      transition: all 0.2s ease;
+      transition: color 0.15s ease, background 0.15s ease, border-color 0.15s ease;
     }
 
     .nav-links a:hover {
@@ -155,7 +155,7 @@
       font-size: 0.78rem;
       font-weight: 600;
       cursor: pointer;
-      transition: all 0.2s ease;
+      transition: background 0.15s ease, color 0.15s ease;
       font-family: inherit;
     }
 
@@ -747,10 +747,10 @@
       </nav>
 
       <div class="lang-switch" role="group" aria-label="Language Switcher">
-        <button class="lang-btn active" id="btn-ka" onclick="setLang('ka')">KA</button>
-        <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
-        <button class="lang-btn" id="btn-ar" onclick="setLang('ar')">AR</button>
-        <button class="lang-btn" id="btn-ru" onclick="setLang('ru')">RU</button>
+        <button type="button" class="lang-btn active" id="btn-ka" onclick="setLang('ka')">KA</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+        <button type="button" class="lang-btn" id="btn-ar" onclick="setLang('ar')">AR</button>
+        <button type="button" class="lang-btn" id="btn-ru" onclick="setLang('ru')">RU</button>
       </div>
     </div>
   </header>
@@ -1424,14 +1424,6 @@
   </footer>
 
   <script>
-    /**
-     * Backend & Feed Integration Configuration:
-     * - contactEndpoint: set your live server worker / form endpoint URL (e.g. Cloudflare Worker)
-     *   when ready so inquiries are sent to the administrator email and routed by project.
-     * - newsFeedEndpoint: set your approved JSON feed URL produced by your scheduled 6-hour
-     *   server worker (filtering approved items from UN Tourism, World Bank, AfDB, UNCTAD, UN,
-     *   ITC, and official Georgian & East African tourism authorities).
-     */
     const ECOSYSTEM_INTEGRATION = {
       contactEndpoint: "",
       newsFeedEndpoint: "",
@@ -1449,33 +1441,42 @@
       }
     };
 
-    // Approved archive entries populated only when provided via external feed or local storage archive
     let approvedNewsItems = [];
     let activeNewsFilter = "all";
     let showArchiveOnly = false;
     let currentLang = "ka";
 
     function setLang(lang) {
-      currentLang = lang;
-      document.documentElement.lang = lang;
-      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      const supported = ["ka", "en", "ar", "ru"];
+      const targetLang = supported.includes(lang) ? lang : "ka";
+      currentLang = targetLang;
 
-      ["ka", "en", "ar", "ru"].forEach(code => {
+      document.documentElement.setAttribute("lang", targetLang);
+      document.documentElement.setAttribute("dir", targetLang === "ar" ? "rtl" : "ltr");
+
+      supported.forEach(code => {
         const btn = document.getElementById("btn-" + code);
-        if (btn) btn.classList.toggle("active", code === lang);
+        if (btn) {
+          btn.classList.toggle("active", code === targetLang);
+          btn.setAttribute("aria-pressed", code === targetLang ? "true" : "false");
+        }
       });
 
-      document.querySelectorAll("[data-" + lang + "]").forEach(el => {
-        const val = el.getAttribute("data-" + lang);
-        if (val) el.textContent = val;
+      document.querySelectorAll("[data-ka]").forEach(el => {
+        if (el.children.length > 0) return;
+        const val = el.getAttribute("data-" + targetLang) || el.getAttribute("data-en") || el.getAttribute("data-ka");
+        if (typeof val === "string") {
+          el.textContent = val;
+        }
       });
 
       const searchInput = document.getElementById("searchInput");
       if (searchInput) {
         searchInput.placeholder =
-          searchInput.getAttribute("data-placeholder-" + lang) ||
+          searchInput.getAttribute("data-placeholder-" + targetLang) ||
           searchInput.getAttribute("data-placeholder-en") ||
-          searchInput.getAttribute("data-placeholder-ka");
+          searchInput.getAttribute("data-placeholder-ka") ||
+          "";
       }
 
       renderNewsWindow();
