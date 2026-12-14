@@ -62,7 +62,7 @@
       z-index: 100;
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
-      background: rgba(9, 11, 16, 0.82);
+      background: rgba(9, 11, 16, 0.85);
       border-bottom: 1px solid var(--border-subtle);
     }
 
@@ -71,7 +71,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      padding: 16px 0;
+      padding: 14px 0;
       flex-wrap: wrap;
     }
 
@@ -83,17 +83,23 @@
       color: var(--text-primary);
     }
 
-    .brand-mark {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, rgba(212, 175, 55, 0.25), rgba(16, 185, 129, 0.15));
-      border: 1px solid var(--border-accent);
+    .brand-logo-circle {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 1.5px solid var(--border-accent);
+      background: #132928;
+      flex-shrink: 0;
       display: grid;
       place-items: center;
-      font-weight: 700;
-      color: var(--accent-gold);
-      letter-spacing: 0.5px;
+    }
+
+    .brand-logo-circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     .brand-text span {
@@ -104,14 +110,14 @@
 
     .nav-links {
       display: flex;
-      gap: 8px;
+      gap: 6px;
       flex-wrap: wrap;
     }
 
     .nav-links a {
       text-decoration: none;
       color: var(--text-secondary);
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       padding: 6px 12px;
       border-radius: 999px;
       border: 1px solid transparent;
@@ -150,10 +156,17 @@
       color: #090b10;
     }
 
-    /* Hero Section */
+    /* Hero Section with Photo #2 */
     .hero {
-      padding: 64px 0 40px;
+      padding: 56px 0 44px;
       border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 32px;
+      align-items: center;
     }
 
     .hero-badge {
@@ -167,37 +180,52 @@
       color: var(--accent-gold);
       font-size: 0.8rem;
       font-weight: 500;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .hero h1 {
-      font-size: clamp(2rem, 4vw, 3.1rem);
+      font-size: clamp(2rem, 4vw, 3rem);
       font-weight: 700;
       letter-spacing: -0.02em;
       line-height: 1.2;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .hero p {
-      max-width: 760px;
+      max-width: 720px;
       color: var(--text-secondary);
-      font-size: 1.05rem;
-      margin-bottom: 28px;
+      font-size: 1.02rem;
+      margin-bottom: 24px;
+    }
+
+    .hero-media {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-accent);
+      background: var(--bg-card);
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
     }
 
     .search-bar {
       max-width: 520px;
-      position: relative;
     }
 
     .search-bar input {
       width: 100%;
-      padding: 14px 18px;
+      padding: 13px 18px;
       border-radius: var(--radius-md);
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid var(--border-subtle);
       color: var(--text-primary);
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       font-family: inherit;
       outline: none;
       transition: border-color 0.2s ease, background 0.2s ease;
@@ -219,12 +247,7 @@
     }
 
     .section-header {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 28px;
-      flex-wrap: wrap;
+      margin-bottom: 26px;
     }
 
     .section-num {
@@ -244,8 +267,24 @@
 
     .section-desc {
       color: var(--text-secondary);
-      max-width: 820px;
+      max-width: 840px;
       font-size: 0.96rem;
+    }
+
+    /* Feature Banner under Chargali Legacy */
+    .section-banner {
+      margin-bottom: 24px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-accent);
+      background: var(--bg-card);
+    }
+
+    .section-banner img {
+      width: 100%;
+      max-height: 410px;
+      object-fit: cover;
+      display: block;
     }
 
     /* Grid & Cards */
@@ -273,19 +312,13 @@
       border-color: rgba(255, 255, 255, 0.18);
     }
 
-    .card-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
     .tag {
       font-size: 0.72rem;
       font-weight: 600;
       padding: 4px 10px;
       border-radius: 999px;
       letter-spacing: 0.3px;
+      display: inline-block;
     }
 
     .tag-gold { background: rgba(212, 175, 55, 0.14); color: var(--accent-gold); }
@@ -310,7 +343,6 @@
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-top: 4px;
     }
 
     .btn-link {
@@ -371,7 +403,6 @@
       font-weight: 500;
     }
 
-    /* Footer */
     footer {
       padding: 40px 0 56px;
       border-top: 1px solid var(--border-subtle);
@@ -391,8 +422,17 @@
       display: none !important;
     }
 
+    @media (max-width: 860px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-media img {
+        height: 280px;
+      }
+    }
+
     @media (max-width: 640px) {
-      .hero { padding: 44px 0 32px; }
+      .hero { padding: 40px 0 32px; }
       section { padding: 38px 0; }
       .nav-links { display: none; }
     }
@@ -403,7 +443,12 @@
   <header>
     <div class="container nav-inner">
       <a href="#top" class="brand">
-        <div class="brand-mark">VI</div>
+        <div class="brand-logo-circle">
+          <img
+            src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261130_091925_ChatGPT.jpg"
+            alt="Ecosystem Emblem"
+          />
+        </div>
         <div class="brand-text">
           <strong>Private Ecosystem Hub</strong>
           <span data-ka="პროექტებისა და არხების ციფრული კატალოგი" data-en="Digital Directory of Projects & Channels">პროექტებისა და არხების ციფრული კატალოგი</span>
@@ -427,42 +472,58 @@
   </header>
 
   <main id="top" class="container">
-    <!-- Hero -->
+    <!-- Hero with Photo #2 -->
     <div class="hero">
-      <div class="hero-badge" data-ka="კერძო ეკოსისტემა · საქართველო & აღმოსავლეთ აფრიკა" data-en="Private Ecosystem · Georgia & East Africa">
-        კერძო ეკოსისტემა · საქართველო & აღმოსავლეთ აფრიკა
-      </div>
-      <h1 data-ka="Private Ecosystem Hub" data-en="Private Ecosystem Hub">Private Ecosystem Hub</h1>
-      <p data-ka="ყველა პროექტი, ვებსაიტი, საექსპორტო პლატფორმა, კულტურული გამოცემა და სოციალური არხი ერთ სტრუქტურირებულ სივრცეში."
-         data-en="All projects, websites, export platforms, literary editions, and social channels unified in one structured digital hub.">
-        ყველა პროექტი, ვებსაიტი, საექსპორტო პლატფორმა, კულტურული გამოცემა და სოციალური არხი ერთ სტრუქტურირებულ სივრცეში.
-      </p>
-      <div class="search-bar">
-        <input type="text" id="searchInput" onkeyup="filterCards()"
-               placeholder="ძიება პროექტის, მიმართულების ან ენის მიხედვით..."
-               data-placeholder-ka="ძიება პროექტის, მიმართულების ან ენის მიხედვით..."
-               data-placeholder-en="Search by project, sector, or language..." />
+      <div class="hero-grid">
+        <div>
+          <div class="hero-badge" data-ka="კერძო ეკოსისტემა · საქართველო & აღმოსავლეთ აფრიკა" data-en="Private Ecosystem · Georgia & East Africa">
+            კერძო ეკოსისტემა · საქართველო & აღმოსავლეთ აფრიკა
+          </div>
+          <h1 data-ka="Private Ecosystem Hub" data-en="Private Ecosystem Hub">Private Ecosystem Hub</h1>
+          <p data-ka="ყველა პროექტი, ვებსაიტი, საექსპორტო პლატფორმა, კულტურული გამოცემა და სოციალური არხი ერთ სტრუქტურირებულ სივრცეში."
+             data-en="All projects, websites, export platforms, literary editions, and social channels unified in one structured digital hub.">
+            ყველა პროექტი, ვებსაიტი, საექსპორტო პლატფორმა, კულტურული გამოცემა და სოციალური არხი ერთ სტრუქტურირებულ სივრცეში.
+          </p>
+          <div class="search-bar">
+            <input type="text" id="searchInput" onkeyup="filterCards()"
+                   placeholder="ძიება პროექტის, მიმართულების ან ენის მიხედვით..."
+                   data-placeholder-ka="ძიება პროექტის, მიმართულების ან ენის მიხედვით..."
+                   data-placeholder-en="Search by project, sector, or language..." />
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261104_000131_Photo%20Editor.jpg"
+            alt="Private Ecosystem Hub"
+          />
+        </div>
       </div>
     </div>
 
-    <!-- 1. CHARGALI LEGACY -->
+    <!-- 1. CHARGALI LEGACY with Photo #3 right below heading/description -->
     <section id="chargali">
       <div class="section-header">
-        <div>
-          <span class="section-num" style="color: var(--accent-gold);" data-ka="01 · ფშავის მემკვიდრეობა და განვითარება" data-en="01 · Pshavi Heritage & Development">01 · ფშავის მემკვიდრეობა და განვითარება</span>
-          <h2 data-ka="ჩარგალი ლეგასი — ჩარგალი / ფშავი" data-en="Chargali Legacy — Chargali / Pshavi">ჩარგალი ლეგასი — ჩარგალი / ფშავი</h2>
-          <p class="section-desc"
-             data-ka="ოჯახურ საკუთრებაზე დაფუძნებული კერძო ინიციატივა, რომელიც აერთიანებს ფშავის ბუნებრივ და კულტურულ მემკვიდრეობას, მთის სტუმარმასპინძლობის ხედვასა და საკოტეჯე საინვესტიციო შეთავაზებას."
-             data-en="A family-owned private initiative uniting Pshavi's natural and cultural heritage, mountain hospitality vision, and cottage investment opportunities.">
-            ოჯახურ საკუთრებაზე დაფუძნებული კერძო ინიციატივა, რომელიც აერთიანებს ფშავის ბუნებრივ და კულტურულ მემკვიდრეობას, მთის სტუმარმასპინძლობის ხედვასა და საკოტეჯე საინვესტიციო შეთავაზებას.
-          </p>
-        </div>
+        <span class="section-num" style="color: var(--accent-gold);" data-ka="01 · ფშავის მემკვიდრეობა და განვითარება" data-en="01 · Pshavi Heritage & Development">01 · ფშავის მემკვიდრეობა და განვითარება</span>
+        <h2 data-ka="ჩარგალი ლეგასი — ჩარგალი / ფშავი" data-en="Chargali Legacy — Chargali / Pshavi">ჩარგალი ლეგასი — ჩარგალი / ფშავი</h2>
+        <p class="section-desc"
+           data-ka="ოჯახურ საკუთრებაზე დაფუძნებული კერძო ინიციატივა, რომელიც აერთიანებს ფშავის ბუნებრივ და კულტურულ მემკვიდრეობას, მთის სტუმარმასპინძლობის ხედვასა და საკოტეჯე საინვესტიციო შეთავაზებას."
+           data-en="A family-owned private initiative uniting Pshavi's natural and cultural heritage, mountain hospitality vision, and cottage investment opportunities.">
+          ოჯახურ საკუთრებაზე დაფუძნებული კერძო ინიციატივა, რომელიც აერთიანებს ფშავის ბუნებრივ და კულტურულ მემკვიდრეობას, მთის სტუმარმასპინძლობის ხედვასა და საკოტეჯე საინვესტიციო შეთავაზებას.
+        </p>
+      </div>
+
+      <div class="section-banner">
+        <img
+          src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261201_192622_Gallery.jpg"
+          alt="Chargali Legacy — Chargali / Pshavi"
+        />
       </div>
 
       <div class="grid">
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-gold">Official Website</span></div>
+            <span class="tag tag-gold">Official Website</span>
             <h3 data-ka="Chargali Legacy — მთავარი საიტი" data-en="Chargali Legacy — Official Site">Chargali Legacy — მთავარი საიტი</h3>
             <p data-ka="პროექტის ძირითადი პლატფორმა, კონცეფცია და მიმართულებები." data-en="Core project platform, master vision, and initiatives.">პროექტის ძირითადი პლატფორმა, კონცეფცია და მიმართულებები.</p>
           </div>
@@ -473,7 +534,7 @@
 
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-gold">Blog & Journal</span></div>
+            <span class="tag tag-gold">Blog & Journal</span>
             <h3 data-ka="მთავარი ბლოგი და პუბლიკაციები" data-en="Main Blog & Publications">მთავარი ბლოგი და პუბლიკაციები</h3>
             <p data-ka="ისტორიები ჩარგალზე, ფშავის მემკვიდრეობასა და პროექტის სიახლეებზე." data-en="Stories on Chargali, Pshavi heritage, and project updates.">ისტორიები ჩარგალზე, ფშავის მემკვიდრეობასა და პროექტის სიახლეებზე.</p>
           </div>
@@ -497,21 +558,19 @@
     <!-- 2. CHARGALI SELECT -->
     <section id="chargali-select">
       <div class="section-header">
-        <div>
-          <span class="section-num" style="color: var(--accent-amber);" data-ka="02 · B2B ექსპორტი და ქართული სასმელები" data-en="02 · B2B Export & Georgian Spirits">02 · B2B ექსპორტი და ქართული სასმელები</span>
-          <h2 data-ka="ჩარგალი სელექტი — Chargali Select" data-en="Chargali Select — B2B Wine & Spirits">ჩარგალი სელექტი — Chargali Select</h2>
-          <p class="section-desc"
-             data-ka="ჩარგალი ლეგასის კომერციული მიმართულება: ქართული ღვინის, ბრენდის, ჭაჭისა და სხვა სპირტიანი სასმელების მწარმოებლებს საერთაშორისო იმპორტიორებთან და დისტრიბუტორებთან აკავშირებს."
-             data-en="The commercial arm of Chargali Legacy connecting Georgian wine, brandy, chacha, and craft spirit producers with international importers and distributors.">
-            ჩარგალი ლეგასის კომერციული მიმართულება: ქართული ღვინის, ბრენდის, ჭაჭისა და სხვა სპირტიანი სასმელების მწარმოებლებს საერთაშორისო იმპორტიორებთან და დისტრიბუტორებთან აკავშირებს.
-          </p>
-        </div>
+        <span class="section-num" style="color: var(--accent-amber);" data-ka="02 · B2B ექსპორტი და ქართული სასმელები" data-en="02 · B2B Export & Georgian Spirits">02 · B2B ექსპორტი და ქართული სასმელები</span>
+        <h2 data-ka="ჩარგალი სელექტი — Chargali Select" data-en="Chargali Select — B2B Wine & Spirits">ჩარგალი სელექტი — Chargali Select</h2>
+        <p class="section-desc"
+           data-ka="ჩარგალი ლეგასის კომერციული მიმართულება: ქართული ღვინის, ბრენდის, ჭაჭისა და სხვა სპირტიანი სასმელების მწარმოებლებს საერთაშორისო იმპორტიორებთან და დისტრიბუტორებთან აკავშირებს."
+           data-en="The commercial arm of Chargali Legacy connecting Georgian wine, brandy, chacha, and craft spirit producers with international importers and distributors.">
+          ჩარგალი ლეგასის კომერციული მიმართულება: ქართული ღვინის, ბრენდის, ჭაჭისა და სხვა სპირტიანი სასმელების მწარმოებლებს საერთაშორისო იმპორტიორებთან და დისტრიბუტორებთან აკავშირებს.
+        </p>
       </div>
 
       <div class="grid">
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-amber">B2B Platform</span></div>
+            <span class="tag tag-amber">B2B Platform</span>
             <h3 data-ka="Chargali Select — მთავარი პლატფორმა" data-en="Chargali Select — Main Platform">Chargali Select — მთავარი პლატფორმა</h3>
             <p data-ka="საერთაშორისო პარტნიორებისა და იმპორტიორებისთვის განკუთვნილი კატალოგი." data-en="Export showcase tailored for international buyers and distributors.">საერთაშორისო პარტნიორებისა და იმპორტიორებისთვის განკუთვნილი კატალოგი.</p>
           </div>
@@ -522,7 +581,7 @@
 
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-amber">Blog Edition</span></div>
+            <span class="tag tag-amber">Blog Edition</span>
             <h3 data-ka="Chargali Select — ბლოგის ვერსია" data-en="Chargali Select — Blogger Page">Chargali Select — ბლოგის ვერსია</h3>
             <p data-ka="B2B ინიციატივის პრეზენტაცია ჩარგალის ოფიციალურ ბლოგზე." data-en="B2B trade presentation hosted on the Chargali Legacy blog.">B2B ინიციატივის პრეზენტაცია ჩარგალის ოფიციალურ ბლოგზე.</p>
           </div>
@@ -536,21 +595,19 @@
     <!-- 3. TRAVEL & TWO ROOTS -->
     <section id="travel">
       <div class="section-header">
-        <div>
-          <span class="section-num" style="color: var(--accent-sky);" data-ka="03 · მოგზაურობა, ავიაცია და სტუმარმასპინძლობა" data-en="03 · Travel, Aviation & Hospitality">03 · მოგზაურობა, ავიაცია და სტუმარმასპინძლობა</span>
-          <h2 data-ka="თრეველი — Two Roots Travel Georgia & Two Roots" data-en="Travel — Two Roots Travel Georgia & Two Roots">თრეველი — Two Roots Travel Georgia & Two Roots</h2>
-          <p class="section-desc"
-             data-ka="ინდივიდუალური ტურები საქართველოში, აღმოსავლეთ აფრიკასა და ახლო აღმოსავლეთში, კერძო ავიაცია, VIP ტრანსფერები და ორი ფესვის ლოკაციები მცხეთასა და ნატახტარში."
-             data-en="Bespoke travel across Georgia, East Africa, and the Middle East, private aviation, VIP transfers, and Two Roots hospitality spaces in Mtskheta and Natakhtari.">
-            ინდივიდუალური ტურები საქართველოში, აღმოსავლეთ აფრიკასა და ახლო აღმოსავლეთში, კერძო ავიაცია, VIP ტრანსფერები და ორი ფესვის ლოკაციები მცხეთასა და ნატახტარში.
-          </p>
-        </div>
+        <span class="section-num" style="color: var(--accent-sky);" data-ka="03 · მოგზაურობა, ავიაცია და სტუმარმასპინძლობა" data-en="03 · Travel, Aviation & Hospitality">03 · მოგზაურობა, ავიაცია და სტუმარმასპინძლობა</span>
+        <h2 data-ka="თრეველი — Two Roots Travel Georgia & Two Roots" data-en="Travel — Two Roots Travel Georgia & Two Roots">თრეველი — Two Roots Travel Georgia & Two Roots</h2>
+        <p class="section-desc"
+           data-ka="ინდივიდუალური ტურები საქართველოში, აღმოსავლეთ აფრიკასა და ახლო აღმოსავლეთში, კერძო ავიაცია, VIP ტრანსფერები და ორი ფესვის ლოკაციები მცხეთასა და ნატახტარში."
+           data-en="Bespoke travel across Georgia, East Africa, and the Middle East, private aviation, VIP transfers, and Two Roots hospitality spaces in Mtskheta and Natakhtari.">
+          ინდივიდუალური ტურები საქართველოში, აღმოსავლეთ აფრიკასა და ახლო აღმოსავლეთში, კერძო ავიაცია, VIP ტრანსფერები და ორი ფესვის ლოკაციები მცხეთასა და ნატახტარში.
+        </p>
       </div>
 
       <div class="grid">
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-sky">Travel Hub</span></div>
+            <span class="tag tag-sky">Travel Hub</span>
             <h3 data-ka="Two Roots Travel Georgia — მთავარი" data-en="Two Roots Travel Georgia — Main">Two Roots Travel Georgia — მთავარი</h3>
             <p data-ka="საქართველოსა და საერთაშორისო მარშრუტების მიმოხილვა." data-en="Overview of Georgian and international bespoke routes.">საქართველოსა და საერთაშორისო მარშრუტების მიმოხილვა.</p>
           </div>
@@ -562,7 +619,7 @@
 
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-sky">Private Aviation</span></div>
+            <span class="tag tag-sky">Private Aviation</span>
             <h3 data-ka="Private Aviation & Exclusive Travel" data-en="Private Aviation & Exclusive Travel">Private Aviation & Exclusive Travel</h3>
             <p data-ka="კერძო ავიაციისა და ექსკლუზიური მოგზაურობის მიმართულება." data-en="Dedicated portal for private aviation and bespoke executive travel.">კერძო ავიაციისა და ექსკლუზიური მოგზაურობის მიმართულება.</p>
           </div>
@@ -573,7 +630,7 @@
 
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-sky">Fleet & Transfers</span></div>
+            <span class="tag tag-sky">Fleet & Transfers</span>
             <h3 data-ka="Rent a Car & VIP Transfers" data-en="Rent a Car & VIP Transfers">Rent a Car & VIP Transfers</h3>
             <p data-ka="ავტოგაქირავება, აეროპორტში მიწოდება და VIP ტრანსფერები." data-en="Car rental, airport delivery, and executive chauffeur transfers.">ავტოგაქირავება, აეროპორტში მიწოდება და VIP ტრანსფერები.</p>
           </div>
@@ -584,7 +641,7 @@
 
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-sky">East Africa Partner</span></div>
+            <span class="tag tag-sky">East Africa Partner</span>
             <h3 data-ka="Great Times Tours & Travel" data-en="Great Times Tours & Travel">Great Times Tours & Travel</h3>
             <p data-ka="ტურისტული პარტნიორი აღმოსავლეთ აფრიკაში (კენია / საფარი)." data-en="Strategic tourism partner in East Africa (Kenya & regional safaris).">ტურისტული პარტნიორი აღმოსავლეთ აფრიკაში (კენია / საფარი).</p>
           </div>
@@ -598,7 +655,7 @@
       <div class="grid">
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-sky">Mtskheta Café</span></div>
+            <span class="tag tag-sky">Mtskheta Café</span>
             <h3 data-ka="ორი ფესვი — მცხეთის კაფე" data-en="Two Roots — Mtskheta Café">ორი ფესვი — მცხეთის კაფე</h3>
             <p data-ka="საოჯახო კაფე, ქართული საცხობი და ავთენტური კენიური ყავა." data-en="Family café, Georgian bakery, and specialty Kenyan coffee.">საოჯახო კაფე, ქართული საცხობი და ავთენტური კენიური ყავა.</p>
           </div>
@@ -610,7 +667,7 @@
 
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-sky">Natakhtari Project</span></div>
+            <span class="tag tag-sky">Natakhtari Project</span>
             <h3 data-ka="ორი ფესვი — ნატახტარი" data-en="Two Roots — Natakhtari">ორი ფესვი — ნატახტარი</h3>
             <p data-ka="რეკონსტრუქციის პროცესში მყოფი კომერციული და სტუმარმასპინძლობის პროექტი." data-en="Commercial and hospitality development project currently under reconstruction.">რეკონსტრუქციის პროცესში მყოფი კომერციული და სტუმარმასპინძლობის პროექტი.</p>
           </div>
@@ -625,21 +682,19 @@
     <!-- 4. AFRICA PROJECTS -->
     <section id="africa">
       <div class="section-header">
-        <div>
-          <span class="section-num" style="color: var(--accent-emerald);" data-ka="04 · აგრო-ექსპორტი და ბაზრების კვლევა" data-en="04 · Agro-Export & Market Intelligence">04 · აგრო-ექსპორტი და ბაზრების კვლევა</span>
-          <h2 data-ka="აფრიკის პროექტები — კენია და აღმოსავლეთ აფრიკა" data-en="Africa Projects — Kenya & East Africa">აფრიკის პროექტები — კენია და აღმოსავლეთ აფრიკა</h2>
-          <p class="section-desc"
-             data-ka="კენიური სპეშალთი ყავისა და აგრო-პროდუქციის საერთაშორისო მიწოდება, ასევე აფრიკის ბაზრების, ვაჭრობისა და ლოგისტიკის ანალიტიკური პლატფორმა."
-             data-en="International supply of Kenyan specialty coffee and fresh agro-exports, alongside an independent market intelligence platform covering East African trade and logistics.">
-            კენიური სპეშალთი ყავისა და აგრო-პროდუქციის საერთაშორისო მიწოდება, ასევე აფრიკის ბაზრების, ვაჭრობისა და ლოგისტიკის ანალიტიკური პლატფორმა.
-          </p>
-        </div>
+        <span class="section-num" style="color: var(--accent-emerald);" data-ka="04 · აგრო-ექსპორტი და ბაზრების კვლევა" data-en="04 · Agro-Export & Market Intelligence">04 · აგრო-ექსპორტი და ბაზრების კვლევა</span>
+        <h2 data-ka="აფრიკის პროექტები — კენია და აღმოსავლეთ აფრიკა" data-en="Africa Projects — Kenya & East Africa">აფრიკის პროექტები — კენია და აღმოსავლეთ აფრიკა</h2>
+        <p class="section-desc"
+           data-ka="კენიური სპეშალთი ყავისა და აგრო-პროდუქციის საერთაშორისო მიწოდება, ასევე აფრიკის ბაზრების, ვაჭრობისა და ლოგისტიკის ანალიტიკური პლატფორმა."
+           data-en="International supply of Kenyan specialty coffee and fresh agro-exports, alongside an independent market intelligence platform covering East African trade and logistics.">
+          კენიური სპეშალთი ყავისა და აგრო-პროდუქციის საერთაშორისო მიწოდება, ასევე აფრიკის ბაზრების, ვაჭრობისა და ლოგისტიკის ანალიტიკური პლატფორმა.
+        </p>
       </div>
 
       <div class="grid">
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-emerald">Specialty Coffee</span></div>
+            <span class="tag tag-emerald">Specialty Coffee</span>
             <h3>Nandi Crest Coffee</h3>
             <p data-ka="ნანდის მაღალმთიანი რეგიონის კენიური არაბიკა და საერთაშორისო ექსპორტი (EN / AR / RU)." data-en="High-altitude Kenyan Arabica from Nandi Hills for global export (EN / AR / RU).">ნანდის მაღალმთიანი რეგიონის კენიური არაბიკა და საერთაშორისო ექსპორტი (EN / AR / RU).</p>
           </div>
@@ -652,7 +707,7 @@
 
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-emerald">Fresh Agro-Export</span></div>
+            <span class="tag tag-emerald">Fresh Agro-Export</span>
             <h3>Kenya RiftBloom Exports</h3>
             <p data-ka="კენიური ავოკადოს, ვარდებისა და ახალი მწვანილის საექსპორტო მიმართულება." data-en="Export of Kenyan avocados, roses, and fresh herbs to international markets.">კენიური ავოკადოს, ვარდებისა და ახალი მწვანილის საექსპორტო მიმართულება.</p>
           </div>
@@ -665,7 +720,7 @@
 
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-emerald">Market Intelligence</span></div>
+            <span class="tag tag-emerald">Market Intelligence</span>
             <h3>Africa Forward Insights</h3>
             <p data-ka="ანალიტიკური პლატფორმა აფრიკის ბაზრებზე, ვაჭრობაზე, ლოგისტიკასა და ინვესტიციებზე." data-en="Independent analytical platform on African markets, trade, logistics, and investments.">ანალიტიკური პლატფორმა აფრიკის ბაზრებზე, ვაჭრობაზე, ლოგისტიკასა და ინვესტიციებზე.</p>
           </div>
@@ -680,21 +735,19 @@
     <!-- 5. CULTURAL PROJECTS -->
     <section id="culture">
       <div class="section-header">
-        <div>
-          <span class="section-num" style="color: var(--accent-purple);" data-ka="05 · ვაჟა-ფშაველას მემკვიდრეობა მსოფლიო ენებზე" data-en="05 · Vazha-Pshavela Literary Adaptations">05 · ვაჟა-ფშაველას მემკვიდრეობა მსოფლიო ენებზე</span>
-          <h2 data-ka="კულტურული პროექტები — ლიტერატურული გამოცემები" data-en="Cultural Projects — Literary Editions">კულტურული პროექტები — ლიტერატურული გამოცემები</h2>
-          <p class="section-desc"
-             data-ka="ვაჟა-ფშაველას ნაწარმოებების მულტილინგვური ციფრული ადაპტაციები ქართულ, ინგლისურ და არაბულ ენებზე."
-             data-en="Multilingual digital adaptations of Vazha-Pshavela's literary masterpieces in Georgian, English, and Arabic.">
-            ვაჟა-ფშაველას ნაწარმოებების მულტილინგვური ციფრული ადაპტაციები ქართულ, ინგლისურ და არაბულ ენებზე.
-          </p>
-        </div>
+        <span class="section-num" style="color: var(--accent-purple);" data-ka="05 · ვაჟა-ფშაველას მემკვიდრეობა მსოფლიო ენებზე" data-en="05 · Vazha-Pshavela Literary Adaptations">05 · ვაჟა-ფშაველას მემკვიდრეობა მსოფლიო ენებზე</span>
+        <h2 data-ka="კულტურული პროექტები — ლიტერატურული გამოცემები" data-en="Cultural Projects — Literary Editions">კულტურული პროექტები — ლიტერატურული გამოცემები</h2>
+        <p class="section-desc"
+           data-ka="ვაჟა-ფშაველას ნაწარმოებების მულტილინგვური ციფრული ადაპტაციები ქართულ, ინგლისურ და არაბულ ენებზე."
+           data-en="Multilingual digital adaptations of Vazha-Pshavela's literary masterpieces in Georgian, English, and Arabic.">
+          ვაჟა-ფშაველას ნაწარმოებების მულტილინგვური ციფრული ადაპტაციები ქართულ, ინგლისურ და არაბულ ენებზე.
+        </p>
       </div>
 
       <div class="grid">
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-purple">KA · EN · AR</span></div>
+            <span class="tag tag-purple">KA · EN · AR</span>
             <h3 data-ka="„სტუმარ-მასპინძელი“ — Host and Guest" data-en="Host and Guest — „სტუმარ-მასპინძელი“">„სტუმარ-მასპინძელი“ — Host and Guest</h3>
             <p data-ka="ქართული გამოცემა, ინგლისური ვებსაიტი/ბლოგი და არაბული ადაპტაცია (الضيف والمضيف)." data-en="Georgian edition, English web & blog editions, and Arabic adaptation (الضيف والمضيف).">ქართული გამოცემა, ინგლისური ვებსაიტი/ბლოგი და არაბული ადაპტაცია (الضيف والمضيف).</p>
           </div>
@@ -708,7 +761,7 @@
 
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-purple">KA · EN · AR</span></div>
+            <span class="tag tag-purple">KA · EN · AR</span>
             <h3 data-ka="„შვლის ნუკრის ნაამბობი“ — The Fawn’s Tale" data-en="The Fawn’s Tale — „შვლის ნუკრის ნაამბობი“">„შვლის ნუკრის ნაამბობი“ — The Fawn’s Tale</h3>
             <p data-ka="ინგლისური ციფრული გამოცემა, ბლოგი და არაბული ვერსია (Uyun Al-Ghazal)." data-en="English digital edition, dedicated blog, and Arabic adaptation (Uyun Al-Ghazal).">ინგლისური ციფრული გამოცემა, ბლოგი და არაბული ვერსია (Uyun Al-Ghazal).</p>
           </div>
@@ -721,7 +774,7 @@
 
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-purple">Georgian Edition</span></div>
+            <span class="tag tag-purple">Georgian Edition</span>
             <h3 data-ka="„ხმელი წიფელი“" data-en="The Withered Beech — „ხმელი წიფელი“">„ხმელი წიფელი“</h3>
             <p data-ka="ვაჟა-ფშაველას ნაწარმოების ქართული ციფრული ნარატიული ადაპტაცია." data-en="Georgian digital narrative adaptation of Vazha-Pshavela's classic work.">ვაჟა-ფშაველას ნაწარმოების ქართული ციფრული ნარატიული ადაპტაცია.</p>
           </div>
@@ -735,16 +788,14 @@
     <!-- 6. PERSONAL PROFILES & ARCHIVE LINKS -->
     <section id="profiles">
       <div class="section-header">
-        <div>
-          <span class="section-num" style="color: var(--text-secondary);" data-ka="06 · დამფუძნებელი და სოციალური ბმულები" data-en="06 · Founder & Social Links">06 · დამფუძნებელი და სოციალური ბმულები</span>
-          <h2 data-ka="პირადი პროფილები და გაზიარებული არხები" data-en="Personal Profiles & Shared Channels">პირადი პროფილები და გაზიარებული არხები</h2>
-        </div>
+        <span class="section-num" style="color: var(--text-secondary);" data-ka="06 · დამფუძნებელი და სოციალური ბმულები" data-en="06 · Founder & Social Links">06 · დამფუძნებელი და სოციალური ბმულები</span>
+        <h2 data-ka="პირადი პროფილები და გაზიარებული არხები" data-en="Personal Profiles & Shared Channels">პირადი პროფილები და გაზიარებული არხები</h2>
       </div>
 
       <div class="grid">
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-gold">Founder</span></div>
+            <span class="tag tag-gold">Founder</span>
             <h3 data-ka="ვახტანგ იმერლიშვილი" data-en="Vakhtang Imerlishvili">ვახტანგ იმერლიშვილი</h3>
             <p data-ka="პირადი პროფესიული პროფილები და საკონტაქტო ქსელი." data-en="Personal executive profiles and direct social presence.">პირადი პროფესიული პროფილები და საკონტაქტო ქსელი.</p>
           </div>
@@ -755,7 +806,7 @@
 
         <div class="card">
           <div>
-            <div class="card-top"><span class="tag tag-sky">Facebook Shares</span></div>
+            <span class="tag tag-sky">Facebook Shares</span>
             <h3 data-ka="Facebook-ის გაზიარებული ბმულები" data-en="Facebook Shared Links">Facebook-ის გაზიარებული ბმულები</h3>
             <p data-ka="ეკოსისტემასთან დაკავშირებული Facebook პოსტები და გვერდები." data-en="Ecosystem-related Facebook shares and community pages.">ეკოსისტემასთან დაკავშირებული Facebook პოსტები და გვერდები.</p>
           </div>
