@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="ka">
+<html lang="ka" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Private Ecosystem Hub | Vakhtang Imerlishvili</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Georgian:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-main: #090b10;
@@ -38,7 +38,7 @@
     }
 
     body {
-      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', 'Noto Sans Arabic', sans-serif;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
       background-color: var(--bg-main);
       background-image:
         radial-gradient(circle at 15% 10%, rgba(212, 175, 55, 0.08), transparent 35%),
@@ -47,13 +47,6 @@
       color: var(--text-primary);
       line-height: 1.6;
       min-height: 100vh;
-    }
-
-    html[dir="rtl"] .nav-links,
-    html[dir="rtl"] .link-group,
-    html[dir="rtl"] .filter-bar,
-    html[dir="rtl"] .footer-inner {
-      direction: rtl;
     }
 
     .container {
@@ -67,9 +60,7 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      background: rgba(9, 11, 16, 0.9);
+      background: rgba(9, 11, 16, 0.96);
       border-bottom: 1px solid var(--border-subtle);
     }
 
@@ -150,7 +141,7 @@
       border: none;
       background: transparent;
       color: var(--text-secondary);
-      padding: 6px 11px;
+      padding: 6px 12px;
       border-radius: 999px;
       font-size: 0.78rem;
       font-weight: 600;
@@ -715,7 +706,7 @@
 </head>
 <body>
 
-  <!-- 1. Header, Emblem & Language Selector -->
+  <!-- 1. Header, Emblem & Language Selector (KA / EN) -->
   <header>
     <div class="container nav-inner">
       <a href="#top" class="brand">
@@ -729,28 +720,24 @@
         <div class="brand-text">
           <strong>Private Ecosystem Hub</strong>
           <span data-ka="პროექტებისა და არხების ციფრული კატალოგი"
-                data-en="Digital Directory of Projects & Channels"
-                data-ar="الدليل الرقمي للمشاريع والقنوات"
-                data-ru="Цифровой каталог проектов и каналов">პროექტებისა და არხების ციფრული კატალოგი</span>
+                data-en="Digital Directory of Projects & Channels">პროექტებისა და არხების ციფრული კატალოგი</span>
         </div>
       </a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#intelligence" data-ka="ინტელექტი" data-en="Intelligence" data-ar="الاستخبارات" data-ru="Аналитика">ინტელექტი</a>
-        <a href="#chargali" data-ka="1. ჩარგალი" data-en="1. Chargali" data-ar="1. تشارغالي" data-ru="1. Чаргали">1. ჩარგალი</a>
-        <a href="#chargali-select" data-ka="2. ჩარგალი სელექტი" data-en="2. Chargali Select" data-ar="2. تشارغالي سيليكت" data-ru="2. Чаргали Селект">2. ჩარგალი სელექტი</a>
-        <a href="#travel" data-ka="3. თრეველი" data-en="3. Travel" data-ar="3. السفر" data-ru="3. Путешествия">3. თრეველი</a>
-        <a href="#africa" data-ka="4. აფრიკის პროექტები" data-en="4. Africa Projects" data-ar="4. مشاريع أفريقيا" data-ru="4. Проекты Африки">4. აფრიკის პროექტები</a>
-        <a href="#culture" data-ka="5. კულტურა" data-en="5. Culture" data-ar="5. الثقافة" data-ru="5. Культура">5. კულტურა</a>
-        <a href="#profiles" data-ka="6. პროფილები" data-en="6. Profiles" data-ar="6. الملفات" data-ru="6. Профили">6. პროფილები</a>
-        <a href="#contact-partnerships" data-ka="კონტაქტი" data-en="Contact" data-ar="تواصل" data-ru="Контакты">კონტაქტი</a>
+        <a href="#intelligence" data-ka="ინტელექტი" data-en="Intelligence">ინტელექტი</a>
+        <a href="#chargali" data-ka="1. ჩარგალი" data-en="1. Chargali">1. ჩარგალი</a>
+        <a href="#chargali-select" data-ka="2. ჩარგალი სელექტი" data-en="2. Chargali Select">2. ჩარგალი სელექტი</a>
+        <a href="#travel" data-ka="3. თრეველი" data-en="3. Travel">3. თრეველი</a>
+        <a href="#africa" data-ka="4. აფრიკის პროექტები" data-en="4. Africa Projects">4. აფრიკის პროექტები</a>
+        <a href="#culture" data-ka="5. კულტურა" data-en="5. Culture">5. კულტურა</a>
+        <a href="#profiles" data-ka="6. პროფილები" data-en="6. Profiles">6. პროფილები</a>
+        <a href="#contact-partnerships" data-ka="კონტაქტი" data-en="Contact">კონტაქტი</a>
       </nav>
 
       <div class="lang-switch" role="group" aria-label="Language Switcher">
         <button type="button" class="lang-btn active" id="btn-ka" onclick="setLang('ka')">KA</button>
         <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
-        <button type="button" class="lang-btn" id="btn-ar" onclick="setLang('ar')">AR</button>
-        <button type="button" class="lang-btn" id="btn-ru" onclick="setLang('ru')">RU</button>
       </div>
     </div>
   </header>
@@ -762,28 +749,20 @@
         <div>
           <div class="hero-badge"
                data-ka="კერძო ეკოსისტემა · საქართველო & აღმოსავლეთ აფრიკა"
-               data-en="Private Ecosystem · Georgia & East Africa"
-               data-ar="نظام بيئي خاص · جورجيا وشرق أفريقيا"
-               data-ru="Частная экосистема · Грузия и Восточная Африка">
+               data-en="Private Ecosystem · Georgia & East Africa">
             კერძო ეკოსისტემა · საქართველო & აღმოსავლეთ აფრიკა
           </div>
           <h1 data-ka="Private Ecosystem Hub"
-              data-en="Private Ecosystem Hub"
-              data-ar="Private Ecosystem Hub"
-              data-ru="Private Ecosystem Hub">Private Ecosystem Hub</h1>
+              data-en="Private Ecosystem Hub">Private Ecosystem Hub</h1>
           <p data-ka="ყველა პროექტი, ვებსაიტი, საექსპორტო პლატფორმა, კულტურული გამოცემა და სოციალური არხი ერთ სტრუქტურირებულ სივრცეში."
-             data-en="All projects, websites, export platforms, literary editions, and social channels unified in one structured digital hub."
-             data-ar="جميع المشاريع والمواقع ومنصات التصدير والإصدارات الثقافية والقنوات الاجتماعية موحدة في منصة رقمية منظمة."
-             data-ru="Все проекты, сайты, экспортные платформы, культурные издания и социальные каналы в едином структурированном пространстве.">
+             data-en="All projects, websites, export platforms, literary editions, and social channels unified in one structured digital hub.">
             ყველა პროექტი, ვებსაიტი, საექსპორტო პლატფორმა, კულტურული გამოცემა და სოციალური არხი ერთ სტრუქტურირებულ სივრცეში.
           </p>
           <div class="search-bar">
             <input type="text" id="searchInput" onkeyup="filterCards()"
                    placeholder="ძიება პროექტის, მიმართულების ან ენის მიხედვით..."
                    data-placeholder-ka="ძიება პროექტის, მიმართულების ან ენის მიხედვით..."
-                   data-placeholder-en="Search by project, sector, or language..."
-                   data-placeholder-ar="ابحث حسب المشروع أو القطاع أو اللغة..."
-                   data-placeholder-ru="Поиск по проекту, направлению или языку..." />
+                   data-placeholder-en="Search by project, sector, or language..." />
           </div>
         </div>
 
@@ -802,18 +781,11 @@
       <div class="section-header">
         <span class="section-num" style="color: var(--accent-sky);"
               data-ka="საერთაშორისო მიმოხილვა · ეკონომიკა და ტურიზმი"
-              data-en="International Briefing · Economy & Tourism"
-              data-ar="النشرة الدولية · الاقتصاد والسياحة"
-              data-ru="Международный обзор · Экономика и туризм">საერთაშორისო მიმოხილვა · ეკონომიკა და ტურიზმი</span>
-        <h2 data-ka="GLOBAL ECONOMIC & TOURISM INTELLIGENCE"
-            data-en="GLOBAL ECONOMIC & TOURISM INTELLIGENCE"
-            data-ar="GLOBAL ECONOMIC & TOURISM INTELLIGENCE"
-            data-ru="GLOBAL ECONOMIC & TOURISM INTELLIGENCE">GLOBAL ECONOMIC & TOURISM INTELLIGENCE</h2>
+              data-en="International Briefing · Economy & Tourism">საერთაშორისო მიმოხილვა · ეკონომიკა და ტურიზმი</span>
+        <h2>GLOBAL ECONOMIC &amp; TOURISM INTELLIGENCE</h2>
         <p class="section-desc"
            data-ka="Live Economic, Business & Tourism Updates — ერთიანი საინფორმაციო ფანჯარა გლობალური ეკონომიკის, ვაჭრობის, ტურიზმის, აღმოსავლეთ აფრიკისა და საქართველოს მიმართულებით."
-           data-en="Live Economic, Business & Tourism Updates — a unified news window covering global economy, trade, tourism, East Africa, and Georgia."
-           data-ar="Live Economic, Business & Tourism Updates — نافذة إخبارية موحدة تغطي الاقتصاد العالمي والتجارة والسياحة وشرق أفريقيا وجورجيا."
-           data-ru="Live Economic, Business & Tourism Updates — единое новостное окно по мировой экономике, торговле, туризму, Восточной Африке и Грузии.">
+           data-en="Live Economic, Business & Tourism Updates — a unified news window covering global economy, trade, tourism, East Africa, and Georgia.">
           Live Economic, Business & Tourism Updates — ერთიანი საინფორმაციო ფანჯარა გლობალური ეკონომიკის, ვაჭრობის, ტურიზმის, აღმოსავლეთ აფრიკისა და საქართველოს მიმართულებით.
         </p>
       </div>
@@ -822,22 +794,20 @@
         <div class="intelligence-toolbar">
           <div class="filter-bar" role="group" aria-label="News Topic Filter">
             <button type="button" class="filter-btn active" data-filter="all" onclick="setNewsFilter('all', this)"
-                    data-ka="ყველა" data-en="All" data-ar="الكل" data-ru="Все">ყველა</button>
+                    data-ka="ყველა" data-en="All">ყველა</button>
             <button type="button" class="filter-btn" data-filter="economy" onclick="setNewsFilter('economy', this)"
-                    data-ka="Economy" data-en="Economy" data-ar="الاقتصاد" data-ru="Экономика">Economy</button>
+                    data-ka="Economy" data-en="Economy">Economy</button>
             <button type="button" class="filter-btn" data-filter="tourism" onclick="setNewsFilter('tourism', this)"
-                    data-ka="Tourism" data-en="Tourism" data-ar="السياحة" data-ru="Туризм">Tourism</button>
+                    data-ka="Tourism" data-en="Tourism">Tourism</button>
             <button type="button" class="filter-btn" data-filter="east-africa" onclick="setNewsFilter('east-africa', this)"
-                    data-ka="East Africa" data-en="East Africa" data-ar="شرق أفريقيا" data-ru="Восточная Африка">East Africa</button>
+                    data-ka="East Africa" data-en="East Africa">East Africa</button>
             <button type="button" class="filter-btn" data-filter="georgia" onclick="setNewsFilter('georgia', this)"
-                    data-ka="Georgia" data-en="Georgia" data-ar="جورجيا" data-ru="Грузия">Georgia</button>
+                    data-ka="Georgia" data-en="Georgia">Georgia</button>
           </div>
 
           <span class="news-meta-note" id="newsScheduleNote"
                 data-ka="განახლების ციკლი: ყოველ 6 საათში · წყაროები: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური უწყებები"
-                data-en="Update cycle: every 6 hours · Sources: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC & official authorities"
-                data-ar="دورة التحديث: كل 6 ساعات · المصادر: UN Tourism وWorld Bank وAfDB وUNCTAD وUN وITC والجهات الرسمية"
-                data-ru="Цикл обновления: каждые 6 часов · Источники: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC и ведомства">
+                data-en="Update cycle: every 6 hours · Sources: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC & official authorities">
             განახლების ციკლი: ყოველ 6 საათში · წყაროები: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური უწყებები
           </span>
         </div>
@@ -846,14 +816,12 @@
 
         <div class="news-status-banner">
           <span id="newsIntegrationStatus"
-                data-ka="სტატიკურ ჰოსტინგზე (GitHub Pages) ავტომატური 6-საათიანი შეგროვება, AI რეფერირება და ადმინისტრაციული დამტკიცება სერვერული Feed Endpoint-ის (feedUrl) მიერთებას მოითხოვს. მოგონილი სიახლეები არ იქმნება."
-                data-en="On static hosting (GitHub Pages), automated 6-hour ingestion, AI summaries/translations, and editorial approval require a server-side Feed Endpoint (feedUrl). No synthetic articles are generated."
-                data-ar="على الاستضافة الثابتة (GitHub Pages)، يتطلب الجمع التلقائي كل 6 ساعات والتلخيص والترجمة بالذكاء الاصطناعي والموافقة التحريرية ربط نقطة تغذية خادمية (feedUrl)."
-                data-ru="На статическом хостинге (GitHub Pages) автоматический сбор раз в 6 часов, AI-резюме/переводы и модерация требуют подключения серверного Feed Endpoint (feedUrl).">
-            სტატიკურ ჰოსტინგზე (GitHub Pages) ავტომატური 6-საათიანი შეგროვება, AI რეფერირება და ადმინისტრაციული დამტკიცება სერვერული Feed Endpoint-ის (feedUrl) მიერთებას მოითხოვს. მოგონილი სიახლეები არ იქმნება.
+                data-ka="სტატიკურ ჰოსტინგზე (GitHub Pages) ავტომატური 6-საათიანი შეგროვება, AI რეფერირება და ადმინისტრაციული დამტკიცება სერვერული Feed Endpoint-ის (newsFeedEndpoint) მიერთებას მოითხოვს. მოგონილი სიახლეები არ იქმნება."
+                data-en="On static hosting (GitHub Pages), automated 6-hour ingestion, AI summaries/translations, and editorial approval require a server-side Feed Endpoint (newsFeedEndpoint). No synthetic articles are generated.">
+            სტატიკურ ჰოსტინგზე (GitHub Pages) ავტომატური 6-საათიანი შეგროვება, AI რეფერირება და ადმინისტრაციული დამტკიცება სერვერული Feed Endpoint-ის (newsFeedEndpoint) მიერთებას მოითხოვს. მოგონილი სიახლეები არ იქმნება.
           </span>
           <button type="button" class="btn-link" id="archiveToggleBtn" onclick="toggleNewsArchive()"
-                  data-ka="არქივის ჩვენება" data-en="Show Archive" data-ar="عرض الأرشيف" data-ru="Показать архив">არქივის ჩვენება</button>
+                  data-ka="არქივის ჩვენება" data-en="Show Archive">არქივის ჩვენება</button>
         </div>
       </div>
     </section>
@@ -1139,12 +1107,12 @@
             />
             <span class="tag tag-emerald">Specialty Coffee</span>
             <h3>Nandi Crest Coffee</h3>
-            <p data-ka="ნანდის მაღალმთიანი რეგიონის კენიური არაბიკა და საერთაშორისო ექსპორტი (EN / AR / RU)." data-en="High-altitude Kenyan Arabica from Nandi Hills for global export (EN / AR / RU).">ნანდის მაღალმთიანი რეგიონის კენიური არაბიკა და საერთაშორისო ექსპორტი (EN / AR / RU).</p>
+            <p data-ka="ნანდის მაღალმთიანი რეგიონის კენიური არაბიკა და საერთაშორისო ექსპორტი." data-en="High-altitude Kenyan Arabica from Nandi Hills for global export.">ნანდის მაღალმთიანი რეგიონის კენიური არაბიკა და საერთაშორისო ექსპორტი.</p>
           </div>
           <div class="link-group">
             <a class="btn-link" href="https://nandicrestcoffee-dev.github.io/" target="_blank" rel="noopener">English ↗</a>
-            <a class="btn-link" href="https://nandicrestcoffee-dev.github.io/nandicrestcoffee-ar/" target="_blank" rel="noopener">العربية ↗</a>
-            <a class="btn-link" href="https://nandicrestcoffee-dev.github.io/Nandi-Crest-Coffee-RU/" target="_blank" rel="noopener">Русский ↗</a>
+            <a class="btn-link" href="https://nandicrestcoffee-dev.github.io/nandicrestcoffee-ar/" target="_blank" rel="noopener">Arabic Edition ↗</a>
+            <a class="btn-link" href="https://nandicrestcoffee-dev.github.io/Nandi-Crest-Coffee-RU/" target="_blank" rel="noopener">Russian Edition ↗</a>
           </div>
         </div>
 
@@ -1162,7 +1130,7 @@
           </div>
           <div class="link-group">
             <a class="btn-link" href="https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/" target="_blank" rel="noopener">English ↗</a>
-            <a class="btn-link" href="https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-RU/" target="_blank" rel="noopener">Русский ↗</a>
+            <a class="btn-link" href="https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-RU/" target="_blank" rel="noopener">Russian Edition ↗</a>
             <a class="btn-link" href="https://kenyariftbloomexports.blogspot.com/?m=1" target="_blank" rel="noopener" data-ka="ბლოგი ↗" data-en="Blog ↗">ბლოგი ↗</a>
           </div>
         </div>
@@ -1196,12 +1164,12 @@
     <!-- 5. CULTURAL PROJECTS -->
     <section id="culture">
       <div class="section-header">
-        <span class="section-num" style="color: var(--accent-purple);" data-ka="05 · ვაჟა-ფშაველას მემკვიდრეობა მსოფლიო ენებზე" data-en="05 · Vazha-Pshavela Literary Adaptations">05 · ვაჟა-ფშაველას მემკვიდრეობა მსოფლიო ენებზე</span>
+        <span class="section-num" style="color: var(--accent-purple);" data-ka="05 · ვაჟა-ფშაველას მემკვიდრეობა საერთაშორისო გამოცემებში" data-en="05 · Vazha-Pshavela Literary Adaptations">05 · ვაჟა-ფშაველას მემკვიდრეობა საერთაშორისო გამოცემებში</span>
         <h2 data-ka="კულტურული პროექტები — ლიტერატურული გამოცემები" data-en="Cultural Projects — Literary Editions">კულტურული პროექტები — ლიტერატურული გამოცემები</h2>
         <p class="section-desc"
-           data-ka="ვაჟა-ფშაველას ნაწარმოებების მულტილინგვური ციფრული ადაპტაციები ქართულ, ინგლისურ და არაბულ ენებზე."
-           data-en="Multilingual digital adaptations of Vazha-Pshavela's literary masterpieces in Georgian, English, and Arabic.">
-          ვაჟა-ფშაველას ნაწარმოებების მულტილინგვური ციფრული ადაპტაციები ქართულ, ინგლისურ და არაბულ ენებზე.
+           data-ka="ვაჟა-ფშაველას ნაწარმოებების ციფრული ადაპტაციები ქართულ, ინგლისურ და საერთაშორისო გამოცემებში."
+           data-en="Digital adaptations of Vazha-Pshavela's literary works across Georgian, English, and international editions.">
+          ვაჟა-ფშაველას ნაწარმოებების ციფრული ადაპტაციები ქართულ, ინგლისურ და საერთაშორისო გამოცემებში.
         </p>
       </div>
 
@@ -1217,28 +1185,28 @@
       <div class="grid">
         <div class="card">
           <div>
-            <span class="tag tag-purple">KA · EN · AR</span>
+            <span class="tag tag-purple">KA · EN · International</span>
             <h3 data-ka="„სტუმარ-მასპინძელი“ — Host and Guest" data-en="Host and Guest — „სტუმარ-მასპინძელი“">„სტუმარ-მასპინძელი“ — Host and Guest</h3>
-            <p data-ka="ქართული გამოცემა, ინგლისური ვებსაიტი/ბლოგი და არაბული ადაპტაცია (الضيف والمضيف)." data-en="Georgian edition, English web & blog editions, and Arabic adaptation (الضيف والمضيف).">ქართული გამოცემა, ინგლისური ვებსაიტი/ბლოგი და არაბული ადაპტაცია (الضيف والمضيف).</p>
+            <p data-ka="ინგლისური ვებსაიტი, ბლოგ-გამოცემები და საერთაშორისო ადაპტაცია." data-en="English website, blog editions, and international adaptation.">ინგლისური ვებსაიტი, ბლოგ-გამოცემები და საერთაშორისო ადაპტაცია.</p>
           </div>
           <div class="link-group">
             <a class="btn-link" href="https://mediterraneanco-sketch.github.io/hg/" target="_blank" rel="noopener">EN / Web ↗</a>
             <a class="btn-link" href="https://hostandguest21.blogspot.com/?m=1" target="_blank" rel="noopener">EN Blog 1 ↗</a>
             <a class="btn-link" href="https://stumar-maspinzeli21.blogspot.com/?m=1" target="_blank" rel="noopener">EN Blog 2 ↗</a>
-            <a class="btn-link" href="https://hostandguestarabic.blogspot.com/?m=1" target="_blank" rel="noopener">العربية ↗</a>
+            <a class="btn-link" href="https://hostandguestarabic.blogspot.com/?m=1" target="_blank" rel="noopener">International Edition ↗</a>
           </div>
         </div>
 
         <div class="card">
           <div>
-            <span class="tag tag-purple">KA · EN · AR</span>
+            <span class="tag tag-purple">KA · EN · International</span>
             <h3 data-ka="„შვლის ნუკრის ნაამბობი“ — The Fawn’s Tale" data-en="The Fawn’s Tale — „შვლის ნუკრის ნაამბობი“">„შვლის ნუკრის ნაამბობი“ — The Fawn’s Tale</h3>
-            <p data-ka="ინგლისური ციფრული გამოცემა, ბლოგი და არაბული ვერსია (Uyun Al-Ghazal)." data-en="English digital edition, dedicated blog, and Arabic adaptation (Uyun Al-Ghazal).">ინგლისური ციფრული გამოცემა, ბლოგი და არაბული ვერსია (Uyun Al-Ghazal).</p>
+            <p data-ka="ინგლისური ციფრული გამოცემა, ბლოგი და საერთაშორისო ადაპტაცია (Uyun Al-Ghazal)." data-en="English digital edition, dedicated blog, and international adaptation (Uyun Al-Ghazal).">ინგლისური ციფრული გამოცემა, ბლოგი და საერთაშორისო ადაპტაცია (Uyun Al-Ghazal).</p>
           </div>
           <div class="link-group">
             <a class="btn-link" href="https://mediterraneanco-sketch.github.io/fawns-tale/" target="_blank" rel="noopener">EN Web ↗</a>
             <a class="btn-link" href="https://the-fawns-tale.blogspot.com/?m=1" target="_blank" rel="noopener">EN Blog ↗</a>
-            <a class="btn-link" href="https://uyun-alghazal.blogspot.com/?m=1" target="_blank" rel="noopener">العربية (Uyun Al-Ghazal) ↗</a>
+            <a class="btn-link" href="https://uyun-alghazal.blogspot.com/?m=1" target="_blank" rel="noopener">Uyun Al-Ghazal Edition ↗</a>
           </div>
         </div>
 
@@ -1306,20 +1274,16 @@
       </div>
     </section>
 
-    <!-- 6. CONTACT & INTERNATIONAL PARTNERSHIPS -->
+    <!-- 7. CONTACT & INTERNATIONAL PARTNERSHIPS -->
     <section id="contact-partnerships">
       <div class="section-header">
         <span class="section-num" style="color: var(--accent-emerald);"
               data-ka="პირდაპირი კომუნიკაცია · პარტნიორობა და ვაჭრობა"
-              data-en="Direct Inquiry · Partnerships & Trade"
-              data-ar="تواصل مباشر · الشراكات والتجارة"
-              data-ru="Прямой запрос · Партнёрство и торговля">პირდაპირი კომუნიკაცია · პარტნიორობა და ვაჭრობა</span>
+              data-en="Direct Inquiry · Partnerships & Trade">პირდაპირი კომუნიკაცია · პარტნიორობა და ვაჭრობა</span>
         <h2>CONTACT &amp; INTERNATIONAL PARTNERSHIPS</h2>
         <p class="section-desc"
            data-ka="დაგვიკავშირდით საერთაშორისო თანამშრომლობის, ექსპორტის, ტურიზმის, ინვესტიციების ან კულტურული პროექტების საკითხებზე."
-           data-en="Reach out regarding international partnerships, exports, tourism, investments, or cultural initiatives."
-           data-ar="تواصل معنا بخصوص الشراكات الدولية والتصدير والسياحة والاستثمارات أو المشاريع الثقافية."
-           data-ru="Свяжитесь с нами по вопросам международного партнёрства, экспорта, туризма, инвестиций или культурных проектов.">
+           data-en="Reach out regarding international partnerships, exports, tourism, investments, or cultural initiatives.">
           დაგვიკავშირდით საერთაშორისო თანამშრომლობის, ექსპორტის, ტურიზმის, ინვესტიციების ან კულტურული პროექტების საკითხებზე.
         </p>
       </div>
@@ -1335,38 +1299,38 @@
           <div class="form-grid">
             <div class="form-field">
               <label for="fullName"
-                     data-ka="Full Name *" data-en="Full Name *" data-ar="الاسم الكامل *" data-ru="Полное имя *">Full Name *</label>
+                     data-ka="Full Name *" data-en="Full Name *">Full Name *</label>
               <input type="text" id="fullName" name="fullName" required
                      placeholder="Vakhtang Imerlishvili" />
             </div>
 
             <div class="form-field">
               <label for="emailAddress"
-                     data-ka="Email Address *" data-en="Email Address *" data-ar="البريد الإلكتروني *" data-ru="Электронная почта *">Email Address *</label>
+                     data-ka="Email Address *" data-en="Email Address *">Email Address *</label>
               <input type="email" id="emailAddress" name="emailAddress" required
                      placeholder="name@organization.com" />
             </div>
 
             <div class="form-field">
               <label for="country"
-                     data-ka="Country *" data-en="Country *" data-ar="الدولة *" data-ru="Страна *">Country *</label>
+                     data-ka="Country *" data-en="Country *">Country *</label>
               <input type="text" id="country" name="country" required
                      placeholder="Georgia / Kenya / UAE / United Kingdom..." />
             </div>
 
             <div class="form-field">
               <label for="organization"
-                     data-ka="Organization / Company" data-en="Organization / Company" data-ar="المؤسسة / الشركة" data-ru="Организация / Компания">Organization / Company</label>
+                     data-ka="Organization / Company" data-en="Organization / Company">Organization / Company</label>
               <input type="text" id="organization" name="organization"
                      placeholder="Company or Institution Name" />
             </div>
 
             <div class="form-field">
               <label for="projectSelect"
-                     data-ka="Project Selection *" data-en="Project Selection *" data-ar="اختيار المشروع *" data-ru="Выбор проекта *">Project Selection *</label>
+                     data-ka="Project Selection *" data-en="Project Selection *">Project Selection *</label>
               <select id="projectSelect" name="projectSelect" required>
                 <option value="" disabled selected
-                        data-ka="აირჩიეთ პროექტი..." data-en="Select a project..." data-ar="اختر المشروع..." data-ru="Выберите проект...">აირჩიეთ პროექტი...</option>
+                        data-ka="აირჩიეთ პროექტი..." data-en="Select a project...">აირჩიეთ პროექტი...</option>
                 <option value="Chargali Legacy">Chargali Legacy</option>
                 <option value="Chargali Select">Chargali Select</option>
                 <option value="Two Roots Travel">Two Roots Travel</option>
@@ -1381,14 +1345,14 @@
 
             <div class="form-field">
               <label for="subject"
-                     data-ka="Subject *" data-en="Subject *" data-ar="الموضوع *" data-ru="Тема *">Subject *</label>
+                     data-ka="Subject *" data-en="Subject *">Subject *</label>
               <input type="text" id="subject" name="subject" required
                      placeholder="Trade / Partnership / Advisory / Media" />
             </div>
 
             <div class="form-field form-field--full">
               <label for="message"
-                     data-ka="Message *" data-en="Message *" data-ar="الرسالة *" data-ru="Сообщение *">Message *</label>
+                     data-ka="Message *" data-en="Message *">Message *</label>
               <textarea id="message" name="message" rows="5" required
                         placeholder="Describe your inquiry, timeline, or partnership proposal..."></textarea>
             </div>
@@ -1397,13 +1361,11 @@
           <div class="form-actions">
             <span style="font-size: 0.78rem; color: var(--text-muted);"
                   data-ka="სპამისგან დაცვა ჩართულია · მოთხოვნები მარშრუტირდება არჩეული პროექტის მიხედვით"
-                  data-en="Spam protection active · Inquiries routed by selected project"
-                  data-ar="حماية البريد المزعج مفعلة · يتم توجيه الطلبات حسب المشروع"
-                  data-ru="Защита от спама активна · Запросы маршрутизируются по выбранному проекту">
+                  data-en="Spam protection active · Inquiries routed by selected project">
               სპამისგან დაცვა ჩართულია · მოთხოვნები მარშრუტირდება არჩეული პროექტის მიხედვით
             </span>
             <button type="submit" class="btn-submit"
-                    data-ka="Submit Message" data-en="Submit Message" data-ar="إرسال الرسالة" data-ru="Отправить сообщение">Submit Message</button>
+                    data-ka="Submit Message" data-en="Submit Message">Submit Message</button>
           </div>
         </form>
 
@@ -1412,18 +1374,22 @@
     </section>
   </main>
 
-  <!-- 7. Footer -->
+  <!-- 8. Footer -->
   <footer>
     <div class="container footer-inner">
       <span>© 2026 Private Ecosystem Hub — Vakhtang Imerlishvili</span>
       <span data-ka="საქართველო · აღმოსავლეთ აფრიკა · საერთაშორისო პარტნიორობა"
-            data-en="Georgia · East Africa · International Partnerships"
-            data-ar="جورجيا · شرق أفريقيا · شراكات دولية"
-            data-ru="Грузия · Восточная Африка · Международное партнёрство">საქართველო · აღმოსავლეთ აფრიკა · საერთაშორისო პარტნიორობა</span>
+            data-en="Georgia · East Africa · International Partnerships">საქართველო · აღმოსავლეთ აფრიკა · საერთაშორისო პარტნიორობა</span>
     </div>
   </footer>
 
   <script>
+    /**
+     * Cloudflare Worker & Feed Integration Configuration:
+     * - contactEndpoint: paste your deployed Cloudflare Worker URL here, e.g.:
+     *   "https://ecosystem-contact.your-subdomain.workers.dev"
+     * - newsFeedEndpoint: paste your approved JSON feed URL here when ready.
+     */
     const ECOSYSTEM_INTEGRATION = {
       contactEndpoint: "",
       newsFeedEndpoint: "",
@@ -1447,14 +1413,13 @@
     let currentLang = "ka";
 
     function setLang(lang) {
-      const supported = ["ka", "en", "ar", "ru"];
-      const targetLang = supported.includes(lang) ? lang : "ka";
+      const targetLang = lang === "en" ? "en" : "ka";
       currentLang = targetLang;
 
       document.documentElement.setAttribute("lang", targetLang);
-      document.documentElement.setAttribute("dir", targetLang === "ar" ? "rtl" : "ltr");
+      document.documentElement.setAttribute("dir", "ltr");
 
-      supported.forEach(code => {
+      ["ka", "en"].forEach(code => {
         const btn = document.getElementById("btn-" + code);
         if (btn) {
           btn.classList.toggle("active", code === targetLang);
@@ -1464,7 +1429,7 @@
 
       document.querySelectorAll("[data-ka]").forEach(el => {
         if (el.children.length > 0) return;
-        const val = el.getAttribute("data-" + targetLang) || el.getAttribute("data-en") || el.getAttribute("data-ka");
+        const val = el.getAttribute("data-" + targetLang) || el.getAttribute("data-ka");
         if (typeof val === "string") {
           el.textContent = val;
         }
@@ -1474,7 +1439,6 @@
       if (searchInput) {
         searchInput.placeholder =
           searchInput.getAttribute("data-placeholder-" + targetLang) ||
-          searchInput.getAttribute("data-placeholder-en") ||
           searchInput.getAttribute("data-placeholder-ka") ||
           "";
       }
@@ -1503,13 +1467,10 @@
       showArchiveOnly = !showArchiveOnly;
       const btn = document.getElementById("archiveToggleBtn");
       if (btn) {
-        const labels = {
-          ka: showArchiveOnly ? "აქტიურ სიახლეებზე დაბრუნება" : "არქივის ჩვენება",
-          en: showArchiveOnly ? "Back to Latest Feed" : "Show Archive",
-          ar: showArchiveOnly ? "العودة إلى الأخبار الحديثة" : "عرض الأرشيف",
-          ru: showArchiveOnly ? "К последним новостям" : "Показать архив"
-        };
-        btn.textContent = labels[currentLang] || labels.en;
+        btn.textContent =
+          currentLang === "en"
+            ? (showArchiveOnly ? "Back to Latest Feed" : "Show Archive")
+            : (showArchiveOnly ? "აქტიურ სიახლეებზე დაბრუნება" : "არქივის ჩვენება");
       }
       renderNewsWindow();
     }
@@ -1539,17 +1500,15 @@
       });
 
       if (filtered.length === 0) {
-        const emptyMessages = {
-          ka: "ამჟამად დამტკიცებული ჩანაწერები არ არის დატვირთული. სერვერული წყაროების (UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური ტურიზმის უწყებები) 6-საათიანი არხის მიერთების შემდეგ დადასტურებული პუბლიკაციები აქ გამოჩნდება.",
-          en: "No approved publications are currently loaded. Once your 6-hour server feed from official sources (UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC, and official tourism authorities) is connected, verified items will appear here.",
-          ar: "لا توجد مواد معتمدة معروضة حالياً. عند ربط مصدر التحديث الدوري كل 6 ساعات من الجهات الرسمية المعتمدة، ستظهر الأخبار الموثقة هنا.",
-          ru: "Одобренные публикации пока не загружены. После подключения серверного канала (раз в 6 часов) из официальных источников подтверждённые материалы появятся здесь."
-        };
+        const emptyMsg =
+          currentLang === "en"
+            ? "No approved publications are currently loaded. Once your 6-hour server feed from official sources (UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC, and official tourism authorities) is connected, verified items will appear here."
+            : "ამჟამად დამტკიცებული ჩანაწერები არ არის დატვირთული. სერვერული წყაროების (UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური ტურიზმის უწყებები) 6-საათიანი არხის მიერთების შემდეგ დადასტურებული პუბლიკაციები აქ გამოჩნდება.";
         grid.innerHTML = `
           <div class="news-card" style="grid-column: 1 / -1;">
             <div>
               <span class="tag tag-sky">Unified Feed Stand-By</span>
-              <h3>${emptyMessages[currentLang] || emptyMessages.en}</h3>
+              <h3>${emptyMsg}</h3>
               <p>Categories: A. Global Economy &amp; Business · B. Tourism &amp; Travel · C. East Africa &amp; Georgia</p>
             </div>
           </div>
@@ -1636,24 +1595,22 @@
       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
       if (!fullName || !emailAddress || !country || !projectSelect || !subject || !message) {
-        const msg = {
-          ka: "გთხოვთ შეავსოთ ყველა სავალდებულო ველი (*).",
-          en: "Please complete all required fields (*).",
-          ar: "يرجى تعبئة جميع الحقول المطلوبة (*).",
-          ru: "Пожалуйста, заполните все обязательные поля (*)."
-        };
-        showFormFeedback("error", msg[currentLang] || msg.en);
+        showFormFeedback(
+          "error",
+          currentLang === "en"
+            ? "Please complete all required fields (*)."
+            : "გთხოვთ შეავსოთ ყველა სავალდებულო ველი (*)."
+        );
         return;
       }
 
       if (!emailRegex.test(emailAddress)) {
-        const msg = {
-          ka: "გთხოვთ მიუთითოთ სწორი ელფოსტის მისამართი.",
-          en: "Please enter a valid email address.",
-          ar: "يرجى إدخال بريد إلكتروني صحيح.",
-          ru: "Пожалуйста, введите корректный адрес электронной почты."
-        };
-        showFormFeedback("error", msg[currentLang] || msg.en);
+        showFormFeedback(
+          "error",
+          currentLang === "en"
+            ? "Please enter a valid email address."
+            : "გთხოვთ მიუთითოთ სწორი ელფოსტის მისამართი."
+        );
         return;
       }
 
@@ -1672,13 +1629,12 @@
       };
 
       if (!ECOSYSTEM_INTEGRATION.contactEndpoint) {
-        const msg = {
-          ka: `მოთხოვნა („${projectSelect}“ · მარშრუტი: ${routeKey}) ვალიდირებულია, მაგრამ სერვერული საკონტაქტო Endpoint (contactEndpoint) ჯერ არ არის მიერთებული. გზავნილი გაგზავნილად არ ითვლება, სანამ არ დაკავშირდება რეალური ბექენდ სერვისი და ადმინისტრატორის ელფოსტა.`,
-          en: `Inquiry for "${projectSelect}" (route: ${routeKey}) is validated, but no backend contactEndpoint is configured yet. No message has been sent until a live backend endpoint and administrator email destination are connected.`,
-          ar: `تم التحقق من طلب "${projectSelect}" (المسار: ${routeKey})، ولكن لم يتم ربط نقطة نهاية الخادم (contactEndpoint) بعد. لن يتم إرسال الرسالة فعلياً حتى يتم ربط الخدمة الخلفية والبريد الإداري.`,
-          ru: `Запрос по направлению «${projectSelect}» (маршрут: ${routeKey}) проверен, но серверный contactEndpoint ещё не подключён. Сообщение не отправлено, пока не настроен реальный бэкенд и почта администратора.`
-        };
-        showFormFeedback("info", msg[currentLang] || msg.en);
+        showFormFeedback(
+          "info",
+          currentLang === "en"
+            ? `Inquiry for "${projectSelect}" (route: ${routeKey}) is validated, but no Cloudflare Worker contactEndpoint is configured yet. No message has been sent until you add your Worker URL in contactEndpoint.`
+            : `მოთხოვნა („${projectSelect}“ · მარშრუტი: ${routeKey}) ვალიდირებულია, მაგრამ Cloudflare Worker-ის მისამართი (contactEndpoint) ჯერ არ არის ჩასმული. წერილი გაიგზავნება contactEndpoint-ის დამატების შემდეგ.`
+        );
         return;
       }
 
@@ -1693,22 +1649,20 @@
           throw new Error("Delivery failed with status " + response.status);
         }
 
-        const okMsg = {
-          ka: `მადლობა, ${fullName}! თქვენი შეტყობინება („${projectSelect}“) წარმატებით გაიგზავნა და გადამისამართდა შესაბამის მიმართულებაზე.`,
-          en: `Thank you, ${fullName}. Your message regarding "${projectSelect}" has been submitted and routed to the corresponding team.`,
-          ar: `شكراً لك ${fullName}. تم إرسال رسالتك بخصوص "${projectSelect}" وتوجيهها إلى الجهة المختصة.`,
-          ru: `Спасибо, ${fullName}! Ваше сообщение по направлению «${projectSelect}» отправлено и направлено ответственному координатору.`
-        };
-        showFormFeedback("success", okMsg[currentLang] || okMsg.en);
+        showFormFeedback(
+          "success",
+          currentLang === "en"
+            ? `Thank you, ${fullName}. Your message regarding "${projectSelect}" has been submitted and routed to the corresponding team.`
+            : `მადლობა, ${fullName}! თქვენი შეტყობინება („${projectSelect}“) წარმატებით გაიგზავნა და გადამისამართდა შესაბამის მიმართულებაზე.`
+        );
         document.getElementById("partnershipForm").reset();
       } catch (error) {
-        const errMsg = {
-          ka: "შეტყობინების გაგზავნისას დაფიქსირდა ტექნიკური შეცდომა. გთხოვთ სცადოთ მოგვიანებით.",
-          en: "There was a problem sending your message. Please try again shortly.",
-          ar: "حدث خطأ أثناء إرسال الرسالة. يرجى المحاولة مرة أخرى لاحقاً.",
-          ru: "При отправке сообщения произошла ошибка. Пожалуйста, повторите попытку позже."
-        };
-        showFormFeedback("error", errMsg[currentLang] || errMsg.en);
+        showFormFeedback(
+          "error",
+          currentLang === "en"
+            ? "There was a problem sending your message. Please try again shortly."
+            : "შეტყობინების გაგზავნისას დაფიქსირდა ტექნიკური შეცდომა. გთხოვთ სცადოთ მოგვიანებით."
+        );
       }
     }
 
