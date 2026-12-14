@@ -52,7 +52,7 @@
 - `file_00000000013e08211aca19a3053e7cc22.png` — Additional repository visual asset[span_49](start_span)[span_49](end_span)[span_50](start_span)[span_50](end_span).
 - `file_000000009ab4821195c04e68b88fcc97.png` — Chargali Select (02 B2B Export) banner[span_51](start_span)[span_51](end_span).
 - `file_1797001857751.jpg` — Chargali Select Blogger Page card visual[span_52](start_span)[span_52](end_span).
-- `selected-drinks.jpg` — Chargali Select / Selected Drinks visual below the Blogger Edition card and above Section 03[span_53](start_span)[span_53](end_span).
+- `file_1797002705612.jpg` — Chargali Select export shipment visual below the Blogger Edition card and above Section 03[span_53](start_span)[span_53](end_span).
 - `Screenshot_20261209_000414_Chat...` (`Screenshot_20261209_000414_ChatGPT.jpg`) — Two Roots Travel Georgia (Travel Hub) card visual[span_54](start_span)[span_54](end_span).
 - `file_000000000f1082119dbb6fe2ac5ca8ed.png` — Private Aviation & Exclusive Travel visual below the card[span_55](start_span)[span_55](end_span).
 - `file_1796755297349.jpg` — Rent a Car & VIP Transfers card visual above the card[span_56](start_span)[span_56](end_span).
@@ -111,7 +111,7 @@
 - `file_00000000013e08211aca19a3053e7cc22.png` — დამატებითი ვიზუალური ფაილი რეპოზიტორიაში[span_109](start_span)[span_109](end_span)[span_110](start_span)[span_110](end_span).
 - `file_000000009ab4821195c04e68b88fcc97.png` — Chargali Select (B2B ექსპორტი) ბანერი[span_111](start_span)[span_111](end_span).
 - `file_1797001857751.jpg` — Chargali Select ბლოგის ვერსიის ბარათის ფოტო[span_112](start_span)[span_112](end_span).
-- `selected-drinks.jpg` — Chargali Select ბლოგის ვერსიის დაბლა და 03 მოგზაურობის მაღლა ჩასმული ფოტო[span_113](start_span)[span_113](end_span).
+- `file_1797002705612.jpg` — Chargali Select ბლოგის ვერსიის დაბლა და 03 მოგზაურობის მაღლა ჩასმული ფოტო[span_113](start_span)[span_113](end_span).
 - `Screenshot_20261209_000414_Chat...` (`Screenshot_20261209_000414_ChatGPT.jpg`) — Two Roots Travel Georgia ბარათის ფოტო[span_114](start_span)[span_114](end_span).
 - `file_000000000f1082119dbb6fe2ac5ca8ed.png` — Private Aviation & Exclusive Travel ბარათის დაბლა ჩასმული ფოტო[span_115](start_span)[span_115](end_span).
 - `file_1796755297349.jpg` — Rent a Car & VIP Transfers ბარათის თავზე ჩასმული ფოტო[span_116](start_span)[span_116](end_span).
