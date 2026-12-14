@@ -1,1243 +1,806 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ka">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Private Ecosystem Hub</title>
-<meta name="description" content="Private Ecosystem Hub — all projects, websites, blogs, business platforms and social channels in one place.">
-<meta name="theme-color" content="#243b4a">
-
-<style>
-:root {
-  --bg: #f3f6f8;
-  --surface: #ffffff;
-  --text: #243441;
-  --muted: #788793;
-  --line: #e5ebef;
-  --accent: #315e73;
-  --accent-light: #eaf1f5;
-  --dark: #243b4a;
-  --shadow: 0 5px 22px rgba(28,48,62,.055);
-}
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font-family: Arial, Helvetica, sans-serif;
-  line-height: 1.55;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-.container {
-  width: min(1160px, 92%);
-  margin: auto;
-}
-
-/* HEADER */
-
-header {
-  background: var(--dark);
-  color: #fff;
-  padding: 43px 0 34px;
-}
-
-.brand-label {
-  color: #b8cbd5;
-  font-size: 11px;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  font-weight: 700;
-}
-
-header h1 {
-  font-size: clamp(30px, 5vw, 45px);
-  line-height: 1.15;
-  margin: 12px 0 10px;
-  letter-spacing: -.8px;
-}
-
-header p {
-  max-width: 650px;
-  color: #d2dfe5;
-  font-size: 14px;
-  margin: 0;
-}
-
-.header-line {
-  width: 55px;
-  height: 3px;
-  background: #a9c5d1;
-  margin-top: 22px;
-}
-
-/* STATISTICS */
-
-.stats {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 12px;
-  margin-top: 28px;
-}
-
-.stat {
-  padding: 15px;
-  background: rgba(255,255,255,.08);
-  border: 1px solid rgba(255,255,255,.12);
-  border-radius: 12px;
-}
-
-.stat strong {
-  display: block;
-  font-size: 26px;
-  line-height: 1.2;
-}
-
-.stat span {
-  color: #c4d3da;
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: 1.1px;
-}
-
-/* MAIN */
-
-main {
-  padding: 28px 0 65px;
-}
-
-/* SEARCH */
-
-.search-area {
-  position: relative;
-  margin-bottom: 17px;
-}
-
-.search-area input {
-  width: 100%;
-  padding: 15px 17px 15px 44px;
-  border: 1px solid var(--line);
-  border-radius: 11px;
-  background: #fff;
-  color: var(--text);
-  font-size: 14px;
-  outline: none;
-}
-
-.search-area input:focus {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgba(49,94,115,.09);
-}
-
-.search-icon {
-  position: absolute;
-  left: 16px;
-  top: 50%;
-  transform: translateY(-50%);
-  color: #81909b;
-  font-size: 18px;
-}
-
-/* FILTERS */
-
-.filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 30px;
-}
-
-.filter {
-  border: 1px solid var(--line);
-  background: #fff;
-  color: #61717d;
-  padding: 9px 13px;
-  border-radius: 30px;
-  cursor: pointer;
-  font-size: 11px;
-  transition: .2s;
-}
-
-.filter:hover,
-.filter.active {
-  background: var(--accent);
-  color: white;
-  border-color: var(--accent);
-}
-
-/* SECTIONS */
-
-.section {
-  margin-bottom: 36px;
-  scroll-margin-top: 20px;
-}
-
-.section-heading {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 15px;
-}
-
-.section-number {
-  width: 36px;
-  height: 36px;
-  flex-shrink: 0;
-  display: grid;
-  place-items: center;
-  border-radius: 10px;
-  background: var(--accent-light);
-  color: var(--accent);
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.section-heading h2 {
-  margin: 0;
-  font-size: 19px;
-  letter-spacing: -.2px;
-}
-
-.section-heading p {
-  margin: 2px 0 0;
-  font-size: 12px;
-  color: var(--muted);
-}
-
-/* PROJECT CARDS */
-
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-}
-
-.project-card {
-  min-width: 0;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 13px;
-  padding: 19px;
-  box-shadow: var(--shadow);
-  transition: transform .2s, box-shadow .2s;
-}
-
-.project-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 9px 27px rgba(28,48,62,.09);
-}
-
-.card-top {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 10px;
-  margin-bottom: 7px;
-}
-
-.project-card h3 {
-  font-size: 16px;
-  margin: 0;
-  line-height: 1.4;
-}
-
-.project-card p {
-  color: var(--muted);
-  font-size: 12px;
-  margin: 5px 0 14px;
-}
-
-.tag {
-  flex-shrink: 0;
-  background: #edf2f5;
-  color: #617482;
-  border-radius: 5px;
-  padding: 4px 7px;
-  font-size: 9px;
-  text-transform: uppercase;
-  letter-spacing: .5px;
-}
-
-/* LINKS */
-
-.links {
-  display: grid;
-  gap: 0;
-}
-
-.link-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  border-top: 1px solid #edf0f2;
-  padding: 10px 0;
-  min-width: 0;
-}
-
-.link-row:last-child {
-  padding-bottom: 0;
-}
-
-.link-row a {
-  min-width: 0;
-  overflow-wrap: anywhere;
-  color: var(--accent);
-  font-size: 12px;
-  font-weight: 600;
-  transition: color .2s;
-}
-
-.link-row a:hover {
-  color: #183b50;
-  text-decoration: underline;
-}
-
-.link-type {
-  flex-shrink: 0;
-  color: #929da5;
-  font-size: 9px;
-  text-transform: uppercase;
-  letter-spacing: .5px;
-}
-
-/* SUBHEADINGS */
-
-.subheading {
-  grid-column: 1 / -1;
-  font-size: 13px;
-  color: #5b6c78;
-  font-weight: 700;
-  padding: 10px 0 0;
-  margin-top: 3px;
-  border-top: 1px solid var(--line);
-}
-
-/* PENDING LINKS */
-
-.pending-box {
-  margin-top: 32px;
-  background: #fffaf3;
-  border: 1px solid #efe3d2;
-  border-radius: 12px;
-  padding: 18px;
-}
-
-.pending-box h3 {
-  font-size: 15px;
-  margin: 0 0 7px;
-  color: #735b40;
-}
-
-.pending-box p {
-  color: #88745c;
-  font-size: 12px;
-  margin: 0;
-}
-
-/* EMPTY STATE */
-
-.empty {
-  display: none;
-  padding: 40px 15px;
-  text-align: center;
-  background: white;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  color: var(--muted);
-  font-size: 13px;
-}
-
-/* FOOTER */
-
-footer {
-  background: var(--dark);
-  color: #c5d3da;
-  padding: 23px 0;
-  text-align: center;
-  font-size: 11px;
-}
-
-footer strong {
-  color: #fff;
-  letter-spacing: 1px;
-}
-
-/* RESPONSIVE */
-
-@media(max-width: 720px) {
-  .project-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .stats {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  header {
-    padding: 34px 0 27px;
-  }
-
-  .section-heading h2 {
-    font-size: 17px;
-  }
-
-  .project-card {
-    padding: 16px;
-  }
-}
-
-@media(max-width: 380px) {
-  .filter {
-    font-size: 10px;
-    padding: 8px 10px;
-  }
-}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Private Ecosystem Hub | Vakhtang Imerlishvili</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-main: #090b10;
+      --bg-card: rgba(255, 255, 255, 0.03);
+      --bg-card-hover: rgba(255, 255, 255, 0.06);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-accent: rgba(212, 175, 55, 0.35);
+      --text-primary: #f3f4f6;
+      --text-secondary: #9ca3af;
+      --text-muted: #6b7280;
+      --accent-gold: #d4af37;
+      --accent-emerald: #10b981;
+      --accent-sky: #38bdf8;
+      --accent-amber: #f59e0b;
+      --accent-purple: #a78bfa;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
+      background-color: var(--bg-main);
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(212, 175, 55, 0.08), transparent 35%),
+        radial-gradient(circle at 85% 25%, rgba(16, 185, 129, 0.06), transparent 40%),
+        radial-gradient(circle at 50% 90%, rgba(56, 189, 248, 0.05), transparent 45%);
+      color: var(--text-primary);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header & Top Bar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(9, 11, 16, 0.82);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.25), rgba(16, 185, 129, 0.15));
+      border: 1px solid var(--border-accent);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      color: var(--accent-gold);
+      letter-spacing: 0.5px;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-primary);
+      background: var(--bg-card-hover);
+      border-color: var(--border-subtle);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 3px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+
+    .lang-btn.active {
+      background: var(--accent-gold);
+      color: #090b10;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 64px 0 40px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      color: var(--accent-gold);
+      font-size: 0.8rem;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3.1rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      max-width: 760px;
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      margin-bottom: 28px;
+    }
+
+    .search-bar {
+      max-width: 520px;
+      position: relative;
+    }
+
+    .search-bar input {
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      font-size: 0.95rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .search-bar input:focus {
+      border-color: var(--accent-gold);
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    /* Section Styling */
+    section {
+      padding: 52px 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+
+    .section-num {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .section-header h2 {
+      font-size: 1.65rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .section-desc {
+      color: var(--text-secondary);
+      max-width: 820px;
+      font-size: 0.96rem;
+    }
+
+    /* Grid & Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: transform 0.22s ease, background 0.22s ease, border-color 0.22s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      background: var(--bg-card-hover);
+      border-color: rgba(255, 255, 255, 0.18);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.3px;
+    }
+
+    .tag-gold { background: rgba(212, 175, 55, 0.14); color: var(--accent-gold); }
+    .tag-emerald { background: rgba(16, 185, 129, 0.14); color: var(--accent-emerald); }
+    .tag-sky { background: rgba(56, 189, 248, 0.14); color: var(--accent-sky); }
+    .tag-amber { background: rgba(245, 158, 11, 0.14); color: var(--accent-amber); }
+    .tag-purple { background: rgba(167, 139, 250, 0.14); color: var(--accent-purple); }
+
+    .card h3 {
+      font-size: 1.12rem;
+      font-weight: 600;
+      margin-top: 10px;
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .link-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .btn-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      font-size: 0.83rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      padding: 8px 13px;
+      border-radius: var(--radius-sm);
+      transition: all 0.2s ease;
+    }
+
+    .btn-link:hover {
+      background: var(--accent-gold);
+      color: #090b10;
+      border-color: var(--accent-gold);
+    }
+
+    .sub-block-title {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin: 34px 0 16px;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sub-block-title::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-sky);
+    }
+
+    .social-strip {
+      margin-top: 22px;
+      padding: 16px 20px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px dashed var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .social-strip-label {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    /* Footer */
+    footer {
+      padding: 40px 0 56px;
+      border-top: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding: 44px 0 32px; }
+      section { padding: 38px 0; }
+      .nav-links { display: none; }
+    }
+  </style>
 </head>
-
 <body>
 
-<header>
-  <div class="container">
+  <header>
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <div class="brand-mark">VI</div>
+        <div class="brand-text">
+          <strong>Private Ecosystem Hub</strong>
+          <span data-ka="პროექტებისა და არხების ციფრული კატალოგი" data-en="Digital Directory of Projects & Channels">პროექტებისა და არხების ციფრული კატალოგი</span>
+        </div>
+      </a>
 
-    <div class="brand-label">Private Digital Portfolio</div>
+      <nav class="nav-links">
+        <a href="#chargali" data-ka="1. ჩარგალი" data-en="1. Chargali">1. ჩარგალი</a>
+        <a href="#chargali-select" data-ka="2. ჩარგალი სელექტი" data-en="2. Chargali Select">2. ჩარგალი სელექტი</a>
+        <a href="#travel" data-ka="3. თრეველი" data-en="3. Travel">3. თრეველი</a>
+        <a href="#africa" data-ka="4. აფრიკის პროექტები" data-en="4. Africa Projects">4. აფრიკის პროექტები</a>
+        <a href="#culture" data-ka="5. კულტურა" data-en="5. Culture">5. კულტურა</a>
+        <a href="#profiles" data-ka="პროფილები" data-en="Profiles">პროფილები</a>
+      </nav>
 
-    <h1>Private Ecosystem Hub</h1>
-
-    <p>
-      All projects, websites, blogs, business platforms
-      and social channels in one place.
-    </p>
-
-    <div class="header-line"></div>
-
-    <div class="stats">
-      <div class="stat">
-        <strong id="projectCount">0</strong>
-        <span>Projects</span>
+      <div class="lang-switch" role="group" aria-label="Language Switcher">
+        <button class="lang-btn active" id="btn-ka" onclick="setLang('ka')">ქართული</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
       </div>
+    </div>
+  </header>
 
-      <div class="stat">
-        <strong id="linkCount">0</strong>
-        <span>Active Links</span>
+  <main id="top" class="container">
+    <!-- Hero -->
+    <div class="hero">
+      <div class="hero-badge" data-ka="კერძო ეკოსისტემა · საქართველო & აღმოსავლეთ აფრიკა" data-en="Private Ecosystem · Georgia & East Africa">
+        კერძო ეკოსისტემა · საქართველო & აღმოსავლეთ აფრიკა
       </div>
-
-      <div class="stat">
-        <strong id="categoryCount">0</strong>
-        <span>Categories</span>
-      </div>
-
-      <div class="stat">
-        <strong id="platformCount">0</strong>
-        <span>Platforms</span>
+      <h1 data-ka="Private Ecosystem Hub" data-en="Private Ecosystem Hub">Private Ecosystem Hub</h1>
+      <p data-ka="ყველა პროექტი, ვებსაიტი, საექსპორტო პლატფორმა, კულტურული გამოცემა და სოციალური არხი ერთ სტრუქტურირებულ სივრცეში."
+         data-en="All projects, websites, export platforms, literary editions, and social channels unified in one structured digital hub.">
+        ყველა პროექტი, ვებსაიტი, საექსპორტო პლატფორმა, კულტურული გამოცემა და სოციალური არხი ერთ სტრუქტურირებულ სივრცეში.
+      </p>
+      <div class="search-bar">
+        <input type="text" id="searchInput" onkeyup="filterCards()"
+               placeholder="ძიება პროექტის, მიმართულების ან ენის მიხედვით..."
+               data-placeholder-ka="ძიება პროექტის, მიმართულების ან ენის მიხედვით..."
+               data-placeholder-en="Search by project, sector, or language..." />
       </div>
     </div>
 
-  </div>
-</header>
-
-<main class="container">
-
-  <div class="search-area">
-    <span class="search-icon">⌕</span>
-    <input
-      type="search"
-      id="searchInput"
-      placeholder="Search projects, websites, blogs or social media..."
-      aria-label="Search projects"
-    >
-  </div>
-
-  <nav class="filters" id="filters">
-    <button class="filter active" data-filter="all">All Projects</button>
-    <button class="filter" data-filter="chargali">Chargali Legacy</button>
-    <button class="filter" data-filter="select">Chargali Select</button>
-    <button class="filter" data-filter="travel">Two Roots Travel</button>
-    <button class="filter" data-filter="africa">Africa Projects</button>
-    <button class="filter" data-filter="culture">Cultural Projects</button>
-    <button class="filter" data-filter="personal">Personal & Social</button>
-  </nav>
-
-  <div id="projectSections">
-
-    <!-- =====================================
-         01. CHARGALI LEGACY
-    ====================================== -->
-
-    <section class="section" data-category="chargali">
-
-      <div class="section-heading">
-        <div class="section-number">01</div>
+    <!-- 1. CHARGALI LEGACY -->
+    <section id="chargali">
+      <div class="section-header">
         <div>
-          <h2>CHARGALI LEGACY</h2>
-          <p>Georgia · Pshavi · Chargali · Mountain Development</p>
+          <span class="section-num" style="color: var(--accent-gold);" data-ka="01 · ფშავის მემკვიდრეობა და განვითარება" data-en="01 · Pshavi Heritage & Development">01 · ფშავის მემკვიდრეობა და განვითარება</span>
+          <h2 data-ka="ჩარგალი ლეგასი — ჩარგალი / ფშავი" data-en="Chargali Legacy — Chargali / Pshavi">ჩარგალი ლეგასი — ჩარგალი / ფშავი</h2>
+          <p class="section-desc"
+             data-ka="ოჯახურ საკუთრებაზე დაფუძნებული კერძო ინიციატივა, რომელიც აერთიანებს ფშავის ბუნებრივ და კულტურულ მემკვიდრეობას, მთის სტუმარმასპინძლობის ხედვასა და საკოტეჯე საინვესტიციო შეთავაზებას."
+             data-en="A family-owned private initiative uniting Pshavi's natural and cultural heritage, mountain hospitality vision, and cottage investment opportunities.">
+            ოჯახურ საკუთრებაზე დაფუძნებული კერძო ინიციატივა, რომელიც აერთიანებს ფშავის ბუნებრივ და კულტურულ მემკვიდრეობას, მთის სტუმარმასპინძლობის ხედვასა და საკოტეჯე საინვესტიციო შეთავაზებას.
+          </p>
         </div>
       </div>
 
-      <div class="project-grid">
-
-        <article class="project-card">
-          <div class="card-top">
-            <h3>Chargali Legacy — Official Presence</h3>
-            <span class="tag">Official</span>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-gold">Official Website</span></div>
+            <h3 data-ka="Chargali Legacy — მთავარი საიტი" data-en="Chargali Legacy — Official Site">Chargali Legacy — მთავარი საიტი</h3>
+            <p data-ka="პროექტის ძირითადი პლატფორმა, კონცეფცია და მიმართულებები." data-en="Core project platform, master vision, and initiatives.">პროექტის ძირითადი პლატფორმა, კონცეფცია და მიმართულებები.</p>
           </div>
-
-          <p>Main website and central project publication.</p>
-
-          <div class="links">
-
-            <div class="link-row">
-              <a href="https://chargalilegacy.github.io/" target="_blank" rel="noopener noreferrer">
-                Chargali Legacy Official Website
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
-                Chargali Legacy Main Blog
-              </a>
-              <span class="link-type">Blogger</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://chargali-legacy.blogspot.com/p/blog-page.html?m=1" target="_blank" rel="noopener noreferrer">
-                Chargali Legacy Blog Page
-              </a>
-              <span class="link-type">Blogger Page</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://www.linkedin.com/company/chargali-legacy/" target="_blank" rel="noopener noreferrer">
-                Chargali Legacy LinkedIn
-              </a>
-              <span class="link-type">LinkedIn</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://www.instagram.com/tradicioniheritagei.chargali/" target="_blank" rel="noopener noreferrer">
-                Instagram — @tradicioniheritagei.chargali
-              </a>
-              <span class="link-type">Instagram</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://www.tiktok.com/@chargali.legacy" target="_blank" rel="noopener noreferrer">
-                TikTok — @chargali.legacy
-              </a>
-              <span class="link-type">TikTok</span>
-            </div>
-
+          <div class="link-group">
+            <a class="btn-link" href="https://chargalilegacy.github.io/" target="_blank" rel="noopener" data-ka="ვებსაიტის გახსნა ↗" data-en="Open Website ↗">ვებსაიტის გახსნა ↗</a>
           </div>
-        </article>
+        </div>
 
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-gold">Blog & Journal</span></div>
+            <h3 data-ka="მთავარი ბლოგი და პუბლიკაციები" data-en="Main Blog & Publications">მთავარი ბლოგი და პუბლიკაციები</h3>
+            <p data-ka="ისტორიები ჩარგალზე, ფშავის მემკვიდრეობასა და პროექტის სიახლეებზე." data-en="Stories on Chargali, Pshavi heritage, and project updates.">ისტორიები ჩარგალზე, ფშავის მემკვიდრეობასა და პროექტის სიახლეებზე.</p>
+          </div>
+          <div class="link-group">
+            <a class="btn-link" href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener" data-ka="მთავარი ბლოგი ↗" data-en="Main Blog ↗">მთავარი ბლოგი ↗</a>
+            <a class="btn-link" href="https://chargali-legacy.blogspot.com/p/blog-page.html?m=1" target="_blank" rel="noopener" data-ka="ბლოგის გვერდი ↗" data-en="Blog Page ↗">ბლოგის გვერდი ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="social-strip">
+        <span class="social-strip-label" data-ka="ჩარგალი ლეგასის სოციალური არხები:" data-en="Chargali Legacy Social Channels:">ჩარგალი ლეგასის სოციალური არხები:</span>
+        <div class="link-group">
+          <a class="btn-link" href="https://www.linkedin.com/company/chargali-legacy/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn-link" href="https://www.instagram.com/tradicioniheritagei.chargali/" target="_blank" rel="noopener">Instagram (@tradicioniheritagei.chargali) ↗</a>
+          <a class="btn-link" href="https://www.tiktok.com/@chargali.legacy" target="_blank" rel="noopener">TikTok (@chargali.legacy) ↗</a>
+        </div>
       </div>
     </section>
 
-
-    <!-- =====================================
-         02. CHARGALI SELECT
-    ====================================== -->
-
-    <section class="section" data-category="select">
-
-      <div class="section-heading">
-        <div class="section-number">02</div>
+    <!-- 2. CHARGALI SELECT -->
+    <section id="chargali-select">
+      <div class="section-header">
         <div>
-          <h2>CHARGALI SELECT</h2>
-          <p>Georgian Products · International Trade · B2B</p>
+          <span class="section-num" style="color: var(--accent-amber);" data-ka="02 · B2B ექსპორტი და ქართული სასმელები" data-en="02 · B2B Export & Georgian Spirits">02 · B2B ექსპორტი და ქართული სასმელები</span>
+          <h2 data-ka="ჩარგალი სელექტი — Chargali Select" data-en="Chargali Select — B2B Wine & Spirits">ჩარგალი სელექტი — Chargali Select</h2>
+          <p class="section-desc"
+             data-ka="ჩარგალი ლეგასის კომერციული მიმართულება: ქართული ღვინის, ბრენდის, ჭაჭისა და სხვა სპირტიანი სასმელების მწარმოებლებს საერთაშორისო იმპორტიორებთან და დისტრიბუტორებთან აკავშირებს."
+             data-en="The commercial arm of Chargali Legacy connecting Georgian wine, brandy, chacha, and craft spirit producers with international importers and distributors.">
+            ჩარგალი ლეგასის კომერციული მიმართულება: ქართული ღვინის, ბრენდის, ჭაჭისა და სხვა სპირტიანი სასმელების მწარმოებლებს საერთაშორისო იმპორტიორებთან და დისტრიბუტორებთან აკავშირებს.
+          </p>
         </div>
       </div>
 
-      <div class="project-grid">
-
-        <article class="project-card">
-          <div class="card-top">
-            <h3>Chargali Select</h3>
-            <span class="tag">Trade Platform</span>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-amber">B2B Platform</span></div>
+            <h3 data-ka="Chargali Select — მთავარი პლატფორმა" data-en="Chargali Select — Main Platform">Chargali Select — მთავარი პლატფორმა</h3>
+            <p data-ka="საერთაშორისო პარტნიორებისა და იმპორტიორებისთვის განკუთვნილი კატალოგი." data-en="Export showcase tailored for international buyers and distributors.">საერთაშორისო პარტნიორებისა და იმპორტიორებისთვის განკუთვნილი კატალოგი.</p>
           </div>
-
-          <p>
-            Georgian products, international buyers,
-            importers and commercial partnerships.
-          </p>
-
-          <div class="links">
-
-            <div class="link-row">
-              <a href="https://chargalilegacy.github.io/chargali-select/" target="_blank" rel="noopener noreferrer">
-                Chargali Select Official Website
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://chargali-legacy.blogspot.com/p/chargali-select_0487801504.html?m=1" target="_blank" rel="noopener noreferrer">
-                Chargali Select — Blogger Page
-              </a>
-              <span class="link-type">Blogger</span>
-            </div>
-
+          <div class="link-group">
+            <a class="btn-link" href="https://chargalilegacy.github.io/chargali-select/" target="_blank" rel="noopener" data-ka="ვებსაიტი ↗" data-en="Website ↗">ვებსაიტი ↗</a>
           </div>
-        </article>
+        </div>
 
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-amber">Blog Edition</span></div>
+            <h3 data-ka="Chargali Select — ბლოგის ვერსია" data-en="Chargali Select — Blogger Page">Chargali Select — ბლოგის ვერსია</h3>
+            <p data-ka="B2B ინიციატივის პრეზენტაცია ჩარგალის ოფიციალურ ბლოგზე." data-en="B2B trade presentation hosted on the Chargali Legacy blog.">B2B ინიციატივის პრეზენტაცია ჩარგალის ოფიციალურ ბლოგზე.</p>
+          </div>
+          <div class="link-group">
+            <a class="btn-link" href="https://chargali-legacy.blogspot.com/p/chargali-select_0487801504.html?m=1" target="_blank" rel="noopener" data-ka="Blogger გვერდი ↗" data-en="Blogger Page ↗">Blogger გვერდი ↗</a>
+          </div>
+        </div>
       </div>
     </section>
 
-
-    <!-- =====================================
-         03. TWO ROOTS TRAVEL
-    ====================================== -->
-
-    <section class="section" data-category="travel">
-
-      <div class="section-heading">
-        <div class="section-number">03</div>
+    <!-- 3. TRAVEL & TWO ROOTS -->
+    <section id="travel">
+      <div class="section-header">
         <div>
-          <h2>TWO ROOTS TRAVEL</h2>
-          <p>Mtskheta · Natakhtari · Georgia · Tourism & Mobility</p>
+          <span class="section-num" style="color: var(--accent-sky);" data-ka="03 · მოგზაურობა, ავიაცია და სტუმარმასპინძლობა" data-en="03 · Travel, Aviation & Hospitality">03 · მოგზაურობა, ავიაცია და სტუმარმასპინძლობა</span>
+          <h2 data-ka="თრეველი — Two Roots Travel Georgia & Two Roots" data-en="Travel — Two Roots Travel Georgia & Two Roots">თრეველი — Two Roots Travel Georgia & Two Roots</h2>
+          <p class="section-desc"
+             data-ka="ინდივიდუალური ტურები საქართველოში, აღმოსავლეთ აფრიკასა და ახლო აღმოსავლეთში, კერძო ავიაცია, VIP ტრანსფერები და ორი ფესვის ლოკაციები მცხეთასა და ნატახტარში."
+             data-en="Bespoke travel across Georgia, East Africa, and the Middle East, private aviation, VIP transfers, and Two Roots hospitality spaces in Mtskheta and Natakhtari.">
+            ინდივიდუალური ტურები საქართველოში, აღმოსავლეთ აფრიკასა და ახლო აღმოსავლეთში, კერძო ავიაცია, VIP ტრანსფერები და ორი ფესვის ლოკაციები მცხეთასა და ნატახტარში.
+          </p>
         </div>
       </div>
 
-      <div class="project-grid">
-
-        <article class="project-card">
-          <div class="card-top">
-            <h3>Two Roots Natakhtari</h3>
-            <span class="tag">Main Platform</span>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-sky">Travel Hub</span></div>
+            <h3 data-ka="Two Roots Travel Georgia — მთავარი" data-en="Two Roots Travel Georgia — Main">Two Roots Travel Georgia — მთავარი</h3>
+            <p data-ka="საქართველოსა და საერთაშორისო მარშრუტების მიმოხილვა." data-en="Overview of Georgian and international bespoke routes.">საქართველოსა და საერთაშორისო მარშრუტების მიმოხილვა.</p>
           </div>
-
-          <p>Main destination and Natakhtari project websites.</p>
-
-          <div class="links">
-
-            <div class="link-row">
-              <a href="https://two-roots-mtskheta.github.io/" target="_blank" rel="noopener noreferrer">
-                Two Roots Natakhtari
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari/" target="_blank" rel="noopener noreferrer">
-                Two Roots Natakhtari — Project Page
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener noreferrer">
-                Two Roots Natakhtari International
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-
+          <div class="link-group">
+            <a class="btn-link" href="https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/" target="_blank" rel="noopener" data-ka="ვებსაიტი ↗" data-en="Website ↗">ვებსაიტი ↗</a>
+            <a class="btn-link" href="https://tworootstravelgeorgia.blogspot.com/?m=1" target="_blank" rel="noopener" data-ka="ბლოგი ↗" data-en="Blog ↗">ბლოგი ↗</a>
           </div>
-        </article>
+        </div>
 
-
-        <article class="project-card">
-          <div class="card-top">
-            <h3>Two Roots Travel Georgia</h3>
-            <span class="tag">Travel</span>
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-sky">Private Aviation</span></div>
+            <h3 data-ka="Private Aviation & Exclusive Travel" data-en="Private Aviation & Exclusive Travel">Private Aviation & Exclusive Travel</h3>
+            <p data-ka="კერძო ავიაციისა და ექსკლუზიური მოგზაურობის მიმართულება." data-en="Dedicated portal for private aviation and bespoke executive travel.">კერძო ავიაციისა და ექსკლუზიური მოგზაურობის მიმართულება.</p>
           </div>
-
-          <p>Travel destination and tourism information platforms.</p>
-
-          <div class="links">
-
-            <div class="link-row">
-              <a href="https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/" target="_blank" rel="noopener noreferrer">
-                Two Roots Travel Georgia
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer">
-                Travel Two Roots Georgia
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://tworootstravelgeorgia.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
-                Two Roots Travel Georgia Blog
-              </a>
-              <span class="link-type">Blogger</span>
-            </div>
-
+          <div class="link-group">
+            <a class="btn-link" href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener" data-ka="გვერდის ნახვა ↗" data-en="Open Page ↗">გვერდის ნახვა ↗</a>
           </div>
-        </article>
+        </div>
 
-
-        <article class="project-card">
-          <div class="card-top">
-            <h3>Rent Car Two Roots Travel</h3>
-            <span class="tag">Mobility</span>
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-sky">Fleet & Transfers</span></div>
+            <h3 data-ka="Rent a Car & VIP Transfers" data-en="Rent a Car & VIP Transfers">Rent a Car & VIP Transfers</h3>
+            <p data-ka="ავტოგაქირავება, აეროპორტში მიწოდება და VIP ტრანსფერები." data-en="Car rental, airport delivery, and executive chauffeur transfers.">ავტოგაქირავება, აეროპორტში მიწოდება და VIP ტრანსფერები.</p>
           </div>
-
-          <p>
-            Car rental, VIP airport transfers and private charter requests.
-          </p>
-
-          <div class="links">
-
-            <div class="link-row">
-              <a href="https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/" target="_blank" rel="noopener noreferrer">
-                Rent Car Two Roots Travel
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-
+          <div class="link-group">
+            <a class="btn-link" href="https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/" target="_blank" rel="noopener" data-ka="სერვისის ნახვა ↗" data-en="Open Service ↗">სერვისის ნახვა ↗</a>
           </div>
-        </article>
+        </div>
 
-
-        <article class="project-card">
-          <div class="card-top">
-            <h3>International Tourism Partner</h3>
-            <span class="tag">East Africa</span>
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-sky">East Africa Partner</span></div>
+            <h3 data-ka="Great Times Tours & Travel" data-en="Great Times Tours & Travel">Great Times Tours & Travel</h3>
+            <p data-ka="ტურისტული პარტნიორი აღმოსავლეთ აფრიკაში (კენია / საფარი)." data-en="Strategic tourism partner in East Africa (Kenya & regional safaris).">ტურისტული პარტნიორი აღმოსავლეთ აფრიკაში (კენია / საფარი).</p>
           </div>
-
-          <p>Tourism partner in East Africa.</p>
-
-          <div class="links">
-
-            <div class="link-row">
-              <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer">
-                Great Times Travel — Kenya
-              </a>
-              <span class="link-type">Partner</span>
-            </div>
-
+          <div class="link-group">
+            <a class="btn-link" href="https://greattimestravel.co.ke/" target="_blank" rel="noopener" data-ka="პარტნიორის საიტი ↗" data-en="Partner Website ↗">პარტნიორის საიტი ↗</a>
           </div>
-        </article>
+        </div>
+      </div>
 
+      <h3 class="sub-block-title" data-ka="ორი ფესვი — მცხეთა და ნატახტარი" data-en="Two Roots — Mtskheta & Natakhtari">ორი ფესვი — მცხეთა და ნატახტარი</h3>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-sky">Mtskheta Café</span></div>
+            <h3 data-ka="ორი ფესვი — მცხეთის კაფე" data-en="Two Roots — Mtskheta Café">ორი ფესვი — მცხეთის კაფე</h3>
+            <p data-ka="საოჯახო კაფე, ქართული საცხობი და ავთენტური კენიური ყავა." data-en="Family café, Georgian bakery, and specialty Kenyan coffee.">საოჯახო კაფე, ქართული საცხობი და ავთენტური კენიური ყავა.</p>
+          </div>
+          <div class="link-group">
+            <a class="btn-link" href="https://two-roots-mtskheta.github.io/" target="_blank" rel="noopener" data-ka="მთავარი გვერდი ↗" data-en="Main Page ↗">მთავარი გვერდი ↗</a>
+            <a class="btn-link" href="https://two-roots-mtskheta.github.io/#visit" target="_blank" rel="noopener" data-ka="გვეწვიეთ ↗" data-en="Visit Section ↗">გვეწვიეთ ↗</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-sky">Natakhtari Project</span></div>
+            <h3 data-ka="ორი ფესვი — ნატახტარი" data-en="Two Roots — Natakhtari">ორი ფესვი — ნატახტარი</h3>
+            <p data-ka="რეკონსტრუქციის პროცესში მყოფი კომერციული და სტუმარმასპინძლობის პროექტი." data-en="Commercial and hospitality development project currently under reconstruction.">რეკონსტრუქციის პროცესში მყოფი კომერციული და სტუმარმასპინძლობის პროექტი.</p>
+          </div>
+          <div class="link-group">
+            <a class="btn-link" href="https://two-roots-mtskheta.github.io/two-roots-natakhtari/" target="_blank" rel="noopener" data-ka="ქართული გვერდი ↗" data-en="Georgian Page ↗">ქართული გვერდი ↗</a>
+            <a class="btn-link" href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener" data-ka="International ↗" data-en="International ↗">International ↗</a>
+          </div>
+        </div>
       </div>
     </section>
 
-
-    <!-- =====================================
-         04. AFRICA PROJECTS
-    ====================================== -->
-
-    <section class="section" data-category="africa">
-
-      <div class="section-heading">
-        <div class="section-number">04</div>
+    <!-- 4. AFRICA PROJECTS -->
+    <section id="africa">
+      <div class="section-header">
         <div>
-          <h2>AFRICA PROJECTS</h2>
-          <p>Africa · Business · Development · Trade · Investment</p>
+          <span class="section-num" style="color: var(--accent-emerald);" data-ka="04 · აგრო-ექსპორტი და ბაზრების კვლევა" data-en="04 · Agro-Export & Market Intelligence">04 · აგრო-ექსპორტი და ბაზრების კვლევა</span>
+          <h2 data-ka="აფრიკის პროექტები — კენია და აღმოსავლეთ აფრიკა" data-en="Africa Projects — Kenya & East Africa">აფრიკის პროექტები — კენია და აღმოსავლეთ აფრიკა</h2>
+          <p class="section-desc"
+             data-ka="კენიური სპეშალთი ყავისა და აგრო-პროდუქციის საერთაშორისო მიწოდება, ასევე აფრიკის ბაზრების, ვაჭრობისა და ლოგისტიკის ანალიტიკური პლატფორმა."
+             data-en="International supply of Kenyan specialty coffee and fresh agro-exports, alongside an independent market intelligence platform covering East African trade and logistics.">
+            კენიური სპეშალთი ყავისა და აგრო-პროდუქციის საერთაშორისო მიწოდება, ასევე აფრიკის ბაზრების, ვაჭრობისა და ლოგისტიკის ანალიტიკური პლატფორმა.
+          </p>
         </div>
       </div>
 
-      <div class="project-grid">
-
-        <div class="subheading">A. AFRICA FORWARD INSIGHTS</div>
-
-        <article class="project-card">
-          <div class="card-top">
-            <h3>Africa Forward Insights</h3>
-            <span class="tag">Insights</span>
-          </div>
-
-          <p>
-            Economic development, innovation, technology,
-            entrepreneurship and investment across Africa.
-          </p>
-
-          <div class="links">
-
-            <div class="link-row">
-              <a href="https://africaforwardinsights.github.io/africa-forward-insights/" target="_blank" rel="noopener noreferrer">
-                Africa Forward Insights — Official Website
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://www.linkedin.com/company/africa-forward-insights/" target="_blank" rel="noopener noreferrer">
-                Africa Forward Insights — LinkedIn
-              </a>
-              <span class="link-type">LinkedIn</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://x.com/AFIInsights" target="_blank" rel="noopener noreferrer">
-                AFI — X
-              </a>
-              <span class="link-type">Social</span>
-            </div>
-
-          </div>
-        </article>
-
-
-        <div class="subheading">B. NANDI CREST COFFEE</div>
-
-        <article class="project-card">
-          <div class="card-top">
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-emerald">Specialty Coffee</span></div>
             <h3>Nandi Crest Coffee</h3>
-            <span class="tag">Coffee Export</span>
+            <p data-ka="ნანდის მაღალმთიანი რეგიონის კენიური არაბიკა და საერთაშორისო ექსპორტი (EN / AR / RU)." data-en="High-altitude Kenyan Arabica from Nandi Hills for global export (EN / AR / RU).">ნანდის მაღალმთიანი რეგიონის კენიური არაბიკა და საერთაშორისო ექსპორტი (EN / AR / RU).</p>
           </div>
-
-          <p>Kenyan coffee and international market development.</p>
-
-          <div class="links">
-
-            <div class="link-row">
-              <a href="https://nandicrestcoffee-dev.github.io/" target="_blank" rel="noopener noreferrer">
-                Nandi Crest Coffee — Main Website
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://nandicrestcoffee.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
-                Nandi Crest Coffee — Blog
-              </a>
-              <span class="link-type">Blogger</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://nandicrestcoffee-dev.github.io/nandicrestcoffee-ar/" target="_blank" rel="noopener noreferrer">
-                Nandi Crest Coffee — Arabic Edition
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://nandicrestcoffee-dev.github.io/Nandi-Crest-Coffee-RU/" target="_blank" rel="noopener noreferrer">
-                Nandi Crest Coffee — Russian Edition
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-
+          <div class="link-group">
+            <a class="btn-link" href="https://nandicrestcoffee-dev.github.io/" target="_blank" rel="noopener">English ↗</a>
+            <a class="btn-link" href="https://nandicrestcoffee-dev.github.io/nandicrestcoffee-ar/" target="_blank" rel="noopener">العربية ↗</a>
+            <a class="btn-link" href="https://nandicrestcoffee-dev.github.io/Nandi-Crest-Coffee-RU/" target="_blank" rel="noopener">Русский ↗</a>
           </div>
-        </article>
+        </div>
 
-
-        <div class="subheading">C. KENYA RIFTBLOOM EXPORTS</div>
-
-        <article class="project-card">
-          <div class="card-top">
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-emerald">Fresh Agro-Export</span></div>
             <h3>Kenya RiftBloom Exports</h3>
-            <span class="tag">Agro-Export</span>
+            <p data-ka="კენიური ავოკადოს, ვარდებისა და ახალი მწვანილის საექსპორტო მიმართულება." data-en="Export of Kenyan avocados, roses, and fresh herbs to international markets.">კენიური ავოკადოს, ვარდებისა და ახალი მწვანილის საექსპორტო მიმართულება.</p>
           </div>
-
-          <p>
-            Kenyan avocados, flowers, herbs, vegetables
-            and agricultural products for international buyers.
-          </p>
-
-          <div class="links">
-
-            <div class="link-row">
-              <a href="https://kenyariftbloomexports.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
-                Kenya RiftBloom Exports — Main Blog
-              </a>
-              <span class="link-type">Blogger</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/" target="_blank" rel="noopener noreferrer">
-                Kenya RiftBloom Exports — Website
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-RU/" target="_blank" rel="noopener noreferrer">
-                Kenya RiftBloom Exports — Russian Edition
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-
+          <div class="link-group">
+            <a class="btn-link" href="https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/" target="_blank" rel="noopener">English ↗</a>
+            <a class="btn-link" href="https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-RU/" target="_blank" rel="noopener">Русский ↗</a>
+            <a class="btn-link" href="https://kenyariftbloomexports.blogspot.com/?m=1" target="_blank" rel="noopener" data-ka="ბლოგი ↗" data-en="Blog ↗">ბლოგი ↗</a>
           </div>
-        </article>
+        </div>
 
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-emerald">Market Intelligence</span></div>
+            <h3>Africa Forward Insights</h3>
+            <p data-ka="ანალიტიკური პლატფორმა აფრიკის ბაზრებზე, ვაჭრობაზე, ლოგისტიკასა და ინვესტიციებზე." data-en="Independent analytical platform on African markets, trade, logistics, and investments.">ანალიტიკური პლატფორმა აფრიკის ბაზრებზე, ვაჭრობაზე, ლოგისტიკასა და ინვესტიციებზე.</p>
+          </div>
+          <div class="link-group">
+            <a class="btn-link" href="https://africaforwardinsights.github.io/africa-forward-insights/" target="_blank" rel="noopener" data-ka="ვებსაიტი ↗" data-en="Website ↗">ვებსაიტი ↗</a>
+            <a class="btn-link" href="https://x.com/AFIInsights" target="_blank" rel="noopener">X (@AFIInsights) ↗</a>
+          </div>
+        </div>
       </div>
     </section>
 
-
-    <!-- =====================================
-         05. CULTURAL & LITERARY PROJECTS
-    ====================================== -->
-
-    <section class="section" data-category="culture">
-
-      <div class="section-heading">
-        <div class="section-number">05</div>
+    <!-- 5. CULTURAL PROJECTS -->
+    <section id="culture">
+      <div class="section-header">
         <div>
-          <h2>CULTURAL & LITERARY PROJECTS</h2>
-          <p>Georgian Literature · Multilingual Adaptations · Publications</p>
+          <span class="section-num" style="color: var(--accent-purple);" data-ka="05 · ვაჟა-ფშაველას მემკვიდრეობა მსოფლიო ენებზე" data-en="05 · Vazha-Pshavela Literary Adaptations">05 · ვაჟა-ფშაველას მემკვიდრეობა მსოფლიო ენებზე</span>
+          <h2 data-ka="კულტურული პროექტები — ლიტერატურული გამოცემები" data-en="Cultural Projects — Literary Editions">კულტურული პროექტები — ლიტერატურული გამოცემები</h2>
+          <p class="section-desc"
+             data-ka="ვაჟა-ფშაველას ნაწარმოებების მულტილინგვური ციფრული ადაპტაციები ქართულ, ინგლისურ და არაბულ ენებზე."
+             data-en="Multilingual digital adaptations of Vazha-Pshavela's literary masterpieces in Georgian, English, and Arabic.">
+            ვაჟა-ფშაველას ნაწარმოებების მულტილინგვური ციფრული ადაპტაციები ქართულ, ინგლისურ და არაბულ ენებზე.
+          </p>
         </div>
       </div>
 
-      <div class="project-grid">
-
-        <div class="subheading">A. HOST AND GUEST</div>
-
-        <article class="project-card">
-          <div class="card-top">
-            <h3>Host and Guest</h3>
-            <span class="tag">Literature</span>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-purple">KA · EN · AR</span></div>
+            <h3 data-ka="„სტუმარ-მასპინძელი“ — Host and Guest" data-en="Host and Guest — „სტუმარ-მასპინძელი“">„სტუმარ-მასპინძელი“ — Host and Guest</h3>
+            <p data-ka="ქართული გამოცემა, ინგლისური ვებსაიტი/ბლოგი და არაბული ადაპტაცია (الضيف والمضيف)." data-en="Georgian edition, English web & blog editions, and Arabic adaptation (الضيف والمضيف).">ქართული გამოცემა, ინგლისური ვებსაიტი/ბლოგი და არაბული ადაპტაცია (الضيف والمضيف).</p>
           </div>
-
-          <p>
-            Literary adaptation inspired by Vazha-Pshavela.
-          </p>
-
-          <div class="links">
-
-            <div class="link-row">
-              <a href="https://mediterraneanco-sketch.github.io/hg/" target="_blank" rel="noopener noreferrer">
-                Host and Guest — Main Website
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://hostandguest21.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
-                Host and Guest — Georgian Edition
-              </a>
-              <span class="link-type">Blogger</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://hostandguestarabic.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
-                Host and Guest — Arabic Edition
-              </a>
-              <span class="link-type">Blogger</span>
-            </div>
-
+          <div class="link-group">
+            <a class="btn-link" href="https://mediterraneanco-sketch.github.io/hg/" target="_blank" rel="noopener">EN / Web ↗</a>
+            <a class="btn-link" href="https://hostandguest21.blogspot.com/?m=1" target="_blank" rel="noopener">EN Blog 1 ↗</a>
+            <a class="btn-link" href="https://stumar-maspinzeli21.blogspot.com/?m=1" target="_blank" rel="noopener">EN Blog 2 ↗</a>
+            <a class="btn-link" href="https://hostandguestarabic.blogspot.com/?m=1" target="_blank" rel="noopener">العربية ↗</a>
           </div>
-        </article>
+        </div>
 
-
-        <div class="subheading">B. THE FAWN'S TALE</div>
-
-        <article class="project-card">
-          <div class="card-top">
-            <h3>The Fawn's Tale</h3>
-            <span class="tag">Literature</span>
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-purple">KA · EN · AR</span></div>
+            <h3 data-ka="„შვლის ნუკრის ნაამბობი“ — The Fawn’s Tale" data-en="The Fawn’s Tale — „შვლის ნუკრის ნაამბობი“">„შვლის ნუკრის ნაამბობი“ — The Fawn’s Tale</h3>
+            <p data-ka="ინგლისური ციფრული გამოცემა, ბლოგი და არაბული ვერსია (Uyun Al-Ghazal)." data-en="English digital edition, dedicated blog, and Arabic adaptation (Uyun Al-Ghazal).">ინგლისური ციფრული გამოცემა, ბლოგი და არაბული ვერსია (Uyun Al-Ghazal).</p>
           </div>
-
-          <p>Multilingual literary project and independent publication.</p>
-
-          <div class="links">
-
-            <div class="link-row">
-              <a href="https://mediterraneanco-sketch.github.io/fawns-tale/" target="_blank" rel="noopener noreferrer">
-                The Fawn's Tale — Main Website
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://the-fawns-tale.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
-                The Fawn's Tale — Blog
-              </a>
-              <span class="link-type">Blogger</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://uyun-alghazal.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
-                Uyun Al-Ghazal
-              </a>
-              <span class="link-type">Blogger</span>
-            </div>
-
+          <div class="link-group">
+            <a class="btn-link" href="https://mediterraneanco-sketch.github.io/fawns-tale/" target="_blank" rel="noopener">EN Web ↗</a>
+            <a class="btn-link" href="https://the-fawns-tale.blogspot.com/?m=1" target="_blank" rel="noopener">EN Blog ↗</a>
+            <a class="btn-link" href="https://uyun-alghazal.blogspot.com/?m=1" target="_blank" rel="noopener">العربية (Uyun Al-Ghazal) ↗</a>
           </div>
-        </article>
+        </div>
 
-
-        <div class="subheading">C. OTHER CULTURAL PUBLICATIONS</div>
-
-        <article class="project-card">
-          <div class="card-top">
-            <h3>Additional Literary Publications</h3>
-            <span class="tag">Publications</span>
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-purple">Georgian Edition</span></div>
+            <h3 data-ka="„ხმელი წიფელი“" data-en="The Withered Beech — „ხმელი წიფელი“">„ხმელი წიფელი“</h3>
+            <p data-ka="ვაჟა-ფშაველას ნაწარმოების ქართული ციფრული ნარატიული ადაპტაცია." data-en="Georgian digital narrative adaptation of Vazha-Pshavela's classic work.">ვაჟა-ფშაველას ნაწარმოების ქართული ციფრული ნარატიული ადაპტაცია.</p>
           </div>
-
-          <p>Other independent cultural and literary publications.</p>
-
-          <div class="links">
-
-            <div class="link-row">
-              <a href="https://stumar-maspinzeli21.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
-                Stumar-Maspinzeli
-              </a>
-              <span class="link-type">Blogger</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://mediterraneanco-sketch.github.io/Khmelitsipeli/" target="_blank" rel="noopener noreferrer">
-                Khmelitsipeli
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-
+          <div class="link-group">
+            <a class="btn-link" href="https://mediterraneanco-sketch.github.io/Khmelitsipeli/" target="_blank" rel="noopener" data-ka="გამოცემის ნახვა ↗" data-en="Read Edition ↗">გამოცემის ნახვა ↗</a>
           </div>
-        </article>
-
+        </div>
       </div>
     </section>
 
-
-    <!-- =====================================
-         06. PERSONAL & SOCIAL PROFILES
-    ====================================== -->
-
-    <section class="section" data-category="personal">
-
-      <div class="section-heading">
-        <div class="section-number">06</div>
+    <!-- 6. PERSONAL PROFILES & ARCHIVE LINKS -->
+    <section id="profiles">
+      <div class="section-header">
         <div>
-          <h2>PERSONAL & SOCIAL PROFILES</h2>
-          <p>Professional Identity · Personal Channels · Shared Resources</p>
+          <span class="section-num" style="color: var(--text-secondary);" data-ka="06 · დამფუძნებელი და სოციალური ბმულები" data-en="06 · Founder & Social Links">06 · დამფუძნებელი და სოციალური ბმულები</span>
+          <h2 data-ka="პირადი პროფილები და გაზიარებული არხები" data-en="Personal Profiles & Shared Channels">პირადი პროფილები და გაზიარებული არხები</h2>
         </div>
       </div>
 
-      <div class="project-grid">
-
-        <article class="project-card">
-          <div class="card-top">
-            <h3>Vakhtang Imerlishvili</h3>
-            <span class="tag">Personal</span>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-gold">Founder</span></div>
+            <h3 data-ka="ვახტანგ იმერლიშვილი" data-en="Vakhtang Imerlishvili">ვახტანგ იმერლიშვილი</h3>
+            <p data-ka="პირადი პროფესიული პროფილები და საკონტაქტო ქსელი." data-en="Personal executive profiles and direct social presence.">პირადი პროფესიული პროფილები და საკონტაქტო ქსელი.</p>
           </div>
-
-          <p>Personal professional and social media profiles.</p>
-
-          <div class="links">
-
-            <div class="link-row">
-              <a href="https://www.linkedin.com/in/vakhtang-imerlishvili-africa/" target="_blank" rel="noopener noreferrer">
-                Vakhtang Imerlishvili — LinkedIn
-              </a>
-              <span class="link-type">LinkedIn</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://www.instagram.com/vakhtang.imerlishvili/" target="_blank" rel="noopener noreferrer">
-                Instagram — @vakhtang.imerlishvili
-              </a>
-              <span class="link-type">Instagram</span>
-            </div>
-
+          <div class="link-group">
+            <a class="btn-link" href="https://www.instagram.com/vakhtang.imerlishvili/" target="_blank" rel="noopener">Instagram (@vakhtang.imerlishvili) ↗</a>
           </div>
-        </article>
+        </div>
 
-
-        <article class="project-card">
-          <div class="card-top">
-            <h3>Facebook Shared Publications</h3>
-            <span class="tag">Facebook</span>
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="tag tag-sky">Facebook Shares</span></div>
+            <h3 data-ka="Facebook-ის გაზიარებული ბმულები" data-en="Facebook Shared Links">Facebook-ის გაზიარებული ბმულები</h3>
+            <p data-ka="ეკოსისტემასთან დაკავშირებული Facebook პოსტები და გვერდები." data-en="Ecosystem-related Facebook shares and community pages.">ეკოსისტემასთან დაკავშირებული Facebook პოსტები და გვერდები.</p>
           </div>
-
-          <p>Five shared Facebook resources.</p>
-
-          <div class="links">
-
-            <div class="link-row">
-              <a href="https://www.facebook.com/share/1KWdyPxHAU/" target="_blank" rel="noopener noreferrer">
-                Facebook Share Link #1
-              </a>
-              <span class="link-type">Facebook</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://www.facebook.com/share/1ASBKMyz7q/" target="_blank" rel="noopener noreferrer">
-                Facebook Share Link #2
-              </a>
-              <span class="link-type">Facebook</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://www.facebook.com/share/1Pz9QbJqtk/" target="_blank" rel="noopener noreferrer">
-                Facebook Share Link #3
-              </a>
-              <span class="link-type">Facebook</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://www.facebook.com/share/1CaQFmx3oj/" target="_blank" rel="noopener noreferrer">
-                Facebook Share Link #4
-              </a>
-              <span class="link-type">Facebook</span>
-            </div>
-
-            <div class="link-row">
-              <a href="https://www.facebook.com/share/1MXJ4QhC16/" target="_blank" rel="noopener noreferrer">
-                Facebook Share Link #5
-              </a>
-              <span class="link-type">Facebook</span>
-            </div>
-
+          <div class="link-group">
+            <a class="btn-link" href="https://www.facebook.com/share/1KWdyPxHAU/" target="_blank" rel="noopener">FB #1 ↗</a>
+            <a class="btn-link" href="https://www.facebook.com/share/1ASBKMyz7q/" target="_blank" rel="noopener">FB #2 ↗</a>
+            <a class="btn-link" href="https://www.facebook.com/share/1Pz9QbJqtk/" target="_blank" rel="noopener">FB #3 ↗</a>
+            <a class="btn-link" href="https://www.facebook.com/share/1CaQFmx3oj/" target="_blank" rel="noopener">FB #4 ↗</a>
+            <a class="btn-link" href="https://www.facebook.com/share/1MXJ4QhC16/" target="_blank" rel="noopener">FB #5 ↗</a>
           </div>
-        </article>
-
+        </div>
       </div>
     </section>
+  </main>
 
-  </div>
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Private Ecosystem Hub — Vakhtang Imerlishvili</span>
+      <span data-ka="საქართველო · აღმოსავლეთ აფრიკა · საერთაშორისო პარტნიორობა" data-en="Georgia · East Africa · International Partnerships">საქართველო · აღმოსავლეთ აფრიკა · საერთაშორისო პარტნიორობა</span>
+    </div>
+  </footer>
 
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ka').classList.toggle('active', lang === 'ka');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
 
-  <!-- GOOGLE RESOURCE -->
-
-  <section class="pending-box">
-    <h3>Additional Resource — Google Shared Link</h3>
-    <p>
-      The Google shared link was listed in the original inventory,
-      but its actual URL was not included. Add it when available.
-    </p>
-  </section>
-
-  <div class="empty" id="emptyState">
-    No matching projects found. Try another search.
-  </div>
-
-</main>
-
-
-<footer>
-  <div class="container">
-    <strong>PRIVATE ECOSYSTEM HUB</strong>
-    <br>
-    Central Digital Portfolio · Master Index
-    <br>
-    <span id="footerYear"></span>
-  </div>
-</footer>
-
-
-<script>
-(function () {
-
-  const searchInput = document.getElementById("searchInput");
-  const filterButtons = document.querySelectorAll(".filter");
-  const sections = document.querySelectorAll(".section");
-  const emptyState = document.getElementById("emptyState");
-
-  let activeFilter = "all";
-
-  function updateDashboard() {
-
-    const query = searchInput.value.trim().toLowerCase();
-
-    let projectCount = 0;
-    let linkCount = 0;
-    const platformTypes = new Set();
-
-    sections.forEach(section => {
-
-      const category = section.dataset.category;
-      const categoryMatch =
-        activeFilter === "all" || category === activeFilter;
-
-      let sectionVisible = false;
-
-      section.querySelectorAll(".project-card").forEach(card => {
-
-        const textMatch =
-          card.textContent.toLowerCase().includes(query);
-
-        const visible = categoryMatch && textMatch;
-
-        card.style.display = visible ? "" : "none";
-
-        if (visible) {
-
-          sectionVisible = true;
-          projectCount++;
-
-          card.querySelectorAll(".link-row").forEach(row => {
-
-            const link = row.querySelector("a");
-            const type = row.querySelector(".link-type");
-
-            if (link && type) {
-              linkCount++;
-              platformTypes.add(type.textContent.trim());
-            }
-
-          });
-        }
-
+      document.querySelectorAll('[data-' + lang + ']').forEach(el => {
+        el.textContent = el.getAttribute('data-' + lang);
       });
 
-      // Keep subheadings visible only when their section is visible.
-      section.querySelectorAll(".subheading").forEach(heading => {
-        heading.style.display = sectionVisible ? "" : "none";
+      const searchInput = document.getElementById('searchInput');
+      searchInput.placeholder = searchInput.getAttribute('data-placeholder-' + lang);
+    }
+
+    function filterCards() {
+      const query = document.getElementById('searchInput').value.toLowerCase().trim();
+      const cards = document.querySelectorAll('.card');
+
+      cards.forEach(card => {
+        const text = card.textContent.toLowerCase();
+        card.classList.toggle('hidden', query !== '' && !text.includes(query));
       });
-
-      section.style.display = sectionVisible ? "" : "none";
-
-    });
-
-    document.getElementById("projectCount").textContent =
-      projectCount;
-
-    document.getElementById("linkCount").textContent =
-      linkCount;
-
-    document.getElementById("categoryCount").textContent =
-      document.querySelectorAll(".section").length;
-
-    document.getElementById("platformCount").textContent =
-      platformTypes.size;
-
-    emptyState.style.display =
-      projectCount === 0 ? "block" : "none";
-  }
-
-
-  searchInput.addEventListener("input", updateDashboard);
-
-
-  filterButtons.forEach(button => {
-
-    button.addEventListener("click", function () {
-
-      filterButtons.forEach(item => {
-        item.classList.remove("active");
-      });
-
-      this.classList.add("active");
-
-      activeFilter = this.dataset.filter;
-
-      updateDashboard();
-
-    });
-
-  });
-
-
-  document.getElementById("footerYear").textContent =
-    "© " + new Date().getFullYear();
-
-
-  updateDashboard();
-
-})();
-</script>
-
+    }
+  </script>
 </body>
 </html>
