@@ -298,6 +298,13 @@
       display: block;
     }
 
+    .card-thumb--fit {
+      height: auto;
+      max-height: 220px;
+      object-fit: contain;
+      background: rgba(0, 0, 0, 0.25);
+    }
+
     .card-thumb--below {
       margin-top: 14px;
       margin-bottom: 0;
@@ -773,11 +780,11 @@
         <div class="card">
           <div>
             <img
-              class="card-thumb"
+              class="card-thumb card-thumb--fit"
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Gemini_Generated_Image_6bbn186bbn186bbn.jpg"
               alt="Two Roots — Natakhtari"
               loading="lazy"
-              onerror="this.style.display='none'"
+              onerror="this.removeAttribute('onerror')"
             />
             <span class="tag tag-sky">Natakhtari Project</span>
             <h3 data-ka="ორი ფესვი — ნატახტარი" data-en="Two Roots — Natakhtari">ორი ფესვი — ნატახტარი</h3>
@@ -878,6 +885,15 @@
            data-en="Multilingual digital adaptations of Vazha-Pshavela's literary masterpieces in Georgian, English, and Arabic.">
           ვაჟა-ფშაველას ნაწარმოებების მულტილინგვური ციფრული ადაპტაციები ქართულ, ინგლისურ და არაბულ ენებზე.
         </p>
+      </div>
+
+      <div class="section-banner">
+        <img
+          src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/grok_1793541311612.jpg"
+          alt="Cultural Projects — Vazha-Pshavela Literary Editions"
+          loading="lazy"
+          onerror="this.removeAttribute('onerror')"
+        />
       </div>
 
       <div class="grid">
