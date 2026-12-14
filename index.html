@@ -5,24 +5,30 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Private Ecosystem Hub | Master Index</title>
-<meta name="description" content="Private Ecosystem Hub — central directory of business projects, websites, blogs and social media platforms.">
+<title>Private Ecosystem Hub</title>
+<meta name="description" content="Private Ecosystem Hub — all projects, websites, blogs, business platforms and social channels in one place.">
+<meta name="theme-color" content="#243b4a">
 
 <style>
 :root {
-  --bg: #f3f5f7;
+  --bg: #f3f6f8;
   --surface: #ffffff;
-  --text: #1c2935;
-  --muted: #71808d;
-  --line: #e4e9ed;
-  --accent: #315c70;
-  --accent-light: #eaf1f4;
-  --green: #36745b;
-  --orange: #a36a2d;
-  --shadow: 0 8px 28px rgba(25,45,60,.06);
+  --text: #243441;
+  --muted: #788793;
+  --line: #e5ebef;
+  --accent: #315e73;
+  --accent-light: #eaf1f5;
+  --dark: #243b4a;
+  --shadow: 0 5px 22px rgba(28,48,62,.055);
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
@@ -32,39 +38,54 @@ body {
   line-height: 1.55;
 }
 
-a { color: inherit; }
+a {
+  color: inherit;
+  text-decoration: none;
+}
 
 .container {
   width: min(1160px, 92%);
   margin: auto;
 }
 
+/* HEADER */
+
 header {
-  padding: 42px 0 32px;
-  background: #203746;
-  color: white;
+  background: var(--dark);
+  color: #fff;
+  padding: 43px 0 34px;
 }
 
-.eyebrow {
+.brand-label {
+  color: #b8cbd5;
   font-size: 11px;
-  letter-spacing: 2.5px;
+  letter-spacing: 3px;
   text-transform: uppercase;
-  color: #b8cbd4;
   font-weight: 700;
 }
 
 header h1 {
-  margin: 10px 0 6px;
-  font-size: clamp(28px, 5vw, 43px);
+  font-size: clamp(30px, 5vw, 45px);
+  line-height: 1.15;
+  margin: 12px 0 10px;
   letter-spacing: -.8px;
 }
 
 header p {
-  margin: 0;
-  color: #d0dce2;
   max-width: 650px;
+  color: #d2dfe5;
   font-size: 14px;
+  margin: 0;
 }
+
+.header-line {
+  width: 55px;
+  height: 3px;
+  background: #a9c5d1;
+  margin-top: 22px;
+}
+
+/* STATISTICS */
 
 .stats {
   display: grid;
@@ -74,65 +95,80 @@ header p {
 }
 
 .stat {
-  background: rgba(255,255,255,.09);
-  border: 1px solid rgba(255,255,255,.13);
+  padding: 15px;
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.12);
   border-radius: 12px;
-  padding: 14px;
 }
 
 .stat strong {
   display: block;
-  font-size: 25px;
+  font-size: 26px;
   line-height: 1.2;
 }
 
 .stat span {
-  font-size: 11px;
-  color: #c7d5dc;
+  color: #c4d3da;
+  font-size: 10px;
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 1.1px;
 }
 
-main { padding: 28px 0 60px; }
+/* MAIN */
 
-.toolbar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 24px;
+main {
+  padding: 28px 0 65px;
 }
 
-#search {
-  flex: 1 1 260px;
-  min-width: 0;
+/* SEARCH */
+
+.search-area {
+  position: relative;
+  margin-bottom: 17px;
+}
+
+.search-area input {
+  width: 100%;
+  padding: 15px 17px 15px 44px;
   border: 1px solid var(--line);
-  background: white;
-  padding: 13px 15px;
-  border-radius: 10px;
+  border-radius: 11px;
+  background: #fff;
+  color: var(--text);
   font-size: 14px;
   outline: none;
 }
 
-#search:focus {
+.search-area input:focus {
   border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgba(49,92,112,.1);
+  box-shadow: 0 0 0 3px rgba(49,94,115,.09);
 }
+
+.search-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #81909b;
+  font-size: 18px;
+}
+
+/* FILTERS */
 
 .filters {
   display: flex;
   flex-wrap: wrap;
-  gap: 7px;
-  margin-bottom: 28px;
+  gap: 8px;
+  margin-bottom: 30px;
 }
 
 .filter {
   border: 1px solid var(--line);
-  background: white;
-  color: #52616d;
-  padding: 8px 12px;
+  background: #fff;
+  color: #61717d;
+  padding: 9px 13px;
   border-radius: 30px;
   cursor: pointer;
-  font-size: 12px;
+  font-size: 11px;
   transition: .2s;
 }
 
@@ -143,162 +179,233 @@ main { padding: 28px 0 60px; }
   border-color: var(--accent);
 }
 
+/* SECTIONS */
+
 .section {
-  margin: 30px 0;
+  margin-bottom: 36px;
+  scroll-margin-top: 20px;
 }
 
 .section-heading {
   display: flex;
   align-items: center;
   gap: 12px;
-  margin-bottom: 14px;
+  margin-bottom: 15px;
 }
 
 .section-number {
-  width: 30px;
-  height: 30px;
-  border-radius: 9px;
-  background: var(--accent-light);
-  color: var(--accent);
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
   display: grid;
   place-items: center;
-  font-weight: 700;
+  border-radius: 10px;
+  background: var(--accent-light);
+  color: var(--accent);
   font-size: 12px;
+  font-weight: 700;
 }
 
 .section-heading h2 {
   margin: 0;
-  font-size: 18px;
+  font-size: 19px;
+  letter-spacing: -.2px;
 }
 
 .section-heading p {
   margin: 2px 0 0;
-  color: var(--muted);
   font-size: 12px;
+  color: var(--muted);
 }
 
-.grid {
+/* PROJECT CARDS */
+
+.project-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
 }
 
-.project {
+.project-card {
+  min-width: 0;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 13px;
-  padding: 18px;
+  padding: 19px;
   box-shadow: var(--shadow);
-  min-width: 0;
+  transition: transform .2s, box-shadow .2s;
 }
 
-.project-top {
+.project-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 9px 27px rgba(28,48,62,.09);
+}
+
+.card-top {
   display: flex;
-  justify-content: space-between;
-  gap: 12px;
   align-items: flex-start;
-  margin-bottom: 12px;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 7px;
 }
 
-.project h3 {
-  margin: 0;
+.project-card h3 {
   font-size: 16px;
+  margin: 0;
+  line-height: 1.4;
 }
 
-.project-description {
+.project-card p {
   color: var(--muted);
   font-size: 12px;
-  margin: 4px 0 12px;
+  margin: 5px 0 14px;
 }
 
 .tag {
-  display: inline-block;
-  background: #f0f3f5;
-  color: #64727d;
+  flex-shrink: 0;
+  background: #edf2f5;
+  color: #617482;
   border-radius: 5px;
   padding: 4px 7px;
-  font-size: 10px;
-  white-space: nowrap;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: .5px;
 }
+
+/* LINKS */
 
 .links {
   display: grid;
-  gap: 8px;
+  gap: 0;
 }
 
 .link-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 10px;
-  border-top: 1px solid #f0f2f4;
-  padding-top: 9px;
-  font-size: 12px;
+  gap: 12px;
+  border-top: 1px solid #edf0f2;
+  padding: 10px 0;
+  min-width: 0;
+}
+
+.link-row:last-child {
+  padding-bottom: 0;
 }
 
 .link-row a {
-  color: var(--accent);
-  text-decoration: none;
-  font-weight: 600;
+  min-width: 0;
   overflow-wrap: anywhere;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  transition: color .2s;
 }
 
-.link-row a:hover { text-decoration: underline; }
+.link-row a:hover {
+  color: #183b50;
+  text-decoration: underline;
+}
 
 .link-type {
   flex-shrink: 0;
-  color: #89949c;
-  font-size: 10px;
+  color: #929da5;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: .5px;
 }
 
-.pending {
-  color: var(--orange);
-  font-size: 11px;
-  font-weight: 600;
+/* SUBHEADINGS */
+
+.subheading {
+  grid-column: 1 / -1;
+  font-size: 13px;
+  color: #5b6c78;
+  font-weight: 700;
+  padding: 10px 0 0;
+  margin-top: 3px;
+  border-top: 1px solid var(--line);
 }
 
-.pending-list {
+/* PENDING LINKS */
+
+.pending-box {
+  margin-top: 32px;
   background: #fffaf3;
-  border: 1px solid #f0e4d3;
+  border: 1px solid #efe3d2;
   border-radius: 12px;
   padding: 18px;
-  margin-top: 30px;
 }
 
-.pending-list h2 {
-  margin: 0 0 10px;
-  font-size: 16px;
+.pending-box h3 {
+  font-size: 15px;
+  margin: 0 0 7px;
+  color: #735b40;
 }
 
-.pending-list ul {
-  margin: 0;
-  padding-left: 18px;
-  color: #755d42;
+.pending-box p {
+  color: #88745c;
   font-size: 12px;
+  margin: 0;
 }
+
+/* EMPTY STATE */
 
 .empty {
   display: none;
+  padding: 40px 15px;
   text-align: center;
-  padding: 35px;
   background: white;
+  border: 1px solid var(--line);
   border-radius: 12px;
   color: var(--muted);
+  font-size: 13px;
 }
+
+/* FOOTER */
 
 footer {
-  background: #203746;
-  color: #c7d5dc;
-  padding: 22px 0;
-  font-size: 11px;
+  background: var(--dark);
+  color: #c5d3da;
+  padding: 23px 0;
   text-align: center;
+  font-size: 11px;
 }
 
-@media (max-width: 700px) {
-  .stats { grid-template-columns: repeat(2, 1fr); }
-  .grid { grid-template-columns: 1fr; }
-  header { padding: 32px 0 25px; }
-  .project { padding: 15px; }
+footer strong {
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 720px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  header {
+    padding: 34px 0 27px;
+  }
+
+  .section-heading h2 {
+    font-size: 17px;
+  }
+
+  .project-card {
+    padding: 16px;
+  }
+}
+
+@media(max-width: 380px) {
+  .filter {
+    font-size: 10px;
+    padding: 8px 10px;
+  }
 }
 </style>
 </head>
@@ -307,510 +414,829 @@ footer {
 
 <header>
   <div class="container">
-    <div class="eyebrow">Private Digital Portfolio</div>
+
+    <div class="brand-label">Private Digital Portfolio</div>
+
     <h1>Private Ecosystem Hub</h1>
+
     <p>
-      A central index of business ventures, websites, digital publications,
-      social media channels and independent projects.
+      All projects, websites, blogs, business platforms
+      and social channels in one place.
     </p>
+
+    <div class="header-line"></div>
 
     <div class="stats">
       <div class="stat">
         <strong id="projectCount">0</strong>
         <span>Projects</span>
       </div>
+
       <div class="stat">
         <strong id="linkCount">0</strong>
-        <span>Active links</span>
+        <span>Active Links</span>
       </div>
+
+      <div class="stat">
+        <strong id="categoryCount">0</strong>
+        <span>Categories</span>
+      </div>
+
       <div class="stat">
         <strong id="platformCount">0</strong>
         <span>Platforms</span>
       </div>
-      <div class="stat">
-        <strong id="pendingCount">0</strong>
-        <span>Pending links</span>
-      </div>
     </div>
+
   </div>
 </header>
 
 <main class="container">
 
-  <div class="toolbar">
+  <div class="search-area">
+    <span class="search-icon">⌕</span>
     <input
       type="search"
-      id="search"
-      placeholder="Search projects, websites, platforms..."
-      aria-label="Search ecosystem"
+      id="searchInput"
+      placeholder="Search projects, websites, blogs or social media..."
+      aria-label="Search projects"
     >
   </div>
 
-  <div class="filters" id="filters">
-    <button class="filter active" data-filter="all">All projects</button>
+  <nav class="filters" id="filters">
+    <button class="filter active" data-filter="all">All Projects</button>
     <button class="filter" data-filter="chargali">Chargali Legacy</button>
     <button class="filter" data-filter="select">Chargali Select</button>
-    <button class="filter" data-filter="literature">Literature</button>
     <button class="filter" data-filter="travel">Two Roots Travel</button>
-    <button class="filter" data-filter="kenya">Kenya Trade</button>
-    <button class="filter" data-filter="afi">Africa Forward Insights</button>
+    <button class="filter" data-filter="africa">Africa Projects</button>
+    <button class="filter" data-filter="culture">Cultural Projects</button>
     <button class="filter" data-filter="personal">Personal & Social</button>
-  </div>
+  </nav>
 
-  <div id="sections">
+  <div id="projectSections">
 
-    <!-- 01 CHARGALI LEGACY -->
+    <!-- =====================================
+         01. CHARGALI LEGACY
+    ====================================== -->
+
     <section class="section" data-category="chargali">
+
       <div class="section-heading">
         <div class="section-number">01</div>
         <div>
-          <h2>Chargali Legacy</h2>
+          <h2>CHARGALI LEGACY</h2>
           <p>Georgia · Pshavi · Chargali · Mountain Development</p>
         </div>
       </div>
 
-      <div class="grid">
-        <article class="project">
-          <div class="project-top">
-            <h3>Chargali Legacy — Main Presence</h3>
-            <span class="tag">Main Project</span>
+      <div class="project-grid">
+
+        <article class="project-card">
+          <div class="card-top">
+            <h3>Chargali Legacy — Official Presence</h3>
+            <span class="tag">Official</span>
           </div>
-          <p class="project-description">
-            The central digital presence of the Chargali Legacy initiative.
-          </p>
+
+          <p>Main website and central project publication.</p>
+
           <div class="links">
+
             <div class="link-row">
               <a href="https://chargalilegacy.github.io/" target="_blank" rel="noopener noreferrer">
-                Chargali Legacy — GitHub Pages
+                Chargali Legacy Official Website
               </a>
               <span class="link-type">Website</span>
             </div>
+
             <div class="link-row">
               <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
-                Chargali Legacy Blog
+                Chargali Legacy Main Blog
               </a>
               <span class="link-type">Blogger</span>
             </div>
+
+            <div class="link-row">
+              <a href="https://chargali-legacy.blogspot.com/p/blog-page.html?m=1" target="_blank" rel="noopener noreferrer">
+                Chargali Legacy Blog Page
+              </a>
+              <span class="link-type">Blogger Page</span>
+            </div>
+
             <div class="link-row">
               <a href="https://www.linkedin.com/company/chargali-legacy/" target="_blank" rel="noopener noreferrer">
                 Chargali Legacy LinkedIn
               </a>
-              <span class="link-type">Social</span>
+              <span class="link-type">LinkedIn</span>
             </div>
+
+            <div class="link-row">
+              <a href="https://www.instagram.com/tradicioniheritagei.chargali/" target="_blank" rel="noopener noreferrer">
+                Instagram — @tradicioniheritagei.chargali
+              </a>
+              <span class="link-type">Instagram</span>
+            </div>
+
+            <div class="link-row">
+              <a href="https://www.tiktok.com/@chargali.legacy" target="_blank" rel="noopener noreferrer">
+                TikTok — @chargali.legacy
+              </a>
+              <span class="link-type">TikTok</span>
+            </div>
+
           </div>
         </article>
+
       </div>
     </section>
 
-    <!-- 02 CHARGALI SELECT -->
+
+    <!-- =====================================
+         02. CHARGALI SELECT
+    ====================================== -->
+
     <section class="section" data-category="select">
+
       <div class="section-heading">
         <div class="section-number">02</div>
         <div>
-          <h2>Chargali Select</h2>
+          <h2>CHARGALI SELECT</h2>
           <p>Georgian Products · International Trade · B2B</p>
         </div>
       </div>
 
-      <div class="grid">
-        <article class="project">
-          <div class="project-top">
+      <div class="project-grid">
+
+        <article class="project-card">
+          <div class="card-top">
             <h3>Chargali Select</h3>
             <span class="tag">Trade Platform</span>
           </div>
-          <p class="project-description">
-            International B2B platform connecting Georgian products with
-            importers, distributors and commercial partners.
+
+          <p>
+            Georgian products, international buyers,
+            importers and commercial partnerships.
           </p>
+
           <div class="links">
+
             <div class="link-row">
               <a href="https://chargalilegacy.github.io/chargali-select/" target="_blank" rel="noopener noreferrer">
-                Chargali Select — Website
+                Chargali Select Official Website
               </a>
               <span class="link-type">Website</span>
             </div>
+
             <div class="link-row">
               <a href="https://chargali-legacy.blogspot.com/p/chargali-select_0487801504.html?m=1" target="_blank" rel="noopener noreferrer">
-                Chargali Select — Blog Page
+                Chargali Select — Blogger Page
               </a>
               <span class="link-type">Blogger</span>
             </div>
+
           </div>
         </article>
+
       </div>
     </section>
 
-    <!-- 03 LITERATURE -->
-    <section class="section" data-category="literature">
+
+    <!-- =====================================
+         03. TWO ROOTS TRAVEL
+    ====================================== -->
+
+    <section class="section" data-category="travel">
+
       <div class="section-heading">
         <div class="section-number">03</div>
         <div>
-          <h2>Literary Adaptations</h2>
-          <p>Vazha-Pshavela · Georgian · English · Arabic</p>
+          <h2>TWO ROOTS TRAVEL</h2>
+          <p>Mtskheta · Natakhtari · Georgia · Tourism & Mobility</p>
         </div>
       </div>
 
-      <div class="grid">
-        <article class="project">
-          <div class="project-top">
-            <h3>Host and Guest</h3>
-            <span class="tag">Literary Project</span>
-          </div>
-          <p class="project-description">
-            Multilingual literary adaptation inspired by Vazha-Pshavela.
-          </p>
-          <div class="links">
-            <div class="link-row">
-              <a href="https://mediterraneanco-sketch.github.io/hg/" target="_blank" rel="noopener noreferrer">
-                Host and Guest — Website
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-            <div class="link-row">
-              <a href="https://hostandguestarabic.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
-                Arabic Edition
-              </a>
-              <span class="link-type">Blogger</span>
-            </div>
-          </div>
-        </article>
+      <div class="project-grid">
 
-        <article class="project">
-          <div class="project-top">
-            <h3>The Fawn's Tale</h3>
-            <span class="tag">Independent Story</span>
+        <article class="project-card">
+          <div class="card-top">
+            <h3>Two Roots Natakhtari</h3>
+            <span class="tag">Main Platform</span>
           </div>
-          <p class="project-description">
-            An independent literary narrative inspired by the humanistic
-            world of Georgian literature.
-          </p>
-          <div class="links">
-            <div class="link-row">
-              <a href="https://mediterraneanco-sketch.github.io/fawns-tale/" target="_blank" rel="noopener noreferrer">
-                The Fawn's Tale — Website
-              </a>
-              <span class="link-type">Website</span>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
 
-    <!-- 04 TWO ROOTS -->
-    <section class="section" data-category="travel">
-      <div class="section-heading">
-        <div class="section-number">04</div>
-        <div>
-          <h2>Two Roots Travel</h2>
-          <p>Mtskheta · Natakhtari · Georgia · Travel & Mobility</p>
-        </div>
-      </div>
+          <p>Main destination and Natakhtari project websites.</p>
 
-      <div class="grid">
-        <article class="project">
-          <div class="project-top">
-            <h3>Two Roots — Main Platform</h3>
-            <span class="tag">Tourism</span>
-          </div>
-          <p class="project-description">
-            Main digital platform for the Two Roots project.
-          </p>
           <div class="links">
+
             <div class="link-row">
               <a href="https://two-roots-mtskheta.github.io/" target="_blank" rel="noopener noreferrer">
                 Two Roots Natakhtari
               </a>
               <span class="link-type">Website</span>
             </div>
+
             <div class="link-row">
-              <a href="https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/" target="_blank" rel="noopener noreferrer">
-                Two Roots Travel Georgia
+              <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari/" target="_blank" rel="noopener noreferrer">
+                Two Roots Natakhtari — Project Page
               </a>
               <span class="link-type">Website</span>
             </div>
+
             <div class="link-row">
               <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener noreferrer">
                 Two Roots Natakhtari International
               </a>
               <span class="link-type">Website</span>
             </div>
+
           </div>
         </article>
 
-        <article class="project">
-          <div class="project-top">
+
+        <article class="project-card">
+          <div class="card-top">
+            <h3>Two Roots Travel Georgia</h3>
+            <span class="tag">Travel</span>
+          </div>
+
+          <p>Travel destination and tourism information platforms.</p>
+
+          <div class="links">
+
+            <div class="link-row">
+              <a href="https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/" target="_blank" rel="noopener noreferrer">
+                Two Roots Travel Georgia
+              </a>
+              <span class="link-type">Website</span>
+            </div>
+
+            <div class="link-row">
+              <a href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer">
+                Travel Two Roots Georgia
+              </a>
+              <span class="link-type">Website</span>
+            </div>
+
+            <div class="link-row">
+              <a href="https://tworootstravelgeorgia.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
+                Two Roots Travel Georgia Blog
+              </a>
+              <span class="link-type">Blogger</span>
+            </div>
+
+          </div>
+        </article>
+
+
+        <article class="project-card">
+          <div class="card-top">
             <h3>Rent Car Two Roots Travel</h3>
             <span class="tag">Mobility</span>
           </div>
-          <p class="project-description">
+
+          <p>
             Car rental, VIP airport transfers and private charter requests.
           </p>
+
           <div class="links">
+
             <div class="link-row">
               <a href="https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/" target="_blank" rel="noopener noreferrer">
                 Rent Car Two Roots Travel
               </a>
               <span class="link-type">Website</span>
             </div>
+
           </div>
         </article>
+
+
+        <article class="project-card">
+          <div class="card-top">
+            <h3>International Tourism Partner</h3>
+            <span class="tag">East Africa</span>
+          </div>
+
+          <p>Tourism partner in East Africa.</p>
+
+          <div class="links">
+
+            <div class="link-row">
+              <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer">
+                Great Times Travel — Kenya
+              </a>
+              <span class="link-type">Partner</span>
+            </div>
+
+          </div>
+        </article>
+
       </div>
     </section>
 
-    <!-- 05 KENYA TRADE -->
-    <section class="section" data-category="kenya">
+
+    <!-- =====================================
+         04. AFRICA PROJECTS
+    ====================================== -->
+
+    <section class="section" data-category="africa">
+
       <div class="section-heading">
-        <div class="section-number">05</div>
+        <div class="section-number">04</div>
         <div>
-          <h2>Kenya Agro-Export & Trade</h2>
-          <p>Kenya · Coffee · Agricultural Products · Export</p>
+          <h2>AFRICA PROJECTS</h2>
+          <p>Africa · Business · Development · Trade · Investment</p>
         </div>
       </div>
 
-      <div class="grid">
-        <article class="project">
-          <div class="project-top">
-            <h3>Nandi Crest Coffee</h3>
-            <span class="tag">Coffee</span>
-          </div>
-          <p class="project-description">
-            Kenyan coffee sourcing and international B2B market development.
-          </p>
-          <div class="links">
-            <div class="link-row">
-              <a href="https://nandicrestcoffee.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
-                Nandi Crest Coffee Blog
-              </a>
-              <span class="link-type">Blogger</span>
-            </div>
-          </div>
-        </article>
+      <div class="project-grid">
 
-        <article class="project">
-          <div class="project-top">
-            <h3>Kenya RiftBloom Exports</h3>
-            <span class="tag">Agro-Export</span>
-          </div>
-          <p class="project-description">
-            Kenyan avocados, flowers, herbs and agricultural products
-            for international buyers.
-          </p>
-          <div class="links">
-            <div class="link-row">
-              <a href="https://kenyariftbloomexports.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
-                Kenya RiftBloom Exports Blog
-              </a>
-              <span class="link-type">Blogger</span>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
+        <div class="subheading">A. AFRICA FORWARD INSIGHTS</div>
 
-    <!-- 06 AFI -->
-    <section class="section" data-category="afi">
-      <div class="section-heading">
-        <div class="section-number">06</div>
-        <div>
-          <h2>Africa Forward Insights</h2>
-          <p>Africa · Business · Technology · Investment · Development</p>
-        </div>
-      </div>
-
-      <div class="grid">
-        <article class="project">
-          <div class="project-top">
+        <article class="project-card">
+          <div class="card-top">
             <h3>Africa Forward Insights</h3>
-            <span class="tag">Research & Insights</span>
+            <span class="tag">Insights</span>
           </div>
-          <p class="project-description">
-            Independent insights on African business, trade, logistics,
-            tourism and investment.
+
+          <p>
+            Economic development, innovation, technology,
+            entrepreneurship and investment across Africa.
           </p>
+
           <div class="links">
+
             <div class="link-row">
               <a href="https://africaforwardinsights.github.io/africa-forward-insights/" target="_blank" rel="noopener noreferrer">
-                AFI Official Website
+                Africa Forward Insights — Official Website
               </a>
               <span class="link-type">Website</span>
             </div>
+
             <div class="link-row">
               <a href="https://www.linkedin.com/company/africa-forward-insights/" target="_blank" rel="noopener noreferrer">
-                AFI LinkedIn
+                Africa Forward Insights — LinkedIn
               </a>
-              <span class="link-type">Social</span>
+              <span class="link-type">LinkedIn</span>
             </div>
+
             <div class="link-row">
               <a href="https://x.com/AFIInsights" target="_blank" rel="noopener noreferrer">
-                AFI on X
+                AFI — X
               </a>
               <span class="link-type">Social</span>
             </div>
+
           </div>
         </article>
+
+
+        <div class="subheading">B. NANDI CREST COFFEE</div>
+
+        <article class="project-card">
+          <div class="card-top">
+            <h3>Nandi Crest Coffee</h3>
+            <span class="tag">Coffee Export</span>
+          </div>
+
+          <p>Kenyan coffee and international market development.</p>
+
+          <div class="links">
+
+            <div class="link-row">
+              <a href="https://nandicrestcoffee-dev.github.io/" target="_blank" rel="noopener noreferrer">
+                Nandi Crest Coffee — Main Website
+              </a>
+              <span class="link-type">Website</span>
+            </div>
+
+            <div class="link-row">
+              <a href="https://nandicrestcoffee.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
+                Nandi Crest Coffee — Blog
+              </a>
+              <span class="link-type">Blogger</span>
+            </div>
+
+            <div class="link-row">
+              <a href="https://nandicrestcoffee-dev.github.io/nandicrestcoffee-ar/" target="_blank" rel="noopener noreferrer">
+                Nandi Crest Coffee — Arabic Edition
+              </a>
+              <span class="link-type">Website</span>
+            </div>
+
+            <div class="link-row">
+              <a href="https://nandicrestcoffee-dev.github.io/Nandi-Crest-Coffee-RU/" target="_blank" rel="noopener noreferrer">
+                Nandi Crest Coffee — Russian Edition
+              </a>
+              <span class="link-type">Website</span>
+            </div>
+
+          </div>
+        </article>
+
+
+        <div class="subheading">C. KENYA RIFTBLOOM EXPORTS</div>
+
+        <article class="project-card">
+          <div class="card-top">
+            <h3>Kenya RiftBloom Exports</h3>
+            <span class="tag">Agro-Export</span>
+          </div>
+
+          <p>
+            Kenyan avocados, flowers, herbs, vegetables
+            and agricultural products for international buyers.
+          </p>
+
+          <div class="links">
+
+            <div class="link-row">
+              <a href="https://kenyariftbloomexports.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
+                Kenya RiftBloom Exports — Main Blog
+              </a>
+              <span class="link-type">Blogger</span>
+            </div>
+
+            <div class="link-row">
+              <a href="https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/" target="_blank" rel="noopener noreferrer">
+                Kenya RiftBloom Exports — Website
+              </a>
+              <span class="link-type">Website</span>
+            </div>
+
+            <div class="link-row">
+              <a href="https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-RU/" target="_blank" rel="noopener noreferrer">
+                Kenya RiftBloom Exports — Russian Edition
+              </a>
+              <span class="link-type">Website</span>
+            </div>
+
+          </div>
+        </article>
+
       </div>
     </section>
 
-    <!-- 07 PERSONAL -->
-    <section class="section" data-category="personal">
+
+    <!-- =====================================
+         05. CULTURAL & LITERARY PROJECTS
+    ====================================== -->
+
+    <section class="section" data-category="culture">
+
       <div class="section-heading">
-        <div class="section-number">07</div>
+        <div class="section-number">05</div>
         <div>
-          <h2>Personal & Social Profiles</h2>
-          <p>Professional Identity · Social Media · Public Profiles</p>
+          <h2>CULTURAL & LITERARY PROJECTS</h2>
+          <p>Georgian Literature · Multilingual Adaptations · Publications</p>
         </div>
       </div>
 
-      <div class="grid">
-        <article class="project">
-          <div class="project-top">
-            <h3>Vakhtang Imerlishvili</h3>
-            <span class="tag">Professional Profile</span>
+      <div class="project-grid">
+
+        <div class="subheading">A. HOST AND GUEST</div>
+
+        <article class="project-card">
+          <div class="card-top">
+            <h3>Host and Guest</h3>
+            <span class="tag">Literature</span>
           </div>
-          <p class="project-description">
-            Personal professional identity and international network.
+
+          <p>
+            Literary adaptation inspired by Vazha-Pshavela.
           </p>
+
           <div class="links">
+
+            <div class="link-row">
+              <a href="https://mediterraneanco-sketch.github.io/hg/" target="_blank" rel="noopener noreferrer">
+                Host and Guest — Main Website
+              </a>
+              <span class="link-type">Website</span>
+            </div>
+
+            <div class="link-row">
+              <a href="https://hostandguest21.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
+                Host and Guest — Georgian Edition
+              </a>
+              <span class="link-type">Blogger</span>
+            </div>
+
+            <div class="link-row">
+              <a href="https://hostandguestarabic.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
+                Host and Guest — Arabic Edition
+              </a>
+              <span class="link-type">Blogger</span>
+            </div>
+
+          </div>
+        </article>
+
+
+        <div class="subheading">B. THE FAWN'S TALE</div>
+
+        <article class="project-card">
+          <div class="card-top">
+            <h3>The Fawn's Tale</h3>
+            <span class="tag">Literature</span>
+          </div>
+
+          <p>Multilingual literary project and independent publication.</p>
+
+          <div class="links">
+
+            <div class="link-row">
+              <a href="https://mediterraneanco-sketch.github.io/fawns-tale/" target="_blank" rel="noopener noreferrer">
+                The Fawn's Tale — Main Website
+              </a>
+              <span class="link-type">Website</span>
+            </div>
+
+            <div class="link-row">
+              <a href="https://the-fawns-tale.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
+                The Fawn's Tale — Blog
+              </a>
+              <span class="link-type">Blogger</span>
+            </div>
+
+            <div class="link-row">
+              <a href="https://uyun-alghazal.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
+                Uyun Al-Ghazal
+              </a>
+              <span class="link-type">Blogger</span>
+            </div>
+
+          </div>
+        </article>
+
+
+        <div class="subheading">C. OTHER CULTURAL PUBLICATIONS</div>
+
+        <article class="project-card">
+          <div class="card-top">
+            <h3>Additional Literary Publications</h3>
+            <span class="tag">Publications</span>
+          </div>
+
+          <p>Other independent cultural and literary publications.</p>
+
+          <div class="links">
+
+            <div class="link-row">
+              <a href="https://stumar-maspinzeli21.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
+                Stumar-Maspinzeli
+              </a>
+              <span class="link-type">Blogger</span>
+            </div>
+
+            <div class="link-row">
+              <a href="https://mediterraneanco-sketch.github.io/Khmelitsipeli/" target="_blank" rel="noopener noreferrer">
+                Khmelitsipeli
+              </a>
+              <span class="link-type">Website</span>
+            </div>
+
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================
+         06. PERSONAL & SOCIAL PROFILES
+    ====================================== -->
+
+    <section class="section" data-category="personal">
+
+      <div class="section-heading">
+        <div class="section-number">06</div>
+        <div>
+          <h2>PERSONAL & SOCIAL PROFILES</h2>
+          <p>Professional Identity · Personal Channels · Shared Resources</p>
+        </div>
+      </div>
+
+      <div class="project-grid">
+
+        <article class="project-card">
+          <div class="card-top">
+            <h3>Vakhtang Imerlishvili</h3>
+            <span class="tag">Personal</span>
+          </div>
+
+          <p>Personal professional and social media profiles.</p>
+
+          <div class="links">
+
             <div class="link-row">
               <a href="https://www.linkedin.com/in/vakhtang-imerlishvili-africa/" target="_blank" rel="noopener noreferrer">
-                Personal LinkedIn
+                Vakhtang Imerlishvili — LinkedIn
               </a>
-              <span class="link-type">Social</span>
+              <span class="link-type">LinkedIn</span>
             </div>
+
             <div class="link-row">
               <a href="https://www.instagram.com/vakhtang.imerlishvili/" target="_blank" rel="noopener noreferrer">
                 Instagram — @vakhtang.imerlishvili
               </a>
-              <span class="link-type">Social</span>
+              <span class="link-type">Instagram</span>
             </div>
+
           </div>
         </article>
 
-        <article class="project">
-          <div class="project-top">
-            <h3>Chargali Social Profiles</h3>
-            <span class="tag">Social Media</span>
+
+        <article class="project-card">
+          <div class="card-top">
+            <h3>Facebook Shared Publications</h3>
+            <span class="tag">Facebook</span>
           </div>
-          <p class="project-description">
-            Social channels connected with Chargali Legacy.
-          </p>
+
+          <p>Five shared Facebook resources.</p>
+
           <div class="links">
+
             <div class="link-row">
-              <a href="https://www.instagram.com/tradicioniheritagei.chargali/" target="_blank" rel="noopener noreferrer">
-                Instagram — Chargali
+              <a href="https://www.facebook.com/share/1KWdyPxHAU/" target="_blank" rel="noopener noreferrer">
+                Facebook Share Link #1
               </a>
-              <span class="link-type">Social</span>
+              <span class="link-type">Facebook</span>
             </div>
+
             <div class="link-row">
-              <a href="https://www.tiktok.com/@chargali.legacy" target="_blank" rel="noopener noreferrer">
-                TikTok — @chargali.legacy
+              <a href="https://www.facebook.com/share/1ASBKMyz7q/" target="_blank" rel="noopener noreferrer">
+                Facebook Share Link #2
               </a>
-              <span class="link-type">Social</span>
+              <span class="link-type">Facebook</span>
             </div>
+
+            <div class="link-row">
+              <a href="https://www.facebook.com/share/1Pz9QbJqtk/" target="_blank" rel="noopener noreferrer">
+                Facebook Share Link #3
+              </a>
+              <span class="link-type">Facebook</span>
+            </div>
+
+            <div class="link-row">
+              <a href="https://www.facebook.com/share/1CaQFmx3oj/" target="_blank" rel="noopener noreferrer">
+                Facebook Share Link #4
+              </a>
+              <span class="link-type">Facebook</span>
+            </div>
+
+            <div class="link-row">
+              <a href="https://www.facebook.com/share/1MXJ4QhC16/" target="_blank" rel="noopener noreferrer">
+                Facebook Share Link #5
+              </a>
+              <span class="link-type">Facebook</span>
+            </div>
+
           </div>
         </article>
+
       </div>
     </section>
 
   </div>
 
-  <div class="empty" id="empty">
+
+  <!-- GOOGLE RESOURCE -->
+
+  <section class="pending-box">
+    <h3>Additional Resource — Google Shared Link</h3>
+    <p>
+      The Google shared link was listed in the original inventory,
+      but its actual URL was not included. Add it when available.
+    </p>
+  </section>
+
+  <div class="empty" id="emptyState">
     No matching projects found. Try another search.
   </div>
 
-  <section class="pending-list">
-    <h2>Links to Add / Verify</h2>
-    <ul>
-      <li>Chargali Legacy Blog Page — exact public page URL needed.</li>
-      <li>Host and Guest — Georgian Edition public URL needed.</li>
-      <li>Host and Guest — English Edition public URL needed.</li>
-      <li>The Fawn's Tale — Georgian and Arabic edition URLs, if separate.</li>
-      <li>Two Roots — Visit Section direct URL needed.</li>
-      <li>Google Shared Link from the original inventory.</li>
-      <li>Facebook Share Links #1–#5 — original URLs needed.</li>
-    </ul>
-  </section>
-
 </main>
+
 
 <footer>
   <div class="container">
-    PRIVATE ECOSYSTEM HUB · MASTER INDEX · VERSION 3.0
+    <strong>PRIVATE ECOSYSTEM HUB</strong>
+    <br>
+    Central Digital Portfolio · Master Index
+    <br>
+    <span id="footerYear"></span>
   </div>
 </footer>
 
+
 <script>
-const searchInput = document.getElementById("search");
-const filterButtons = document.querySelectorAll(".filter");
-const sections = document.querySelectorAll(".section");
-const emptyMessage = document.getElementById("empty");
+(function () {
 
-let activeFilter = "all";
+  const searchInput = document.getElementById("searchInput");
+  const filterButtons = document.querySelectorAll(".filter");
+  const sections = document.querySelectorAll(".section");
+  const emptyState = document.getElementById("emptyState");
 
-function updateHub() {
-  const query = searchInput.value.trim().toLowerCase();
-  let visibleProjects = 0;
-  let visibleLinks = 0;
-  const platforms = new Set();
+  let activeFilter = "all";
 
-  sections.forEach(section => {
-    const category = section.dataset.category;
-    const categoryMatches =
-      activeFilter === "all" || category === activeFilter;
+  function updateDashboard() {
 
-    let sectionHasVisibleProject = false;
+    const query = searchInput.value.trim().toLowerCase();
 
-    section.querySelectorAll(".project").forEach(project => {
-      const matchesText = project.innerText.toLowerCase().includes(query);
-      const showProject = categoryMatches && matchesText;
+    let projectCount = 0;
+    let linkCount = 0;
+    const platformTypes = new Set();
 
-      project.style.display = showProject ? "" : "none";
+    sections.forEach(section => {
 
-      if (showProject) {
-        sectionHasVisibleProject = true;
-        visibleProjects++;
+      const category = section.dataset.category;
+      const categoryMatch =
+        activeFilter === "all" || category === activeFilter;
 
-        project.querySelectorAll(".link-row a").forEach(link => {
-          visibleLinks++;
-          const type = link.closest(".link-row")
-            .querySelector(".link-type");
+      let sectionVisible = false;
 
-          if (type) platforms.add(type.textContent.trim());
-        });
-      }
+      section.querySelectorAll(".project-card").forEach(card => {
+
+        const textMatch =
+          card.textContent.toLowerCase().includes(query);
+
+        const visible = categoryMatch && textMatch;
+
+        card.style.display = visible ? "" : "none";
+
+        if (visible) {
+
+          sectionVisible = true;
+          projectCount++;
+
+          card.querySelectorAll(".link-row").forEach(row => {
+
+            const link = row.querySelector("a");
+            const type = row.querySelector(".link-type");
+
+            if (link && type) {
+              linkCount++;
+              platformTypes.add(type.textContent.trim());
+            }
+
+          });
+        }
+
+      });
+
+      // Keep subheadings visible only when their section is visible.
+      section.querySelectorAll(".subheading").forEach(heading => {
+        heading.style.display = sectionVisible ? "" : "none";
+      });
+
+      section.style.display = sectionVisible ? "" : "none";
+
     });
 
-    section.style.display = sectionHasVisibleProject ? "" : "none";
+    document.getElementById("projectCount").textContent =
+      projectCount;
+
+    document.getElementById("linkCount").textContent =
+      linkCount;
+
+    document.getElementById("categoryCount").textContent =
+      document.querySelectorAll(".section").length;
+
+    document.getElementById("platformCount").textContent =
+      platformTypes.size;
+
+    emptyState.style.display =
+      projectCount === 0 ? "block" : "none";
+  }
+
+
+  searchInput.addEventListener("input", updateDashboard);
+
+
+  filterButtons.forEach(button => {
+
+    button.addEventListener("click", function () {
+
+      filterButtons.forEach(item => {
+        item.classList.remove("active");
+      });
+
+      this.classList.add("active");
+
+      activeFilter = this.dataset.filter;
+
+      updateDashboard();
+
+    });
+
   });
 
-  emptyMessage.style.display =
-    visibleProjects === 0 ? "block" : "none";
 
-  document.getElementById("projectCount").textContent =
-    visibleProjects;
+  document.getElementById("footerYear").textContent =
+    "© " + new Date().getFullYear();
 
-  document.getElementById("linkCount").textContent =
-    visibleLinks;
 
-  document.getElementById("platformCount").textContent =
-    platforms.size;
+  updateDashboard();
 
-  document.getElementById("pendingCount").textContent =
-    document.querySelectorAll(".pending-list li").length;
-}
-
-searchInput.addEventListener("input", updateHub);
-
-filterButtons.forEach(button => {
-  button.addEventListener("click", () => {
-    filterButtons.forEach(item => item.classList.remove("active"));
-    button.classList.add("active");
-    activeFilter = button.dataset.filter;
-    updateHub();
-  });
-});
-
-updateHub();
+})();
 </script>
 
 </body>
