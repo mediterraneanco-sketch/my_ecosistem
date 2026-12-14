@@ -397,15 +397,30 @@
 
     .social-strip {
       margin-top: 22px;
-      padding: 16px 20px;
+      padding: 18px 20px;
       border-radius: var(--radius-md);
       background: rgba(255, 255, 255, 0.02);
       border: 1px dashed var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .social-strip-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 12px;
+    }
+
+    .social-strip-banner {
+      width: 100%;
+      max-height: 290px;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      display: block;
     }
 
     .social-strip-label {
@@ -572,12 +587,20 @@
       </div>
 
       <div class="social-strip">
-        <span class="social-strip-label" data-ka="ჩარგალი ლეგასის სოციალური არხები:" data-en="Chargali Legacy Social Channels:">ჩარგალი ლეგასის სოციალური არხები:</span>
-        <div class="link-group">
-          <a class="btn-link" href="https://www.linkedin.com/company/chargali-legacy/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a class="btn-link" href="https://www.instagram.com/tradicioniheritagei.chargali/" target="_blank" rel="noopener">Instagram (@tradicioniheritagei.chargali) ↗</a>
-          <a class="btn-link" href="https://www.tiktok.com/@chargali.legacy" target="_blank" rel="noopener">TikTok (@chargali.legacy) ↗</a>
+        <div class="social-strip-top">
+          <span class="social-strip-label" data-ka="ჩარგალი ლეგასის სოციალური არხები:" data-en="Chargali Legacy Social Channels:">ჩარგალი ლეგასის სოციალური არხები:</span>
+          <div class="link-group">
+            <a class="btn-link" href="https://www.linkedin.com/company/chargali-legacy/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="btn-link" href="https://www.instagram.com/tradicioniheritagei.chargali/" target="_blank" rel="noopener">Instagram (@tradicioniheritagei.chargali) ↗</a>
+            <a class="btn-link" href="https://www.tiktok.com/@chargali.legacy" target="_blank" rel="noopener">TikTok (@chargali.legacy) ↗</a>
+          </div>
         </div>
+        <img
+          class="social-strip-banner"
+          src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/4ea6a4e3667244fa1b819a9254cc6479582d75cf917774831f9b791d67aca47f.png"
+          alt="Chargali Legacy Social Channels"
+          onerror="this.style.display='none'"
+        />
       </div>
     </section>
 
