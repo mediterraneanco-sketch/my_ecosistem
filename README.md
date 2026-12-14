@@ -7,16 +7,16 @@
 
 ## English Overview
 
-**Private Ecosystem Hub** is a centralized bilingual (`KA` / `EN`) digital directory uniting private initiatives, commercial trade platforms, travel and hospitality ventures, East African agro-export and market intelligence projects, literary adaptations, and social channels under one structured architecture.
+**Private Ecosystem Hub** is a centralized bilingual (`KA` / `EN`) digital hub built for GitHub Pages (`mediterraneanco-sketch/my_ecosistem`)[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span). It brings together private initiatives, B2B export platforms, travel and hospitality ventures, East African agro-export and market intelligence projects, literary adaptations, and social channels in one structured interface.
 
 ### Directory Structure & Order
 
 1. **Chargali Legacy (Chargali / Pshavi)**
-   - Family-owned private initiative combining Pshavi's natural and cultural heritage, mountain hospitality vision, and cottage investment concepts.
+   - Family-owned private initiative uniting Pshavi's natural and cultural heritage, mountain hospitality vision, and cottage investment concepts.
    - **Channels:** Official Website, Main Blog, Blog Page, LinkedIn, Instagram (`@tradicioniheritagei.chargali`), TikTok (`@chargali.legacy`).
 
 2. **Chargali Select (B2B Wine & Spirits)**
-   - Commercial trade initiative connecting Georgian wine, brandy, chacha, and craft spirits producers with international importers and distributors.
+   - Commercial trade arm connecting Georgian wine, brandy, chacha, and craft spirit producers with international importers and distributors.
    - **Channels:** Main B2B Platform, Blogger Edition.
 
 3. **Travel & Two Roots (Georgia, East Africa & Hospitality)**
@@ -39,17 +39,22 @@
    - **Vakhtang Imerlishvili:** Instagram (`@vakhtang.imerlishvili`).
    - **Facebook Shares:** Shared links #1–#5.
 
-### Deployment on GitHub Pages
+### Repository Assets (`main` branch)
 
-1. Create a new repository on GitHub (or use an existing one).
-2. Add `index.html` and `README.md` to the root directory.
-3. Go to **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/ (root)`, and save.
+- `index.html` — Main bilingual hub page with live search filtering.
+- `README.md` — Repository documentation.
+- `Screenshot_20261130_091925_ChatGPT.jpg` — Header circular emblem logo[span_2](start_span)[span_2](end_span).
+- `Screenshot_20261104_000131_Photo Editor.jpg` — Hero section portrait visual[span_3](start_span)[span_3](end_span).
+- `Screenshot_20261201_192622_Gallery.jpg` — Chargali Legacy / Pshavi section banner[span_4](start_span)[span_4](end_span).
+- `ef9cefa7c0c8281086e5a288ccf3b814.jpg` — Chargali Legacy Official Site card visual[span_5](start_span)[span_5](end_span).
+- `file_000000009ab4821195c04e68b88fcc97.png` — Chargali Select (02 B2B Export) banner[span_6](start_span)[span_6](end_span).
+- `grok_1793181873546.jpg` — Nandi Crest Coffee specialty coffee card visual[span_7](start_span)[span_7](end_span).
 
 ---
 
 ## ქართული მიმოხილვა
 
-**Private Ecosystem Hub** არის ორენოვანი (`KA` / `EN`) ციფრული კატალოგი, რომელიც ერთ სისტემაში აერთიანებს კერძო ინიციატივებს, საექსპორტო B2B პლატფორმებს, ტურისტულ და სტუმარმასპინძლობის მიმართულებებს, აღმოსავლეთ აფრიკის აგრო-ექსპორტისა და ანალიტიკის პროექტებს, ლიტერატურულ ადაპტაციებსა და სოციალურ არხებს.
+**Private Ecosystem Hub** არის ორენოვანი (`KA` / `EN`) ციფრული კატალოგი GitHub Pages-ისთვის (`mediterraneanco-sketch/my_ecosistem`), რომელიც ერთ სისტემაში აერთიანებს კერძო ინიციატივებს, საექსპორტო B2B პლატფორმებს, ტურისტულ და სტუმარმასპინძლობის მიმართულებებს, აღმოსავლეთ აფრიკის აგრო-ექსპორტისა და ანალიტიკის პროექტებს, ლიტერატურულ ადაპტაციებსა და სოციალურ არხებს[span_8](start_span)[span_8](end_span)[span_9](start_span)[span_9](end_span).
 
 ### თანმიმდევრობა და სტრუქტურა
 
@@ -81,10 +86,16 @@
    - **ვახტანგ იმერლიშვილი:** Instagram (`@vakhtang.imerlishvili`).
    - **Facebook-ის გაზიარებები:** №1–№5.
 
-### GitHub Pages-ზე გაშვება
+### რეპოზიტორიის ფაილები (`main` ბრენჩი)
 
-1. შექმენი რეპოზიტორია GitHub-ზე და ატვირთე `index.html` და `README.md`.
-2. გადადი **Settings → Pages** განყოფილებაში, **Branch**-ში მიუთითე `main` და `/ (root)` და შეინახე.
+- `index.html` — მთავარი ორენოვანი გვერდი ძიების ფუნქციით.
+- `README.md` — რეპოზიტორიის დოკუმენტაცია.
+- `Screenshot_20261130_091925_ChatGPT.jpg` — მრგვალი ემბლემა ზედა კუთხეში[span_10](start_span)[span_10](end_span).
+- `Screenshot_20261104_000131_Photo Editor.jpg` — მთავარი სექციის ფოტო[span_11](start_span)[span_11](end_span).
+- `Screenshot_20261201_192622_Gallery.jpg` — ჩარგალი ლეგასის ბანერი[span_12](start_span)[span_12](end_span).
+- `ef9cefa7c0c8281086e5a288ccf3b814.jpg` — Chargali Legacy მთავარი საიტის ბარათის ფოტო[span_13](start_span)[span_13](end_span).
+- `file_000000009ab4821195c04e68b88fcc97.png` — Chargali Select (B2B ექსპორტი) ბანერი[span_14](start_span)[span_14](end_span).
+- `grok_1793181873546.jpg` — Nandi Crest Coffee-ს ბარათის ფოტო[span_15](start_span)[span_15](end_span).
 
 ---
 
