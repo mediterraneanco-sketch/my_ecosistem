@@ -631,9 +631,14 @@
       transition: opacity 0.2s ease, transform 0.2s ease;
     }
 
-    .btn-submit:hover {
+    .btn-submit:hover:not(:disabled) {
       opacity: 0.92;
       transform: translateY(-1px);
+    }
+
+    .btn-submit:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
     }
 
     .form-feedback {
@@ -1364,7 +1369,7 @@
                   data-en="Spam protection active · Inquiries routed by selected project">
               სპამისგან დაცვა ჩართულია · მოთხოვნები მარშრუტირდება არჩეული პროექტის მიხედვით
             </span>
-            <button type="submit" class="btn-submit"
+            <button type="submit" id="submitPartnershipBtn" class="btn-submit"
                     data-ka="Submit Message" data-en="Submit Message">Submit Message</button>
           </div>
         </form>
@@ -1388,7 +1393,8 @@
      * Cloudflare Worker & Feed Integration Configuration:
      * - contactEndpoint: paste your deployed Cloudflare Worker URL here, e.g.:
      *   "https://ecosystem-contact.your-subdomain.workers.dev"
-     * - newsFeedEndpoint: paste your approved JSON feed URL here when ready.
+     * - newsFeedEndpoint: paste your approved JSON feed URL here when ready, e.g.:
+     *   "https://ecosystem-news.your-subdomain.workers.dev/feed"
      */
     const ECOSYSTEM_INTEGRATION = {
       contactEndpoint: "",
@@ -1443,6 +1449,7 @@
           "";
       }
 
+      updateArchiveButtonLabel();
       renderNewsWindow();
     }
 
@@ -1463,15 +1470,18 @@
       renderNewsWindow();
     }
 
+    function updateArchiveButtonLabel() {
+      const btn = document.getElementById("archiveToggleBtn");
+      if (!btn) return;
+      btn.textContent =
+        currentLang === "en"
+          ? (showArchiveOnly ? "Back to Latest Feed" : "Show Archive")
+          : (showArchiveOnly ? "აქტიურ სიახლეებზე დაბრუნება" : "არქივის ჩვენება");
+    }
+
     function toggleNewsArchive() {
       showArchiveOnly = !showArchiveOnly;
-      const btn = document.getElementById("archiveToggleBtn");
-      if (btn) {
-        btn.textContent =
-          currentLang === "en"
-            ? (showArchiveOnly ? "Back to Latest Feed" : "Show Archive")
-            : (showArchiveOnly ? "აქტიურ სიახლეებზე დაბრუნება" : "არქივის ჩვენება");
-      }
+      updateArchiveButtonLabel();
       renderNewsWindow();
     }
 
@@ -1485,12 +1495,20 @@
       );
     }
 
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
     function renderNewsWindow() {
       const grid = document.getElementById("newsFeedGrid");
       if (!grid) return;
 
       const filtered = approvedNewsItems.filter(item => {
-        if (item.approved === false) return false;
+        if (!item || item.approved === false) return false;
         const matchesCategory =
           activeNewsFilter === "all" ||
           (Array.isArray(item.categories) && item.categories.includes(activeNewsFilter)) ||
@@ -1508,7 +1526,7 @@
           <div class="news-card" style="grid-column: 1 / -1;">
             <div>
               <span class="tag tag-sky">Unified Feed Stand-By</span>
-              <h3>${emptyMsg}</h3>
+              <h3>${escapeHtml(emptyMsg)}</h3>
               <p>Categories: A. Global Economy &amp; Business · B. Tourism &amp; Travel · C. East Africa &amp; Georgia</p>
             </div>
           </div>
@@ -1517,16 +1535,16 @@
       }
 
       grid.innerHTML = filtered.map(item => {
-        const title = getLocalizedField(item, "title");
-        const summary = getLocalizedField(item, "summary");
-        const sourceName = item.source || "Official Source";
-        const catLabel = item.categoryLabel || item.category || "Intelligence";
-        const pubDate = item.publishedAt ? `Published: ${item.publishedAt}` : "";
-        const updDate = item.updatedAt ? `Updated: ${item.updatedAt}` : "";
+        const title = escapeHtml(getLocalizedField(item, "title"));
+        const summary = escapeHtml(getLocalizedField(item, "summary"));
+        const sourceName = escapeHtml(item.source || "Official Source");
+        const catLabel = escapeHtml(item.categoryLabel || item.category || "Intelligence");
+        const pubDate = item.publishedAt ? `Published: ${escapeHtml(item.publishedAt)}` : "";
+        const updDate = item.updatedAt ? `Updated: ${escapeHtml(item.updatedAt)}` : "";
         const safeUrl = item.url && /^https?:\/\//i.test(item.url) ? item.url : null;
         const imgHtml =
           item.imagePermitted && item.imageUrl && /^https?:\/\//i.test(item.imageUrl)
-            ? `<img class="card-thumb" src="${item.imageUrl}" alt="${title}" loading="lazy" onerror="this.style.display='none'" />`
+            ? `<img class="card-thumb" src="${escapeHtml(item.imageUrl)}" alt="${title}" loading="lazy" onerror="this.style.display='none'" />`
             : "";
 
         return `
@@ -1543,7 +1561,7 @@
             </div>
             ${
               safeUrl
-                ? `<div class="link-group"><a class="btn-link" href="${safeUrl}" target="_blank" rel="noopener noreferrer">Original Source ↗</a></div>`
+                ? `<div class="link-group"><a class="btn-link" href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer">Original Source ↗</a></div>`
                 : ""
             }
           </article>
@@ -1638,6 +1656,9 @@
         return;
       }
 
+      const submitBtn = document.getElementById("submitPartnershipBtn");
+      if (submitBtn) submitBtn.disabled = true;
+
       try {
         const response = await fetch(ECOSYSTEM_INTEGRATION.contactEndpoint, {
           method: "POST",
@@ -1663,6 +1684,8 @@
             ? "There was a problem sending your message. Please try again shortly."
             : "შეტყობინების გაგზავნისას დაფიქსირდა ტექნიკური შეცდომა. გთხოვთ სცადოთ მოგვიანებით."
         );
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
       }
     }
 
