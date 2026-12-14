@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Private Ecosystem Hub | Vakhtang Imerlishvili</title>
+  <title>Private Ecosystem Hub | Vakhtang Imerlishvili — UDP</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -235,71 +235,69 @@
       background: rgba(255, 255, 255, 0.06);
     }
 
-    /* Collapsible UDP Drawer */
-    .udp-drawer {
-      margin-top: 22px;
+    /* Central UDP Section */
+    .udp-banner-box {
+      padding: 18px 20px;
       border-radius: var(--radius-md);
-      background: rgba(255, 255, 255, 0.025);
-      border: 1px solid var(--border-subtle);
-    }
-
-    .udp-drawer summary {
-      list-style: none;
-      cursor: pointer;
-      padding: 12px 16px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--accent-gold);
+      background: rgba(212, 175, 55, 0.06);
+      border: 1px solid var(--border-accent);
+      margin-bottom: 22px;
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
+      gap: 12px;
     }
 
-    .udp-drawer summary::-webkit-details-marker {
-      display: none;
+    .udp-formula {
+      font-weight: 700;
+      color: var(--accent-gold);
+      font-size: 0.96rem;
     }
 
-    .udp-drawer-body {
-      padding: 0 16px 16px;
-      border-top: 1px solid var(--border-subtle);
-    }
-
-    .udp-formula-inline {
-      margin-top: 12px;
-      font-size: 0.85rem;
+    .udp-principle {
       color: var(--text-secondary);
+      font-size: 0.88rem;
     }
 
-    .udp-two-col {
+    .udp-modules-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 16px;
-      margin-top: 14px;
+      grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
+      gap: 14px;
     }
 
-    .udp-select {
-      width: 100%;
-      padding: 9px 12px;
-      border-radius: var(--radius-sm);
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border-subtle);
-      color: var(--text-primary);
-      font-family: inherit;
-      font-size: 0.85rem;
-      margin-bottom: 12px;
-    }
-
-    .udp-code-box {
-      background: rgba(0, 0, 0, 0.45);
+    .udp-module-card {
+      background: var(--bg-card);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-md);
-      padding: 12px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.78rem;
-      color: #e5e7eb;
-      overflow-x: auto;
-      white-space: pre;
-      line-height: 1.45;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .udp-module-card:hover {
+      transform: translateY(-2px);
+      background: var(--bg-card-hover);
+      border-color: rgba(255, 255, 255, 0.18);
+    }
+
+    .udp-mod-num {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+    }
+
+    .udp-module-card h4 {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .udp-module-card p {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
     }
 
     section {
@@ -443,8 +441,6 @@
       border: 1px solid var(--border-subtle);
       padding: 8px 13px;
       border-radius: var(--radius-sm);
-      cursor: pointer;
-      font-family: inherit;
       transition: all 0.2s ease;
     }
 
@@ -555,27 +551,25 @@
         </div>
         <div class="brand-text">
           <strong>Private Ecosystem Hub</strong>
-          <span data-ka="პროექტებისა და არხების ციფრული კატალოგი"
-                data-en="Digital Directory of Projects & Channels"
-                data-ar="الدليل الرقمي للمشاريع والقنوات"
-                data-ru="Цифровой каталог проектов и каналов">პროექტებისა და არხების ციფრული კატალოგი</span>
+          <span data-ka="პროექტებისა და არხების ციფრული კატალოგი" data-en="Digital Directory of Projects & Channels">პროექტებისა და არხების ციფრული კატალოგი</span>
         </div>
       </a>
 
       <nav class="nav-links">
-        <a href="#chargali" data-ka="1. ჩარგალი" data-en="1. Chargali" data-ar="1. تشارغالي" data-ru="1. Чаргали">1. ჩარგალი</a>
-        <a href="#chargali-select" data-ka="2. ჩარგალი სელექტი" data-en="2. Chargali Select" data-ar="2. تشارغالي سيليكت" data-ru="2. Чаргали Селект">2. ჩარგალი სელექტი</a>
-        <a href="#travel" data-ka="3. თრეველი" data-en="3. Travel" data-ar="3. السفر" data-ru="3. Путешествия">3. თრეველი</a>
-        <a href="#africa" data-ka="4. აფრიკის პროექტები" data-en="4. Africa Projects" data-ar="4. مشاريع أفريقيا" data-ru="4. Проекты Африки">4. აფრიკის პროექტები</a>
-        <a href="#culture" data-ka="5. კულტურა" data-en="5. Culture" data-ar="5. الثقافة" data-ru="5. Культура">5. კულტურა</a>
-        <a href="#profiles" data-ka="პროფილები" data-en="Profiles" data-ar="الملفات الشخصية" data-ru="Профили">პროფილები</a>
+        <a href="#chargali" data-ka="1. ჩარგალი" data-en="1. Chargali">1. ჩარგალი</a>
+        <a href="#chargali-select" data-ka="2. ჩარგალი სელექტი" data-en="2. Chargali Select">2. ჩარგალი სელექტი</a>
+        <a href="#travel" data-ka="3. თრეველი" data-en="3. Travel">3. თრეველი</a>
+        <a href="#africa" data-ka="4. აფრიკის პროექტები" data-en="4. Africa Projects">4. აფრიკის პროექტები</a>
+        <a href="#culture" data-ka="5. კულტურა" data-en="5. Culture">5. კულტურა</a>
+        <a href="#profiles" data-ka="პროფილები" data-en="Profiles">პროფილები</a>
+        <a href="#udp-core" data-ka="UDP (16)" data-en="UDP (16)">UDP (16)</a>
       </nav>
 
       <div class="lang-switch" role="group" aria-label="Language Switcher">
-        <button class="lang-btn active" id="btn-ka" onclick="setLang('ka')">KA</button>
-        <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
-        <button class="lang-btn" id="btn-ar" onclick="setLang('ar')">AR</button>
-        <button class="lang-btn" id="btn-ru" onclick="setLang('ru')">RU</button>
+        <button class="lang-btn active" id="btn-ka" onclick="setLang('ka')">ქართული</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+        <button class="lang-btn" id="btn-ar" onclick="setLang('ar')">العربية</button>
+        <button class="lang-btn" id="btn-ru" onclick="setLang('ru')">Русский</button>
       </div>
     </div>
   </header>
@@ -599,32 +593,6 @@
                    data-placeholder-ka="ძიება პროექტის, მიმართულების ან ენის მიხედვით..."
                    data-placeholder-en="Search by project, sector, or language..." />
           </div>
-
-          <details class="udp-drawer">
-            <summary>
-              <span>UDP Formula &amp; Config (CORE + CONFIGURATION + WEBSITE)</span>
-              <span>+</span>
-            </summary>
-            <div class="udp-drawer-body">
-              <p class="udp-formula-inline">
-                <strong>UDP = CORE + CONFIGURATION + WEBSITE</strong> · Stack: GitHub Pages, Cloudflare Workers, Supabase, AI API, Cloudflare Turnstile, Resend, GA4, Scheduled Jobs.
-              </p>
-              <div class="udp-two-col">
-                <div>
-                  <select id="udpSiteSelect" class="udp-select" onchange="updateUdpPreview()">
-                    <option value="Chargali Legacy">Chargali Legacy</option>
-                    <option value="Chargali Select">Chargali Select</option>
-                    <option value="Africa Forward Insights">Africa Forward Insights</option>
-                    <option value="Two Roots Travel Georgia">Two Roots Travel Georgia</option>
-                    <option value="The Fawn's Tale">The Fawn's Tale</option>
-                    <option value="Private Ecosystem Hub">Private Ecosystem Hub</option>
-                  </select>
-                  <button type="button" class="btn-link" onclick="copyUdpSnippet()" id="copyUdpBtn">Copy Config</button>
-                </div>
-                <div class="udp-code-box" id="udpSnippetBox"></div>
-              </div>
-            </div>
-          </details>
         </div>
 
         <div class="hero-media">
@@ -1083,6 +1051,127 @@
         </div>
       </div>
     </section>
+
+    <!-- CENTRAL UDP SECTION — 16 FUNCTIONAL MODULES -->
+    <section id="udp-core">
+      <div class="section-header">
+        <span class="section-num" style="color: var(--accent-gold);"
+              data-ka="UDP · ცენტრალური უნივერსალური პლატფორმა"
+              data-en="UDP · Central Universal Platform">UDP · ცენტრალური უნივერსალური პლატფორმა</span>
+        <h2 data-ka="Universal Digital Platform — 16 ფუნქციური მოდული"
+            data-en="Universal Digital Platform — 16 Functional Modules">Universal Digital Platform — 16 ფუნქციური მოდული</h2>
+        <p class="section-desc"
+           data-ka="არსებული ვებგვერდების ხელახლა შექმნა არ გვჭირდება: ვქმნით ერთ უნივერსალურ სისტემას, რომლის მოდულებიც ეტაპობრივად დაუკავშირდება თითოეულ არსებულ და მომავალ ვებგვერდს."
+           data-en="No need to rebuild existing websites: one universal system whose modules connect progressively to every current and future site.">
+          არსებული ვებგვერდების ხელახლა შექმნა არ გვჭირდება: ვქმნით ერთ უნივერსალურ სისტემას, რომლის მოდულებიც ეტაპობრივად დაუკავშირდება თითოეულ არსებულ და მომავალ ვებგვერდს.
+        </p>
+      </div>
+
+      <div class="udp-banner-box">
+        <span class="udp-formula">UDP = CORE + CONFIGURATION + WEBSITE</span>
+        <span class="udp-principle"
+              data-ka="ერთიანი ტექნოლოგიური ბირთვი · ეტაპობრივი ინტეგრაცია · EN / KA / AR / RU"
+              data-en="Shared Tech Core · Gradual Integration · EN / KA / AR / RU">ერთიანი ტექნოლოგიური ბირთვი · ეტაპობრივი ინტეგრაცია · EN / KA / AR / RU</span>
+      </div>
+
+      <div class="udp-modules-grid">
+        <div class="udp-module-card">
+          <span class="udp-mod-num">01 · A. Communication</span>
+          <h4>Smart Contact Form</h4>
+          <p data-ka="ჭკვიანი საკონტაქტო ფორმა მოთხოვნების მარშრუტიზაციით." data-en="Smart inquiry form with routing.">ჭკვიანი საკონტაქტო ფორმა მოთხოვნების მარშრუტიზაციით.</p>
+        </div>
+
+        <div class="udp-module-card">
+          <span class="udp-mod-num">02 · A. Communication</span>
+          <h4>Digital Assistant</h4>
+          <p data-ka="ციფრული ასისტენტი სწრაფი ნავიგაციისა და პასუხებისთვის." data-en="Digital assistant for guided navigation.">ციფრული ასისტენტი სწრაფი ნავიგაციისა და პასუხებისთვის.</p>
+        </div>
+
+        <div class="udp-module-card">
+          <span class="udp-mod-num">03 · A. Communication</span>
+          <h4>General AI</h4>
+          <p data-ka="ზოგადი AI ასისტენტი მრავალენოვანი კითხვებისთვის." data-en="General AI assistant across languages.">ზოგადი AI ასისტენტი მრავალენოვანი კითხვებისთვის.</p>
+        </div>
+
+        <div class="udp-module-card">
+          <span class="udp-mod-num">04 · A. Communication</span>
+          <h4>Business AI</h4>
+          <p data-ka="ბიზნესისა და პროექტის თემატური AI ასისტენტი." data-en="Project-specific business AI assistant.">ბიზნესისა და პროექტის თემატური AI ასისტენტი.</p>
+        </div>
+
+        <div class="udp-module-card">
+          <span class="udp-mod-num">05 · A. Communication</span>
+          <h4>Automated Email</h4>
+          <p data-ka="ავტომატური წერილები, შეტყობინებები და პასუხები." data-en="Automated notifications and replies.">ავტომატური წერილები, შეტყობინებები და პასუხები.</p>
+        </div>
+
+        <div class="udp-module-card">
+          <span class="udp-mod-num">06 · A. Communication</span>
+          <h4>Meeting Scheduler</h4>
+          <p data-ka="შეხვედრების დაგეგმვა და სინქრონული კალენდარი." data-en="Meeting booking and calendar scheduling.">შეხვედრების დაგეგმვა და სინქრონული კალენდარი.</p>
+        </div>
+
+        <div class="udp-module-card">
+          <span class="udp-mod-num">07 · B. Business &amp; CRM</span>
+          <h4>Smart CRM</h4>
+          <p data-ka="კონტაქტების, კლიენტებისა და პარტნიორების მართვა." data-en="Contacts, clients, and partner management.">კონტაქტების, კლიენტებისა და პარტნიორების მართვა.</p>
+        </div>
+
+        <div class="udp-module-card">
+          <span class="udp-mod-num">08 · B. Business &amp; CRM</span>
+          <h4>Lead Management</h4>
+          <p data-ka="დაინტერესებული პირებისა და ბიზნესშესაძლებლობების აღრიცხვა." data-en="Lead tracking and deal pipeline.">დაინტერესებული პირებისა და ბიზნესშესაძლებლობების აღრიცხვა.</p>
+        </div>
+
+        <div class="udp-module-card">
+          <span class="udp-mod-num">09 · B. Business &amp; CRM</span>
+          <h4>Investor Room</h4>
+          <p data-ka="ინვესტორებისთვის დაცული საინფორმაციო სივრცე." data-en="Protected data room for investors.">ინვესტორებისთვის დაცული საინფორმაციო სივრცე.</p>
+        </div>
+
+        <div class="udp-module-card">
+          <span class="udp-mod-num">10 · B. Business &amp; CRM</span>
+          <h4>Partner Portal</h4>
+          <p data-ka="პარტნიორების პირადი სივრცე და რესურსები." data-en="Dedicated workspace for partners.">პარტნიორების პირადი სივრცე და რესურსები.</p>
+        </div>
+
+        <div class="udp-module-card">
+          <span class="udp-mod-num">11 · B. Business &amp; CRM</span>
+          <h4>Newsletter</h4>
+          <p data-ka="სიახლეებისა და საინფორმაციო წერილების გამოწერა." data-en="Subscription and digest newsletters.">სიახლეებისა და საინფორმაციო წერილების გამოწერა.</p>
+        </div>
+
+        <div class="udp-module-card">
+          <span class="udp-mod-num">12 · B. Business &amp; CRM</span>
+          <h4>Project Finder</h4>
+          <p data-ka="პროექტებისა და მომსახურებების ჭკვიანი საძიებო სისტემა." data-en="Smart discovery across projects and services.">პროექტებისა და მომსახურებების ჭკვიანი საძიებო სისტემა.</p>
+        </div>
+
+        <div class="udp-module-card">
+          <span class="udp-mod-num">13 · C. Intelligence</span>
+          <h4>Live Knowledge &amp; News Engine</h4>
+          <p data-ka="ავტომატურად განახლებადი სიახლეები, AI კვლევა და შეჯამება." data-en="Automated monitoring, AI research, and summaries.">ავტომატურად განახლებადი სიახლეები, AI კვლევა და შეჯამება.</p>
+        </div>
+
+        <div class="udp-module-card">
+          <span class="udp-mod-num">14 · D. Analytics</span>
+          <h4>Visitor, Geo &amp; Interest Analytics</h4>
+          <p data-ka="ვიზიტორების, გეოგრაფიისა და ინტერესების ანალიტიკა." data-en="Visitor, geographic, and topic interest tracking.">ვიზიტორების, გეოგრაფიისა და ინტერესების ანალიტიკა.</p>
+        </div>
+
+        <div class="udp-module-card">
+          <span class="udp-mod-num">15 · D. Administration</span>
+          <h4>Admin Dashboard</h4>
+          <p data-ka="ერთიანი ადმინისტრაციული მართვისა და დამტკიცების პანელი." data-en="Unified control and editorial approval dashboard.">ერთიანი ადმინისტრაციული მართვისა და დამტკიცების პანელი.</p>
+        </div>
+
+        <div class="udp-module-card">
+          <span class="udp-mod-num">16 · E. Security &amp; i18n</span>
+          <h4>Security, Auth &amp; Multilingual</h4>
+          <p data-ka="სპამისგან დაცვა, კონფიდენციალურობა, ავტორიზაცია და EN/KA/AR/RU." data-en="Spam protection, privacy, auth, and EN/KA/AR/RU.">სპამისგან დაცვა, კონფიდენციალურობა, ავტორიზაცია და EN/KA/AR/RU.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
@@ -1093,57 +1182,6 @@
   </footer>
 
   <script>
-    const UDP_CONFIGS = {
-      "Chargali Legacy": {
-        name: "Chargali Legacy",
-        languages: ["en", "ka", "ar", "ru"],
-        assistantProfile: "mountain-resort-investment",
-        newsProfile: "georgia-tourism-eco",
-        crmWorkspace: "chargali-legacy",
-        updateSchedule: "every-6-hours"
-      },
-      "Chargali Select": {
-        name: "Chargali Select",
-        languages: ["en", "ka", "ar", "ru"],
-        assistantProfile: "georgian-wine-spirits-export",
-        newsProfile: "global-beverage-trade",
-        crmWorkspace: "chargali-select",
-        updateSchedule: "every-6-hours"
-      },
-      "Africa Forward Insights": {
-        name: "Africa Forward Insights",
-        languages: ["en", "ka", "ar", "ru"],
-        assistantProfile: "east-africa-trade-logistics",
-        newsProfile: "afdb-unctad-markets",
-        crmWorkspace: "africa-forward-insights",
-        updateSchedule: "every-6-hours"
-      },
-      "Two Roots Travel Georgia": {
-        name: "Two Roots Travel Georgia",
-        languages: ["en", "ka", "ar", "ru"],
-        assistantProfile: "bespoke-travel-aviation",
-        newsProfile: "tourism-hospitality",
-        crmWorkspace: "two-roots-travel",
-        updateSchedule: "every-6-hours"
-      },
-      "The Fawn's Tale": {
-        name: "The Fawn's Tale",
-        languages: ["en", "ka", "ar", "ru"],
-        assistantProfile: "vazha-pshavela-ecology",
-        newsProfile: "unep-unesco-culture",
-        crmWorkspace: "the-fawns-tale",
-        updateSchedule: "every-6-hours"
-      },
-      "Private Ecosystem Hub": {
-        name: "Private Ecosystem Hub",
-        languages: ["en", "ka", "ar", "ru"],
-        assistantProfile: "ecosystem-portfolio-partners",
-        newsProfile: "global-ecosystem-feed",
-        crmWorkspace: "private-ecosystem-hub",
-        updateSchedule: "every-6-hours"
-      }
-    };
-
     function setLang(lang) {
       document.documentElement.lang = lang;
       document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
@@ -1165,34 +1203,13 @@
 
     function filterCards() {
       const query = document.getElementById('searchInput').value.toLowerCase().trim();
-      const cards = document.querySelectorAll('.card');
+      const cards = document.querySelectorAll('.card, .udp-module-card');
 
       cards.forEach(card => {
         const text = card.textContent.toLowerCase();
         card.classList.toggle('hidden', query !== '' && !text.includes(query));
       });
     }
-
-    function updateUdpPreview() {
-      const sel = document.getElementById('udpSiteSelect');
-      const box = document.getElementById('udpSnippetBox');
-      if (!sel || !box) return;
-      const cfg = UDP_CONFIGS[sel.value] || UDP_CONFIGS["Chargali Legacy"];
-      box.textContent = "const WEBSITE_CONFIG = " + JSON.stringify(cfg, null, 2) + ";";
-    }
-
-    function copyUdpSnippet() {
-      const box = document.getElementById('udpSnippetBox');
-      const btn = document.getElementById('copyUdpBtn');
-      if (box && navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(box.textContent).then(() => {
-          btn.textContent = "Copied ✓";
-          setTimeout(() => { btn.textContent = "Copy Config"; }, 1500);
-        });
-      }
-    }
-
-    updateUdpPreview();
   </script>
 </body>
 </html>
