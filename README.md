@@ -1,151 +1,91 @@
+# Private Ecosystem Hub
 
-# PRIVATE ECOSYSTEM HUB
-
-**All projects, websites, blogs, and social channels in one place.**
-
-A central directory of independent business, travel, trade, cultural and digital projects.
+**Digital Directory of Projects, Platforms, Literary Editions, and Channels**  
+**პროექტების, პლატფორმების, ლიტერატურული გამოცემებისა და არხების ციფრული კატალოგი**
 
 ---
 
-# 01. CHARGALI LEGACY
-**Georgia · Pshavi · Chargali**
+## English Overview
 
-### Official Website
-- [Chargali Legacy Official Website](https://chargalilegacy.github.io/)
+**Private Ecosystem Hub** is a centralized bilingual (`KA` / `EN`) digital directory uniting private initiatives, commercial trade platforms, travel and hospitality ventures, East African agro-export and market intelligence projects, literary adaptations, and social channels under one structured architecture.
 
-### Main Blog
-- [Chargali Legacy Blog](https://chargali-legacy.blogspot.com/?m=1)
-- [Chargali Legacy Blog Page](https://chargali-legacy.blogspot.com/p/blog-page.html?m=1)
+### Directory Structure & Order
 
-### Professional & Social Media
-- [Chargali Legacy — LinkedIn](https://www.linkedin.com/company/chargali-legacy/)
-- Instagram: @tradicioniheritagei.chargali
-- TikTok: @chargali.legacy
+1. **Chargali Legacy (Chargali / Pshavi)**
+   - Family-owned private initiative combining Pshavi's natural and cultural heritage, mountain hospitality vision, and cottage investment concepts.
+   - **Channels:** Official Website, Main Blog, Blog Page, LinkedIn, Instagram (`@tradicioniheritagei.chargali`), TikTok (`@chargali.legacy`).
 
----
+2. **Chargali Select (B2B Wine & Spirits)**
+   - Commercial trade initiative connecting Georgian wine, brandy, chacha, and craft spirits producers with international importers and distributors.
+   - **Channels:** Main B2B Platform, Blogger Edition.
 
-# 02. CHARGALI SELECT
-**Georgian Products · International Trade · B2B**
+3. **Travel & Two Roots (Georgia, East Africa & Hospitality)**
+   - Bespoke travel across Georgia, East Africa, and the Middle East, private aviation, VIP transfers, and Two Roots hospitality projects.
+   - **Travel & Services:** Two Roots Travel Georgia (Website & Blog), Private Aviation & Exclusive Travel, Rent a Car & VIP Transfers, Great Times Tours & Travel (East Africa partner).
+   - **Two Roots Locations:** Two Roots — Mtskheta Café (Main Page & Visit Section), Two Roots — Natakhtari (Georgian & International pages).
 
-### Official Website
-- [Chargali Select — International Trade](https://chargalilegacy.github.io/chargali-select/)
+4. **Africa Projects (Agro-Export & Market Intelligence)**
+   - **Nandi Crest Coffee:** High-altitude Kenyan Arabica from Nandi Hills (`EN`, `AR`, `RU`).
+   - **Kenya RiftBloom Exports:** Kenyan avocados, roses, and fresh herbs (`EN`, `RU`, Blog).
+   - **Africa Forward Insights:** Independent market intelligence on African trade, logistics, and investment (Website, `X @AFIInsights`).
 
-### Additional Project Page
-- [Chargali Select — Blogger Page](https://chargali-legacy.blogspot.com/p/chargali-select_0487801504.html?m=1)
+5. **Cultural Projects (Vazha-Pshavela Literary Adaptations)**
+   - Multilingual digital editions in Georgian, English, and Arabic:
+     - *Host and Guest* (*„სტუმარ-მასპინძელი“*) — EN Web, EN Blogs, Arabic (`الضيف والمضيف`).
+     - *The Fawn’s Tale* (*„შვლის ნუკრის ნაამბობი“*) — EN Web, EN Blog, Arabic (`Uyun Al-Ghazal`).
+     - *„ხმელი წიფელი“* (*The Withered Beech*) — Georgian digital adaptation.
 
----
+6. **Personal Profiles & Shared Links**
+   - **Vakhtang Imerlishvili:** Instagram (`@vakhtang.imerlishvili`).
+   - **Facebook Shares:** Shared links #1–#5.
 
-# 03. TWO ROOTS TRAVEL
-**Mtskheta · Natakhtari · Georgia · Tourism & Mobility**
+### Deployment on GitHub Pages
 
-### Main Websites
-- [Two Roots Natakhtari](https://two-roots-mtskheta.github.io/)
-- [Two Roots Natakhtari — Main Project](https://two-roots-mtskheta.github.io/two-roots-natakhtari/)
-- [Two Roots Natakhtari International](https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/)
-
-### Travel & Destination Websites
-- [Two Roots Travel Georgia](https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/)
-- [Travel Two Roots Georgia](https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/)
-
-### Car Rental & Transport
-- [Rent Car Two Roots Travel](https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/)
-
-### Blog
-- [Two Roots Travel Georgia Blog](https://tworootstravelgeorgia.blogspot.com/?m=1)
-
-### International Tourism Partner
-- [Great Times Travel — Kenya](https://greattimestravel.co.ke/)
-  - Tourism partner in East Africa.
+1. Create a new repository on GitHub (or use an existing one).
+2. Add `index.html` and `README.md` to the root directory.
+3. Go to **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/ (root)`, and save.
 
 ---
 
-# 04. AFRICA PROJECTS
-**Africa · Business · Trade · Development**
+## ქართული მიმოხილვა
 
-## A. Africa Forward Insights
+**Private Ecosystem Hub** არის ორენოვანი (`KA` / `EN`) ციფრული კატალოგი, რომელიც ერთ სისტემაში აერთიანებს კერძო ინიციატივებს, საექსპორტო B2B პლატფორმებს, ტურისტულ და სტუმარმასპინძლობის მიმართულებებს, აღმოსავლეთ აფრიკის აგრო-ექსპორტისა და ანალიტიკის პროექტებს, ლიტერატურულ ადაპტაციებსა და სოციალურ არხებს.
 
-### Official Website
-- [Africa Forward Insights](https://africaforwardinsights.github.io/africa-forward-insights/)
+### თანმიმდევრობა და სტრუქტურა
 
-### Social Media
-- [AFI — LinkedIn](https://www.linkedin.com/company/africa-forward-insights/)
-- [AFI — X](https://x.com/AFIInsights)
+1. **ჩარგალი ლეგასი — ჩარგალი / ფშავი**
+   - ოჯახურ საკუთრებაზე დაფუძნებული ინიციატივა ფშავის ბუნებრივი და კულტურული მემკვიდრეობის, მთის სტუმარმასპინძლობის ხედვისა და საკოტეჯე საინვესტიციო შეთავაზების გარშემო.
+   - **არხები:** ოფიციალური ვებსაიტი, მთავარი ბლოგი, ბლოგის გვერდი, LinkedIn, Instagram (`@tradicioniheritagei.chargali`), TikTok (`@chargali.legacy`).
 
-## B. Kenya Agro-Export & Trade
+2. **ჩარგალი სელექტი — Chargali Select**
+   - კომერციული B2B მიმართულება ქართული ღვინის, ბრენდის, ჭაჭისა და სპირტიანი სასმელების საერთაშორისო იმპორტიორებთან და დისტრიბუტორებთან დასაკავშირებლად.
+   - **არხები:** მთავარი პლატფორმა, Blogger ვერსია.
 
-### Nandi Crest Coffee
+3. **თრეველი — Two Roots Travel Georgia & ორი ფესვი**
+   - ინდივიდუალური მოგზაურობები საქართველოში, აღმოსავლეთ აფრიკასა და ახლო აღმოსავლეთში, კერძო ავიაცია, VIP ტრანსფერები და ორი ფესვის ლოკაციები.
+   - **ტურიზმი და სერვისები:** Two Roots Travel Georgia (ვებსაიტი და ბლოგი), Private Aviation & Exclusive Travel, Rent a Car & VIP Transfers, Great Times Tours & Travel (პარტნიორი აღმოსავლეთ აფრიკაში).
+   - **ორი ფესვი:** მცხეთის კაფე (მთავარი გვერდი და „გვეწვიეთ“), ნატახტარის პროექტი (ქართული და International გვერდები).
 
-- [Nandi Crest Coffee — Main Website](https://nandicrestcoffee-dev.github.io/)
-- [Nandi Crest Coffee — Arabic Edition](https://nandicrestcoffee-dev.github.io/nandicrestcoffee-ar/)
-- [Nandi Crest Coffee — Russian Edition](https://nandicrestcoffee-dev.github.io/Nandi-Crest-Coffee-RU/)
+4. **აფრიკის პროექტები — ექსპორტი და ბაზრების ანალიზი**
+   - **Nandi Crest Coffee:** ნანდის მაღალმთიანი რეგიონის კენიური არაბიკა (`EN`, `AR`, `RU`).
+   - **Kenya RiftBloom Exports:** კენიური ავოკადოს, ვარდებისა და ახალი მწვანილის ექსპორტი (`EN`, `RU`, ბლოგი).
+   - **Africa Forward Insights:** დამოუკიდებელი ანალიტიკური პლატფორმა აფრიკის ბაზრებზე, ვაჭრობაზე, ლოგისტიკასა და ინვესტიციებზე (ვებსაიტი, `X @AFIInsights`).
 
-### Kenya RiftBloom Exports
+5. **კულტურული პროექტები — ვაჟა-ფშაველას ნაწარმოებების ადაპტაციები**
+   - მულტილინგვური ციფრული გამოცემები ქართულ, ინგლისურ და არაბულ ენებზე:
+     - *„სტუმარ-მასპინძელი“* (*Host and Guest*) — EN ვებსაიტი, EN ბლოგები, არაბული (`الضيف والمضيف`).
+     - *„შვლის ნუკრის ნაამბობი“* (*The Fawn’s Tale*) — EN ვებსაიტი, EN ბლოგი, არაბული (`Uyun Al-Ghazal`).
+     - *„ხმელი წიფელი“* — ქართული ნარატიული ადაპტაცია.
 
-- [Kenya RiftBloom Exports — Main Blog](https://kenyariftbloomexports.blogspot.com/?m=1)
-- [Kenya RiftBloom Exports — Website](https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/)
-- [Kenya RiftBloom Exports — Russian Edition](https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-RU/)
+6. **პირადი პროფილები და გაზიარებული ბმულები**
+   - **ვახტანგ იმერლიშვილი:** Instagram (`@vakhtang.imerlishvili`).
+   - **Facebook-ის გაზიარებები:** №1–№5.
 
----
+### GitHub Pages-ზე გაშვება
 
-# 05. CULTURAL & LITERARY PROJECTS
-**Georgian Literature · Cultural Adaptations · Multilingual Publications**
-
-## A. Host and Guest
-
-### Websites
-- [Host and Guest — Main Website](https://mediterraneanco-sketch.github.io/hg/)
-
-### Blogs & Editions
-- [Host and Guest — Georgian Edition](https://hostandguest21.blogspot.com/?m=1)
-- [Host and Guest — Arabic Edition](https://hostandguestarabic.blogspot.com/?m=1)
-
-## B. The Fawn's Tale
-
-### Website
-- [The Fawn's Tale — Main Website](https://mediterraneanco-sketch.github.io/fawns-tale/)
-
-### Blog & Editions
-- [The Fawn's Tale — Blog](https://the-fawns-tale.blogspot.com/?m=1)
-- [Uyun Al-Ghazal](https://uyun-alghazal.blogspot.com/?m=1)
-
-## C. Other Cultural Publications
-
-- [Stumar-Maspinzeli](https://stumar-maspinzeli21.blogspot.com/?m=1)
-- [Khmelitsipeli](https://mediterraneanco-sketch.github.io/Khmelitsipeli/)
+1. შექმენი რეპოზიტორია GitHub-ზე და ატვირთე `index.html` და `README.md`.
+2. გადადი **Settings → Pages** განყოფილებაში, **Branch**-ში მიუთითე `main` და `/ (root)` და შეინახე.
 
 ---
 
-# 06. PERSONAL & SOCIAL PROFILES
-
-## Professional Profile
-- [Vakhtang Imerlishvili — LinkedIn](https://www.linkedin.com/in/vakhtang-imerlishvili-africa/)
-
-## Instagram
-- @vakhtang.imerlishvili
-- @tradicioniheritagei.chargali
-
-## TikTok
-- @chargali.legacy
-
-## Facebook — Shared Publications
-1. [Facebook Share Link 01](https://www.facebook.com/share/1KWdyPxHAU/)
-2. [Facebook Share Link 02](https://www.facebook.com/share/1ASBKMyz7q/)
-3. [Facebook Share Link 03](https://www.facebook.com/share/1Pz9QbJqtk/)
-4. [Facebook Share Link 04](https://www.facebook.com/share/1CaQFmx3oj/)
-5. [Facebook Share Link 05](https://www.facebook.com/share/1MXJ4QhC16/)
-
-## Additional Shared Resource
-- Google Shared Link — URL to be added.
-
----
-
-# PROJECT DIRECTORY NOTES
-
-- Each project maintains its own identity and digital presence.
-- Duplicate URLs are consolidated.
-- Websites, Blogger publications and social media channels are grouped separately.
-- International partners are listed under their relevant business area.
-- Administrative and private account links are excluded from this public directory.
-
-**PRIVATE ECOSYSTEM HUB**
-Central Digital Portfolio · Master Index
+© 2026 Private Ecosystem Hub — Vakhtang Imerlishvili
