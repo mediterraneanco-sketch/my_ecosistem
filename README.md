@@ -1,58 +1,46 @@
 # Private Ecosystem Hub — Vakhtang Imerlishvili
 
-პროექტების, ვებსაიტების, საექსპორტო პლატფორმების, კულტურული გამოცემებისა და სოციალური არხების ერთიანი ციფრული კატალოგი.
+[![GitHub Pages](https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-10b981?style=flat-square)](https://mediterraneanco-sketch.github.io/my_ecosistem/)
+[![Unified Feed Cycle](https://img.shields.io/badge/Feed%20Cycle-Every%206%20Hours-38bdf8?style=flat-square)](#5-ავტომატური-შეგროვება-github-actions)
+[![Editorial Policy](https://img.shields.io/badge/Editorial%20Policy-Approved%20Only-d4af37?style=flat-square)](#6-ადმინისტრაციული-დამტკიცება-და-უსაფრთხოება)
 
-- **ვებსაიტი (GitHub Pages):** https://mediterraneanco-sketch.github.io/my_ecosistem/
-
----
-
-## ძირითადი სექციები (`index.html`)
-
-- **ორენოვანი ინტერფეისი (`KA / EN`):** მყისიერი და სტაბილური გადართვა ქართულ და ინგლისურ ენებს შორის `dir="ltr"` რეჟიმში (არაბული და რუსული ენები საიტის ინტერფეისიდან სრულად მოხსნილია).
-- **პროექტების ძიება:** ბარათების გაფილტვრა რეალურ დროში სახელის, მიმართულების ან ენის მიხედვით.
-- **GLOBAL ECONOMIC & TOURISM INTELLIGENCE:** ერთიანი საინფორმაციო ფანჯარა (`Live Economic, Business & Tourism Updates`) ფილტრებით (`All`, `Economy`, `Tourism`, `East Africa`, `Georgia`), 6-საათიანი განახლების ციკლით და არქივით (უკავშირდება დამოწმებული წყაროების `newsFeedEndpoint` JSON არხს; მოგონილი სიახლეები არ იქმნება).
-- **პროექტების 6 მიმართულება:** ყველა არსებული პროექტი, აღწერა, სოციალური არხი და ორიგინალი ბმული სრულად შენარჩუნებულია.
-- **CONTACT & INTERNATIONAL PARTNERSHIPS:** საკონტაქტო ფორმა ველებისა და ელფოსტის ვალიდაციით, honeypot სპამ-დაცვითა და პროექტის მიხედვით მარშრუტიზაციით (`routeKey`, უკავშირდება **Cloudflare Worker**-ს `contactEndpoint`-ის მეშვეობით).
+**Private Ecosystem Hub** (`https://mediterraneanco-sketch.github.io/my_ecosistem/`) არის ორენოვანი (`KA` / `EN`) ციფრული კატალოგი და საინფორმაციო პლატფორმა, რომელიც აერთიანებს საქართველოსა და აღმოსავლეთ აფრიკის კომერციულ, ტურისტულ, საექსპორტო და კულტურულ პროექტებს, აგრეთვე **Unified Intelligence Feed** სისტემას.
 
 ---
 
-## ეკოსისტემის მიმართულებები
+## 1. სისტემის არქიტექტურა
 
-### 01 · Chargali Legacy — ჩარგალი / ფშავი
-ფშავის ბუნებრივ და კულტურულ მემკვიდრეობაზე, მთის სტუმარმასპინძლობასა და საკოტეჯე ინვესტიციებზე დაფუძნებული ოჯახური ინიციატივა.
-- ვებსაიტი: https://chargalilegacy.github.io/
-- ბლოგ-ჟურნალი: https://chargali-legacy.blogspot.com/?m=1
-- ბლოგის გვერდი: https://chargali-legacy.blogspot.com/p/blog-page.html?m=1
-- სოციალური არხები: LinkedIn · Instagram (`@tradicioniheritagei.chargali`) · TikTok (`@chargali.legacy`)
+პლატფორმა მუშაობს სტატიკურ ჰოსტინგზე (**GitHub Pages**) და იყენებს **GitHub Actions**-ს 6-საათიანი ავტომატური შეგროვებისთვის — მოგონილი სიახლეების, ბრაუზერის ფეიკ-ტაიმერებისა და კლიენტის მხარეს პაროლების გარეშე.
 
-### 02 · Chargali Select — B2B ექსპორტი და ქართული სასმელები
-ქართული ღვინის, ბრენდის, ჭაჭისა და სხვა სპირტიანი სასმელების საერთაშორისო B2B პლატფორმა.
-- ვებსაიტი: https://chargalilegacy.github.io/chargali-select/
-- Blogger გვერდი: https://chargali-legacy.blogspot.com/p/chargali-select_0487801504.html?m=1
-
-### 03 · თრეველი — Two Roots Travel Georgia & Two Roots
-ინდივიდუალური ტურები (საქართველო, აღმოსავლეთ აფრიკა, ახლო აღმოსავლეთი), კერძო ავიაცია, VIP ტრანსფერები და სტუმარმასპინძლობის ლოკაციები.
-- Two Roots Travel Georgia: https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/ · ბლოგი: https://tworootstravelgeorgia.blogspot.com/?m=1
-- Private Aviation & Exclusive Travel: https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/
-- Rent a Car & VIP Transfers: https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/
-- Great Times Tours & Travel: https://greattimestravel.co.ke/
-- ორი ფესვი — მცხეთის კაფე: https://two-roots-mtskheta.github.io/ · https://two-roots-mtskheta.github.io/#visit
-- ორი ფესვი — ნატახტარი: https://two-roots-mtskheta.github.io/two-roots-natakhtari/ · https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/
-
-### 04 · აფრიკის პროექტები — კენია და აღმოსავლეთ აფრიკა
-- **Nandi Crest Coffee:** https://nandicrestcoffee-dev.github.io/ · https://nandicrestcoffee-dev.github.io/nandicrestcoffee-ar/ · https://nandicrestcoffee-dev.github.io/Nandi-Crest-Coffee-RU/
-- **Kenya RiftBloom Exports:** https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/ · https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-RU/ · https://kenyariftbloomexports.blogspot.com/?m=1
-- **Africa Forward Insights:** https://africaforwardinsights.github.io/africa-forward-insights/ · X (`@AFIInsights`): https://x.com/AFIInsights
-
-### 05 · კულტურული პროექტები — ლიტერატურული გამოცემები
-- **„სტუმარ-მასპინძელი“ (Host and Guest):** https://mediterraneanco-sketch.github.io/hg/ · https://hostandguest21.blogspot.com/?m=1 · https://stumar-maspinzeli21.blogspot.com/?m=1 · https://hostandguestarabic.blogspot.com/?m=1
-- **„შვლის ნუკრის ნაამბობი“ (The Fawn’s Tale):** https://mediterraneanco-sketch.github.io/fawns-tale/ · https://the-fawns-tale.blogspot.com/?m=1 · https://uyun-alghazal.blogspot.com/?m=1
-- **„ხმელი წიფელი“:** https://mediterraneanco-sketch.github.io/Khmelitsipeli/
-
-### 06 · დამფუძნებელი და სოციალური ბმულები
-- **ვახტანგ იმერლიშვილი:** https://www.instagram.com/vakhtang.imerlishvili/
-- **Facebook გაზიარებული ბმულები:** კატალოგში წარმოდგენილი პოსტები და გვერდები
+* **Frontend (`index.html`):**
+  * კითხულობს პროექტის შედარებით ბმულს `data/intelligence-feed.json`, რომელიც იშლება მისამართზე:
+    `https://mediterraneanco-sketch.github.io/my_ecosistem/data/intelligence-feed.json`
+  * მკაფიოდ არჩევს **HTTP 404 / ქსელურ შეცდომას** (`Feed Unavailable`) და **ვალიდურ, მაგრამ ცარიელ დამტკიცებულ ფიდს** (`Approved Feed Empty`).
+  * საჯარო ხედში აჩენს მხოლოდ `status === "approved"` ჩანაწერებს.
+  * შეცდომის შემთხვევაში არ შლის ბოლო ჩატვირთულ ვალიდურ მონაცემებს.
+  * იცავს ყველა გარე ბმულს (`target="_blank" rel="noopener noreferrer"`).
+* **ავტომატიზაცია (`.github/workflows/intelligence-feed.yml`):**
+  * ეშვება ყოველ 6 საათში (`0 */6 * * *`) და ხელით (`workflow_dispatch`).
+  * ამოწმებს JSON სქემას და კომიტავს განახლებას მხოლოდ ცვლილების შემთხვევაში.
+* **კოლექტორი (`scripts/collect_intelligence.py`):**
+  * იღებს პუბლიკაციებს დადასტურებული RSS/Atom/API წყაროებიდან.
+  * ახდენს URL-ების ვალიდაციას, დუბლიკატების წაშლას და ორიგინალი თარიღების შენარჩუნებას.
+  * ახალ ჩანაწერებს ანიჭებს `pending_review` სტატუსს `data/editorial-queue.json`-ში და არასდროს ამტკიცებს ავტომატურად.
+  * ინარჩუნებს არსებულ `data/intelligence-feed.json`-ს, თუ შეგროვება ჩავარდა.
 
 ---
 
-© 2026 Private Ecosystem Hub — Vakhtang Imerlishvili · Georgia · East Africa · International Partnerships
+## 2. რეპოზიტორიის სტრუქტურა
+
+```text
+my_ecosistem/
+├── index.html                              # მთავარი საიტი + Unified Feed კლიენტი
+├── README.md                               # სრული დოკუმენტაცია
+├── .github/
+│   └── workflows/
+│       └── intelligence-feed.yml           # 6-საათიანი GitHub Actions workflow
+├── scripts/
+│   └── collect_intelligence.py             # RSS/API შეგროვების და ვალიდაციის სკრიპტი
+└── data/
+    ├── intelligence-feed.json              # საჯარო Approved ფიდი (GitHub Pages არტეფაქტი)
+    └── editorial-queue.json                # სარედაქციო რიგი (pending_review / approved / rejected)
