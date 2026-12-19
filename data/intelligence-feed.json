@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "status": "empty",
+  "last_successful_check_utc": "",
+  "last_failed_check_utc": "",
+  "last_failure_reason": "",
+  "updateIntervalHours": 6,
+  "editorialPolicy": "approved_only",
+  "aiProcessing": {
+    "enabled": false,
+    "provider": null,
+    "autoApprove": false
+  },
+  "items": []
+}
