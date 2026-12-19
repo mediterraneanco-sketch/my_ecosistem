@@ -841,7 +841,7 @@
 
         <div class="news-telemetry" aria-label="Feed Status Telemetry">
           <span><strong data-ka="სტატუსი:" data-en="Status:">სტატუსი:</strong> <span id="feedStatusValue">Checking...</span></span>
-          <span><strong data-ka="ბოლო წარმატებული განახლება:" data-en="Last Successful Update:">ბოლო წარმატებული განახლება:</strong> <span id="feedLastUpdated">—</span></span>
+          <span><strong data-ka="ბოლო წარმატებული განახლება (UTC):" data-en="Last Successful Check (UTC):">ბოლო წარმატებული განახლება (UTC):</strong> <span id="feedLastUpdated">—</span></span>
           <span><strong data-ka="რეჟიმი:" data-en="Editorial Mode:">რეჟიმი:</strong> <span id="feedEditorialMode">Approved Only</span></span>
         </div>
 
@@ -1420,15 +1420,12 @@
 
   <script>
     /**
-     * Cloudflare Worker & Feed Integration Configuration:
-     * - contactEndpoint: paste your deployed Cloudflare Worker URL here.
-     * - newsFeedEndpoint: repository-published approved JSON feed (GitHub Actions every 6h).
-     * - fallbackFeedEndpoint: raw GitHub fallback if relative fetch fails.
+     * Project-relative feed URL resolves on GitHub Pages to:
+     * https://mediterraneanco-sketch.github.io/my_ecosistem/data/intelligence-feed.json
      */
     const ECOSYSTEM_INTEGRATION = {
       contactEndpoint: "",
-      newsFeedEndpoint: "./data/intelligence-feed.json",
-      fallbackFeedEndpoint: "https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/data/intelligence-feed.json",
+      newsFeedEndpoint: "data/intelligence-feed.json",
       updateIntervalHours: 6,
       projectRouting: {
         "Chargali Legacy": "chargali-legacy",
@@ -1446,8 +1443,10 @@
     let approvedNewsItems = [];
     let feedMetadata = {
       schemaVersion: "",
-      lastSuccessfulUpdate: "",
-      systemStatus: "standby",
+      lastSuccessfulCheckUtc: "",
+      lastFailedCheckUtc: "",
+      lastFailureReason: "",
+      feedState: "unavailable", // "live" | "empty" | "unavailable" | "degraded"
       aiProcessing: null
     };
     let activeNewsFilter = "all";
@@ -1525,9 +1524,9 @@
     function getLocalizedField(item, fieldPrefix) {
       return (
         item[fieldPrefix + "_" + currentLang] ||
+        item[fieldPrefix] ||
         item[fieldPrefix + "_en"] ||
         item[fieldPrefix + "_ka"] ||
-        item[fieldPrefix] ||
         ""
       );
     }
@@ -1585,14 +1584,14 @@
         if (normalizeStatus(item) !== "approved") continue;
 
         const title = getLocalizedField(item, "title").trim();
-        const source = String(item.source || "").trim();
-        const url = String(item.url || "").trim();
-        if (!title || !source || !isSafeHttpUrl(url)) continue;
+        const sourceName = String(item.source_name || item.source || "").trim();
+        const sourceUrl = String(item.source_url || item.url || "").trim();
+        if (!title || !sourceName || !isSafeHttpUrl(sourceUrl)) continue;
 
         const dedupeKey =
           String(item.id || "").trim().toLowerCase() ||
-          url.toLowerCase() ||
-          `${source.toLowerCase()}::${title.toLowerCase()}`;
+          sourceUrl.toLowerCase() ||
+          `${sourceName.toLowerCase()}::${title.toLowerCase()}`;
         if (seen.has(dedupeKey)) continue;
         seen.add(dedupeKey);
 
@@ -1600,12 +1599,11 @@
           ...item,
           id: String(item.id || dedupeKey),
           status: "approved",
-          approved: true,
-          source,
-          url,
+          source_name: sourceName,
+          source_url: sourceUrl,
           categories: normalizeCategory(item),
-          publishedAt: item.publishedAt ? String(item.publishedAt) : "",
-          collectedAt: item.collectedAt ? String(item.collectedAt) : ""
+          published_at: item.published_at || item.publishedAt ? String(item.published_at || item.publishedAt) : "",
+          summary: getLocalizedField(item, "summary").trim()
         });
       }
       return valid;
@@ -1631,15 +1629,15 @@
       if (statusEl) {
         const statusMap = {
           live: currentLang === "en" ? "Operational (Approved Feed)" : "აქტიური (დამტკიცებული ფიდი)",
-          empty: currentLang === "en" ? "Connected · 0 Approved Items" : "დაკავშირებულია · 0 დამტკიცებული ჩანაწერი",
-          degraded: currentLang === "en" ? "Degraded (Showing Last Known Feed)" : "შეფერხებულია (ნაჩვენებია ბოლო ფიდი)",
-          standby: currentLang === "en" ? "Stand-By (Endpoint Unreachable)" : "ლოდინის რეჟიმი (ფიდი მიუწვდომელია)"
+          empty: currentLang === "en" ? "Approved Feed Empty" : "Approved Feed Empty (0 დამტკიცებული ჩანაწერი)",
+          degraded: currentLang === "en" ? "Feed Unavailable (Preserving Last Feed)" : "ფიდი მიუწვდომელია (შენარჩუნებულია ბოლო ფიდი)",
+          unavailable: currentLang === "en" ? "Feed Unavailable" : "ფიდი მიუწვდომელია"
         };
-        statusEl.textContent = statusMap[feedMetadata.systemStatus] || feedMetadata.systemStatus;
+        statusEl.textContent = statusMap[feedMetadata.feedState] || feedMetadata.feedState;
       }
 
       if (updatedEl) {
-        updatedEl.textContent = feedMetadata.lastSuccessfulUpdate || "—";
+        updatedEl.textContent = feedMetadata.lastSuccessfulCheckUtc || "—";
       }
 
       if (modeEl) {
@@ -1671,14 +1669,19 @@
       });
 
       if (filtered.length === 0) {
-        const emptyMsg =
-          currentLang === "en"
-            ? "No approved publications are currently available for this view. Pending and rejected items are excluded from the public feed."
-            : "ამ ხედში დამტკიცებული პუბლიკაციები არ არის. განხილვის ან უარყოფილი სტატუსის ჩანაწერები საჯარო ფიდში არ იტვირთება.";
+        const isUnavailable = feedMetadata.feedState === "unavailable" && approvedNewsItems.length === 0;
+        const badge = isUnavailable ? "Feed Unavailable" : "Approved Feed Empty";
+        const emptyMsg = isUnavailable
+          ? (currentLang === "en"
+              ? "Feed unavailable. Unable to retrieve data/intelligence-feed.json."
+              : "ფიდი მიუწვდომელია. data/intelligence-feed.json ვერ ჩაიტვირთა.")
+          : (currentLang === "en"
+              ? "Approved Feed Empty — endpoint responded normally, but no approved records match this view."
+              : "Approved Feed Empty — ფიდი ხელმისაწვდომია, მაგრამ ამ ხედში დამტკიცებული ჩანაწერები არ არის.");
         grid.innerHTML = `
           <div class="news-card" style="grid-column: 1 / -1;">
             <div>
-              <span class="tag tag-sky">Approved Feed Empty</span>
+              <span class="tag tag-sky">${escapeHtml(badge)}</span>
               <h3>${escapeHtml(emptyMsg)}</h3>
               <p>Categories: A. Global Economy &amp; Business · B. Tourism &amp; Travel · C. East Africa &amp; Georgia</p>
             </div>
@@ -1689,32 +1692,27 @@
 
       grid.innerHTML = filtered.map(item => {
         const title = escapeHtml(getLocalizedField(item, "title"));
-        const summary = escapeHtml(getLocalizedField(item, "summary"));
-        const sourceName = escapeHtml(item.source || "Official Source");
+        const summary = escapeHtml(item.summary || getLocalizedField(item, "summary"));
+        const sourceName = escapeHtml(item.source_name || "Official Source");
         const catLabel = escapeHtml(
           item.categoryLabel ||
+          item.category ||
           (item.categories && item.categories[0]) ||
           "Intelligence"
         );
-        const pubDate = item.publishedAt ? `Published: ${escapeHtml(item.publishedAt)}` : "";
-        const colDate = item.collectedAt ? `Collected: ${escapeHtml(item.collectedAt)}` : "";
-        const safeUrl = isSafeHttpUrl(item.url) ? item.url : null;
-        const imgHtml =
-          item.imagePermitted && isSafeHttpUrl(item.imageUrl)
-            ? `<img class="card-thumb" src="${escapeHtml(item.imageUrl)}" alt="${title}" loading="lazy" onerror="this.style.display='none'" />`
-            : "";
+        const pubDate = item.published_at ? `Published: ${escapeHtml(item.published_at)}` : "";
+        const safeUrl = isSafeHttpUrl(item.source_url) ? item.source_url : null;
 
         return `
           <article class="news-card">
             <div>
-              ${imgHtml}
               <div class="news-card-top">
                 <span class="tag tag-sky">${catLabel}</span>
                 <span class="news-source">${sourceName}</span>
               </div>
               <h3>${title}</h3>
               <p>${summary}</p>
-              <div class="news-dates">${[pubDate, colDate].filter(Boolean).join(" · ")}</div>
+              ${pubDate ? `<div class="news-dates">${pubDate}</div>` : ""}
             </div>
             ${
               safeUrl
@@ -1726,64 +1724,54 @@
       }).join("");
     }
 
-    async function fetchFeedPayload(url) {
-      const res = await fetch(url, { cache: "no-store" });
-      if (!res.ok) throw new Error("Feed HTTP " + res.status);
-      const data = await res.json();
-      if (!data || typeof data !== "object" || !Array.isArray(data.items)) {
-        throw new Error("Invalid feed schema");
-      }
-      return data;
-    }
-
     async function loadApprovedNewsFeed() {
-      const endpoints = [
-        ECOSYSTEM_INTEGRATION.newsFeedEndpoint,
-        ECOSYSTEM_INTEGRATION.fallbackFeedEndpoint
-      ].filter(Boolean);
-
-      if (endpoints.length === 0) {
-        feedMetadata.systemStatus = "standby";
+      const endpoint = ECOSYSTEM_INTEGRATION.newsFeedEndpoint;
+      if (!endpoint) {
+        feedMetadata.feedState = "unavailable";
+        feedMetadata.lastFailureReason = "Missing newsFeedEndpoint";
         updateFeedTelemetryUI();
         renderNewsWindow();
         return;
       }
 
-      let payload = null;
-      let lastError = null;
-
-      for (const endpoint of endpoints) {
-        try {
-          payload = await fetchFeedPayload(endpoint);
-          break;
-        } catch (err) {
-          lastError = err;
+      try {
+        const res = await fetch(endpoint, {
+          cache: "no-store",
+          headers: { "Accept": "application/json" }
+        });
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status}`);
         }
-      }
+        const data = await res.json();
+        if (!data || typeof data !== "object" || !Array.isArray(data.items)) {
+          throw new Error("Invalid feed JSON schema");
+        }
 
-      if (!payload) {
+        const validated = validateAndDeduplicateFeedItems(data.items);
+        approvedNewsItems = validated;
+        feedMetadata = {
+          schemaVersion: String(data.schema_version || data.schemaVersion || ""),
+          lastSuccessfulCheckUtc: String(data.last_successful_check_utc || data.lastSuccessfulUpdate || ""),
+          lastFailedCheckUtc: String(data.last_failed_check_utc || ""),
+          lastFailureReason: String(data.last_failure_reason || ""),
+          feedState: validated.length > 0 ? "live" : "empty",
+          aiProcessing: data.aiProcessing || null
+        };
+        showNewsAlert("");
+      } catch (err) {
+        const reason = err && err.message ? err.message : "Fetch error";
         const hadExisting = approvedNewsItems.length > 0;
-        feedMetadata.systemStatus = hadExisting ? "degraded" : "standby";
+        feedMetadata.lastFailedCheckUtc = new Date().toISOString();
+        feedMetadata.lastFailureReason = reason;
+        feedMetadata.feedState = hadExisting ? "degraded" : "unavailable";
+
         showNewsAlert(
           currentLang === "en"
-            ? `Feed endpoint unavailable (${lastError ? lastError.message : "fetch error"}). ${hadExisting ? "Preserving last loaded approved feed." : "No synthetic articles are shown."}`
-            : `ფიდის წყარო მიუწვდომელია (${lastError ? lastError.message : "შეცდომა"}). ${hadExisting ? "შენარჩუნებულია ბოლო დამტკიცებული ფიდი." : "მოგონილი სიახლეები არ იტვირთება."}`
+            ? `Feed Unavailable (${reason}). ${hadExisting ? "Preserving last loaded approved feed." : "No fictional articles are displayed."}`
+            : `ფიდი მიუწვდომელია (${reason}). ${hadExisting ? "შენარჩუნებულია ბოლო დამტკიცებული ფიდი." : "მოგონილი სიახლეები არ იტვირთება."}`
         );
-        updateFeedTelemetryUI();
-        renderNewsWindow();
-        return;
       }
 
-      const validatedItems = validateAndDeduplicateFeedItems(payload.items);
-      approvedNewsItems = validatedItems;
-      feedMetadata = {
-        schemaVersion: String(payload.schemaVersion || ""),
-        lastSuccessfulUpdate: String(payload.lastSuccessfulUpdate || payload.generatedAt || ""),
-        systemStatus: validatedItems.length > 0 ? "live" : "empty",
-        aiProcessing: payload.aiProcessing || null
-      };
-
-      showNewsAlert("");
       updateFeedTelemetryUI();
       renderNewsWindow();
     }
