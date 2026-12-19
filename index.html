@@ -320,6 +320,30 @@
       color: var(--text-secondary);
     }
 
+    .news-telemetry {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+    }
+
+    .news-telemetry strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .news-alert {
+      margin-bottom: 16px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.83rem;
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      color: #fde68a;
+    }
+
     .news-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -801,29 +825,35 @@
             <button type="button" class="filter-btn active" data-filter="all" onclick="setNewsFilter('all', this)"
                     data-ka="ყველა" data-en="All">ყველა</button>
             <button type="button" class="filter-btn" data-filter="economy" onclick="setNewsFilter('economy', this)"
-                    data-ka="Economy" data-en="Economy">Economy</button>
+                    data-ka="A. Global Economy & Business" data-en="A. Global Economy & Business">A. Global Economy &amp; Business</button>
             <button type="button" class="filter-btn" data-filter="tourism" onclick="setNewsFilter('tourism', this)"
-                    data-ka="Tourism" data-en="Tourism">Tourism</button>
-            <button type="button" class="filter-btn" data-filter="east-africa" onclick="setNewsFilter('east-africa', this)"
-                    data-ka="East Africa" data-en="East Africa">East Africa</button>
-            <button type="button" class="filter-btn" data-filter="georgia" onclick="setNewsFilter('georgia', this)"
-                    data-ka="Georgia" data-en="Georgia">Georgia</button>
+                    data-ka="B. Tourism & Travel" data-en="B. Tourism & Travel">B. Tourism &amp; Travel</button>
+            <button type="button" class="filter-btn" data-filter="regional" onclick="setNewsFilter('regional', this)"
+                    data-ka="C. East Africa & Georgia" data-en="C. East Africa & Georgia">C. East Africa &amp; Georgia</button>
           </div>
 
           <span class="news-meta-note" id="newsScheduleNote"
-                data-ka="განახლების ციკლი: ყოველ 6 საათში · წყაროები: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური უწყებები"
-                data-en="Update cycle: every 6 hours · Sources: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC & official authorities">
-            განახლების ციკლი: ყოველ 6 საათში · წყაროები: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური უწყებები
+                data-ka="განახლების ციკლი: ყოველ 6 საათში (GitHub Actions) · წყაროები: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური უწყებები"
+                data-en="Update cycle: every 6 hours (GitHub Actions) · Sources: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC & official authorities">
+            განახლების ციკლი: ყოველ 6 საათში (GitHub Actions) · წყაროები: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური უწყებები
           </span>
         </div>
+
+        <div class="news-telemetry" aria-label="Feed Status Telemetry">
+          <span><strong data-ka="სტატუსი:" data-en="Status:">სტატუსი:</strong> <span id="feedStatusValue">Checking...</span></span>
+          <span><strong data-ka="ბოლო წარმატებული განახლება:" data-en="Last Successful Update:">ბოლო წარმატებული განახლება:</strong> <span id="feedLastUpdated">—</span></span>
+          <span><strong data-ka="რეჟიმი:" data-en="Editorial Mode:">რეჟიმი:</strong> <span id="feedEditorialMode">Approved Only</span></span>
+        </div>
+
+        <div id="newsAlertBox" class="news-alert hidden" role="alert"></div>
 
         <div id="newsFeedGrid" class="news-grid" aria-live="polite"></div>
 
         <div class="news-status-banner">
           <span id="newsIntegrationStatus"
-                data-ka="სტატიკურ ჰოსტინგზე (GitHub Pages) ავტომატური 6-საათიანი შეგროვება, AI რეფერირება და ადმინისტრაციული დამტკიცება სერვერული Feed Endpoint-ის (newsFeedEndpoint) მიერთებას მოითხოვს. მოგონილი სიახლეები არ იქმნება."
-                data-en="On static hosting (GitHub Pages), automated 6-hour ingestion, AI summaries/translations, and editorial approval require a server-side Feed Endpoint (newsFeedEndpoint). No synthetic articles are generated.">
-            სტატიკურ ჰოსტინგზე (GitHub Pages) ავტომატური 6-საათიანი შეგროვება, AI რეფერირება და ადმინისტრაციული დამტკიცება სერვერული Feed Endpoint-ის (newsFeedEndpoint) მიერთებას მოითხოვს. მოგონილი სიახლეები არ იქმნება.
+                data-ka="სტატიკურ ჰოსტინგზე (GitHub Pages) 6-საათიანი შეგროვება სრულდება GitHub Actions-ის მეშვეობით და აქვეყნებს data/intelligence-feed.json-ს. საჯარო ფიდში ჩნდება მხოლოდ Approved სტატუსის ჩანაწერები."
+                data-en="On static hosting (GitHub Pages), 6-hour collection runs via GitHub Actions and publishes data/intelligence-feed.json. Only Approved records appear in the public feed.">
+            სტატიკურ ჰოსტინგზე (GitHub Pages) 6-საათიანი შეგროვება სრულდება GitHub Actions-ის მეშვეობით და აქვეყნებს data/intelligence-feed.json-ს. საჯარო ფიდში ჩნდება მხოლოდ Approved სტატუსის ჩანაწერები.
           </span>
           <button type="button" class="btn-link" id="archiveToggleBtn" onclick="toggleNewsArchive()"
                   data-ka="არქივის ჩვენება" data-en="Show Archive">არქივის ჩვენება</button>
@@ -1391,14 +1421,14 @@
   <script>
     /**
      * Cloudflare Worker & Feed Integration Configuration:
-     * - contactEndpoint: paste your deployed Cloudflare Worker URL here, e.g.:
-     *   "https://ecosystem-contact.your-subdomain.workers.dev"
-     * - newsFeedEndpoint: paste your approved JSON feed URL here when ready, e.g.:
-     *   "https://ecosystem-news.your-subdomain.workers.dev/feed"
+     * - contactEndpoint: paste your deployed Cloudflare Worker URL here.
+     * - newsFeedEndpoint: repository-published approved JSON feed (GitHub Actions every 6h).
+     * - fallbackFeedEndpoint: raw GitHub fallback if relative fetch fails.
      */
     const ECOSYSTEM_INTEGRATION = {
       contactEndpoint: "",
-      newsFeedEndpoint: "",
+      newsFeedEndpoint: "./data/intelligence-feed.json",
+      fallbackFeedEndpoint: "https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/data/intelligence-feed.json",
       updateIntervalHours: 6,
       projectRouting: {
         "Chargali Legacy": "chargali-legacy",
@@ -1414,6 +1444,12 @@
     };
 
     let approvedNewsItems = [];
+    let feedMetadata = {
+      schemaVersion: "",
+      lastSuccessfulUpdate: "",
+      systemStatus: "standby",
+      aiProcessing: null
+    };
     let activeNewsFilter = "all";
     let showArchiveOnly = false;
     let currentLang = "ka";
@@ -1450,6 +1486,7 @@
       }
 
       updateArchiveButtonLabel();
+      updateFeedTelemetryUI();
       renderNewsWindow();
     }
 
@@ -1503,16 +1540,132 @@
         .replace(/"/g, "&quot;");
     }
 
+    function isSafeHttpUrl(url) {
+      if (typeof url !== "string") return false;
+      try {
+        const parsed = new URL(url.trim());
+        return parsed.protocol === "https:" || parsed.protocol === "http:";
+      } catch (_) {
+        return false;
+      }
+    }
+
+    function normalizeStatus(item) {
+      if (!item || typeof item !== "object") return "rejected";
+      if (item.approved === false) return "rejected";
+      const raw = String(item.status || (item.approved === true ? "approved" : "pending_review"))
+        .trim()
+        .toLowerCase();
+      if (raw === "approved") return "approved";
+      if (raw === "rejected") return "rejected";
+      return "pending_review";
+    }
+
+    function normalizeCategory(item) {
+      const rawList = Array.isArray(item.categories) ? item.categories : [item.category];
+      const normalized = rawList
+        .map(c => String(c || "").trim().toLowerCase())
+        .filter(Boolean);
+      const mapped = new Set();
+      normalized.forEach(cat => {
+        if (cat === "economy" || cat === "global-economy" || cat === "a") mapped.add("economy");
+        if (cat === "tourism" || cat === "travel" || cat === "b") mapped.add("tourism");
+        if (cat === "regional" || cat === "east-africa" || cat === "georgia" || cat === "c") mapped.add("regional");
+      });
+      return Array.from(mapped);
+    }
+
+    function validateAndDeduplicateFeedItems(rawItems) {
+      if (!Array.isArray(rawItems)) return [];
+      const seen = new Set();
+      const valid = [];
+
+      for (const item of rawItems) {
+        if (!item || typeof item !== "object") continue;
+        if (normalizeStatus(item) !== "approved") continue;
+
+        const title = getLocalizedField(item, "title").trim();
+        const source = String(item.source || "").trim();
+        const url = String(item.url || "").trim();
+        if (!title || !source || !isSafeHttpUrl(url)) continue;
+
+        const dedupeKey =
+          String(item.id || "").trim().toLowerCase() ||
+          url.toLowerCase() ||
+          `${source.toLowerCase()}::${title.toLowerCase()}`;
+        if (seen.has(dedupeKey)) continue;
+        seen.add(dedupeKey);
+
+        valid.push({
+          ...item,
+          id: String(item.id || dedupeKey),
+          status: "approved",
+          approved: true,
+          source,
+          url,
+          categories: normalizeCategory(item),
+          publishedAt: item.publishedAt ? String(item.publishedAt) : "",
+          collectedAt: item.collectedAt ? String(item.collectedAt) : ""
+        });
+      }
+      return valid;
+    }
+
+    function showNewsAlert(message) {
+      const box = document.getElementById("newsAlertBox");
+      if (!box) return;
+      if (!message) {
+        box.textContent = "";
+        box.classList.add("hidden");
+        return;
+      }
+      box.textContent = message;
+      box.classList.remove("hidden");
+    }
+
+    function updateFeedTelemetryUI() {
+      const statusEl = document.getElementById("feedStatusValue");
+      const updatedEl = document.getElementById("feedLastUpdated");
+      const modeEl = document.getElementById("feedEditorialMode");
+
+      if (statusEl) {
+        const statusMap = {
+          live: currentLang === "en" ? "Operational (Approved Feed)" : "აქტიური (დამტკიცებული ფიდი)",
+          empty: currentLang === "en" ? "Connected · 0 Approved Items" : "დაკავშირებულია · 0 დამტკიცებული ჩანაწერი",
+          degraded: currentLang === "en" ? "Degraded (Showing Last Known Feed)" : "შეფერხებულია (ნაჩვენებია ბოლო ფიდი)",
+          standby: currentLang === "en" ? "Stand-By (Endpoint Unreachable)" : "ლოდინის რეჟიმი (ფიდი მიუწვდომელია)"
+        };
+        statusEl.textContent = statusMap[feedMetadata.systemStatus] || feedMetadata.systemStatus;
+      }
+
+      if (updatedEl) {
+        updatedEl.textContent = feedMetadata.lastSuccessfulUpdate || "—";
+      }
+
+      if (modeEl) {
+        const ai = feedMetadata.aiProcessing;
+        if (ai && ai.enabled === true && ai.provider) {
+          modeEl.textContent =
+            currentLang === "en"
+              ? `Approved Only · AI Assist (${ai.provider})`
+              : `მხოლოდ დამტკიცებული · AI დახმარება (${ai.provider})`;
+        } else {
+          modeEl.textContent =
+            currentLang === "en"
+              ? "Approved Only · No AI Verification Claimed"
+              : "მხოლოდ დამტკიცებული · AI ვერიფიკაციის გარეშე";
+        }
+      }
+    }
+
     function renderNewsWindow() {
       const grid = document.getElementById("newsFeedGrid");
       if (!grid) return;
 
       const filtered = approvedNewsItems.filter(item => {
-        if (!item || item.approved === false) return false;
-        const matchesCategory =
-          activeNewsFilter === "all" ||
-          (Array.isArray(item.categories) && item.categories.includes(activeNewsFilter)) ||
-          item.category === activeNewsFilter;
+        if (!item || normalizeStatus(item) !== "approved") return false;
+        const cats = Array.isArray(item.categories) ? item.categories : normalizeCategory(item);
+        const matchesCategory = activeNewsFilter === "all" || cats.includes(activeNewsFilter);
         const matchesArchive = showArchiveOnly ? Boolean(item.archived) : !item.archived;
         return matchesCategory && matchesArchive;
       });
@@ -1520,12 +1673,12 @@
       if (filtered.length === 0) {
         const emptyMsg =
           currentLang === "en"
-            ? "No approved publications are currently loaded. Once your 6-hour server feed from official sources (UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC, and official tourism authorities) is connected, verified items will appear here."
-            : "ამჟამად დამტკიცებული ჩანაწერები არ არის დატვირთული. სერვერული წყაროების (UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური ტურიზმის უწყებები) 6-საათიანი არხის მიერთების შემდეგ დადასტურებული პუბლიკაციები აქ გამოჩნდება.";
+            ? "No approved publications are currently available for this view. Pending and rejected items are excluded from the public feed."
+            : "ამ ხედში დამტკიცებული პუბლიკაციები არ არის. განხილვის ან უარყოფილი სტატუსის ჩანაწერები საჯარო ფიდში არ იტვირთება.";
         grid.innerHTML = `
           <div class="news-card" style="grid-column: 1 / -1;">
             <div>
-              <span class="tag tag-sky">Unified Feed Stand-By</span>
+              <span class="tag tag-sky">Approved Feed Empty</span>
               <h3>${escapeHtml(emptyMsg)}</h3>
               <p>Categories: A. Global Economy &amp; Business · B. Tourism &amp; Travel · C. East Africa &amp; Georgia</p>
             </div>
@@ -1538,12 +1691,16 @@
         const title = escapeHtml(getLocalizedField(item, "title"));
         const summary = escapeHtml(getLocalizedField(item, "summary"));
         const sourceName = escapeHtml(item.source || "Official Source");
-        const catLabel = escapeHtml(item.categoryLabel || item.category || "Intelligence");
+        const catLabel = escapeHtml(
+          item.categoryLabel ||
+          (item.categories && item.categories[0]) ||
+          "Intelligence"
+        );
         const pubDate = item.publishedAt ? `Published: ${escapeHtml(item.publishedAt)}` : "";
-        const updDate = item.updatedAt ? `Updated: ${escapeHtml(item.updatedAt)}` : "";
-        const safeUrl = item.url && /^https?:\/\//i.test(item.url) ? item.url : null;
+        const colDate = item.collectedAt ? `Collected: ${escapeHtml(item.collectedAt)}` : "";
+        const safeUrl = isSafeHttpUrl(item.url) ? item.url : null;
         const imgHtml =
-          item.imagePermitted && item.imageUrl && /^https?:\/\//i.test(item.imageUrl)
+          item.imagePermitted && isSafeHttpUrl(item.imageUrl)
             ? `<img class="card-thumb" src="${escapeHtml(item.imageUrl)}" alt="${title}" loading="lazy" onerror="this.style.display='none'" />`
             : "";
 
@@ -1557,7 +1714,7 @@
               </div>
               <h3>${title}</h3>
               <p>${summary}</p>
-              <div class="news-dates">${[pubDate, updDate].filter(Boolean).join(" · ")}</div>
+              <div class="news-dates">${[pubDate, colDate].filter(Boolean).join(" · ")}</div>
             </div>
             ${
               safeUrl
@@ -1569,21 +1726,65 @@
       }).join("");
     }
 
+    async function fetchFeedPayload(url) {
+      const res = await fetch(url, { cache: "no-store" });
+      if (!res.ok) throw new Error("Feed HTTP " + res.status);
+      const data = await res.json();
+      if (!data || typeof data !== "object" || !Array.isArray(data.items)) {
+        throw new Error("Invalid feed schema");
+      }
+      return data;
+    }
+
     async function loadApprovedNewsFeed() {
-      if (!ECOSYSTEM_INTEGRATION.newsFeedEndpoint) {
+      const endpoints = [
+        ECOSYSTEM_INTEGRATION.newsFeedEndpoint,
+        ECOSYSTEM_INTEGRATION.fallbackFeedEndpoint
+      ].filter(Boolean);
+
+      if (endpoints.length === 0) {
+        feedMetadata.systemStatus = "standby";
+        updateFeedTelemetryUI();
         renderNewsWindow();
         return;
       }
-      try {
-        const res = await fetch(ECOSYSTEM_INTEGRATION.newsFeedEndpoint, { cache: "no-store" });
-        if (!res.ok) throw new Error("Feed response not OK");
-        const data = await res.json();
-        if (Array.isArray(data.items)) {
-          approvedNewsItems = data.items;
+
+      let payload = null;
+      let lastError = null;
+
+      for (const endpoint of endpoints) {
+        try {
+          payload = await fetchFeedPayload(endpoint);
+          break;
+        } catch (err) {
+          lastError = err;
         }
-      } catch (err) {
-        // Keep empty verified list rather than inventing articles
       }
+
+      if (!payload) {
+        const hadExisting = approvedNewsItems.length > 0;
+        feedMetadata.systemStatus = hadExisting ? "degraded" : "standby";
+        showNewsAlert(
+          currentLang === "en"
+            ? `Feed endpoint unavailable (${lastError ? lastError.message : "fetch error"}). ${hadExisting ? "Preserving last loaded approved feed." : "No synthetic articles are shown."}`
+            : `ფიდის წყარო მიუწვდომელია (${lastError ? lastError.message : "შეცდომა"}). ${hadExisting ? "შენარჩუნებულია ბოლო დამტკიცებული ფიდი." : "მოგონილი სიახლეები არ იტვირთება."}`
+        );
+        updateFeedTelemetryUI();
+        renderNewsWindow();
+        return;
+      }
+
+      const validatedItems = validateAndDeduplicateFeedItems(payload.items);
+      approvedNewsItems = validatedItems;
+      feedMetadata = {
+        schemaVersion: String(payload.schemaVersion || ""),
+        lastSuccessfulUpdate: String(payload.lastSuccessfulUpdate || payload.generatedAt || ""),
+        systemStatus: validatedItems.length > 0 ? "live" : "empty",
+        aiProcessing: payload.aiProcessing || null
+      };
+
+      showNewsAlert("");
+      updateFeedTelemetryUI();
       renderNewsWindow();
     }
 
