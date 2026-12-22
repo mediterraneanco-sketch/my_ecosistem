@@ -461,6 +461,15 @@
       border-color: rgba(255, 255, 255, 0.18);
     }
 
+    .card-video {
+      width: 100%;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      background: #000;
+      display: block;
+      max-height: 360px;
+    }
+
     .tag {
       font-size: 0.72rem;
       font-weight: 600;
@@ -1040,6 +1049,18 @@
             alt="Private Aviation & Exclusive Travel"
             onerror="this.style.display='none'"
           />
+        </div>
+
+        <div class="card">
+          <div>
+            <video
+              class="card-video"
+              src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Greattimes-Travel_20261222_3.mp4"
+              controls
+              preload="metadata"
+              playsinline
+            ></video>
+          </div>
         </div>
 
         <div class="card">
