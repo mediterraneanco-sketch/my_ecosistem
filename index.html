@@ -840,33 +840,11 @@
             <button type="button" class="filter-btn" data-filter="regional" onclick="setNewsFilter('regional', this)"
                     data-ka="C. East Africa & Georgia" data-en="C. East Africa & Georgia">C. East Africa &amp; Georgia</button>
           </div>
-
-          <span class="news-meta-note" id="newsScheduleNote"
-                data-ka="განახლების ციკლი: ყოველ 6 საათში (GitHub Actions) · წყაროები: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური უწყებები"
-                data-en="Update cycle: every 6 hours (GitHub Actions) · Sources: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC & official authorities">
-            განახლების ციკლი: ყოველ 6 საათში (GitHub Actions) · წყაროები: UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური უწყებები
-          </span>
-        </div>
-
-        <div class="news-telemetry" aria-label="Feed Status Telemetry">
-          <span><strong data-ka="სტატუსი:" data-en="Status:">სტატუსი:</strong> <span id="feedStatusValue">Checking...</span></span>
-          <span><strong data-ka="ბოლო წარმატებული განახლება (UTC):" data-en="Last Successful Check (UTC):">ბოლო წარმატებული განახლება (UTC):</strong> <span id="feedLastUpdated">—</span></span>
-          <span><strong data-ka="რეჟიმი:" data-en="Editorial Mode:">რეჟიმი:</strong> <span id="feedEditorialMode">Approved Only</span></span>
         </div>
 
         <div id="newsAlertBox" class="news-alert hidden" role="alert"></div>
 
         <div id="newsFeedGrid" class="news-grid" aria-live="polite"></div>
-
-        <div class="news-status-banner">
-          <span id="newsIntegrationStatus"
-                data-ka="სტატიკურ ჰოსტინგზე (GitHub Pages) 6-საათიანი შეგროვება სრულდება GitHub Actions-ის მეშვეობით და აქვეყნებს data/intelligence-feed.json-ს. საჯარო ფიდში ჩნდება მხოლოდ Approved სტატუსის ჩანაწერები."
-                data-en="On static hosting (GitHub Pages), 6-hour collection runs via GitHub Actions and publishes data/intelligence-feed.json. Only Approved records appear in the public feed.">
-            სტატიკურ ჰოსტინგზე (GitHub Pages) 6-საათიანი შეგროვება სრულდება GitHub Actions-ის მეშვეობით და აქვეყნებს data/intelligence-feed.json-ს. საჯარო ფიდში ჩნდება მხოლოდ Approved სტატუსის ჩანაწერები.
-          </span>
-          <button type="button" class="btn-link" id="archiveToggleBtn" onclick="toggleNewsArchive()"
-                  data-ka="არქივის ჩვენება" data-en="Show Archive">არქივის ჩვენება</button>
-        </div>
       </div>
     </section>
 
@@ -1690,24 +1668,7 @@
       });
 
       if (filtered.length === 0) {
-        const isUnavailable = feedMetadata.feedState === "unavailable" && approvedNewsItems.length === 0;
-        const badge = isUnavailable ? "Feed Unavailable" : "Approved Feed Empty";
-        const emptyMsg = isUnavailable
-          ? (currentLang === "en"
-              ? "Feed unavailable. Unable to retrieve data/intelligence-feed.json."
-              : "ფიდი მიუწვდომელია. data/intelligence-feed.json ვერ ჩაიტვირთა.")
-          : (currentLang === "en"
-              ? "Approved Feed Empty — endpoint responded normally, but no approved records match this view."
-              : "Approved Feed Empty — ფიდი ხელმისაწვდომია, მაგრამ ამ ხედში დამტკიცებული ჩანაწერები არ არის.");
-        grid.innerHTML = `
-          <div class="news-card" style="grid-column: 1 / -1;">
-            <div>
-              <span class="tag tag-sky">${escapeHtml(badge)}</span>
-              <h3>${escapeHtml(emptyMsg)}</h3>
-              <p>Categories: A. Global Economy &amp; Business · B. Tourism &amp; Travel · C. East Africa &amp; Georgia</p>
-            </div>
-          </div>
-        `;
+        grid.innerHTML = "";
         return;
       }
 
