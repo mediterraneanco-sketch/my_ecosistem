@@ -4,9 +4,46 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Private Ecosystem Hub | Vakhtang Imerlishvili</title>
+  <meta name="description" content="Private international digital ecosystem connecting Georgia, Kenya, East Africa, the Arab world, and global business markets: Chargali Legacy, Chargali Select, Two Roots Travel, Africa-Arabia Trade Desk, Africa Projects, and Cultural Editions." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://mediterraneanco-sketch.github.io/my_ecosistem/" />
+  <link rel="icon" type="image/jpeg" href="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261130_091925_ChatGPT.jpg" />
+  <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261130_091925_ChatGPT.jpg" />
+
+  <!-- Open Graph & Twitter Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Private Ecosystem Hub | Vakhtang Imerlishvili" />
+  <meta property="og:description" content="Projects, export platforms, B2B trade facilitation, hospitality, literary editions, and channels across Georgia, East Africa, and the Arab world." />
+  <meta property="og:url" content="https://mediterraneanco-sketch.github.io/my_ecosistem/" />
+  <meta property="og:image" content="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261104_000131_Photo%20Editor.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Private Ecosystem Hub | Vakhtang Imerlishvili" />
+  <meta name="twitter:description" content="Private international digital ecosystem connecting Georgia, Kenya, East Africa, and the Arab world." />
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261104_000131_Photo%20Editor.jpg" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Private Ecosystem Hub",
+    "url": "https://mediterraneanco-sketch.github.io/my_ecosistem/",
+    "logo": "https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261130_091925_ChatGPT.jpg",
+    "founder": {
+      "@type": "Person",
+      "name": "Vakhtang Imerlishvili"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/company/chargali-legacy/",
+      "https://www.instagram.com/vakhtang.imerlishvili/",
+      "https://x.com/AFIInsights"
+    ]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Georgian:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-main: #090b10;
@@ -38,7 +75,7 @@
     }
 
     body {
-      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', 'Noto Sans Arabic', sans-serif;
       background-color: var(--bg-main);
       background-image:
         radial-gradient(circle at 15% 10%, rgba(212, 175, 55, 0.08), transparent 35%),
@@ -128,6 +165,12 @@
       border-color: var(--border-subtle);
     }
 
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
     .lang-switch {
       display: inline-flex;
       background: rgba(255, 255, 255, 0.04);
@@ -153,6 +196,47 @@
     .lang-btn.active {
       background: var(--accent-gold);
       color: #090b10;
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-primary);
+      border-radius: var(--radius-sm);
+      padding: 7px 11px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--border-subtle);
+      background: rgba(9, 11, 16, 0.98);
+      padding: 12px 24px 18px;
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .mobile-drawer a {
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+    }
+
+    .mobile-drawer a:hover {
+      color: var(--text-primary);
+      background: var(--bg-card-hover);
+      border-color: var(--border-subtle);
     }
 
     /* Hero & Search Section */
@@ -315,25 +399,6 @@
       border-color: var(--accent-gold);
     }
 
-    .news-meta-note {
-      font-size: 0.8rem;
-      color: var(--text-secondary);
-    }
-
-    .news-telemetry {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px 18px;
-      font-size: 0.78rem;
-      color: var(--text-secondary);
-      margin-bottom: 14px;
-    }
-
-    .news-telemetry strong {
-      color: var(--text-primary);
-      font-weight: 600;
-    }
-
     .news-alert {
       margin-bottom: 16px;
       padding: 12px 14px;
@@ -348,7 +413,6 @@
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
       gap: 16px;
-      margin-bottom: 18px;
     }
 
     .news-card {
@@ -381,20 +445,6 @@
       font-size: 0.75rem;
       color: var(--text-muted);
       margin-top: 8px;
-    }
-
-    .news-status-banner {
-      padding: 14px 16px;
-      border-radius: var(--radius-md);
-      background: rgba(56, 189, 248, 0.07);
-      border: 1px solid rgba(56, 189, 248, 0.25);
-      font-size: 0.84rem;
-      color: var(--text-secondary);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
     }
 
     /* Banners & Card Media */
@@ -468,6 +518,7 @@
       background: #000;
       display: block;
       max-height: 360px;
+      margin-bottom: 12px;
     }
 
     .tag {
@@ -576,6 +627,100 @@
       font-size: 0.85rem;
       color: var(--text-secondary);
       font-weight: 500;
+    }
+
+    /* Africa-Arabia Trade Desk */
+    .trade-desk-shell {
+      background: var(--bg-card);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+    }
+
+    .desk-lang-tabs {
+      display: inline-flex;
+      gap: 6px;
+      margin-bottom: 20px;
+      background: rgba(255, 255, 255, 0.04);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .desk-tab {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .desk-tab.active {
+      background: var(--accent-gold);
+      color: #090b10;
+    }
+
+    .desk-panel {
+      display: none;
+    }
+
+    .desk-panel.active {
+      display: block;
+    }
+
+    .desk-panel[dir="rtl"] {
+      font-family: 'Noto Sans Arabic', 'Plus Jakarta Sans', sans-serif;
+      text-align: right;
+    }
+
+    .desk-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin: 18px 0 22px;
+    }
+
+    .desk-meta-box {
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+    }
+
+    .desk-meta-box small {
+      display: block;
+      color: var(--accent-gold);
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .desk-services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin: 16px 0 20px;
+    }
+
+    .desk-service-item {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 0.88rem;
+    }
+
+    .desk-disclaimer {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 14px;
+      margin-top: 14px;
     }
 
     /* Contact & Partnerships Form */
@@ -737,8 +882,9 @@
     @media (max-width: 640px) {
       .hero { padding: 40px 0 32px; }
       section { padding: 38px 0; }
-      .contact-shell, .intelligence-shell { padding: 18px; }
+      .contact-shell, .intelligence-shell, .trade-desk-shell { padding: 18px; }
       .nav-links { display: none; }
+      .menu-toggle { display: inline-flex; align-items: center; }
     }
   </style>
 </head>
@@ -752,7 +898,7 @@
           <img
             src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261130_091925_ChatGPT.jpg"
             alt="Ecosystem Emblem"
-            onerror="this.style.display='none'"
+            onerror="this.closest('.brand-logo-circle').style.display='none'"
           />
         </div>
         <div class="brand-text">
@@ -768,16 +914,34 @@
         <a href="#chargali-select" data-ka="2. ჩარგალი სელექტი" data-en="2. Chargali Select">2. ჩარგალი სელექტი</a>
         <a href="#travel" data-ka="3. თრეველი" data-en="3. Travel">3. თრეველი</a>
         <a href="#africa" data-ka="4. აფრიკის პროექტები" data-en="4. Africa Projects">4. აფრიკის პროექტები</a>
+        <a href="#africa-arabia-trade-desk" data-ka="Trade Desk" data-en="Trade Desk">Trade Desk</a>
         <a href="#culture" data-ka="5. კულტურა" data-en="5. Culture">5. კულტურა</a>
         <a href="#profiles" data-ka="6. პროფილები" data-en="6. Profiles">6. პროფილები</a>
         <a href="#contact-partnerships" data-ka="კონტაქტი" data-en="Contact">კონტაქტი</a>
       </nav>
 
-      <div class="lang-switch" role="group" aria-label="Language Switcher">
-        <button type="button" class="lang-btn active" id="btn-ka" onclick="setLang('ka')">KA</button>
-        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" id="btn-ka" aria-pressed="true" onclick="setLang('ka')">KA</button>
+          <button type="button" class="lang-btn" id="btn-en" aria-pressed="false" onclick="setLang('en')">EN</button>
+        </div>
+        <button type="button" class="menu-toggle" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" onclick="toggleMobileMenu()">
+          ☰ Menu
+        </button>
       </div>
     </div>
+
+    <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+      <a href="#intelligence" onclick="closeMobileMenu()" data-ka="ინტელექტი" data-en="Intelligence">ინტელექტი</a>
+      <a href="#chargali" onclick="closeMobileMenu()" data-ka="1. ჩარგალი" data-en="1. Chargali">1. ჩარგალი</a>
+      <a href="#chargali-select" onclick="closeMobileMenu()" data-ka="2. ჩარგალი სელექტი" data-en="2. Chargali Select">2. ჩარგალი სელექტი</a>
+      <a href="#travel" onclick="closeMobileMenu()" data-ka="3. თრეველი" data-en="3. Travel">3. თრეველი</a>
+      <a href="#africa" onclick="closeMobileMenu()" data-ka="4. აფრიკის პროექტები" data-en="4. Africa Projects">4. აფრიკის პროექტები</a>
+      <a href="#africa-arabia-trade-desk" onclick="closeMobileMenu()" data-ka="Africa–Arabia Trade Desk" data-en="Africa–Arabia Trade Desk">Africa–Arabia Trade Desk</a>
+      <a href="#culture" onclick="closeMobileMenu()" data-ka="5. კულტურა" data-en="5. Culture">5. კულტურა</a>
+      <a href="#profiles" onclick="closeMobileMenu()" data-ka="6. პროფილები" data-en="6. Profiles">6. პროფილები</a>
+      <a href="#contact-partnerships" onclick="closeMobileMenu()" data-ka="კონტაქტი" data-en="Contact">კონტაქტი</a>
+    </nav>
   </header>
 
   <main id="top" class="container">
@@ -808,7 +972,7 @@
           <img
             src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261104_000131_Photo%20Editor.jpg"
             alt="Private Ecosystem Hub"
-            onerror="this.style.display='none'"
+            onerror="this.closest('.hero-media').style.display='none'"
           />
         </div>
       </div>
@@ -865,7 +1029,7 @@
         <img
           src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261201_192622_Gallery.jpg"
           alt="Chargali Legacy — Chargali / Pshavi"
-          onerror="this.style.display='none'"
+          onerror="this.closest('.section-banner').style.display='none'"
         />
       </div>
 
@@ -940,7 +1104,7 @@
         <img
           src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/file_000000009ab4821195c04e68b88fcc97.png"
           alt="02 B2B Export and Georgian Spirits — Chargali Select"
-          onerror="this.style.display='none'"
+          onerror="this.closest('.section-banner').style.display='none'"
         />
       </div>
 
@@ -1038,6 +1202,9 @@
               preload="metadata"
               playsinline
             ></video>
+            <span class="tag tag-sky">Media Showcase</span>
+            <h3 data-ka="Great Times Travel — ვიდეო მიმოხილვა" data-en="Great Times Travel — Video Showcase">Great Times Travel — ვიდეო მიმოხილვა</h3>
+            <p data-ka="საერთაშორისო ტურისტული მიმართულებების ვიდეო პრეზენტაცია." data-en="Video presentation of regional travel and safari experiences.">საერთაშორისო ტურისტული მიმართულებების ვიდეო პრეზენტაცია.</p>
           </div>
         </div>
 
@@ -1081,7 +1248,7 @@
         <img
           src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/shop.jpg"
           alt="Two Roots — Mtskheta & Natakhtari"
-          onerror="this.style.display='none'"
+          onerror="this.closest('.section-banner').style.display='none'"
         />
       </div>
       <div class="grid">
@@ -1104,7 +1271,7 @@
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/file_0000000040948211bd41a90881b3b721.png"
               alt="Two Roots — Natakhtari"
               loading="lazy"
-              onerror="this.removeAttribute('onerror')"
+              onerror="this.style.display='none'"
             />
             <span class="tag tag-sky">Natakhtari Project</span>
             <h3 data-ka="ორი ფესვი — ნატახტარი" data-en="Two Roots — Natakhtari">ორი ფესვი — ნატახტარი</h3>
@@ -1195,6 +1362,104 @@
       </div>
     </section>
 
+    <!-- STRATEGIC DESK: AFRICA–ARABIA TRADE DESK -->
+    <section id="africa-arabia-trade-desk">
+      <div class="section-header">
+        <span class="section-num" style="color: var(--accent-gold);"
+              data-ka="სტრატეგიული სავაჭრო მიმართულება · ნაირობი → ყურის ბაზრები"
+              data-en="Strategic Trade Desk · Nairobi → Gulf Markets">სტრატეგიული სავაჭრო მიმართულება · ნაირობი → ყურის ბაზრები</span>
+        <h2>AFRICA–ARABIA TRADE DESK</h2>
+        <p class="section-desc"
+           data-ka="დამოუკიდებელი B2B სავაჭრო ფასილიტაცია და კომერციული კვლევა, რომელიც აკავშირებს აღმოსავლეთ აფრიკას არაბთა გაერთიანებულ საამიროებთან, საუდის არაბეთთან და კატართან."
+           data-en="Independent B2B trade facilitation and commercial intelligence connecting East Africa with the UAE, Saudi Arabia, and Qatar.">
+          დამოუკიდებელი B2B სავაჭრო ფასილიტაცია და კომერციული კვლევა, რომელიც აკავშირებს აღმოსავლეთ აფრიკას არაბთა გაერთიანებულ საამიროებთან, საუდის არაბეთთან და კატართან.
+        </p>
+      </div>
+
+      <div class="trade-desk-shell">
+        <div class="desk-lang-tabs" role="tablist" aria-label="Trade Desk Language">
+          <button type="button" class="desk-tab active" role="tab" aria-selected="true" onclick="setDeskLang('en', this)">English</button>
+          <button type="button" class="desk-tab" role="tab" aria-selected="false" onclick="setDeskLang('ar', this)">العربية</button>
+          <button type="button" class="desk-tab" role="tab" aria-selected="false" onclick="setDeskLang('ka', this)">ქართული</button>
+        </div>
+
+        <div class="desk-panel active" id="desk-en" dir="ltr">
+          <h3>Independent B2B Trade Facilitation &amp; Commercial Intelligence</h3>
+          <p style="color: var(--text-secondary); margin-top: 8px;">Based in Nairobi, Kenya, Africa–Arabia Trade Desk supports structured commercial introductions, market research, and preliminary supplier verification for cross-border trade between East Africa and Gulf markets.</p>
+          <div class="desk-meta-grid">
+            <div class="desk-meta-box"><small>Base</small><strong>Nairobi, Kenya</strong></div>
+            <div class="desk-meta-box"><small>Target Markets</small><strong>UAE · Saudi Arabia · Qatar</strong></div>
+            <div class="desk-meta-box"><small>Initial Product</small><strong>Kenyan Specialty Coffee</strong></div>
+            <div class="desk-meta-box"><small>Future Categories</small><strong>Avocados, Cut Flowers &amp; Selected East African Agro-Products</strong></div>
+          </div>
+          <div class="desk-services">
+            <div class="desk-service-item">Supplier Discovery</div>
+            <div class="desk-service-item">Preliminary Supplier Verification</div>
+            <div class="desk-service-item">Buyer–Supplier Introductions</div>
+            <div class="desk-service-item">Trade Facilitation</div>
+            <div class="desk-service-item">Market Research</div>
+            <div class="desk-service-item">Commercial Communication Support</div>
+          </div>
+          <div class="desk-disclaimer">
+            <strong>Scope Notice:</strong> This is an independent service and facilitation business, not a claim that we own, manufacture, or export the referenced products.
+          </div>
+          <div class="link-group" style="margin-top: 18px;">
+            <a class="btn-link" href="#contact-partnerships" onclick="selectTradeDeskInquiry()">Submit Trade Desk Inquiry →</a>
+          </div>
+        </div>
+
+        <div class="desk-panel" id="desk-ar" dir="rtl">
+          <h3>تسهيل التجارة بين الشركات (B2B) والاستخبارات التجارية المستقلة</h3>
+          <p style="color: var(--text-secondary); margin-top: 8px;">ينطلق مكتب التجارة الإفريقي–العربي من نيروبي، كينيا، لتقديم خدمات التسهيل التجاري، وأبحاث السوق، والتحقق الأولي من الموردين لدعم التواصل التجاري بين شرق إفريقيا وأسواق الخليج.</p>
+          <div class="desk-meta-grid">
+            <div class="desk-meta-box"><small>المقر</small><strong>نيروبي، كينيا</strong></div>
+            <div class="desk-meta-box"><small>الأسواق المستهدفة</small><strong>الإمارات · السعودية · قطر</strong></div>
+            <div class="desk-meta-box"><small>المنتج الأولي</small><strong>القهوة الكينية المختصة</strong></div>
+            <div class="desk-meta-box"><small>الفئات المستقبلية</small><strong>الأفوكادو والزهور المقطوفة ومنتجات زراعية مختارة من شرق إفريقيا</strong></div>
+          </div>
+          <div class="desk-services">
+            <div class="desk-service-item">استكشاف الموردين</div>
+            <div class="desk-service-item">التحقق الأولي من الموردين</div>
+            <div class="desk-service-item">ربط المشترين بالموردين</div>
+            <div class="desk-service-item">تسهيل التجارة</div>
+            <div class="desk-service-item">أبحاث السوق</div>
+            <div class="desk-service-item">دعم التواصل التجاري</div>
+          </div>
+          <div class="desk-disclaimer">
+            <strong>تنويه حول النطاق:</strong> هذا نشاط مستقل للخدمات والتسهيل التجاري، وليس ادعاءً بامتلاك أو تصنيع أو تصدير المنتجات المشار إليها.
+          </div>
+          <div class="link-group" style="margin-top: 18px;">
+            <a class="btn-link" href="#contact-partnerships" onclick="selectTradeDeskInquiry()">إرسال استفسار إلى مكتب التجارة ←</a>
+          </div>
+        </div>
+
+        <div class="desk-panel" id="desk-ka" dir="ltr">
+          <h3>დამოუკიდებელი B2B სავაჭრო ფასილიტაცია და კომერციული კვლევა</h3>
+          <p style="color: var(--text-secondary); margin-top: 8px;">ნაირობიში (კენია) ბაზირებული მიმართულება მხარს უჭერს მომწოდებლების მოძიებას, პირველად გადამოწმებას, ბაზრის კვლევასა და საქმიან კომუნიკაციას აღმოსავლეთ აფრიკასა და ყურის ქვეყნებს შორის.</p>
+          <div class="desk-meta-grid">
+            <div class="desk-meta-box"><small>ბაზა</small><strong>ნაირობი, კენია</strong></div>
+            <div class="desk-meta-box"><small>სამიზნე ბაზრები</small><strong>UAE · საუდის არაბეთი · კატარი</strong></div>
+            <div class="desk-meta-box"><small>საწყისი პროდუქტი</small><strong>კენიური სპეშალთი ყავა</strong></div>
+            <div class="desk-meta-box"><small>მომავალი კატეგორიები</small><strong>ავოკადო, მოჭრილი ყვავილები და შერჩეული აგრო-პროდუქცია</strong></div>
+          </div>
+          <div class="desk-services">
+            <div class="desk-service-item">მომწოდებლების მოძიება (Supplier Discovery)</div>
+            <div class="desk-service-item">პირველადი გადამოწმება (Preliminary Supplier Verification)</div>
+            <div class="desk-service-item">მყიდველი–მომწოდებლის დაკავშირება</div>
+            <div class="desk-service-item">სავაჭრო ფასილიტაცია</div>
+            <div class="desk-service-item">ბაზრის კვლევა</div>
+            <div class="desk-service-item">კომერციული კომუნიკაციის მხარდაჭერა</div>
+          </div>
+          <div class="desk-disclaimer">
+            <strong>მნიშვნელოვანი შენიშვნა:</strong> ეს არის დამოუკიდებელი მომსახურებისა და ფასილიტაციის ბიზნესი და არ წარმოადგენს განაცხადს პროდუქციის ფლობის, წარმოების ან პირდაპირი ექსპორტის შესახებ.
+          </div>
+          <div class="link-group" style="margin-top: 18px;">
+            <a class="btn-link" href="#contact-partnerships" onclick="selectTradeDeskInquiry()">მოთხოვნის გაგზავნა →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 5. CULTURAL PROJECTS -->
     <section id="culture">
       <div class="section-header">
@@ -1212,7 +1477,7 @@
           src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/grok_1793541311612.jpg"
           alt="Cultural Projects — Vazha-Pshavela Literary Editions"
           loading="lazy"
-          onerror="this.removeAttribute('onerror')"
+          onerror="this.closest('.section-banner').style.display='none'"
         />
       </div>
 
@@ -1268,7 +1533,7 @@
         <img
           src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/406d655bb8677b473126ff86981e140b.jpg"
           alt="Founder & Social Channels"
-          onerror="this.style.display='none'"
+          onerror="this.closest('.section-banner').style.display='none'"
         />
       </div>
 
@@ -1291,7 +1556,7 @@
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/file_00000000dc3081f58b70f344d4f36cae.png"
               alt="Facebook Shares"
               loading="lazy"
-              onerror="this.removeAttribute('onerror')"
+              onerror="this.style.display='none'"
             />
             <span class="tag tag-sky">Facebook Shares</span>
             <h3 data-ka="Facebook-ის გაზიარებული ბმულები" data-en="Facebook Shared Links">Facebook-ის გაზიარებული ბმულები</h3>
@@ -1332,39 +1597,41 @@
 
           <div class="form-grid">
             <div class="form-field">
-              <label for="fullName"
-                     data-ka="Full Name *" data-en="Full Name *">Full Name *</label>
+              <label for="fullName" data-ka="სრული სახელი *" data-en="Full Name *">სრული სახელი *</label>
               <input type="text" id="fullName" name="fullName" required
-                     placeholder="Vakhtang Imerlishvili" />
+                     placeholder="Vakhtang Imerlishvili"
+                     data-placeholder-ka="მაგ. ვახტანგ იმერლიშვილი"
+                     data-placeholder-en="Vakhtang Imerlishvili" />
             </div>
 
             <div class="form-field">
-              <label for="emailAddress"
-                     data-ka="Email Address *" data-en="Email Address *">Email Address *</label>
+              <label for="emailAddress" data-ka="ელფოსტა *" data-en="Email Address *">ელფოსტა *</label>
               <input type="email" id="emailAddress" name="emailAddress" required
-                     placeholder="name@organization.com" />
+                     placeholder="name@organization.com"
+                     data-placeholder-ka="name@organization.com"
+                     data-placeholder-en="name@organization.com" />
             </div>
 
             <div class="form-field">
-              <label for="country"
-                     data-ka="Country *" data-en="Country *">Country *</label>
+              <label for="country" data-ka="ქვეყანა *" data-en="Country *">ქვეყანა *</label>
               <input type="text" id="country" name="country" required
-                     placeholder="Georgia / Kenya / UAE / United Kingdom..." />
+                     placeholder="საქართველო / კენია / UAE / UK..."
+                     data-placeholder-ka="საქართველო / კენია / UAE / UK..."
+                     data-placeholder-en="Georgia / Kenya / UAE / United Kingdom..." />
             </div>
 
             <div class="form-field">
-              <label for="organization"
-                     data-ka="Organization / Company" data-en="Organization / Company">Organization / Company</label>
+              <label for="organization" data-ka="ორგანიზაცია / კომპანია" data-en="Organization / Company">ორგანიზაცია / კომპანია</label>
               <input type="text" id="organization" name="organization"
-                     placeholder="Company or Institution Name" />
+                     placeholder="კომპანიის ან ორგანიზაციის სახელი"
+                     data-placeholder-ka="კომპანიის ან ორგანიზაციის სახელი"
+                     data-placeholder-en="Company or Institution Name" />
             </div>
 
             <div class="form-field">
-              <label for="projectSelect"
-                     data-ka="Project Selection *" data-en="Project Selection *">Project Selection *</label>
+              <label for="projectSelect" data-ka="პროექტის არჩევა *" data-en="Project Selection *">პროექტის არჩევა *</label>
               <select id="projectSelect" name="projectSelect" required>
-                <option value="" disabled selected
-                        data-ka="აირჩიეთ პროექტი..." data-en="Select a project...">აირჩიეთ პროექტი...</option>
+                <option value="" disabled selected data-ka="აირჩიეთ პროექტი..." data-en="Select a project...">აირჩიეთ პროექტი...</option>
                 <option value="Chargali Legacy">Chargali Legacy</option>
                 <option value="Chargali Select">Chargali Select</option>
                 <option value="Two Roots Travel">Two Roots Travel</option>
@@ -1372,23 +1639,26 @@
                 <option value="Nandi Crest Coffee">Nandi Crest Coffee</option>
                 <option value="Kenya RiftBloom Exports">Kenya RiftBloom Exports</option>
                 <option value="Africa Forward Insights">Africa Forward Insights</option>
+                <option value="Africa-Arabia Trade Desk">Africa–Arabia Trade Desk</option>
                 <option value="Cultural & Literary Projects">Cultural &amp; Literary Projects</option>
                 <option value="General Partnership Inquiry">General Partnership Inquiry</option>
               </select>
             </div>
 
             <div class="form-field">
-              <label for="subject"
-                     data-ka="Subject *" data-en="Subject *">Subject *</label>
+              <label for="subject" data-ka="თემა *" data-en="Subject *">თემა *</label>
               <input type="text" id="subject" name="subject" required
-                     placeholder="Trade / Partnership / Advisory / Media" />
+                     placeholder="ვაჭრობა / პარტნიორობა / კონსულტაცია"
+                     data-placeholder-ka="ვაჭრობა / პარტნიორობა / კონსულტაცია"
+                     data-placeholder-en="Trade / Partnership / Advisory / Media" />
             </div>
 
             <div class="form-field form-field--full">
-              <label for="message"
-                     data-ka="Message *" data-en="Message *">Message *</label>
+              <label for="message" data-ka="შეტყობინება *" data-en="Message *">შეტყობინება *</label>
               <textarea id="message" name="message" rows="5" required
-                        placeholder="Describe your inquiry, timeline, or partnership proposal..."></textarea>
+                        placeholder="აღწერეთ თქვენი მოთხოვნა, ვადები ან პარტნიორობის წინადადება..."
+                        data-placeholder-ka="აღწერეთ თქვენი მოთხოვნა, ვადები ან პარტნიორობის წინადადება..."
+                        data-placeholder-en="Describe your inquiry, timeline, or partnership proposal..."></textarea>
             </div>
           </div>
 
@@ -1399,7 +1669,7 @@
               სპამისგან დაცვა ჩართულია · მოთხოვნები მარშრუტირდება არჩეული პროექტის მიხედვით
             </span>
             <button type="submit" id="submitPartnershipBtn" class="btn-submit"
-                    data-ka="Submit Message" data-en="Submit Message">Submit Message</button>
+                    data-ka="შეტყობინების გაგზავნა" data-en="Submit Message">შეტყობინების გაგზავნა</button>
           </div>
         </form>
 
@@ -1419,13 +1689,13 @@
 
   <script>
     /**
-     * Project-relative feed URL resolves on GitHub Pages to:
-     * https://mediterraneanco-sketch.github.io/my_ecosistem/data/intelligence-feed.json
+     * Configuration placeholder for Formspree integration.
+     * Replace formspreeEndpoint with your real https://formspree.io/f/<FORM_ID> URL
+     * once created. No message is transmitted while this remains empty.
      */
     const ECOSYSTEM_INTEGRATION = {
-      contactEndpoint: "",
+      formspreeEndpoint: "",
       newsFeedEndpoint: "data/intelligence-feed.json",
-      updateIntervalHours: 6,
       projectRouting: {
         "Chargali Legacy": "chargali-legacy",
         "Chargali Select": "chargali-select",
@@ -1434,23 +1704,65 @@
         "Nandi Crest Coffee": "nandi-crest-coffee",
         "Kenya RiftBloom Exports": "kenya-riftbloom-exports",
         "Africa Forward Insights": "africa-forward-insights",
+        "Africa-Arabia Trade Desk": "africa-arabia-trade-desk",
         "Cultural & Literary Projects": "cultural-literary",
         "General Partnership Inquiry": "general-partnerships"
       }
     };
 
     let approvedNewsItems = [];
-    let feedMetadata = {
-      schemaVersion: "",
-      lastSuccessfulCheckUtc: "",
-      lastFailedCheckUtc: "",
-      lastFailureReason: "",
-      feedState: "unavailable", // "live" | "empty" | "unavailable" | "degraded"
-      aiProcessing: null
-    };
     let activeNewsFilter = "all";
-    let showArchiveOnly = false;
     let currentLang = "ka";
+
+    function toggleMobileMenu() {
+      const drawer = document.getElementById("mobileDrawer");
+      const btn = document.getElementById("mobileMenuBtn");
+      if (!drawer || !btn) return;
+      const isOpen = drawer.classList.toggle("open");
+      btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    }
+
+    function closeMobileMenu() {
+      const drawer = document.getElementById("mobileDrawer");
+      const btn = document.getElementById("mobileMenuBtn");
+      if (drawer) drawer.classList.remove("open");
+      if (btn) btn.setAttribute("aria-expanded", "false");
+    }
+
+    function setDeskLang(lang, btn) {
+      document.querySelectorAll(".desk-tab").forEach(tab => {
+        tab.classList.remove("active");
+        tab.setAttribute("aria-selected", "false");
+      });
+      if (btn) {
+        btn.classList.add("active");
+        btn.setAttribute("aria-selected", "true");
+      }
+      document.querySelectorAll(".desk-panel").forEach(panel => panel.classList.remove("active"));
+      const target = document.getElementById("desk-" + lang);
+      if (target) target.classList.add("active");
+    }
+
+    function selectTradeDeskInquiry() {
+      const select = document.getElementById("projectSelect");
+      if (select) {
+        select.value = "Africa-Arabia Trade Desk";
+      }
+    }
+
+    function applyTranslationsToElement(el, lang) {
+      const val = el.getAttribute("data-" + lang) || el.getAttribute("data-ka");
+      if (typeof val !== "string") return;
+
+      if (el.tagName === "OPTION") {
+        el.textContent = val;
+        return;
+      }
+
+      if (el.children.length === 0) {
+        el.textContent = val;
+      }
+    }
 
     function setLang(lang) {
       const targetLang = lang === "en" ? "en" : "ka";
@@ -1467,24 +1779,15 @@
         }
       });
 
-      document.querySelectorAll("[data-ka]").forEach(el => {
-        if (el.children.length > 0) return;
-        const val = el.getAttribute("data-" + targetLang) || el.getAttribute("data-ka");
-        if (typeof val === "string") {
-          el.textContent = val;
+      document.querySelectorAll("[data-ka]").forEach(el => applyTranslationsToElement(el, targetLang));
+
+      document.querySelectorAll("[data-placeholder-ka]").forEach(el => {
+        const ph = el.getAttribute("data-placeholder-" + targetLang) || el.getAttribute("data-placeholder-ka");
+        if (typeof ph === "string") {
+          el.setAttribute("placeholder", ph);
         }
       });
 
-      const searchInput = document.getElementById("searchInput");
-      if (searchInput) {
-        searchInput.placeholder =
-          searchInput.getAttribute("data-placeholder-" + targetLang) ||
-          searchInput.getAttribute("data-placeholder-ka") ||
-          "";
-      }
-
-      updateArchiveButtonLabel();
-      updateFeedTelemetryUI();
       renderNewsWindow();
     }
 
@@ -1502,21 +1805,6 @@
       activeNewsFilter = category;
       document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
       if (btnEl) btnEl.classList.add("active");
-      renderNewsWindow();
-    }
-
-    function updateArchiveButtonLabel() {
-      const btn = document.getElementById("archiveToggleBtn");
-      if (!btn) return;
-      btn.textContent =
-        currentLang === "en"
-          ? (showArchiveOnly ? "Back to Latest Feed" : "Show Archive")
-          : (showArchiveOnly ? "აქტიურ სიახლეებზე დაბრუნება" : "არქივის ჩვენება");
-    }
-
-    function toggleNewsArchive() {
-      showArchiveOnly = !showArchiveOnly;
-      updateArchiveButtonLabel();
       renderNewsWindow();
     }
 
@@ -1554,22 +1842,20 @@
       const raw = String(item.status || (item.approved === true ? "approved" : "pending_review"))
         .trim()
         .toLowerCase();
-      if (raw === "approved") return "approved";
-      if (raw === "rejected") return "rejected";
-      return "pending_review";
+      return raw === "approved" ? "approved" : "rejected";
     }
 
     function normalizeCategory(item) {
       const rawList = Array.isArray(item.categories) ? item.categories : [item.category];
-      const normalized = rawList
-        .map(c => String(c || "").trim().toLowerCase())
-        .filter(Boolean);
       const mapped = new Set();
-      normalized.forEach(cat => {
-        if (cat === "economy" || cat === "global-economy" || cat === "a") mapped.add("economy");
-        if (cat === "tourism" || cat === "travel" || cat === "b") mapped.add("tourism");
-        if (cat === "regional" || cat === "east-africa" || cat === "georgia" || cat === "c") mapped.add("regional");
-      });
+      rawList
+        .map(c => String(c || "").trim().toLowerCase())
+        .filter(Boolean)
+        .forEach(cat => {
+          if (cat === "economy" || cat === "global-economy" || cat === "a") mapped.add("economy");
+          if (cat === "tourism" || cat === "travel" || cat === "b") mapped.add("tourism");
+          if (cat === "regional" || cat === "east-africa" || cat === "georgia" || cat === "c") mapped.add("regional");
+        });
       return Array.from(mapped);
     }
 
@@ -1620,41 +1906,6 @@
       box.classList.remove("hidden");
     }
 
-    function updateFeedTelemetryUI() {
-      const statusEl = document.getElementById("feedStatusValue");
-      const updatedEl = document.getElementById("feedLastUpdated");
-      const modeEl = document.getElementById("feedEditorialMode");
-
-      if (statusEl) {
-        const statusMap = {
-          live: currentLang === "en" ? "Operational (Approved Feed)" : "აქტიური (დამტკიცებული ფიდი)",
-          empty: currentLang === "en" ? "Approved Feed Empty" : "Approved Feed Empty (0 დამტკიცებული ჩანაწერი)",
-          degraded: currentLang === "en" ? "Feed Unavailable (Preserving Last Feed)" : "ფიდი მიუწვდომელია (შენარჩუნებულია ბოლო ფიდი)",
-          unavailable: currentLang === "en" ? "Feed Unavailable" : "ფიდი მიუწვდომელია"
-        };
-        statusEl.textContent = statusMap[feedMetadata.feedState] || feedMetadata.feedState;
-      }
-
-      if (updatedEl) {
-        updatedEl.textContent = feedMetadata.lastSuccessfulCheckUtc || "—";
-      }
-
-      if (modeEl) {
-        const ai = feedMetadata.aiProcessing;
-        if (ai && ai.enabled === true && ai.provider) {
-          modeEl.textContent =
-            currentLang === "en"
-              ? `Approved Only · AI Assist (${ai.provider})`
-              : `მხოლოდ დამტკიცებული · AI დახმარება (${ai.provider})`;
-        } else {
-          modeEl.textContent =
-            currentLang === "en"
-              ? "Approved Only · No AI Verification Claimed"
-              : "მხოლოდ დამტკიცებული · AI ვერიფიკაციის გარეშე";
-        }
-      }
-    }
-
     function renderNewsWindow() {
       const grid = document.getElementById("newsFeedGrid");
       if (!grid) return;
@@ -1663,8 +1914,7 @@
         if (!item || normalizeStatus(item) !== "approved") return false;
         const cats = Array.isArray(item.categories) ? item.categories : normalizeCategory(item);
         const matchesCategory = activeNewsFilter === "all" || cats.includes(activeNewsFilter);
-        const matchesArchive = showArchiveOnly ? Boolean(item.archived) : !item.archived;
-        return matchesCategory && matchesArchive;
+        return matchesCategory && !item.archived;
       });
 
       if (filtered.length === 0) {
@@ -1709,9 +1959,6 @@
     async function loadApprovedNewsFeed() {
       const endpoint = ECOSYSTEM_INTEGRATION.newsFeedEndpoint;
       if (!endpoint) {
-        feedMetadata.feedState = "unavailable";
-        feedMetadata.lastFailureReason = "Missing newsFeedEndpoint";
-        updateFeedTelemetryUI();
         renderNewsWindow();
         return;
       }
@@ -1729,24 +1976,11 @@
           throw new Error("Invalid feed JSON schema");
         }
 
-        const validated = validateAndDeduplicateFeedItems(data.items);
-        approvedNewsItems = validated;
-        feedMetadata = {
-          schemaVersion: String(data.schema_version || data.schemaVersion || ""),
-          lastSuccessfulCheckUtc: String(data.last_successful_check_utc || data.lastSuccessfulUpdate || ""),
-          lastFailedCheckUtc: String(data.last_failed_check_utc || ""),
-          lastFailureReason: String(data.last_failure_reason || ""),
-          feedState: validated.length > 0 ? "live" : "empty",
-          aiProcessing: data.aiProcessing || null
-        };
+        approvedNewsItems = validateAndDeduplicateFeedItems(data.items);
         showNewsAlert("");
       } catch (err) {
         const reason = err && err.message ? err.message : "Fetch error";
         const hadExisting = approvedNewsItems.length > 0;
-        feedMetadata.lastFailedCheckUtc = new Date().toISOString();
-        feedMetadata.lastFailureReason = reason;
-        feedMetadata.feedState = hadExisting ? "degraded" : "unavailable";
-
         showNewsAlert(
           currentLang === "en"
             ? `Feed Unavailable (${reason}). ${hadExisting ? "Preserving last loaded approved feed." : "No fictional articles are displayed."}`
@@ -1754,7 +1988,6 @@
         );
       }
 
-      updateFeedTelemetryUI();
       renderNewsWindow();
     }
 
@@ -1806,7 +2039,7 @@
       const routeKey = ECOSYSTEM_INTEGRATION.projectRouting[projectSelect] || "general-partnerships";
       const payload = {
         fullName,
-        emailAddress,
+        email: emailAddress,
         country,
         organization,
         project: projectSelect,
@@ -1817,12 +2050,13 @@
         submittedAt: new Date().toISOString()
       };
 
-      if (!ECOSYSTEM_INTEGRATION.contactEndpoint) {
+      const endpoint = ECOSYSTEM_INTEGRATION.formspreeEndpoint.trim();
+      if (!endpoint) {
         showFormFeedback(
           "info",
           currentLang === "en"
-            ? `Inquiry for "${projectSelect}" (route: ${routeKey}) is validated, but no Cloudflare Worker contactEndpoint is configured yet. No message has been sent until you add your Worker URL in contactEndpoint.`
-            : `მოთხოვნა („${projectSelect}“ · მარშრუტი: ${routeKey}) ვალიდირებულია, მაგრამ Cloudflare Worker-ის მისამართი (contactEndpoint) ჯერ არ არის ჩასმული. წერილი გაიგზავნება contactEndpoint-ის დამატების შემდეგ.`
+            ? `Inquiry for "${projectSelect}" (route: ${routeKey}) is validated, but no Formspree endpoint is configured yet. No message has been sent.`
+            : `მოთხოვნა („${projectSelect}“ · მარშრუტი: ${routeKey}) ვალიდირებულია, მაგრამ Formspree-ის მისამართი (formspreeEndpoint) ჯერ არ არის ჩასმული. შეტყობინება არ გაგზავნილა.`
         );
         return;
       }
@@ -1831,9 +2065,12 @@
       if (submitBtn) submitBtn.disabled = true;
 
       try {
-        const response = await fetch(ECOSYSTEM_INTEGRATION.contactEndpoint, {
+        const response = await fetch(endpoint, {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
+          headers: {
+            "Content-Type": "application/json",
+            "Accept": "application/json"
+          },
           body: JSON.stringify(payload)
         });
 
@@ -1844,8 +2081,8 @@
         showFormFeedback(
           "success",
           currentLang === "en"
-            ? `Thank you, ${fullName}. Your message regarding "${projectSelect}" has been submitted and routed to the corresponding team.`
-            : `მადლობა, ${fullName}! თქვენი შეტყობინება („${projectSelect}“) წარმატებით გაიგზავნა და გადამისამართდა შესაბამის მიმართულებაზე.`
+            ? `Thank you, ${fullName}. Your message regarding "${projectSelect}" has been submitted.`
+            : `მადლობა, ${fullName}! თქვენი შეტყობინება („${projectSelect}“) წარმატებით გაიგზავნა.`
         );
         document.getElementById("partnershipForm").reset();
       } catch (error) {
