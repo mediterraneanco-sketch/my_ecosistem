@@ -1,39 +1,87 @@
-# Private Ecosystem Hub — Vakhtang Imerlishvili
+# Private Ecosystem Hub
 
-A private international digital ecosystem connecting **Georgia, Kenya, East Africa, the Arab world, and global business markets**. This hub unifies projects, export platforms, B2B trade facilitation, hospitality, literary editions, and social channels in one structured directory.
+დამოუკიდებელი საერთაშორისო ბიზნეს, სავაჭრო, ტურისტული, სტუმარმასპინძლობისა და კულტურული პორტფოლიო, რომელიც აერთიანებს პროექტებს **საქართველოს, აღმოსავლეთ აფრიკის, ახლო აღმოსავლეთისა და გლობალური ბაზრების** მიმართულებით.
 
-**Live Site:** [https://mediterraneanco-sketch.github.io/my_ecosistem/](https://mediterraneanco-sketch.github.io/my_ecosistem/)
-
----
-
-## Key Features
-
-* **Bilingual Interface (`KA / EN`):** Instant language switching across the entire hub, including navigation, section descriptions, form labels, and placeholders.
-* **Unified Live Intelligence Window:** Dynamic feed (`data/intelligence-feed.json`) with category filtering (`Global Economy & Business`, `Tourism & Travel`, `East Africa & Georgia`).
-* **Project Search:** Real-time filtering across ecosystem cards by project name, sector, or language.
-* **Africa–Arabia Trade Desk:** Dedicated multilingual (`EN / AR RTL / KA`) B2B trade facilitation showcase connecting Nairobi with Gulf markets.
-* **Partnership & Inquiry Form:** Integrated Formspree AJAX submission (`FormData` + `Accept: application/json`) with validation, spam honeypot protection (`websiteTrap`), duplicate-submission lock, project-based routing, input preservation on failure, and network/CORS error diagnostics.
-* **Responsive Design:** Lightweight static HTML/CSS/JS architecture with mobile drawer navigation and automatic image fallbacks.
+- **Live URL:** https://mediterraneanco-sketch.github.io/my_ecosistem/
+- **Canonical URL:** https://mediterraneanco-sketch.github.io/my_ecosistem/
+- **Founder:** Vakhtang Imerlishvili
+- **Languages:** Georgian (`KA`) / English (`EN`) — მუდმივი `LTR` განლაგება (არაბული ვერსია და `RTL` გადართვა გაუქმებულია).
+- **SEO & Metadata:** Open Graph, Twitter Card, JSON-LD (`Organization` / `Person`), favicon და apple-touch-icon.
 
 ---
 
-## Ecosystem Sections
+## სარჩევი
 
-1. **Chargali Legacy** — Pshavi heritage, mountain hospitality, and cottage investment opportunities.
-2. **Chargali Select** — B2B export platform for Georgian wine, brandy, chacha, and craft spirits.
-3. **Travel & Two Roots** — Bespoke travel (`Two Roots Travel Georgia`), private aviation, VIP transfers, `Great Times Travel` partnership, and Two Roots locations in Mtskheta & Natakhtari.
-4. **Africa Projects** — Kenyan specialty coffee (`Nandi Crest Coffee`), fresh agro-exports (`Kenya RiftBloom Exports`), and market intelligence (`Africa Forward Insights`).
-5. **Africa–Arabia Trade Desk** — Independent B2B trade facilitation & commercial intelligence (Nairobi → UAE, Saudi Arabia, Qatar).
-6. **Cultural Projects** — Digital literary adaptations of Vazha-Pshavela's works across Georgian, English, and international editions.
-7. **Profiles & Shared Channels** — Founder links and ecosystem social channels.
+1. [სექციები და პროექტების კატალოგი](#სექციები-და-პროექტების-კატალოგი)
+2. [რეპოზიტორიის სტრუქტურა](#რეპოზიტორიის-სტრუქტურა)
+3. [Curated Intelligence Feed (`data/intelligence-feed.json`)](#curated-intelligence-feed-dataintelligence-feedjson)
+4. [საკონტაქტო ფორმა და მარშრუტიზაცია](#საკონტაქტო-ფორმა-და-მარშრუტიზაცია)
+5. [ტექნიკური დეტალები და ინტერაქტიული ფუნქციები](#ტექნიკური-დეტალები-და-ინტერაქტიული-ფუნქციები)
+6. [ლოკალური გაშვება და GitHub Pages](#ლოკალური-გაშვება-და-github-pages)
+7. [შეზღუდვები და შენიშვნები](#შეზღუდვები-და-შენიშვნები)
 
 ---
 
-## Repository Structure
+## სექციები და პროექტების კატალოგი
+
+### 01 · Chargali Legacy (`#chargali`)
+ფშავის/ჩარგლის ბუნებრივი და კულტურული მემკვიდრეობის, მთის სტუმარმასპინძლობისა და საკოტეჯე ხედვის პლატფორმა.
+- მთავარი საიტი: https://chargalilegacy.github.io/
+- ბლოგ-ჟურნალი (მთავარი): https://chargali-legacy.blogspot.com/?m=1
+- ბლოგის გვერდი: https://chargali-legacy.blogspot.com/p/blog-page.html?m=1
+- სოციალური არხები: LinkedIn, Instagram (`@tradicioniheritagei.chargali`), TikTok (`@chargali.legacy`).
+
+### 02 · Chargali Select (`#chargali-select`)
+B2B საექსპორტო მიმართულება ქართული ღვინის, ბრენდის, ჭაჭისა და სპირტიანი სასმელებისთვის.
+- მთავარი პლატფორმა: https://chargalilegacy.github.io/chargali-select/
+- Blogger გვერდი: https://chargali-legacy.blogspot.com/p/chargali-select_0487801504.html?m=1
+
+### 03 · Travel & Two Roots (`#travel`)
+ინდივიდუალური ტურები, კერძო ავიაცია, VIP ტრანსფერები და სტუმარმასპინძლობის ლოკაციები (მცხეთა, ნატახტარი).
+- Two Roots Travel Georgia: https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/ (ბლოგი: https://tworootstravelgeorgia.blogspot.com/?m=1)
+- Private Aviation & Exclusive Travel: https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/
+- Great Times Travel — ვიდეო მიმოხილვა (HTML5 `<video>`)
+- Rent a Car & VIP Transfers: https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/
+- Great Times Tours & Travel (East Africa Partner): https://greattimestravel.co.ke/
+- **ორი ფესვი — მცხეთა და ნატახტარი:**
+  - მცხეთის კაფე: https://two-roots-mtskheta.github.io/ (სექცია `#visit`)
+  - ნატახტარი (ქართული): https://two-roots-mtskheta.github.io/two-roots-natakhtari/
+  - ნატახტარი (International): https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/
+
+### 04 · Africa Projects (`#africa`)
+კენიური აგრო-ექსპორტი და აღმოსავლეთ აფრიკის ბაზრების ანალიტიკა.
+- **Nandi Crest Coffee:** EN (`https://nandicrestcoffee-dev.github.io/`), Russian (`https://nandicrestcoffee-dev.github.io/Nandi-Crest-Coffee-RU/`)
+- **Kenya RiftBloom Exports:** EN (`https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/`), Russian (`https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-RU/`), Blog (`https://kenyariftbloomexports.blogspot.com/?m=1`)
+- **Africa Forward Insights:** Web (`https://africaforwardinsights.github.io/africa-forward-insights/`), X (`https://x.com/AFIInsights`)
+
+### Strategic Desk · Africa–Arabia Trade Desk (`#africa-arabia-trade-desk`)
+დამოუკიდებელი B2B სავაჭრო ფასილიტაციისა და კომერციული კვლევის მიმართულება (ბაზა: ნაირობი, კენია; სამიზნე ბაზრები: UAE, საუდის არაბეთი, კატარი).
+- სერვისები: Supplier Discovery, Preliminary Supplier Verification, Buyer–Supplier Introductions, Trade Facilitation, Market Research, Commercial Communication Support.
+- ღილაკი `selectTradeDeskInquiry()` ავტომატურად ირჩევს `Africa-Arabia Trade Desk`-ს საკონტაქტო ფორმაში.
+
+### 05 · Cultural Projects (`#culture`)
+ვაჟა-ფშაველას ნაწარმოებების ციფრული გამოცემები და ადაპტაციები.
+- **„სტუმარ-მასპინძელი“ / Host and Guest:** Web, EN Blog 1, EN Blog 2
+- **„შვლის ნუკრის ნაამბობი“ / The Fawn’s Tale:** EN Web, EN Blog
+- **„ხმელი წიფელი“:** https://mediterraneanco-sketch.github.io/Khmelitsipeli/
+
+### 06 · Personal Profiles & Archive Links (`#profiles`)
+- ვახტანგ იმერლიშვილი — Instagram, LinkedIn, X
+- Facebook-ის გაზიარებული ბმულები (`FB #1` – `FB #5`)
+
+### Curated Intelligence (`#intelligence`)
+დინამიკური მიმოხილვის ბლოკი კატეგორიების ფილტრებით (`All`, `A. Global Economy & Business`, `B. Tourism & Travel`, `C. East Africa, Middle East & Georgia`).
+
+### Contact & International Partnerships (`#contact-partnerships`)
+პირდაპირი საკონტაქტო ფორმა ვალიდაციით, Honeypot დაცვითა და Formspree ინტეგრაციით.
+
+---
+
+## რეპოზიტორიის სტრუქტურა
 
 ```text
 my_ecosistem/
-├── index.html                  # Main single-file ecosystem hub
-├── data/
-│   └── intelligence-feed.json  # Approved live news/intelligence feed
-└── README.md                   # Documentation
+├── index.html                  # სრული ერთგვერდიანი აპლიკაცია (HTML, CSS, JS, KA/EN)
+├── README.md                   # პროექტის დოკუმენტაცია
+└── data/
+    └── intelligence-feed.json  # დამტკიცებული სიახლეების/მიმოხილვების JSON ფიდი
