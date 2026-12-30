@@ -5,7 +5,7 @@
 - **Live URL:** https://mediterraneanco-sketch.github.io/my_ecosistem/
 - **Canonical URL:** https://mediterraneanco-sketch.github.io/my_ecosistem/
 - **Founder:** Vakhtang Imerlishvili
-- **Languages:** Georgian (`KA`) / English (`EN`) / Arabic (`AR` — `RTL` მხარდაჭერით)
+- **Languages:** Georgian (`KA`) / English (`EN`) (`LTR`)
 - **SEO & Metadata:** Open Graph, Twitter Card, JSON-LD (`Organization` / `Person`), favicon და apple-touch-icon.
 
 ---
@@ -50,7 +50,7 @@ B2B საექსპორტო მიმართულება ქარ�
 
 ### 04 · Africa Projects (`#africa`)
 კენიური აგრო-ექსპორტი და აღმოსავლეთ აფრიკის ბაზრების ანალიტიკა.
-- **Nandi Crest Coffee:** EN (`https://nandicrestcoffee-dev.github.io/`), Arabic (`https://nandicrestcoffee-dev.github.io/nandicrestcoffee-ar/`), Russian (`https://nandicrestcoffee-dev.github.io/Nandi-Crest-Coffee-RU/`)
+- **Nandi Crest Coffee:** EN (`https://nandicrestcoffee-dev.github.io/`), Russian (`https://nandicrestcoffee-dev.github.io/Nandi-Crest-Coffee-RU/`)
 - **Kenya RiftBloom Exports:** EN (`https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/`), Russian (`https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-RU/`), Blog (`https://kenyariftbloomexports.blogspot.com/?m=1`)
 - **Africa Forward Insights:** Web (`https://africaforwardinsights.github.io/africa-forward-insights/`), X (`https://x.com/AFIInsights`)
 
@@ -83,7 +83,7 @@ B2B საექსპორტო მიმართულება ქარ�
 
 ```text
 my_ecosistem/
-├── index.html                  # სრული ერთგვერდიანი აპლიკაცია (HTML, CSS, JS, KA/EN/AR)
+├── index.html                  # სრული ერთგვერდიანი აპლიკაცია (HTML, CSS, JS, KA/EN)
 ├── README.md                   # პროექტის დოკუმენტაცია
 └── data/
     └── intelligence-feed.json  # დამტკიცებული სიახლეების/მიმოხილვების JSON ფიდი
