@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mediterraneanco-sketch.github.io/my_ecosistem/sitemap.xml
