@@ -5,7 +5,7 @@
 - **Live URL:** https://mediterraneanco-sketch.github.io/my_ecosistem/
 - **Canonical URL:** https://mediterraneanco-sketch.github.io/my_ecosistem/
 - **Founder:** Vakhtang Imerlishvili
-- **Languages:** Georgian (`KA`) / English (`EN`) — მუდმივი `LTR` განლაგება (არაბული ვერსია და `RTL` გადართვა გაუქმებულია).
+- **Languages:** Georgian (`KA`) / English (`EN`) / Arabic (`AR` — `RTL` მხარდაჭერით)
 - **SEO & Metadata:** Open Graph, Twitter Card, JSON-LD (`Organization` / `Person`), favicon და apple-touch-icon.
 
 ---
@@ -50,19 +50,21 @@ B2B საექსპორტო მიმართულება ქარ�
 
 ### 04 · Africa Projects (`#africa`)
 კენიური აგრო-ექსპორტი და აღმოსავლეთ აფრიკის ბაზრების ანალიტიკა.
-- **Nandi Crest Coffee:** EN (`https://nandicrestcoffee-dev.github.io/`), Russian (`https://nandicrestcoffee-dev.github.io/Nandi-Crest-Coffee-RU/`)
+- **Nandi Crest Coffee:** EN (`https://nandicrestcoffee-dev.github.io/`), Arabic (`https://nandicrestcoffee-dev.github.io/nandicrestcoffee-ar/`), Russian (`https://nandicrestcoffee-dev.github.io/Nandi-Crest-Coffee-RU/`)
 - **Kenya RiftBloom Exports:** EN (`https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/`), Russian (`https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-RU/`), Blog (`https://kenyariftbloomexports.blogspot.com/?m=1`)
 - **Africa Forward Insights:** Web (`https://africaforwardinsights.github.io/africa-forward-insights/`), X (`https://x.com/AFIInsights`)
 
-### Strategic Desk · Africa–Arabia Trade Desk (`#africa-arabia-trade-desk`)
-დამოუკიდებელი B2B სავაჭრო ფასილიტაციისა და კომერციული კვლევის მიმართულება (ბაზა: ნაირობი, კენია; სამიზნე ბაზრები: UAE, საუდის არაბეთი, კატარი).
-- სერვისები: Supplier Discovery, Preliminary Supplier Verification, Buyer–Supplier Introductions, Trade Facilitation, Market Research, Commercial Communication Support.
-- ღილაკი `selectTradeDeskInquiry()` ავტომატურად ირჩევს `Africa-Arabia Trade Desk`-ს საკონტაქტო ფორმაში.
+### Business & Trade · Africa–Arabia Trade Desk (`#africa-arabia-trade-desk`)
+დამოუკიდებელი საერთაშორისო სავაჭრო მომსახურებისა და ბიზნესფასილიტაციის ინიციატივა (ბაზა: ნაირობი, კენია; სამიზნე ბაზრები: კენია, აღმოსავლეთ აფრიკა, UAE, საუდის არაბეთი, კატარი).
+- **ძირითადი სერვისები:** Supplier Discovery, Buyer Discovery, Business Introductions, Trade Facilitation, Supplier Information & Preliminary Verification, Market Intelligence.
+- **სამიზნე სექტორები (პოტენციური კატეგორიები):** Kenyan Specialty Coffee, Avocados, Cut Flowers, Selected Agricultural Products.
+- **კომერციული მოდელი (`ECOSYSTEM_INTEGRATION.businessModel`):** შეთანხმებული მომსახურების საფასური, მომწოდებლების მოძიებისა და კვლევის საფასური, კომერციული ფასილიტაციის საკომისიო, შედეგზე დაფუძნებული საკომისიო (ხელშეკრულებით).
+- **CTA:** `Discuss a Trade Opportunity` — ავტომატურად ააქტიურებს `Africa-Arabia Trade Desk`-ს და `Trade Opportunity` ტიპს საკონტაქტო ფორმაში.
 
 ### 05 · Cultural Projects (`#culture`)
 ვაჟა-ფშაველას ნაწარმოებების ციფრული გამოცემები და ადაპტაციები.
-- **„სტუმარ-მასპინძელი“ / Host and Guest:** Web, EN Blog 1, EN Blog 2
-- **„შვლის ნუკრის ნაამბობი“ / The Fawn’s Tale:** EN Web, EN Blog
+- **„სტუმარ-მასპინძელი“ / Host and Guest:** Web, EN Blog 1, EN Blog 2, International Edition
+- **„შვლის ნუკრის ნაამბობი“ / The Fawn’s Tale:** EN Web, EN Blog, Uyun Al-Ghazal Edition
 - **„ხმელი წიფელი“:** https://mediterraneanco-sketch.github.io/Khmelitsipeli/
 
 ### 06 · Personal Profiles & Archive Links (`#profiles`)
@@ -73,7 +75,7 @@ B2B საექსპორტო მიმართულება ქარ�
 დინამიკური მიმოხილვის ბლოკი კატეგორიების ფილტრებით (`All`, `A. Global Economy & Business`, `B. Tourism & Travel`, `C. East Africa, Middle East & Georgia`).
 
 ### Contact & International Partnerships (`#contact-partnerships`)
-პირდაპირი საკონტაქტო ფორმა ვალიდაციით, Honeypot დაცვითა და Formspree ინტეგრაციით.
+პირდაპირი საკონტაქტო ფორმა (`Discuss a Trade Opportunity`) ვალიდაციით, Honeypot დაცვითა და Formspree ინტეგრაციით.
 
 ---
 
@@ -81,7 +83,7 @@ B2B საექსპორტო მიმართულება ქარ�
 
 ```text
 my_ecosistem/
-├── index.html                  # სრული ერთგვერდიანი აპლიკაცია (HTML, CSS, JS, KA/EN)
+├── index.html                  # სრული ერთგვერდიანი აპლიკაცია (HTML, CSS, JS, KA/EN/AR)
 ├── README.md                   # პროექტის დოკუმენტაცია
 └── data/
     └── intelligence-feed.json  # დამტკიცებული სიახლეების/მიმოხილვების JSON ფიდი
