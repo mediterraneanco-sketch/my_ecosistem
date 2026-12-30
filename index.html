@@ -1588,7 +1588,7 @@
       </div>
 
       <div class="contact-shell">
-        <form id="partnershipForm" onsubmit="handlePartnershipSubmit(event)" novalidate>
+        <form id="partnershipForm" action="https://formspree.io/f/xzegwbrq" method="POST" onsubmit="handlePartnershipSubmit(event)" novalidate>
           <!-- Anti-spam honeypot -->
           <div class="hp-field" aria-hidden="true">
             <label for="websiteTrap">Website</label>
@@ -1688,13 +1688,8 @@
   </footer>
 
   <script>
-    /**
-     * Configuration placeholder for Formspree integration.
-     * Replace formspreeEndpoint with your real https://formspree.io/f/<FORM_ID> URL
-     * once created. No message is transmitted while this remains empty.
-     */
     const ECOSYSTEM_INTEGRATION = {
-      formspreeEndpoint: "",
+      formspreeEndpoint: "https://formspree.io/f/xzegwbrq",
       newsFeedEndpoint: "data/intelligence-feed.json",
       projectRouting: {
         "Chargali Legacy": "chargali-legacy",
@@ -1713,6 +1708,7 @@
     let approvedNewsItems = [];
     let activeNewsFilter = "all";
     let currentLang = "ka";
+    let isSubmittingInquiry = false;
 
     function toggleMobileMenu() {
       const drawer = document.getElementById("mobileDrawer");
@@ -2001,6 +1997,10 @@
     async function handlePartnershipSubmit(event) {
       event.preventDefault();
 
+      if (isSubmittingInquiry) {
+        return;
+      }
+
       const honeypot = document.getElementById("websiteTrap").value.trim();
       if (honeypot !== "") {
         return;
@@ -2051,18 +2051,12 @@
       };
 
       const endpoint = ECOSYSTEM_INTEGRATION.formspreeEndpoint.trim();
-      if (!endpoint) {
-        showFormFeedback(
-          "info",
-          currentLang === "en"
-            ? `Inquiry for "${projectSelect}" (route: ${routeKey}) is validated, but no Formspree endpoint is configured yet. No message has been sent.`
-            : `მოთხოვნა („${projectSelect}“ · მარშრუტი: ${routeKey}) ვალიდირებულია, მაგრამ Formspree-ის მისამართი (formspreeEndpoint) ჯერ არ არის ჩასმული. შეტყობინება არ გაგზავნილა.`
-        );
-        return;
-      }
-
       const submitBtn = document.getElementById("submitPartnershipBtn");
-      if (submitBtn) submitBtn.disabled = true;
+
+      isSubmittingInquiry = true;
+      if (submitBtn) {
+        submitBtn.disabled = true;
+      }
 
       try {
         const response = await fetch(endpoint, {
@@ -2074,8 +2068,19 @@
           body: JSON.stringify(payload)
         });
 
-        if (!response.ok) {
-          throw new Error("Delivery failed with status " + response.status);
+        let responseData = null;
+        try {
+          responseData = await response.json();
+        } catch (_) {
+          responseData = null;
+        }
+
+        if (!response.ok || (responseData && responseData.ok === false)) {
+          const serverError =
+            responseData && Array.isArray(responseData.errors) && responseData.errors.length > 0
+              ? responseData.errors.map(e => e.message).join(", ")
+              : "";
+          throw new Error(serverError || ("Delivery failed with status " + response.status));
         }
 
         showFormFeedback(
@@ -2086,14 +2091,18 @@
         );
         document.getElementById("partnershipForm").reset();
       } catch (error) {
+        const detail = error && error.message ? ` (${error.message})` : "";
         showFormFeedback(
           "error",
           currentLang === "en"
-            ? "There was a problem sending your message. Please try again shortly."
-            : "შეტყობინების გაგზავნისას დაფიქსირდა ტექნიკური შეცდომა. გთხოვთ სცადოთ მოგვიანებით."
+            ? `There was a problem sending your message${detail}. Please try again shortly.`
+            : `შეტყობინების გაგზავნისას დაფიქსირდა ტექნიკური შეცდომა${detail}. გთხოვთ სცადოთ მოგვიანებით.`
         );
       } finally {
-        if (submitBtn) submitBtn.disabled = false;
+        isSubmittingInquiry = false;
+        if (submitBtn) {
+          submitBtn.disabled = false;
+        }
       }
     }
 
