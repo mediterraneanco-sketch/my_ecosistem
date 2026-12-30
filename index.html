@@ -2001,6 +2001,7 @@
         return;
       }
 
+      const form = document.getElementById("partnershipForm");
       const honeypot = document.getElementById("websiteTrap").value.trim();
       if (honeypot !== "") {
         return;
@@ -2037,20 +2038,15 @@
       }
 
       const routeKey = ECOSYSTEM_INTEGRATION.projectRouting[projectSelect] || "general-partnerships";
-      const payload = {
-        fullName,
-        email: emailAddress,
-        country,
-        organization,
-        project: projectSelect,
-        routeKey,
-        subject,
-        message,
-        language: currentLang,
-        submittedAt: new Date().toISOString()
-      };
+      const formData = new FormData(form);
+      formData.set("email", emailAddress);
+      formData.set("_replyto", emailAddress);
+      formData.set("_subject", `[${projectSelect}] ${subject}`);
+      formData.set("routeKey", routeKey);
+      formData.set("language", currentLang);
+      formData.set("submittedAt", new Date().toISOString());
 
-      const endpoint = ECOSYSTEM_INTEGRATION.formspreeEndpoint.trim();
+      const endpoint = (form && form.getAttribute("action")) || ECOSYSTEM_INTEGRATION.formspreeEndpoint.trim();
       const submitBtn = document.getElementById("submitPartnershipBtn");
 
       isSubmittingInquiry = true;
@@ -2062,10 +2058,9 @@
         const response = await fetch(endpoint, {
           method: "POST",
           headers: {
-            "Content-Type": "application/json",
             "Accept": "application/json"
           },
-          body: JSON.stringify(payload)
+          body: formData
         });
 
         let responseData = null;
@@ -2089,14 +2084,22 @@
             ? `Thank you, ${fullName}. Your message regarding "${projectSelect}" has been submitted.`
             : `მადლობა, ${fullName}! თქვენი შეტყობინება („${projectSelect}“) წარმატებით გაიგზავნა.`
         );
-        document.getElementById("partnershipForm").reset();
+        if (form) {
+          form.reset();
+        }
       } catch (error) {
+        const isNetworkBlock = error instanceof TypeError || /failed to fetch/i.test(String(error && error.message || ""));
+        const hint = isNetworkBlock
+          ? (currentLang === "en"
+              ? " Network request was blocked or aborted before a response (check ad-blockers/shields, CORS/connection, or Formspree form status)."
+              : " ქსელური მოთხოვნა დაიბლოკა ან შეწყდა პასუხის მიღებამდე (შეამოწმეთ Ad-blocker/დაცვა, ინტერნეტი ან Formspree ფორმის სტატუსი).")
+          : "";
         const detail = error && error.message ? ` (${error.message})` : "";
         showFormFeedback(
           "error",
           currentLang === "en"
-            ? `There was a problem sending your message${detail}. Please try again shortly.`
-            : `შეტყობინების გაგზავნისას დაფიქსირდა ტექნიკური შეცდომა${detail}. გთხოვთ სცადოთ მოგვიანებით.`
+            ? `There was a problem sending your message${detail}.${hint}`
+            : `შეტყობინების გაგზავნისას დაფიქსირდა ტექნიკური შეცდომა${detail}.${hint}`
         );
       } finally {
         isSubmittingInquiry = false;
