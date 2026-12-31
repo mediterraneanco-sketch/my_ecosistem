@@ -1,64 +1,45 @@
-# Private Ecosystem Hub
+# Private Ecosystem Hub (`my_ecosistem`)
 
-**Georgia · East Africa · Middle East · Global Markets**
+დამოუკიდებელი სტატიკური პორტფოლიო და საერთაშორისო ეკოსისტემის ჰაბი, რომელიც აკავშირებს **საქართველოს**, **აღმოსავლეთ აფრიკას**, **ახლო აღმოსავლეთსა** და **გლობალურ ბაზრებს** ბიზნესის, სავაჭრო ფასილიტაციის, ტურიზმის, სტუმარმასპინძლობის, ანალიტიკისა და კულტურული გამოცემების მიმართულებით.
 
-An independent portfolio of business, trade, tourism, hospitality, market intelligence, and cultural initiatives connecting Georgia, East Africa, the Middle East, and global markets.
-
-- **Live Website:** [https://mediterraneanco-sketch.github.io/my_ecosistem/](https://mediterraneanco-sketch.github.io/my_ecosistem/)
-- **Languages:** Georgian (`KA`) / English (`EN`)
-
----
-
-## Ecosystem Structure
-
-### 01 · Chargali Legacy (`Chargali / Pshavi`)
-A family-owned private initiative uniting Pshavi's natural and cultural heritage, mountain hospitality vision, and cottage investment opportunities.
-- Official Site: `https://chargalilegacy.github.io/`
-- Blog & Journal: `https://chargali-legacy.blogspot.com/?m=1`
-
-### 02 · Chargali Select (`B2B Export & Georgian Spirits`)
-The commercial arm of Chargali Legacy connecting Georgian wine, brandy, chacha, and craft spirit producers with international importers and distributors.
-- Platform: `https://chargalilegacy.github.io/chargali-select/`
-- Blog Version: `https://chargali-legacy.blogspot.com/p/chargali-select_0487801504.html?m=1`
-
-### 03 · Travel & Two Roots (`Travel, Aviation & Hospitality`)
-- **Two Roots Travel Georgia:** `https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/`
-- **Private Aviation & Exclusive Travel:** `https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/`
-- **Rent a Car & VIP Transfers:** `https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/`
-- **Great Times Tours & Travel (Partner):** `https://greattimestravel.co.ke/`
-- **Two Roots — Mtskheta Café:** `https://two-roots-mtskheta.github.io/`
-- **Two Roots — Natakhtari:** `https://two-roots-mtskheta.github.io/two-roots-natakhtari/`
-
-### 04 · Africa Projects (`Kenya & East Africa`)
-- **Nandi Crest Coffee:** `https://nandicrestcoffee-dev.github.io/` | [Russian Edition](https://nandicrestcoffee-dev.github.io/Nandi-Crest-Coffee-RU/)
-- **Kenya RiftBloom Exports:** `https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/` | [Russian Edition](https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-RU/)
-- **Africa Forward Insights:** `https://africaforwardinsights.github.io/africa-forward-insights/` | [X (@AFIInsights)](https://x.com/AFIInsights)
-
-### Business & Trade · Africa–Arabia Trade Desk
-Independent international trade services and business facilitation platform connecting East Africa (Kenya) and Middle Eastern markets (UAE, Saudi Arabia, Qatar) across coffee, avocados, cut flowers, and selected agricultural products.
-
-### 05 · Cultural Projects (`Vazha-Pshavela Literary Adaptations`)
-Digital narrative adaptations of Vazha-Pshavela's classic works across Georgian, English, and Arabic editions:
-- **„სტუმარ-მასპინძელი“ — Host and Guest:** `https://mediterraneanco-sketch.github.io/hg/`
-- **„შვლის ნუკრის ნაამბობი“ — The Fawn’s Tale:** `https://mediterraneanco-sketch.github.io/fawns-tale/`
-- **„ხმელი წიფელი“ — The Withered Beech:** `https://mediterraneanco-sketch.github.io/Khmelitsipeli/`
-- **„არწივი ვნახე დაჭრილი“ — The Wounded Eagle:** `https://mediterraneanco-sketch.github.io/the-wounded-eagle/` *(Georgian, English, and Arabic digital narrative adaptation)*
-
-### 06 · Founder & Social Channels
-- **Founder:** Vakhtang Imerlishvili
-- **LinkedIn:** `https://www.linkedin.com/company/chargali-legacy/`
-- **Instagram:** `https://www.instagram.com/vakhtang.imerlishvili/`
-- **X:** `https://x.com/AFIInsights`
+- **Live URL:** `https://mediterraneanco-sketch.github.io/my_ecosistem/`
+- **დამფუძნებელი:** ვახტანგ იმერლიშვილი (Vakhtang Imerlishvili)
+- **ენები:** ქართული (`KA`) / ინგლისური (`EN`)
 
 ---
 
-## Technical Features
-- **Static Architecture:** Pure HTML5, CSS3, and Vanilla JavaScript hosted on GitHub Pages.
-- **Bilingual Support:** Instant `KA` / `EN` language switching without page reload.
-- **Live Filtering:** Real-time card search and topic-based intelligence feed filtering (`data/intelligence-feed.json`).
-- **Lead Capture:** Integrated Formspree inquiry form with honeypot spam protection and project-based routing.
-- **SEO & Metadata:** Open Graph, Twitter Cards, canonical URL, and JSON-LD structured data.
+## სტრუქტურა და ძირითადი სექციები
+
+1. **Header & Navigation** — ემბლემა, სექციების ნავიგაცია, მობილური მენიუ და `KA` / `EN` გადამრთველი.
+2. **Hero & Search** — პოზიციონირება, სწრაფი CTA ბმულები და პროექტების ცოცხალი ძიება (`#searchInput`).
+3. **Curated Economic, Business & Tourism Intelligence (`#intelligence`)** — ფილტრაცია (`All`, `economy`, `tourism`, `regional`) და JSON ფიდის ჩატვირთვა ფაილიდან `data/intelligence-feed.json`.
+4. **01 · Chargali Legacy (`#chargali`)** — ფშავის/ჩარგლის მემკვიდრეობა, ვებსაიტი, Blogger-ჟურნალი და სოციალური არხები.
+5. **02 · Chargali Select (`#chargali-select`)** — B2B ექსპორტი (ქართული ღვინო, ბრენდი, ჭაჭა და სპირტიანი სასმელები).
+6. **03 · Travel & Two Roots (`#travel`)** — Two Roots Travel Georgia, Private Aviation, Great Times Travel (ვიდეო და პარტნიორის ბმული), Rent a Car & VIP Transfers, ასევე მცხეთის კაფე და ნატახტარის განვითარების პროექტი.
+7. **04 · Africa Projects (`#africa`)** — Nandi Crest Coffee, Kenya RiftBloom Exports და Africa Forward Insights.
+8. **Business & Trade — Africa–Arabia Trade Desk (`#africa-arabia-trade-desk`)** — დამოუკიდებელი სავაჭრო ფასილიტაციის პლატფორმის აღწერა (ნაირობი ↔ UAE / Saudi Arabia / Qatar), სერვისები, სექტორები, კომერციული მოდელი და scope notice.
+9. **05 · Cultural Projects (`#culture`)** — ვაჟა-ფშაველას ნაწარმოებების ციფრული ადაპტაციები (*Host and Guest*, *The Fawn’s Tale*, *ხმელი წიფელი*, *არწივი ვნახე დაჭრილი*).
+10. **06 · Personal Profiles & Shared Channels (`#profiles`)** — დამფუძნებლის არხები და Facebook-ის გაზიარებული ბმულები (`rent car`, `two roots travel`, `two Roots Mtskheta`, `AFI`, `transitioni heritage`).
+11. **Contact & International Partnerships (`#contact-partnerships`)** — ფორმა honeypot დაცვით, ვალიდაციით, პროექტის მიხედვით მარშრუტირებით (`projectRouting`) და გაგზავნით Formspree-ზე (`https://formspree.io/f/xzegwbrq`).
 
 ---
 
-© 2027 Private Ecosystem Hub — Vakhtang Imerlishvili
+## ფაილები და გარე კონფიგურაცია
+
+- `index.html` — სრული ერთფაილიანი აპლიკაცია (HTML, CSS, Vanilla JS).
+- `data/intelligence-feed.json` — საჭირო გარე JSON ფაილი `#intelligence` სექციისთვის. მოლოდინშია `{ "items": [ ... ] }` სქემა; იტვირთება მხოლოდ ის ჩანაწერები, რომლებსაც აქვთ დამტკიცებული სტატუსი (`status: "approved"` ან `approved: true`) და ვალიდური `http`/`https` წყარო.
+
+---
+
+## გაშვება და განახლება
+
+- **ლოკალური გაშვება:** საჭიროა ლოკალური HTTP სერვერი (რათა `fetch("data/intelligence-feed.json")` იმუშაოს; მაგ., `python3 -m http.server 8080`).
+- **GitHub Pages დეპლოი:** ატვირთეთ `index.html` და `data/intelligence-feed.json` რეპოზიტორიუმის ძირეულ დირექტორიაში (`main` ბრენჩი) და ჩართეთ GitHub Pages.
+- **კონტაქტის ფორმის Endpoint:** განახლდება როგორც `<form action="...">`, ისე `ECOSYSTEM_INTEGRATION.formspreeEndpoint` ობიექტში.
+
+---
+
+## შენიშვნები
+
+- ფიდის მიუწვდომლობისას ან არასწორი JSON სქემისას ინტერფეისი აჩვენებს შეტყობინებას და არ ქმნის მოგონილ სიახლეებს.
+- კონტაქტის ფორმას აქვს `websiteTrap` honeypot ველი და სუბმიტის დროებითი ბლოკირება (`isSubmittingInquiry`) დუბლირებული გაგზავნების თავიდან ასაცილებლად.
