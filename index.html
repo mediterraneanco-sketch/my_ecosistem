@@ -47,7 +47,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Georgian:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-main: #0B1720;
@@ -80,12 +80,21 @@
     }
 
     body {
-      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', 'Noto Sans Arabic', sans-serif;
       background-color: var(--bg-main);
       color: var(--text-primary);
       line-height: 1.65;
       min-height: 100vh;
       overflow-x: hidden;
+    }
+
+    html[dir="rtl"] .desk-positioning-quote {
+      border-left: none;
+      border-right: 3px solid var(--accent-gold);
+    }
+
+    html[dir="rtl"] .nav-links a {
+      letter-spacing: 0;
     }
 
     :focus-visible {
@@ -266,20 +275,6 @@
       grid-template-columns: 1.35fr 0.85fr;
       gap: 32px;
       align-items: center;
-    }
-
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: rgba(201, 168, 63, 0.12);
-      border: 1px solid var(--border-accent);
-      color: var(--accent-gold);
-      font-size: 0.8rem;
-      font-weight: 600;
-      margin-bottom: 16px;
     }
 
     .hero h1 {
@@ -961,7 +956,7 @@
 </head>
 <body>
 
-  <!-- 1. Header, Emblem & Language Selector (KA / EN) -->
+  <!-- 1. Header, Emblem & Language Selector (KA / EN / AR) -->
   <header>
     <div class="container nav-inner">
       <a href="#top" class="brand">
@@ -975,43 +970,45 @@
         <div class="brand-text">
           <strong>IMERLISHVILI &amp; PARTNERS</strong>
           <span data-ka="BOUTIQUE TRADE &amp; INVESTMENT HOUSE"
-                data-en="BOUTIQUE TRADE &amp; INVESTMENT HOUSE">BOUTIQUE TRADE &amp; INVESTMENT HOUSE</span>
+                data-en="BOUTIQUE TRADE &amp; INVESTMENT HOUSE"
+                data-ar="دار التجارة والاستثمار المتخصصة">BOUTIQUE TRADE &amp; INVESTMENT HOUSE</span>
         </div>
       </a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#chargali" data-ka="1. ჩარგალი" data-en="1. Chargali">1. ჩარგალი</a>
-        <a href="#chargali-select" data-ka="2. ჩარგალი სელექტი" data-en="2. Chargali Select">2. ჩარგალი სელექტი</a>
-        <a href="#travel" data-ka="3. თრეველი" data-en="3. Travel">3. თრეველი</a>
-        <a href="#africa" data-ka="4. აფრიკა" data-en="4. Africa">4. აფრიკა</a>
-        <a href="#africa-arabia-trade-desk" data-ka="Business & Trade" data-en="Business & Trade">Business &amp; Trade</a>
-        <a href="#culture" data-ka="5. კულტურა" data-en="5. Culture">5. კულტურა</a>
-        <a href="#profiles" data-ka="6. დამფუძნებელი" data-en="6. Founder">6. დამფუძნებელი</a>
-        <a href="#intelligence" data-ka="ინტელექტი" data-en="Intelligence">ინტელექტი</a>
-        <a href="#contact-partnerships" class="nav-cta" data-ka="კონტაქტი" data-en="Contact">კონტაქტი</a>
+        <a href="#chargali" data-ka="1. ჩარგალი" data-en="1. Chargali" data-ar="1. شارغالي">1. ჩარგალი</a>
+        <a href="#chargali-select" data-ka="2. ჩარგალი სელექტი" data-en="2. Chargali Select" data-ar="2. شارغالي سيليكت">2. ჩარგალი სელექტი</a>
+        <a href="#travel" data-ka="3. თრეველი" data-en="3. Travel" data-ar="3. السفر">3. თრეველი</a>
+        <a href="#africa" data-ka="4. აფრიკა" data-en="4. Africa" data-ar="4. أفريقيا">4. აფრიკა</a>
+        <a href="#africa-arabia-trade-desk" data-ka="Business & Trade" data-en="Business & Trade" data-ar="التجارة والأعمال">Business &amp; Trade</a>
+        <a href="#culture" data-ka="5. კულტურა" data-en="5. Culture" data-ar="5. الثقافة">5. კულტურა</a>
+        <a href="#profiles" data-ka="6. დამფუძნებელი" data-en="6. Founder" data-ar="6. المؤسس">6. დამფუძნებელი</a>
+        <a href="#intelligence" data-ka="ინტელექტი" data-en="Intelligence" data-ar="التحليلات">ინტელექტი</a>
+        <a href="#contact-partnerships" class="nav-cta" data-ka="კონტაქტი" data-en="Contact" data-ar="تواصل معنا">კონტაქტი</a>
       </nav>
 
       <div class="header-controls">
         <div class="lang-switch" role="group" aria-label="Language Switcher">
           <button type="button" class="lang-btn active" id="btn-ka" aria-pressed="true" onclick="setLang('ka')">KA</button>
           <button type="button" class="lang-btn" id="btn-en" aria-pressed="false" onclick="setLang('en')">EN</button>
+          <button type="button" class="lang-btn" id="btn-ar" aria-pressed="false" onclick="setLang('ar')">AR</button>
         </div>
         <button type="button" class="menu-toggle" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" onclick="toggleMobileMenu()">
-          ☰ <span data-ka="მენიუ" data-en="Menu">მენიუ</span>
+          ☰ <span data-ka="მენიუ" data-en="Menu" data-ar="القائمة">მენიუ</span>
         </button>
       </div>
     </div>
 
     <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
-      <a href="#chargali" onclick="closeMobileMenu()" data-ka="1. ჩარგალი" data-en="1. Chargali">1. ჩარგალი</a>
-      <a href="#chargali-select" onclick="closeMobileMenu()" data-ka="2. ჩარგალი სელექტი" data-en="2. Chargali Select">2. ჩარგალი სელექტი</a>
-      <a href="#travel" onclick="closeMobileMenu()" data-ka="3. თრეველი" data-en="3. Travel">3. თრეველი</a>
-      <a href="#africa" onclick="closeMobileMenu()" data-ka="4. აფრიკის პროექტები" data-en="4. Africa Projects">4. აფრიკის პროექტები</a>
-      <a href="#africa-arabia-trade-desk" onclick="closeMobileMenu()" data-ka="Business & Trade — Africa–Arabia Trade Desk" data-en="Business & Trade — Africa–Arabia Trade Desk">Business &amp; Trade — Africa–Arabia Trade Desk</a>
-      <a href="#culture" onclick="closeMobileMenu()" data-ka="5. კულტურა" data-en="5. Culture">5. კულტურა</a>
-      <a href="#profiles" onclick="closeMobileMenu()" data-ka="6. პროფილები" data-en="6. Profiles">6. პროფილები</a>
-      <a href="#intelligence" onclick="closeMobileMenu()" data-ka="ინტელექტი" data-en="Intelligence">ინტელექტი</a>
-      <a href="#contact-partnerships" onclick="closeMobileMenu()" data-ka="კონტაქტი" data-en="Contact">კონტაქტი</a>
+      <a href="#chargali" onclick="closeMobileMenu()" data-ka="1. ჩარგალი" data-en="1. Chargali" data-ar="1. شارغالي">1. ჩარგალი</a>
+      <a href="#chargali-select" onclick="closeMobileMenu()" data-ka="2. ჩარგალი სელექტი" data-en="2. Chargali Select" data-ar="2. شارغالي سيليكت">2. ჩარგალი სელექტი</a>
+      <a href="#travel" onclick="closeMobileMenu()" data-ka="3. თრეველი" data-en="3. Travel" data-ar="3. السفر">3. თრეველი</a>
+      <a href="#africa" onclick="closeMobileMenu()" data-ka="4. აფრიკის პროექტები" data-en="4. Africa Projects" data-ar="4. مشاريع أفريقيا">4. აფრიკის პროექტები</a>
+      <a href="#africa-arabia-trade-desk" onclick="closeMobileMenu()" data-ka="Business & Trade — Africa–Arabia Trade Desk" data-en="Business & Trade — Africa–Arabia Trade Desk" data-ar="التجارة والأعمال — مكتب التجارة الأفريقي العربي">Business &amp; Trade — Africa–Arabia Trade Desk</a>
+      <a href="#culture" onclick="closeMobileMenu()" data-ka="5. კულტურა" data-en="5. Culture" data-ar="5. الثقافة">5. კულტურა</a>
+      <a href="#profiles" onclick="closeMobileMenu()" data-ka="6. პროფილები" data-en="6. Profiles" data-ar="6. الحسابات">6. პროფილები</a>
+      <a href="#intelligence" onclick="closeMobileMenu()" data-ka="ინტელექტი" data-en="Intelligence" data-ar="التحليلات">ინტელექტი</a>
+      <a href="#contact-partnerships" onclick="closeMobileMenu()" data-ka="კონტაქტი" data-en="Contact" data-ar="تواصل معنا">კონტაქტი</a>
     </nav>
   </header>
 
@@ -1023,26 +1020,31 @@
           <h1>IMERLISHVILI &amp; PARTNERS</h1>
           <p class="hero-positioning"
              data-ka="From the Caucasus to the Savanna · Trade · Travel · Heritage"
-             data-en="From the Caucasus to the Savanna · Trade · Travel · Heritage">
+             data-en="From the Caucasus to the Savanna · Trade · Travel · Heritage"
+             data-ar="من القوقاز إلى السافانا · التجارة · السفر · التراث">
             From the Caucasus to the Savanna · Trade · Travel · Heritage
           </p>
           <p data-ka="ვაკავშირებთ საქართველოს, აღმოსავლეთ აფრიკასა და ახლო აღმოსავლეთს: ვაჭრობა, მოგზაურობა და კულტურული მემკვიდრეობა."
-             data-en="Connecting Georgia, East Africa, and the Middle East: Trade, Travel, and Cultural Heritage.">
+             data-en="Connecting Georgia, East Africa, and the Middle East: Trade, Travel, and Cultural Heritage."
+             data-ar="نربط جورجيا وشرق أفريقيا والشرق الأوسط: التجارة والسفر والتراث الثقافي.">
             ვაკავშირებთ საქართველოს, აღმოსავლეთ აფრიკასა და ახლო აღმოსავლეთს: ვაჭრობა, მოგზაურობა და კულტურული მემკვიდრეობა.
           </p>
           <div class="hero-actions">
             <a href="#contact-partnerships" class="btn-primary" onclick="selectTradeDeskInquiry('Trade Opportunity')"
                data-ka="სავაჭრო შესაძლებლობის განხილვა →"
-               data-en="Discuss a Trade Opportunity →">სავაჭრო შესაძლებლობის განხილვა →</a>
+               data-en="Discuss a Trade Opportunity →"
+               data-ar="مناقشة فرصة تجارية ←">სავაჭრო შესაძლებლობის განხილვა →</a>
             <a href="#africa-arabia-trade-desk" class="btn-secondary"
                data-ka="Africa–Arabia Trade Desk"
-               data-en="Africa–Arabia Trade Desk">Africa–Arabia Trade Desk</a>
+               data-en="Africa–Arabia Trade Desk"
+               data-ar="مكتب التجارة الأفريقي العربي">Africa–Arabia Trade Desk</a>
           </div>
           <div class="search-bar">
             <input type="text" id="searchInput" onkeyup="filterCards()"
                    placeholder="ძიება პროექტის, მიმართულების ან ენის მიხედვით..."
                    data-placeholder-ka="ძიება პროექტის, მიმართულების ან ენის მიხედვით..."
-                   data-placeholder-en="Search by project, sector, or language..." />
+                   data-placeholder-en="Search by project, sector, or language..."
+                   data-placeholder-ar="ابحث حسب المشروع أو القطاع أو اللغة..." />
           </div>
         </div>
 
@@ -1061,12 +1063,15 @@
       <div class="section-header">
         <span class="section-num" style="color: var(--accent-sky);"
               data-ka="საერთაშორისო მიმოხილვა · ეკონომიკა და ტურიზმი"
-              data-en="International Briefing · Economy & Tourism">საერთაშორისო მიმოხილვა · ეკონომიკა და ტურიზმი</span>
+              data-en="International Briefing · Economy & Tourism"
+              data-ar="إحاطة دولية · الاقتصاد والسياحة">საერთაშორისო მიმოხილვა · ეკონომიკა და ტურიზმი</span>
         <h2 data-ka="Curated Economic, Business & Tourism Intelligence"
-            data-en="Curated Economic, Business & Tourism Intelligence">Curated Economic, Business &amp; Tourism Intelligence</h2>
+            data-en="Curated Economic, Business & Tourism Intelligence"
+            data-ar="تحليلات منتقاة للاقتصاد والأعمال والسياحة">Curated Economic, Business &amp; Tourism Intelligence</h2>
         <p class="section-desc"
            data-ka="შერჩეული მიმოხილვები გლობალური ეკონომიკის, ვაჭრობის, ტურიზმის, ახლო აღმოსავლეთის, აღმოსავლეთ აფრიკისა და საქართველოს მიმართულებით."
-           data-en="Curated updates from data/intelligence-feed.json covering global economy, trade, tourism, Middle East & Gulf markets, East Africa, and Georgia.">
+           data-en="Curated updates from data/intelligence-feed.json covering global economy, trade, tourism, Middle East & Gulf markets, East Africa, and Georgia."
+           data-ar="تحديثات منتقاة حول الاقتصاد العالمي والتجارة والسياحة وأسواق الشرق الأوسط والخليج وشرق أفريقيا وجورجيا.">
           შერჩეული მიმოხილვები გლობალური ეკონომიკის, ვაჭრობის, ტურიზმის, ახლო აღმოსავლეთის, აღმოსავლეთ აფრიკისა და საქართველოს მიმართულებით.
         </p>
       </div>
@@ -1075,13 +1080,13 @@
         <div class="intelligence-toolbar">
           <div class="filter-bar" role="group" aria-label="News Topic Filter">
             <button type="button" class="filter-btn active" data-filter="all" onclick="setNewsFilter('all', this)"
-                    data-ka="ყველა" data-en="All">ყველა</button>
+                    data-ka="ყველა" data-en="All" data-ar="الكل">ყველა</button>
             <button type="button" class="filter-btn" data-filter="economy" onclick="setNewsFilter('economy', this)"
-                    data-ka="A. Global Economy & Business" data-en="A. Global Economy & Business">A. Global Economy &amp; Business</button>
+                    data-ka="A. Global Economy & Business" data-en="A. Global Economy & Business" data-ar="أ. الاقتصاد والأعمال العالمية">A. Global Economy &amp; Business</button>
             <button type="button" class="filter-btn" data-filter="tourism" onclick="setNewsFilter('tourism', this)"
-                    data-ka="B. Tourism & Travel" data-en="B. Tourism & Travel">B. Tourism &amp; Travel</button>
+                    data-ka="B. Tourism & Travel" data-en="B. Tourism & Travel" data-ar="ب. السياحة والسفر">B. Tourism &amp; Travel</button>
             <button type="button" class="filter-btn" data-filter="regional" onclick="setNewsFilter('regional', this)"
-                    data-ka="C. East Africa, Middle East & Georgia" data-en="C. East Africa, Middle East & Georgia">C. East Africa, Middle East &amp; Georgia</button>
+                    data-ka="C. East Africa, Middle East & Georgia" data-en="C. East Africa, Middle East & Georgia" data-ar="ج. شرق أفريقيا والشرق الأوسط وجورجيا">C. East Africa, Middle East &amp; Georgia</button>
           </div>
         </div>
 
@@ -1094,11 +1099,12 @@
     <!-- 1. CHARGALI LEGACY -->
     <section id="chargali">
       <div class="section-header">
-        <span class="section-num" style="color: var(--accent-gold);" data-ka="01 · ფშავის მემკვიდრეობა და განვითარება" data-en="01 · Pshavi Heritage & Development">01 · ფშავის მემკვიდრეობა და განვითარება</span>
-        <h2 data-ka="ჩარგალი ლეგასი — ჩარგალი / ფშავი" data-en="Chargali Legacy — Chargali / Pshavi">ჩარგალი ლეგასი — ჩარგალი / ფშავი</h2>
+        <span class="section-num" style="color: var(--accent-gold);" data-ka="01 · ფშავის მემკვიდრეობა და განვითარება" data-en="01 · Pshavi Heritage & Development" data-ar="01 · تراث وتنمية بشافي">01 · ფშავის მემკვიდრეობა და განვითარება</span>
+        <h2 data-ka="ჩარგალი ლეგასი — ჩარგალი / ფშავი" data-en="Chargali Legacy — Chargali / Pshavi" data-ar="شارغالي ليغاسي — شارغالي / بشافي">ჩარგალი ლეგასი — ჩარგალი / ფშავი</h2>
         <p class="section-desc"
            data-ka="ოჯახურ საკუთრებაზე დაფუძნებული კერძო ინიციატივა, რომელიც აერთიანებს ფშავის ბუნებრივ და კულტურულ მემკვიდრეობას, მთის სტუმარმასპინძლობის ხედვასა და საკოტეჯე საინვესტიციო შეთავაზებას."
-           data-en="A family-owned private initiative uniting Pshavi's natural and cultural heritage, mountain hospitality vision, and cottage investment opportunities.">
+           data-en="A family-owned private initiative uniting Pshavi's natural and cultural heritage, mountain hospitality vision, and cottage investment opportunities."
+           data-ar="مبادرة خاصة مملوكة للعائلة تجمع بين التراث الطبيعي والثقافي لبشافي ورؤية الضيافة الجبلية وفرص الاستثمار في الأكواخ.">
           ოჯახურ საკუთრებაზე დაფუძნებული კერძო ინიციატივა, რომელიც აერთიანებს ფშავის ბუნებრივ და კულტურულ მემკვიდრეობას, მთის სტუმარმასპინძლობის ხედვასა და საკოტეჯე საინვესტიციო შეთავაზებას.
         </p>
       </div>
@@ -1121,11 +1127,11 @@
               onerror="this.style.display='none'"
             />
             <span class="tag tag-gold">Active Initiative</span>
-            <h3 data-ka="Chargali Legacy — მთავარი საიტი" data-en="Chargali Legacy — Official Site">Chargali Legacy — მთავარი საიტი</h3>
-            <p data-ka="პროექტის ძირითადი პლატფორმა, კონცეფცია და მიმართულებები." data-en="Core project platform, master vision, and initiatives.">პროექტის ძირითადი პლატფორმა, კონცეფცია და მიმართულებები.</p>
+            <h3 data-ka="Chargali Legacy — მთავარი საიტი" data-en="Chargali Legacy — Official Site" data-ar="شارغالي ليغاسي — الموقع الرسمي">Chargali Legacy — მთავარი საიტი</h3>
+            <p data-ka="პროექტის ძირითადი პლატფორმა, კონცეფცია და მიმართულებები." data-en="Core project platform, master vision, and initiatives." data-ar="المنصة الأساسية للمشروع والرؤية العامة والمبادرات.">პროექტის ძირითადი პლატფორმა, კონცეფცია და მიმართულებები.</p>
           </div>
           <div class="link-group">
-            <a class="btn-link" href="https://chargalilegacy.github.io/" target="_blank" rel="noopener noreferrer" data-ka="ვებსაიტის გახსნა ↗" data-en="Open Website ↗">ვებსაიტის გახსნა ↗</a>
+            <a class="btn-link" href="https://chargalilegacy.github.io/" target="_blank" rel="noopener noreferrer" data-ka="ვებსაიტის გახსნა ↗" data-en="Open Website ↗" data-ar="فتح الموقع ↗">ვებსაიტის გახსნა ↗</a>
           </div>
         </div>
 
@@ -1138,19 +1144,19 @@
               onerror="this.style.display='none'"
             />
             <span class="tag tag-gold">Publication</span>
-            <h3 data-ka="ბლოგ ჟურნალი — მთავარი" data-en="Blog &amp; Journal — Main">ბლოგ ჟურნალი — მთავარი</h3>
-            <p data-ka="ოჯახური ისტორიები, ბლოგ-ჟურნალი, ფშავის მემკვიდრეობა და პროექტის პუბლიკაციები." data-en="Family stories, blog journal, Pshavi heritage, and project publications.">ოჯახური ისტორიები, ბლოგ-ჟურნალი, ფშავის მემკვიდრეობა და პროექტის პუბლიკაციები.</p>
+            <h3 data-ka="ბლოგ ჟურნალი — მთავარი" data-en="Blog &amp; Journal — Main" data-ar="المدونة والمجلة — الرئيسية">ბლოგ ჟურნალი — მთავარი</h3>
+            <p data-ka="ოჯახური ისტორიები, ბლოგ-ჟურნალი, ფშავის მემკვიდრეობა და პროექტის პუბლიკაციები." data-en="Family stories, blog journal, Pshavi heritage, and project publications." data-ar="قصص عائلية ومجلة وتراث بشافي ومنشورات المشروع.">ოჯახური ისტორიები, ბლოგ-ჟურნალი, ფშავის მემკვიდრეობა და პროექტის პუბლიკაციები.</p>
           </div>
           <div class="link-group">
-            <a class="btn-link" href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" data-ka="ბლოგ ჟურნალი (მთავარი) ↗" data-en="Blog Journal (Main) ↗">ბლოგ ჟურნალი (მთავარი) ↗</a>
-            <a class="btn-link" href="https://chargali-legacy.blogspot.com/p/blog-page.html?m=1" target="_blank" rel="noopener noreferrer" data-ka="ბლოგის გვერდი ↗" data-en="Blog Page ↗">ბლოგის გვერდი ↗</a>
+            <a class="btn-link" href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" data-ka="ბლოგ ჟურნალი (მთავარი) ↗" data-en="Blog Journal (Main) ↗" data-ar="المدونة (الرئيسية) ↗">ბლოგ ჟურნალი (მთავარი) ↗</a>
+            <a class="btn-link" href="https://chargali-legacy.blogspot.com/p/blog-page.html?m=1" target="_blank" rel="noopener noreferrer" data-ka="ბლოგის გვერდი ↗" data-en="Blog Page ↗" data-ar="صفحة المدونة ↗">ბლოგის გვერდი ↗</a>
           </div>
         </div>
       </div>
 
       <div class="social-strip">
         <div class="social-strip-top">
-          <span class="social-strip-label" data-ka="ჩარგალი ლეგასის სოციალური არხები:" data-en="Chargali Legacy Social Channels:">ჩარგალი ლეგასის სოციალური არხები:</span>
+          <span class="social-strip-label" data-ka="ჩარგალი ლეგასის სოციალური არხები:" data-en="Chargali Legacy Social Channels:" data-ar="قنوات شارغالي ليغاسي الاجتماعية:">ჩარგალი ლეგასის სოციალური არხები:</span>
           <div class="link-group">
             <a class="btn-link" href="https://www.linkedin.com/company/chargali-legacy/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
             <a class="btn-link" href="https://www.instagram.com/tradicioniheritagei.chargali/" target="_blank" rel="noopener noreferrer">Instagram (@tradicioniheritagei.chargali) ↗</a>
@@ -1169,11 +1175,12 @@
     <!-- 2. CHARGALI SELECT -->
     <section id="chargali-select">
       <div class="section-header">
-        <span class="section-num" style="color: var(--accent-amber);" data-ka="02 · B2B ექსპორტი და ქართული სასმელები" data-en="02 · B2B Export & Georgian Spirits">02 · B2B ექსპორტი და ქართული სასმელები</span>
-        <h2 data-ka="ჩარგალი სელექტი — Chargali Select" data-en="Chargali Select — B2B Wine & Spirits">ჩარგალი სელექტი — Chargali Select</h2>
+        <span class="section-num" style="color: var(--accent-amber);" data-ka="02 · B2B ექსპორტი და ქართული სასმელები" data-en="02 · B2B Export & Georgian Spirits" data-ar="02 · تصدير B2B والمشروبات الجورجية">02 · B2B ექსპორტი და ქართული სასმელები</span>
+        <h2 data-ka="ჩარგალი სელექტი — Chargali Select" data-en="Chargali Select — B2B Wine & Spirits" data-ar="شارغالي سيليكت — النبيذ والمشروبات B2B">ჩარგალი სელექტი — Chargali Select</h2>
         <p class="section-desc"
            data-ka="ჩარგალი ლეგასის კომერციული მიმართულება: ქართული ღვინის, ბრენდის, ჭაჭისა და სხვა სპირტიანი სასმელების მწარმოებლებს საერთაშორისო იმპორტიორებთან და დისტრიბუტორებთან აკავშირებს."
-           data-en="The commercial arm of Chargali Legacy connecting Georgian wine, brandy, chacha, and craft spirit producers with international importers and distributors.">
+           data-en="The commercial arm of Chargali Legacy connecting Georgian wine, brandy, chacha, and craft spirit producers with international importers and distributors."
+           data-ar="الذراع التجاري لشارغالي ليغاسي الذي يربط منتجي النبيذ والبراندي والشاتشا الجورجية بالمستوردين والموزعين الدوليين.">
           ჩარგალი ლეგასის კომერციული მიმართულება: ქართული ღვინის, ბრენდის, ჭაჭისა და სხვა სპირტიანი სასმელების მწარმოებლებს საერთაშორისო იმპორტიორებთან და დისტრიბუტორებთან აკავშირებს.
         </p>
       </div>
@@ -1190,11 +1197,11 @@
         <div class="card">
           <div>
             <span class="tag tag-amber">Active Initiative</span>
-            <h3 data-ka="Chargali Select — მთავარი პლატფორმა" data-en="Chargali Select — Main Platform">Chargali Select — მთავარი პლატფორმა</h3>
-            <p data-ka="საერთაშორისო პარტნიორებისა და იმპორტიორებისთვის განკუთვნილი კატალოგი." data-en="Export showcase tailored for international buyers and distributors.">საერთაშორისო პარტნიორებისა და იმპორტიორებისთვის განკუთვნილი კატალოგი.</p>
+            <h3 data-ka="Chargali Select — მთავარი პლატფორმა" data-en="Chargali Select — Main Platform" data-ar="شارغالي سيليكت — المنصة الرئيسية">Chargali Select — მთავარი პლატფორმა</h3>
+            <p data-ka="საერთაშორისო პარტნიორებისა და იმპორტიორებისთვის განკუთვნილი კატალოგი." data-en="Export showcase tailored for international buyers and distributors." data-ar="كتالوج تصدير مخصص للمشترين والموزعين الدوليين.">საერთაშორისო პარტნიორებისა და იმპორტიორებისთვის განკუთვნილი კატალოგი.</p>
           </div>
           <div class="link-group">
-            <a class="btn-link" href="https://chargalilegacy.github.io/chargali-select/" target="_blank" rel="noopener noreferrer" data-ka="ვებსაიტი ↗" data-en="Website ↗">ვებსაიტი ↗</a>
+            <a class="btn-link" href="https://chargalilegacy.github.io/chargali-select/" target="_blank" rel="noopener noreferrer" data-ka="ვებსაიტი ↗" data-en="Website ↗" data-ar="الموقع ↗">ვებსაიტი ↗</a>
           </div>
         </div>
 
@@ -1207,11 +1214,11 @@
               onerror="this.style.display='none'"
             />
             <span class="tag tag-amber">Publication</span>
-            <h3 data-ka="Chargali Select — ბლოგის ვერსია" data-en="Chargali Select — Blogger Page">Chargali Select — ბლოგის ვერსია</h3>
-            <p data-ka="B2B ინიციატივის პრეზენტაცია ჩარგალის ოფიციალურ ბლოგზე." data-en="B2B trade presentation hosted on the Chargali Legacy blog.">B2B ინიციატივის პრეზენტაცია ჩარგალის ოფიციალურ ბლოგზე.</p>
+            <h3 data-ka="Chargali Select — ბლოგის ვერსია" data-en="Chargali Select — Blogger Page" data-ar="شارغالي سيليكت — صفحة المدونة">Chargali Select — ბლოგის ვერსია</h3>
+            <p data-ka="B2B ინიციატივის პრეზენტაცია ჩარგალის ოფიციალურ ბლოგზე." data-en="B2B trade presentation hosted on the Chargali Legacy blog." data-ar="عرض تجاري B2B مستضاف على مدونة شارغالي ليغاسي.">B2B ინიციატივის პრეზენტაცია ჩარგალის ოფიციალურ ბლოგზე.</p>
           </div>
           <div class="link-group">
-            <a class="btn-link" href="https://chargali-legacy.blogspot.com/p/chargali-select_0487801504.html?m=1" target="_blank" rel="noopener noreferrer" data-ka="Blogger გვერდი ↗" data-en="Blogger Page ↗">Blogger გვერდი ↗</a>
+            <a class="btn-link" href="https://chargali-legacy.blogspot.com/p/chargali-select_0487801504.html?m=1" target="_blank" rel="noopener noreferrer" data-ka="Blogger გვერდი ↗" data-en="Blogger Page ↗" data-ar="صفحة المدونة ↗">Blogger გვერდი ↗</a>
           </div>
           <img
             class="card-thumb card-thumb--below"
@@ -1226,11 +1233,12 @@
     <!-- 3. TRAVEL & TWO ROOTS -->
     <section id="travel">
       <div class="section-header">
-        <span class="section-num" style="color: var(--accent-sky);" data-ka="03 · TWO ROOTS — INTERNATIONAL ADVISORY &amp; COORDINATION" data-en="03 · TWO ROOTS — INTERNATIONAL ADVISORY &amp; COORDINATION">03 · TWO ROOTS — INTERNATIONAL ADVISORY &amp; COORDINATION</span>
-        <h2 data-ka="საერთაშორისო საკონსულტაციო მომსახურება, მოგზაურობა და ავიაცია" data-en="International Advisory, Travel &amp; Aviation">საერთაშორისო საკონსულტაციო მომსახურება, მოგზაურობა და ავიაცია</h2>
+        <span class="section-num" style="color: var(--accent-sky);" data-ka="03 · TWO ROOTS — INTERNATIONAL ADVISORY &amp; COORDINATION" data-en="03 · TWO ROOTS — INTERNATIONAL ADVISORY &amp; COORDINATION" data-ar="03 · تو روتس — الاستشارات والتنسيق الدولي">03 · TWO ROOTS — INTERNATIONAL ADVISORY &amp; COORDINATION</span>
+        <h2 data-ka="საერთაშორისო საკონსულტაციო მომსახურება, მოგზაურობა და ავიაცია" data-en="International Advisory, Travel &amp; Aviation" data-ar="الاستشارات الدولية والسفر والطيران">საერთაშორისო საკონსულტაციო მომსახურება, მოგზაურობა და ავიაცია</h2>
         <p class="section-desc"
            data-ka="საერთაშორისო საკონსულტაციო და კოორდინაციის მიმართულება, რომელიც აერთიანებს საქართველოს, ახლო აღმოსავლეთისა და აღმოსავლეთ აფრიკის მიმართულებების კვლევას, სამოგზაურო კონსულტაციას, ბიზნესმოგზაურობის მხარდაჭერასა და დამოუკიდებელი ადგილობრივი პარტნიორების შესახებ ინფორმაციას. · Connecting Places, People &amp; Opportunities."
-           data-en="Independent international destination research, travel advisory, business travel consultancy and coordination services connecting Georgia, the Middle East and East Africa. · Connecting Places, People &amp; Opportunities.">
+           data-en="Independent international destination research, travel advisory, business travel consultancy and coordination services connecting Georgia, the Middle East and East Africa. · Connecting Places, People &amp; Opportunities."
+           data-ar="خدمات أبحاث الوجهات والاستشارات السياحية وتنسيق سفر الأعمال التي تربط جورجيا والشرق الأوسط وشرق أفريقيا. · ربط الأماكن والناس والفرص.">
           საერთაშორისო საკონსულტაციო და კოორდინაციის მიმართულება, რომელიც აერთიანებს საქართველოს, ახლო აღმოსავლეთისა და აღმოსავლეთ აფრიკის მიმართულებების კვლევას, სამოგზაურო კონსულტაციას, ბიზნესმოგზაურობის მხარდაჭერასა და დამოუკიდებელი ადგილობრივი პარტნიორების შესახებ ინფორმაციას. · Connecting Places, People &amp; Opportunities.
         </p>
       </div>
@@ -1245,25 +1253,27 @@
               onerror="this.style.display='none'"
             />
             <span class="tag tag-sky">International Advisory</span>
-            <h3 data-ka="Two Roots Travel Georgia — Travel Hub" data-en="Two Roots Travel Georgia — Travel Hub">Two Roots Travel Georgia — Travel Hub</h3>
+            <h3 data-ka="Two Roots Travel Georgia — Travel Hub" data-en="Two Roots Travel Georgia — Travel Hub" data-ar="تو روتس ترافيل جورجيا — مركز السفر">Two Roots Travel Georgia — Travel Hub</h3>
             <p data-ka="საქართველოს, ახლო აღმოსავლეთისა და აღმოსავლეთ აფრიკის მიმართულებების საინფორმაციო და საკონსულტაციო პლატფორმა. მიმართულებების კვლევა, ინდივიდუალური სამოგზაურო კონსულტაცია და დამოუკიდებელი ადგილობრივი რესურსების შესახებ ინფორმაცია."
-               data-en="Information and advisory platform covering Georgia, the Middle East, and East Africa: destination research, individual travel consultancy, and information on independent local resources.">საქართველოს, ახლო აღმოსავლეთისა და აღმოსავლეთ აფრიკის მიმართულებების საინფორმაციო და საკონსულტაციო პლატფორმა. მიმართულებების კვლევა, ინდივიდუალური სამოგზაურო კონსულტაცია და დამოუკიდებელი ადგილობრივი რესურსების შესახებ ინფორმაცია.</p>
+               data-en="Information and advisory platform covering Georgia, the Middle East, and East Africa: destination research, individual travel consultancy, and information on independent local resources."
+               data-ar="منصة معلومات واستشارات تغطي جورجيا والشرق الأوسط وشرق أفريقيا: أبحاث الوجهات والاستشارات الفردية ومعلومات عن الموارد المحلية المستقلة.">საქართველოს, ახლო აღმოსავლეთისა და აღმოსავლეთ აფრიკის მიმართულებების საინფორმაციო და საკონსულტაციო პლატფორმა. მიმართულებების კვლევა, ინდივიდუალური სამოგზაურო კონსულტაცია და დამოუკიდებელი ადგილობრივი რესურსების შესახებ ინფორმაცია.</p>
           </div>
           <div class="link-group">
-            <a class="btn-link" href="https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/" target="_blank" rel="noopener noreferrer" data-ka="ვებსაიტი ↗" data-en="Website ↗">ვებსაიტი ↗</a>
-            <a class="btn-link" href="https://tworootstravelgeorgia.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" data-ka="ბლოგი ↗" data-en="Blog ↗">ბლოგი ↗</a>
+            <a class="btn-link" href="https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/" target="_blank" rel="noopener noreferrer" data-ka="ვებსაიტი ↗" data-en="Website ↗" data-ar="الموقع ↗">ვებსაიტი ↗</a>
+            <a class="btn-link" href="https://tworootstravelgeorgia.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" data-ka="ბლოგი ↗" data-en="Blog ↗" data-ar="المدونة ↗">ბლოგი ↗</a>
           </div>
         </div>
 
         <div class="card">
           <div>
             <span class="tag tag-sky">Advisory &amp; Coordination</span>
-            <h3 data-ka="Private Aviation &amp; Exclusive Travel" data-en="Private Aviation &amp; Exclusive Travel">Private Aviation &amp; Exclusive Travel</h3>
+            <h3 data-ka="Private Aviation &amp; Exclusive Travel" data-en="Private Aviation &amp; Exclusive Travel" data-ar="الطيران الخاص والسفر الحصري">Private Aviation &amp; Exclusive Travel</h3>
             <p data-ka="კერძო ავიაციის მიმართულებით საინფორმაციო კვლევა, მარშრუტების მიმოხილვა და ინდივიდუალური საკონსულტაციო/კოორდინაციის მომსახურება."
-               data-en="Destination research, route overviews, and individual advisory/coordination services in private aviation.">კერძო ავიაციის მიმართულებით საინფორმაციო კვლევა, მარშრუტების მიმოხილვა და ინდივიდუალური საკონსულტაციო/კოორდინაციის მომსახურება.</p>
+               data-en="Destination research, route overviews, and individual advisory/coordination services in private aviation."
+               data-ar="أبحاث الوجهات ونظرة عامة على المسارات وخدمات الاستشارة والتنسيق الفردية في الطيران الخاص.">კერძო ავიაციის მიმართულებით საინფორმაციო კვლევა, მარშრუტების მიმოხილვა და ინდივიდუალური საკონსულტაციო/კოორდინაციის მომსახურება.</p>
           </div>
           <div class="link-group">
-            <a class="btn-link" href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer" data-ka="გვერდის ნახვა ↗" data-en="Open Page ↗">გვერდის ნახვა ↗</a>
+            <a class="btn-link" href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer" data-ka="გვერდის ნახვა ↗" data-en="Open Page ↗" data-ar="فتح الصفحة ↗">გვერდის ნახვა ↗</a>
           </div>
           <img
             class="card-thumb card-thumb--below"
@@ -1283,8 +1293,8 @@
               playsinline
             ></video>
             <span class="tag tag-sky">Independent Regional Partner — East Africa</span>
-            <h3 data-ka="Great Times Travel — ვიდეო მიმოხილვა" data-en="Great Times Travel — Video Showcase">Great Times Travel — ვიდეო მიმოხილვა</h3>
-            <p data-ka="დამოუკიდებელი რეგიონული ტურისტული მომსახურების მიმწოდებლის ვიდეო მიმოხილვა აღმოსავლეთ აფრიკაში." data-en="Video showcase from an independent regional tourism service provider in East Africa.">დამოუკიდებელი რეგიონული ტურისტული მომსახურების მიმწოდებლის ვიდეო მიმოხილვა აღმოსავლეთ აფრიკაში.</p>
+            <h3 data-ka="Great Times Travel — ვიდეო მიმოხილვა" data-en="Great Times Travel — Video Showcase" data-ar="غريت تايمز ترافيل — عرض مرئي">Great Times Travel — ვიდეო მიმოხილვა</h3>
+            <p data-ka="დამოუკიდებელი რეგიონული ტურისტული მომსახურების მიმწოდებლის ვიდეო მიმოხილვა აღმოსავლეთ აფრიკაში." data-en="Video showcase from an independent regional tourism service provider in East Africa." data-ar="عرض مرئي من مزود خدمات سياحية إقليمي مستقل في شرق أفريقيا.">დამოუკიდებელი რეგიონული ტურისტული მომსახურების მიმწოდებლის ვიდეო მიმოხილვა აღმოსავლეთ აფრიკაში.</p>
           </div>
         </div>
 
@@ -1297,12 +1307,13 @@
               onerror="this.style.display='none'"
             />
             <span class="tag tag-sky">Independent Mobility &amp; Transport Services</span>
-            <h3 data-ka="Rent a Car &amp; VIP Transfers" data-en="Rent a Car &amp; VIP Transfers">Rent a Car &amp; VIP Transfers</h3>
+            <h3 data-ka="Rent a Car &amp; VIP Transfers" data-en="Rent a Car &amp; VIP Transfers" data-ar="تأجير السيارات والنقل VIP">Rent a Car &amp; VIP Transfers</h3>
             <p data-ka="დამოუკიდებელი მობილობისა და სატრანსპორტო პლატფორმა (ავტოგაქირავება და ტრანსფერები)."
-               data-en="Separate independent mobility and transport platform for car rental and transfers.">დამოუკიდებელი მობილობისა და სატრანსპორტო პლატფორმა (ავტოგაქირავება და ტრანსფერები).</p>
+               data-en="Separate independent mobility and transport platform for car rental and transfers."
+               data-ar="منصة مستقلة للتنقل والنقل لتأجير السيارات وخدمات التوصيل.">დამოუკიდებელი მობილობისა და სატრანსპორტო პლატფორმა (ავტოგაქირავება და ტრანსფერები).</p>
           </div>
           <div class="link-group">
-            <a class="btn-link" href="https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/" target="_blank" rel="noopener noreferrer" data-ka="სერვისის ნახვა ↗" data-en="Open Service ↗">სერვისის ნახვა ↗</a>
+            <a class="btn-link" href="https://two-roots-mtskheta.github.io/Rent-Car-Two-Roots-Travel/" target="_blank" rel="noopener noreferrer" data-ka="სერვისის ნახვა ↗" data-en="Open Service ↗" data-ar="فتح الخدمة ↗">სერვისის ნახვა ↗</a>
           </div>
         </div>
 
@@ -1315,17 +1326,18 @@
               onerror="this.style.display='none'"
             />
             <span class="tag tag-sky">Independent Regional Partner — East Africa</span>
-            <h3 data-ka="Great Times Tours &amp; Travel" data-en="Great Times Tours &amp; Travel">Great Times Tours &amp; Travel</h3>
+            <h3 data-ka="Great Times Tours &amp; Travel" data-en="Great Times Tours &amp; Travel" data-ar="غريت تايمز للسياحة والسفر">Great Times Tours &amp; Travel</h3>
             <p data-ka="დამოუკიდებელი რეგიონული ტურისტული მომსახურების მიმწოდებელი აღმოსავლეთ აფრიკაში. მისი მომსახურებები ხორციელდება საკუთარი პასუხისმგებლობითა და დამოუკიდებელი კომერციული შეთანხმებებით."
-               data-en="Independent regional tourism service provider in East Africa. Its services are delivered under its own responsibility and independent commercial arrangements.">დამოუკიდებელი რეგიონული ტურისტული მომსახურების მიმწოდებელი აღმოსავლეთ აფრიკაში. მისი მომსახურებები ხორციელდება საკუთარი პასუხისმგებლობითა და დამოუკიდებელი კომერციული შეთანხმებებით.</p>
+               data-en="Independent regional tourism service provider in East Africa. Its services are delivered under its own responsibility and independent commercial arrangements."
+               data-ar="مزود خدمات سياحية إقليمي مستقل في شرق أفريقيا، وتُقدّم خدماته تحت مسؤوليته واتفاقياته التجارية المستقلة.">დამოუკიდებელი რეგიონული ტურისტული მომსახურების მიმწოდებელი აღმოსავლეთ აფრიკაში. მისი მომსახურებები ხორციელდება საკუთარი პასუხისმგებლობითა და დამოუკიდებელი კომერციული შეთანხმებებით.</p>
           </div>
           <div class="link-group">
-            <a class="btn-link" href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer" data-ka="პარტნიორის საიტი ↗" data-en="Partner Website ↗">პარტნიორის საიტი ↗</a>
+            <a class="btn-link" href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer" data-ka="პარტნიორის საიტი ↗" data-en="Partner Website ↗" data-ar="موقع الشريك ↗">პარტნიორის საიტი ↗</a>
           </div>
         </div>
       </div>
 
-      <h3 class="sub-block-title" data-ka="ორი ფესვი — მცხეთა და ნატახტარი" data-en="Two Roots — Mtskheta &amp; Natakhtari">ორი ფესვი — მცხეთა და ნატახტარი</h3>
+      <h3 class="sub-block-title" data-ka="ორი ფესვი — მცხეთა და ნატახტარი" data-en="Two Roots — Mtskheta &amp; Natakhtari" data-ar="تو روتس — متسخيتا وناتاختاري">ორი ფესვი — მცხეთა და ნატახტარი</h3>
       <div class="section-banner">
         <img
           src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/shop.jpg"
@@ -1337,12 +1349,12 @@
         <div class="card">
           <div>
             <span class="tag tag-sky">Active Initiative</span>
-            <h3 data-ka="ორი ფესვი — მცხეთის კაფე" data-en="Two Roots — Mtskheta Café">ორი ფესვი — მცხეთის კაფე</h3>
-            <p data-ka="საოჯახო კაფე, ქართული საცხობი და ავთენტური კენიური ყავა." data-en="Family café, Georgian bakery, and specialty Kenyan coffee.">საოჯახო კაფე, ქართული საცხობი და ავთენტური კენიური ყავა.</p>
+            <h3 data-ka="ორი ფესვი — მცხეთის კაფე" data-en="Two Roots — Mtskheta Café" data-ar="تو روتس — مقهى متسخيتا">ორი ფესვი — მცხეთის კაფე</h3>
+            <p data-ka="საოჯახო კაფე, ქართული საცხობი და ავთენტური კენიური ყავა." data-en="Family café, Georgian bakery, and specialty Kenyan coffee." data-ar="مقهى عائلي ومخبز جورجي وقهوة كينية مختصة.">საოჯახო კაფე, ქართული საცხობი და ავთენტური კენიური ყავა.</p>
           </div>
           <div class="link-group">
-            <a class="btn-link" href="https://two-roots-mtskheta.github.io/" target="_blank" rel="noopener noreferrer" data-ka="მთავარი გვერდი ↗" data-en="Main Page ↗">მთავარი გვერდი ↗</a>
-            <a class="btn-link" href="https://two-roots-mtskheta.github.io/#visit" target="_blank" rel="noopener noreferrer" data-ka="გვეწვიეთ ↗" data-en="Visit Section ↗">გვეწვიეთ ↗</a>
+            <a class="btn-link" href="https://two-roots-mtskheta.github.io/" target="_blank" rel="noopener noreferrer" data-ka="მთავარი გვერდი ↗" data-en="Main Page ↗" data-ar="الصفحة الرئيسية ↗">მთავარი გვერდი ↗</a>
+            <a class="btn-link" href="https://two-roots-mtskheta.github.io/#visit" target="_blank" rel="noopener noreferrer" data-ka="გვეწვიეთ ↗" data-en="Visit Section ↗" data-ar="قسم الزيارة ↗">გვეწვიეთ ↗</a>
           </div>
         </div>
 
@@ -1356,12 +1368,12 @@
               onerror="this.style.display='none'"
             />
             <span class="tag tag-amber">Development Phase</span>
-            <h3 data-ka="ორი ფესვი — ნატახტარი" data-en="Two Roots — Natakhtari">ორი ფესვი — ნატახტარი</h3>
-            <p data-ka="რეკონსტრუქციის პროცესში მყოფი კომერციული და სტუმარმასპინძლობის პროექტი." data-en="Commercial and hospitality development project currently under reconstruction.">რეკონსტრუქციის პროცესში მყოფი კომერციული და სტუმარმასპინძლობის პროექტი.</p>
+            <h3 data-ka="ორი ფესვი — ნატახტარი" data-en="Two Roots — Natakhtari" data-ar="تو روتس — ناتاختاري">ორი ფესვი — ნატახტარი</h3>
+            <p data-ka="რეკონსტრუქციის პროცესში მყოფი კომერციული და სტუმარმასპინძლობის პროექტი." data-en="Commercial and hospitality development project currently under reconstruction." data-ar="مشروع تطوير تجاري وضيافة قيد إعادة الإعمار.">რეკონსტრუქციის პროცესში მყოფი კომერციული და სტუმარმასპინძლობის პროექტი.</p>
           </div>
           <div class="link-group">
-            <a class="btn-link" href="https://two-roots-mtskheta.github.io/two-roots-natakhtari/" target="_blank" rel="noopener noreferrer" data-ka="ქართული გვერდი ↗" data-en="Georgian Page ↗">ქართული გვერდი ↗</a>
-            <a class="btn-link" href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener noreferrer" data-ka="International ↗" data-en="International ↗">International ↗</a>
+            <a class="btn-link" href="https://two-roots-mtskheta.github.io/two-roots-natakhtari/" target="_blank" rel="noopener noreferrer" data-ka="ქართული გვერდი ↗" data-en="Georgian Page ↗" data-ar="النسخة الجورجية ↗">ქართული გვერდი ↗</a>
+            <a class="btn-link" href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener noreferrer" data-ka="International ↗" data-en="International ↗" data-ar="النسخة الدولية ↗">International ↗</a>
           </div>
         </div>
       </div>
@@ -1370,11 +1382,12 @@
     <!-- 4. AFRICA PROJECTS -->
     <section id="africa">
       <div class="section-header">
-        <span class="section-num" style="color: var(--accent-emerald);" data-ka="04 · აგრო-ექსპორტი და ბაზრების კვლევა" data-en="04 · Agro-Export & Market Intelligence">04 · აგრო-ექსპორტი და ბაზრების კვლევა</span>
-        <h2 data-ka="აფრიკის პროექტები — კენია და აღმოსავლეთ აფრიკა" data-en="Africa Projects — Kenya &amp; East Africa">აფრიკის პროექტები — კენია და აღმოსავლეთ აფრიკა</h2>
+        <span class="section-num" style="color: var(--accent-emerald);" data-ka="04 · აგრო-ექსპორტი და ბაზრების კვლევა" data-en="04 · Agro-Export & Market Intelligence" data-ar="04 · التصدير الزراعي وتحليلات السوق">04 · აგრო-ექსპორტი და ბაზრების კვლევა</span>
+        <h2 data-ka="აფრიკის პროექტები — კენია და აღმოსავლეთ აფრიკა" data-en="Africa Projects — Kenya &amp; East Africa" data-ar="مشاريع أفريقيا — كينيا وشرق أفريقيا">აფრიკის პროექტები — კენია და აღმოსავლეთ აფრიკა</h2>
         <p class="section-desc"
            data-ka="კენიური სპეც-ყავისა და აგრო-პროდუქციის საერთაშორისო მიწოდება, ასევე აფრიკის ბაზრების, ვაჭრობისა და ლოგისტიკის ანალიტიკური პლატფორმა."
-           data-en="International supply of Kenyan specialty coffee and fresh agro-exports, alongside an independent market intelligence platform covering East African trade and logistics.">
+           data-en="International supply of Kenyan specialty coffee and fresh agro-exports, alongside an independent market intelligence platform covering East African trade and logistics."
+           data-ar="إمداد دولي بالقهوة الكينية المختصة والمنتجات الزراعية الطازجة، إلى جانب منصة تحليلية مستقلة للتجارة واللوجستيات في شرق أفريقيا.">
           კენიური სპეც-ყავისა და აგრო-პროდუქციის საერთაშორისო მიწოდება, ასევე აფრიკის ბაზრების, ვაჭრობისა და ლოგისტიკის ანალიტიკური პლატფორმა.
         </p>
       </div>
@@ -1390,7 +1403,7 @@
             />
             <span class="tag tag-emerald">Partner Platform</span>
             <h3>Nandi Crest Coffee</h3>
-            <p data-ka="ნანდის მაღალმთიანი რეგიონის კენიური არაბიკა და საერთაშორისო ექსპორტი." data-en="High-altitude Kenyan Arabica from Nandi Hills for global export.">ნანდის მაღალმთიანი რეგიონის კენიური არაბიკა და საერთაშორისო ექსპორტი.</p>
+            <p data-ka="ნანდის მაღალმთიანი რეგიონის კენიური არაბიკა და საერთაშორისო ექსპორტი." data-en="High-altitude Kenyan Arabica from Nandi Hills for global export." data-ar="قهوة أرابيكا كينية عالية الجودة من مرتفعات ناندي للتصدير العالمي.">ნანდის მაღალმთიანი რეგიონის კენიური არაბიკა და საერთაშორისო ექსპორტი.</p>
           </div>
           <div class="link-group">
             <a class="btn-link" href="https://nandicrestcoffee-dev.github.io/" target="_blank" rel="noopener noreferrer">English ↗</a>
@@ -1408,12 +1421,12 @@
             />
             <span class="tag tag-emerald">Partner Platform</span>
             <h3>Kenya RiftBloom Exports</h3>
-            <p data-ka="კენიური ავოკადოს, ვარდებისა და ახალი მწვანილის საექსპორტო მიმართულება." data-en="Export of Kenyan avocados, roses, and fresh herbs to international markets.">კენიური ავოკადოს, ვარდებისა და ახალი მწვანილის საექსპორტო მიმართულება.</p>
+            <p data-ka="კენიური ავოკადოს, ვარდებისა და ახალი მწვანილის საექსპორტო მიმართულება." data-en="Export of Kenyan avocados, roses, and fresh herbs to international markets." data-ar="تصدير الأفوكادو والورود والأعشاب الطازجة الكينية إلى الأسواق العالمية.">კენიური ავოკადოს, ვარდებისა და ახალი მწვანილის საექსპორტო მიმართულება.</p>
           </div>
           <div class="link-group">
             <a class="btn-link" href="https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-/" target="_blank" rel="noopener noreferrer">English ↗</a>
             <a class="btn-link" href="https://africaarabiatrade-hash.github.io/Kenya-RiftBloom-Exports-RU/" target="_blank" rel="noopener noreferrer">Russian Edition ↗</a>
-            <a class="btn-link" href="https://kenyariftbloomexports.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" data-ka="ბლოგი ↗" data-en="Blog ↗">ბლოგი ↗</a>
+            <a class="btn-link" href="https://kenyariftbloomexports.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" data-ka="ბლოგი ↗" data-en="Blog ↗" data-ar="المدونة ↗">ბლოგი ↗</a>
           </div>
         </div>
 
@@ -1427,7 +1440,7 @@
             />
             <span class="tag tag-emerald">Research &amp; Intelligence</span>
             <h3>Africa Forward Insights</h3>
-            <p data-ka="ანალიტიკური პლატფორმა აფრიკის ბაზრებზე, ვაჭრობაზე, ლოგისტიკასა და ინვესტიციებზე." data-en="Independent analytical platform on African markets, trade, logistics, and investments.">ანალიტიკური პლატფორმა აფრიკის ბაზრებზე, ვაჭრობაზე, ლოგისტიკასა და ინვესტიციებზე.</p>
+            <p data-ka="ანალიტიკური პლატფორმა აფრიკის ბაზრებზე, ვაჭრობაზე, ლოგისტიკასა და ინვესტიციებზე." data-en="Independent analytical platform on African markets, trade, logistics, and investments." data-ar="منصة تحليلية مستقلة حول الأسواق الأفريقية والتجارة واللوجستيات والاستثمارات.">ანალიტიკური პლატფორმა აფრიკის ბაზრებზე, ვაჭრობაზე, ლოგისტიკასა და ინვესტიციებზე.</p>
             <img
               class="card-thumb card-thumb--below"
               src="https://raw.githubusercontent.com/mediterraneanco-sketch/my_ecosistem/main/Screenshot_20261210_093433_ChatGPT.jpg"
@@ -1436,7 +1449,7 @@
             />
           </div>
           <div class="link-group">
-            <a class="btn-link" href="https://africaforwardinsights.github.io/africa-forward-insights/" target="_blank" rel="noopener noreferrer" data-ka="ვებსაიტი ↗" data-en="Website ↗">ვებსაიტი ↗</a>
+            <a class="btn-link" href="https://africaforwardinsights.github.io/africa-forward-insights/" target="_blank" rel="noopener noreferrer" data-ka="ვებსაიტი ↗" data-en="Website ↗" data-ar="الموقع ↗">ვებსაიტი ↗</a>
             <a class="btn-link" href="https://x.com/AFIInsights" target="_blank" rel="noopener noreferrer">X (@AFIInsights) ↗</a>
           </div>
         </div>
@@ -1448,11 +1461,13 @@
       <div class="section-header">
         <span class="section-num" style="color: var(--accent-gold);"
               data-ka="ბიზნესი და ვაჭრობა · ნაირობი ↔ ახლო აღმოსავლეთი"
-              data-en="Business & Trade · Nairobi ↔ Middle East">ბიზნესი და ვაჭრობა · ნაირობი ↔ ახლო აღმოსავლეთი</span>
+              data-en="Business & Trade · Nairobi ↔ Middle East"
+              data-ar="التجارة والأعمال · نيروبي ↔ الشرق الأوسط">ბიზნესი და ვაჭრობა · ნაირობი ↔ ახლო აღმოსავლეთი</span>
         <h2>AFRICA–ARABIA TRADE DESK</h2>
         <p class="section-desc"
            data-ka="Africa–Arabia Trade Desk არის დამოუკიდებელი საერთაშორისო სავაჭრო მომსახურებისა და ბიზნესფასილიტაციის პლატფორმა, რომელიც ხელს უწყობს აღმოსავლეთ აფრიკასა და ახლო აღმოსავლეთის ბაზრებს შორის ბიზნესკავშირების დამყარებას, მომწოდებლებისა და მყიდველების მოძიებას, კომერციულ კომუნიკაციასა და სავაჭრო თანამშრომლობას."
-           data-en="Africa–Arabia Trade Desk is an independent international trade services platform facilitating business connections, supplier and buyer discovery, commercial communication and trade cooperation between East Africa and Middle Eastern markets.">
+           data-en="Africa–Arabia Trade Desk is an independent international trade services platform facilitating business connections, supplier and buyer discovery, commercial communication and trade cooperation between East Africa and Middle Eastern markets."
+           data-ar="مكتب التجارة الأفريقي العربي هو منصة مستقلة للخدمات التجارية وتسهيل الأعمال لتعزيز الروابط التجارية واكتشاف الموردين والمشترين والتعاون بين شرق أفريقيا والشرق الأوسط.">
           Africa–Arabia Trade Desk არის დამოუკიდებელი საერთაშორისო სავაჭრო მომსახურებისა და ბიზნესფასილიტაციის პლატფორმა, რომელიც ხელს უწყობს აღმოსავლეთ აფრიკასა და ახლო აღმოსავლეთის ბაზრებს შორის ბიზნესკავშირების დამყარებას, მომწოდებლებისა და მყიდველების მოძიებას, კომერციულ კომუნიკაციასა და სავაჭრო თანამშრომლობას.
         </p>
       </div>
@@ -1460,57 +1475,66 @@
       <div class="trade-desk-shell">
         <div class="desk-meta-grid">
           <div class="desk-meta-box">
-            <small data-ka="ბიზნეს-იდენტობა" data-en="Business Identity">ბიზნეს-იდენტობა</small>
+            <small data-ka="ბიზნეს-იდენტობა" data-en="Business Identity" data-ar="الهوية التجارية">ბიზნეს-იდენტობა</small>
             <strong data-ka="დამოუკიდებელი სავაჭრო სერვისები და ფასილიტაცია (ნაირობი, კენია)"
-                    data-en="Independent Trade Services &amp; Facilitation (Nairobi, Kenya)">დამოუკიდებელი სავაჭრო სერვისები და ფასილიტაცია (ნაირობი, კენია)</strong>
+                    data-en="Independent Trade Services &amp; Facilitation (Nairobi, Kenya)"
+                    data-ar="خدمات تجارية وتسهيل أعمال مستقل (نيروبي، كينيا)">დამოუკიდებელი სავაჭრო სერვისები და ფასილიტაცია (ნაირობი, კენია)</strong>
           </div>
           <div class="desk-meta-box">
-            <small data-ka="სამიზნე ბაზრები" data-en="Target Markets">სამიზნე ბაზრები</small>
+            <small data-ka="სამიზნე ბაზრები" data-en="Target Markets" data-ar="الأسواق المستهدفة">სამიზნე ბაზრები</small>
             <strong data-ka="აღმოსავლეთ აფრიკა (კენია) · UAE · საუდის არაბეთი · კატარი"
-                    data-en="East Africa (Kenya) · UAE · Saudi Arabia · Qatar">აღმოსავლეთ აფრიკა (კენია) · UAE · საუდის არაბეთი · კატარი</strong>
+                    data-en="East Africa (Kenya) · UAE · Saudi Arabia · Qatar"
+                    data-ar="شرق أفريقيا (كينيا) · الإمارات · السعودية · قطر">აღმოსავლეთ აფრიკა (კენია) · UAE · საუდის არაბეთი · კატარი</strong>
           </div>
           <div class="desk-meta-box">
-            <small data-ka="სტატუსი" data-en="Operational Role">სტატუსი</small>
+            <small data-ka="სტატუსი" data-en="Operational Role" data-ar="الدور التشغيلي">სტატუსი</small>
             <strong data-ka="არ არის მწარმოებელი, პროდუქტის მფლობელი ან პირდაპირი ექსპორტიორი"
-                    data-en="Not a Producer, Owner, Direct Exporter, or Commodity Trader">არ არის მწარმოებელი, პროდუქტის მფლობელი ან პირდაპირი ექსპორტიორი</strong>
+                    data-en="Not a Producer, Owner, Direct Exporter, or Commodity Trader"
+                    data-ar="ليس منتجاً أو مالكاً أو مصدراً مباشراً أو متداول سلع">არ არის მწარმოებელი, პროდუქტის მფლობელი ან პირდაპირი ექსპორტიორი</strong>
           </div>
         </div>
 
-        <h3 class="desk-subhead" data-ka="ძირითადი სერვისები" data-en="Core Services">ძირითადი სერვისები</h3>
+        <h3 class="desk-subhead" data-ka="ძირითადი სერვისები" data-en="Core Services" data-ar="الخدمات الأساسية">ძირითადი სერვისები</h3>
         <div class="desk-services">
           <div class="desk-service-item">
             <strong>1. Supplier Discovery</strong>
             <span data-ka="პოტენციური მომწოდებლებისა და მწარმოებლების იდენტიფიცირება აღმოსავლეთ აფრიკაში."
-                  data-en="Identifying potential suppliers and producers in East Africa.">პოტენციური მომწოდებლებისა და მწარმოებლების იდენტიფიცირება აღმოსავლეთ აფრიკაში.</span>
+                  data-en="Identifying potential suppliers and producers in East Africa."
+                  data-ar="تحديد الموردين والمنتجين المحتملين في شرق أفريقيا.">პოტენციური მომწოდებლებისა და მწარმოებლების იდენტიფიცირება აღმოსავლეთ აფრიკაში.</span>
           </div>
           <div class="desk-service-item">
             <strong>2. Buyer Discovery</strong>
             <span data-ka="პოტენციური მყიდველებისა და კომერციული პარტნიორების მოძიება ახლო აღმოსავლეთში."
-                  data-en="Identifying potential buyers and commercial partners in the Middle East.">პოტენციური მყიდველებისა და კომერციული პარტნიორების მოძიება ახლო აღმოსავლეთში.</span>
+                  data-en="Identifying potential buyers and commercial partners in the Middle East."
+                  data-ar="تحديد المشترين والشركاء التجاريين المحتملين في الشرق الأوسط.">პოტენციური მყიდველებისა და კომერციული პარტნიორების მოძიება ახლო აღმოსავლეთში.</span>
           </div>
           <div class="desk-service-item">
             <strong>3. Business Introductions</strong>
             <span data-ka="შესაბამისი მყიდველებისა და მომწოდებლების დაკავშირება."
-                  data-en="Connecting suitable buyers and suppliers.">შესაბამისი მყიდველებისა და მომწოდებლების დაკავშირება.</span>
+                  data-en="Connecting suitable buyers and suppliers."
+                  data-ar="الربط بين المشترين والموردين المناسبين.">შესაბამისი მყიდველებისა და მომწოდებლების დაკავშირება.</span>
           </div>
           <div class="desk-service-item">
             <strong>4. Trade Facilitation</strong>
             <span data-ka="საწყისი მოლაპარაკებების, კომერციული კომუნიკაციისა და კოორდინაციის მხარდაჭერა."
-                  data-en="Supporting initial negotiations, commercial communication and coordination.">საწყისი მოლაპარაკებების, კომერციული კომუნიკაციისა და კოორდინაციის მხარდაჭერა.</span>
+                  data-en="Supporting initial negotiations, commercial communication and coordination."
+                  data-ar="دعم المفاوضات الأولية والتواصل التجاري والتنسيق.">საწყისი მოლაპარაკებების, კომერციული კომუნიკაციისა და კოორდინაციის მხარდაჭერა.</span>
           </div>
           <div class="desk-service-item">
             <strong>5. Supplier Information &amp; Preliminary Verification</strong>
             <span data-ka="რელევანტური მონაცემების შეგროვება და სისტემატიზაცია."
-                  data-en="Collecting and organizing relevant supplier information.">რელევანტური მონაცემების შეგროვება და სისტემატიზაცია.</span>
+                  data-en="Collecting and organizing relevant supplier information."
+                  data-ar="جمع وتنظيم المعلومات ذات الصلة عن الموردين.">რელევანტური მონაცემების შეგროვება და სისტემატიზაცია.</span>
           </div>
           <div class="desk-service-item">
             <strong>6. Market Intelligence</strong>
             <span data-ka="სასაზღვრო ვაჭრობასთან დაკავშირებული კვლევა და კომერციული ინფორმაცია."
-                  data-en="Providing market research and commercial information relevant to cross-border trade.">სასაზღვრო ვაჭრობასთან დაკავშირებული კვლევა და კომერციული ინფორმაცია.</span>
+                  data-en="Providing market research and commercial information relevant to cross-border trade."
+                  data-ar="تقديم أبحاث السوق والمعلومات التجارية المتعلقة بالتجارة العابرة للحدود.">სასაზღვრო ვაჭრობასთან დაკავშირებული კვლევა და კომერციული ინფორმაცია.</span>
           </div>
         </div>
 
-        <h3 class="desk-subhead" data-ka="სამიზნე სექტორები და პოტენციური კატეგორიები" data-en="Target Sectors &amp; Potential Trade Categories">სამიზნე სექტორები და პოტენციური კატეგორიები</h3>
+        <h3 class="desk-subhead" data-ka="სამიზნე სექტორები და პოტენციური კატეგორიები" data-en="Target Sectors &amp; Potential Trade Categories" data-ar="القطاعات المستهدفة والفئات التجارية">სამიზნე სექტორები და პოტენციური კატეგორიები</h3>
         <div class="desk-sectors-list">
           <span class="desk-sector-pill">Kenyan Specialty Coffee</span>
           <span class="desk-sector-pill">Avocados</span>
@@ -1518,24 +1542,26 @@
           <span class="desk-sector-pill">Selected Agricultural Products</span>
         </div>
 
-        <h3 class="desk-subhead" data-ka="სერვისის კომერციული მოდელი" data-en="Commercial Service Model">სერვისის კომერციული მოდელი</h3>
+        <h3 class="desk-subhead" data-ka="სერვისის კომერციული მოდელი" data-en="Commercial Service Model" data-ar="النموذج التجاري للخدمة">სერვისის კომერციული მოდელი</h3>
         <div class="desk-revenue-grid">
-          <div class="desk-revenue-item" data-ka="შეთანხმებული მომსახურების საფასური" data-en="Agreed service fees">შეთანხმებული მომსახურების საფასური</div>
-          <div class="desk-revenue-item" data-ka="მომწოდებლების მოძიებისა და კვლევის საფასური" data-en="Supplier discovery and research fees">მომწოდებლების მოძიებისა და კვლევის საფასური</div>
-          <div class="desk-revenue-item" data-ka="კომერციული ფასილიტაციის საკომისიო" data-en="Commercial facilitation fees">კომერციული ფასილიტაციის საკომისიო</div>
-          <div class="desk-revenue-item" data-ka="შედეგზე დაფუძნებული საკომისიო (ხელშეკრულებით)" data-en="Success-based commissions, where contractually agreed">შედეგზე დაფუძნებული საკომისიო (ხელშეკრულებით)</div>
+          <div class="desk-revenue-item" data-ka="შეთანხმებული მომსახურების საფასური" data-en="Agreed service fees" data-ar="رسوم خدمات متفق عليها">შეთანხმებული მომსახურების საფასური</div>
+          <div class="desk-revenue-item" data-ka="მომწოდებლების მოძიებისა და კვლევის საფასური" data-en="Supplier discovery and research fees" data-ar="رسوم البحث واكتشاف الموردين">მომწოდებლების მოძიებისა და კვლევის საფასური</div>
+          <div class="desk-revenue-item" data-ka="კომერციული ფასილიტაციის საკომისიო" data-en="Commercial facilitation fees" data-ar="رسوم التسهيل التجاري">კომერციული ფასილიტაციის საკომისიო</div>
+          <div class="desk-revenue-item" data-ka="შედეგზე დაფუძნებული საკომისიო (ხელშეკრულებით)" data-en="Success-based commissions, where contractually agreed" data-ar="عمولات قائمة على النجاح وفق العقد">შედეგზე დაფუძნებული საკომისიო (ხელშეკრულებით)</div>
         </div>
 
         <div class="desk-disclaimer"
              data-ka="მნიშვნელოვანი შენიშვნა: Africa–Arabia Trade Desk არის დამოუკიდებელი ფასილიტაციის ინიციატივა და არ ფლობს, არ აწარმოებს და პირდაპირ არ ახორციელებს ჩამოთვლილი პროდუქტების ექსპორტს. პლატფორმა არ გასცემს იურიდიულ სერტიფიკატებს, ფინანსურ გარანტიებს, ხარისხის სერტიფიცირებას ან საბაჟო გაფორმებას."
-             data-en="Scope Notice: Africa–Arabia Trade Desk is an independent facilitation initiative and does not own, manufacture, or directly export the listed products. It does not provide legal certification, financial guarantees, product quality certification, or customs clearance unless formally established.">
+             data-en="Scope Notice: Africa–Arabia Trade Desk is an independent facilitation initiative and does not own, manufacture, or directly export the listed products. It does not provide legal certification, financial guarantees, product quality certification, or customs clearance unless formally established."
+             data-ar="تنويه النطاق: مكتب التجارة الأفريقي العربي مبادرة تسهيل مستقلة ولا يملك أو ينتج أو يصدّر المنتجات المذكورة مباشرة، ولا يقدم شهادات قانونية أو ضمانات مالية أو تخليصاً جمركياً.">
           მნიშვნელოვანი შენიშვნა: Africa–Arabia Trade Desk არის დამოუკიდებელი ფასილიტაციის ინიციატივა და არ ფლობს, არ აწარმოებს და პირდაპირ არ ახორციელებს ჩამოთვლილი პროდუქტების ექსპორტს. პლატფორმა არ გასცემს იურიდიულ სერტიფიკატებს, ფინანსურ გარანტიებს, ხარისხის სერტიფიცირებას ან საბაჟო გაფორმებას.
         </div>
 
         <div class="link-group" style="margin-top: 18px;">
           <a class="btn-primary" href="#contact-partnerships" onclick="selectTradeDeskInquiry('Trade Opportunity')"
              data-ka="Discuss a Trade Opportunity →"
-             data-en="Discuss a Trade Opportunity →">Discuss a Trade Opportunity →</a>
+             data-en="Discuss a Trade Opportunity →"
+             data-ar="مناقشة فرصة تجارية ←">Discuss a Trade Opportunity →</a>
         </div>
       </div>
     </section>
@@ -1543,11 +1569,12 @@
     <!-- 5. CULTURAL PROJECTS -->
     <section id="culture">
       <div class="section-header">
-        <span class="section-num" style="color: var(--accent-purple);" data-ka="05 · ვაჟა-ფშაველას მემკვიდრეობა საერთაშორისო გამოცემებში" data-en="05 · Vazha-Pshavela Literary Adaptations">05 · ვაჟა-ფშაველას მემკვიდრეობა საერთაშორისო გამოცემებში</span>
-        <h2 data-ka="კულტურული პროექტები — ლიტერატურული გამოცემები" data-en="Cultural Projects — Literary Editions">კულტურული პროექტები — ლიტერატურული გამოცემები</h2>
+        <span class="section-num" style="color: var(--accent-purple);" data-ka="05 · ვაჟა-ფშაველას მემკვიდრეობა საერთაშორისო გამოცემებში" data-en="05 · Vazha-Pshavela Literary Adaptations" data-ar="05 · اقتباسات أدبية لفاجا بشافيلا">05 · ვაჟა-ფშაველას მემკვიდრეობა საერთაშორისო გამოცემებში</span>
+        <h2 data-ka="კულტურული პროექტები — ლიტერატურული გამოცემები" data-en="Cultural Projects — Literary Editions" data-ar="المشاريع الثقافية — الإصدارات الأدبية">კულტურული პროექტები — ლიტერატურული გამოცემები</h2>
         <p class="section-desc"
            data-ka="ვაჟა-ფშაველას ნაწარმოებების ციფრული ადაპტაციები ქართულ, ინგლისურ და საერთაშორისო გამოცემებში."
-           data-en="Digital adaptations of Vazha-Pshavela's literary works across Georgian, English, and international editions.">
+           data-en="Digital adaptations of Vazha-Pshavela's literary works across Georgian, English, and international editions."
+           data-ar="اقتباسات رقمية لأعمال فاجا بشافيلا الأدبية في إصدارات جورجية وإنجليزية ودولية.">
           ვაჟა-ფშაველას ნაწარმოებების ციფრული ადაპტაციები ქართულ, ინგლისურ და საერთაშორისო გამოცემებში.
         </p>
       </div>
@@ -1565,8 +1592,8 @@
         <div class="card">
           <div>
             <span class="tag tag-purple">Publication</span>
-            <h3 data-ka="„სტუმარ-მასპინძელი“ — Host and Guest" data-en="Host and Guest — „სტუმარ-მასპინძელი“">„სტუმარ-მასპინძელი“ — Host and Guest</h3>
-            <p data-ka="ინგლისური ვებსაიტი, ბლოგ-გამოცემები და საერთაშორისო ადაპტაცია." data-en="English website, blog editions, and international adaptation.">ინგლისური ვებსაიტი, ბლოგ-გამოცემები და საერთაშორისო ადაპტაცია.</p>
+            <h3 data-ka="„სტუმარ-მასპინძელი“ — Host and Guest" data-en="Host and Guest — „სტუმარ-მასპინძელი“" data-ar="الضيف والمضيف — سْتومار ماسبينذلي">„სტუმარ-მასპინძელი“ — Host and Guest</h3>
+            <p data-ka="ინგლისური ვებსაიტი, ბლოგ-გამოცემები და საერთაშორისო ადაპტაცია." data-en="English website, blog editions, and international adaptation." data-ar="موقع إنجليزي وإصدارات مدونة واقتباس دولي.">ინგლისური ვებსაიტი, ბლოგ-გამოცემები და საერთაშორისო ადაპტაცია.</p>
           </div>
           <div class="link-group">
             <a class="btn-link" href="https://mediterraneanco-sketch.github.io/hg/" target="_blank" rel="noopener noreferrer">EN / Web ↗</a>
@@ -1579,8 +1606,8 @@
         <div class="card">
           <div>
             <span class="tag tag-purple">Publication</span>
-            <h3 data-ka="„შვლის ნუკრის ნაამბობი“ — The Fawn’s Tale" data-en="The Fawn’s Tale — „შვლის ნუკრის ნაამბობი“">„შვლის ნუკრის ნაამბობი“ — The Fawn’s Tale</h3>
-            <p data-ka="ინგლისური ციფრული გამოცემა, ბლოგი და საერთაშორისო ადაპტაცია (Uyun Al-Ghazal)." data-en="English digital edition, dedicated blog, and international adaptation (Uyun Al-Ghazal).">ინგლისური ციფრული გამოცემა, ბლოგი და საერთაშორისო ადაპტაცია (Uyun Al-Ghazal).</p>
+            <h3 data-ka="„შვლის ნუკრის ნაამბობი“ — The Fawn’s Tale" data-en="The Fawn’s Tale — „შვლის ნუკრის ნაამბობი“" data-ar="حكاية الغزال — عيون الغزال">„შვლის ნუკრის ნაამბობი“ — The Fawn’s Tale</h3>
+            <p data-ka="ინგლისური ციფრული გამოცემა, ბლოგი და საერთაშორისო ადაპტაცია (Uyun Al-Ghazal)." data-en="English digital edition, dedicated blog, and international adaptation (Uyun Al-Ghazal)." data-ar="إصدار رقمي إنجليزي ومدونة واقتباس دولي (عيون الغزال).">ინგლისური ციფრული გამოცემა, ბლოგი და საერთაშორისო ადაპტაცია (Uyun Al-Ghazal).</p>
           </div>
           <div class="link-group">
             <a class="btn-link" href="https://mediterraneanco-sketch.github.io/fawns-tale/" target="_blank" rel="noopener noreferrer">EN Web ↗</a>
@@ -1592,33 +1619,33 @@
         <div class="card">
           <div>
             <span class="tag tag-purple">Publication</span>
-            <h3 data-ka="„ხმელი წიფელი“" data-en="The Withered Beech — „ხმელი წიფელი“">„ხმელი წიფელი“</h3>
-            <p data-ka="ვაჟა-ფშაველას ნაწარმოების ქართული ციფრული ნარატიული ადაპტაცია." data-en="Georgian digital narrative adaptation of Vazha-Pshavela's classic work.">ვაჟა-ფშაველას ნაწარმოების ქართული ციფრული ნარატიული ადაპტაცია.</p>
+            <h3 data-ka="„ხმელი წიფელი“" data-en="The Withered Beech — „ხმელი წიფელი“" data-ar="الزانة الذابلة">„ხმელი წიფელი“</h3>
+            <p data-ka="ვაჟა-ფშაველას ნაწარმოების ქართული ციფრული ნარატიული ადაპტაცია." data-en="Georgian digital narrative adaptation of Vazha-Pshavela's classic work." data-ar="اقتباس سردي رقمي جورجي لعمل فاجا بشافيلا الكلاسيكي.">ვაჟა-ფშაველას ნაწარმოების ქართული ციფრული ნარატიული ადაპტაცია.</p>
           </div>
           <div class="link-group">
-            <a class="btn-link" href="https://mediterraneanco-sketch.github.io/Khmelitsipeli/" target="_blank" rel="noopener noreferrer" data-ka="გამოცემის ნახვა ↗" data-en="Read Edition ↗">გამოცემის ნახვა ↗</a>
+            <a class="btn-link" href="https://mediterraneanco-sketch.github.io/Khmelitsipeli/" target="_blank" rel="noopener noreferrer" data-ka="გამოცემის ნახვა ↗" data-en="Read Edition ↗" data-ar="قراءة الإصدار ↗">გამოცემის ნახვა ↗</a>
           </div>
         </div>
 
         <div class="card">
           <div>
             <span class="tag tag-purple">Publication</span>
-            <h3 data-ka="„არწივი ვნახე დაჭრილი“" data-en="The Wounded Eagle — „არწივი ვნახე დაჭრილი“">„არწივი ვნახე დაჭრილი“</h3>
-            <p data-ka="ვაჟა-ფშაველას ნაწარმოების ქართული, ინგლისური და არაბული ციფრული ნარატიული ადაპტაცია." data-en="Georgian, English, and Arabic digital narrative adaptation of Vazha-Pshavela's classic work.">ვაჟა-ფშაველას ნაწარმოების ქართული, ინგლისური და არაბული ციფრული ნარატიული ადაპტაცია.</p>
+            <h3 data-ka="„არწივი ვნახე დაჭრილი“" data-en="The Wounded Eagle — „არწივი ვნახე დაჭრილი“" data-ar="النسر الجريح">„არწივი ვნახე დაჭრილი“</h3>
+            <p data-ka="ვაჟა-ფშაველას ნაწარმოების ქართული, ინგლისური და არაბული ციფრული ნარატიული ადაპტაცია." data-en="Georgian, English, and Arabic digital narrative adaptation of Vazha-Pshavela's classic work." data-ar="اقتباس سردي رقمي جورجي وإنجليزي وعربي لعمل فاجا بشافيلا.">ვაჟა-ფშაველას ნაწარმოების ქართული, ინგლისური და არაბული ციფრული ნარატიული ადაპტაცია.</p>
           </div>
           <div class="link-group">
-            <a class="btn-link" href="https://mediterraneanco-sketch.github.io/the-wounded-eagle/" target="_blank" rel="noopener noreferrer" data-ka="არწივი ვნახე დაჭრილი ↗" data-en="The Wounded Eagle ↗">არწივი ვნახე დაჭრილი ↗</a>
+            <a class="btn-link" href="https://mediterraneanco-sketch.github.io/the-wounded-eagle/" target="_blank" rel="noopener noreferrer" data-ka="არწივი ვნახე დაჭრილი ↗" data-en="The Wounded Eagle ↗" data-ar="النسر الجريح ↗">არწივი ვნახე დაჭრილი ↗</a>
           </div>
         </div>
 
         <div class="card">
           <div>
             <span class="tag tag-purple">Publication</span>
-            <h3 data-ka="„ჩხიკვთა ქორწილი“" data-en="The Wedding of the Jays — „ჩხიკვთა ქორწილი“">„ჩხიკვთა ქორწილი“</h3>
-            <p data-ka="ვაჟა-ფშაველას ნაწარმოების ოთხენოვანი (ქართული, ინგლისური, არაბული, სუაჰილი) ინტერაქტიული ვებგამოცემა." data-en="Four-language (Georgian, English, Arabic, Kiswahili) interactive web edition of Vazha-Pshavela's classic work.">ვაჟა-ფშაველას ნაწარმოების ოთხენოვანი (ქართული, ინგლისური, არაბული, სუაჰილი) ინტერაქტიული ვებგამოცემა.</p>
+            <h3 data-ka="„ჩხიკვთა ქორწილი“" data-en="The Wedding of the Jays — „ჩხიკვთა ქორწილი“" data-ar="عرس القيقب">„ჩხიკვთა ქორწილი“</h3>
+            <p data-ka="ვაჟა-ფშაველას ნაწარმოების ოთხენოვანი (ქართული, ინგლისური, არაბული, სუაჰილი) ინტერაქტიული ვებგამოცემა." data-en="Four-language (Georgian, English, Arabic, Kiswahili) interactive web edition of Vazha-Pshavela's classic work." data-ar="إصدار ويب تفاعلي رباعي اللغات (الجورجية والإنجليزية والعربية والسواحيلية).">ვაჟა-ფშაველას ნაწარმოების ოთხენოვანი (ქართული, ინგლისური, არაბული, სუაჰილი) ინტერაქტიული ვებგამოცემა.</p>
           </div>
           <div class="link-group">
-            <a class="btn-link" href="https://mediterraneanco-sketch.github.io/chkhikvta-kortsili/" target="_blank" rel="noopener noreferrer" data-ka="ჩხიკვთა ქორწილი ↗" data-en="The Wedding of the Jays ↗">ჩხიკვთა ქორწილი ↗</a>
+            <a class="btn-link" href="https://mediterraneanco-sketch.github.io/chkhikvta-kortsili/" target="_blank" rel="noopener noreferrer" data-ka="ჩხიკვთა ქორწილი ↗" data-en="The Wedding of the Jays ↗" data-ar="عرس القيقب ↗">ჩხიკვთა ქორწილი ↗</a>
           </div>
         </div>
       </div>
@@ -1627,8 +1654,8 @@
     <!-- 6. PERSONAL PROFILES & ARCHIVE LINKS -->
     <section id="profiles">
       <div class="section-header">
-        <span class="section-num" style="color: var(--text-secondary);" data-ka="06 · დამფუძნებელი და სოციალური ბმულები" data-en="06 · Founder &amp; Social Links">06 · დამფუძნებელი და სოციალური ბმულები</span>
-        <h2 data-ka="პირადი პროფილები და გაზიარებული არხები" data-en="Personal Profiles &amp; Shared Channels">პირადი პროფილები და გაზიარებული არხები</h2>
+        <span class="section-num" style="color: var(--text-secondary);" data-ka="06 · დამფუძნებელი და სოციალური ბმულები" data-en="06 · Founder &amp; Social Links" data-ar="06 · المؤسس والروابط الاجتماعية">06 · დამფუძნებელი და სოციალური ბმულები</span>
+        <h2 data-ka="პირადი პროფილები და გაზიარებული არხები" data-en="Personal Profiles &amp; Shared Channels" data-ar="الملفات الشخصية والقنوات المشتركة">პირადი პროფილები და გაზიარებული არხები</h2>
       </div>
 
       <div class="section-banner">
@@ -1643,9 +1670,10 @@
         <div class="card">
           <div>
             <span class="tag tag-gold">Active Initiative</span>
-            <h3 data-ka="ვახტანგ იმერლიშვილი" data-en="Vakhtang Imerlishvili">ვახტანგ იმერლიშვილი</h3>
+            <h3 data-ka="ვახტანგ იმერლიშვილი" data-en="Vakhtang Imerlishvili" data-ar="فاختانغ إيميرليشفيلي">ვახტანგ იმერლიშვილი</h3>
             <p data-ka="Founder | საერთაშორისო ბიზნეს და კულტურული ინიციატივები | საქართველო, აღმოსავლეთ აფრიკა და ახლო აღმოსავლეთი."
-               data-en="Founder | International Business &amp; Cultural Initiatives | Georgia, East Africa &amp; Middle East.">Founder | საერთაშორისო ბიზნეს და კულტურული ინიციატივები | საქართველო, აღმოსავლეთ აფრიკა და ახლო აღმოსავლეთი.</p>
+               data-en="Founder | International Business &amp; Cultural Initiatives | Georgia, East Africa &amp; Middle East."
+               data-ar="المؤسس | مبادرات الأعمال والثقافة الدولية | جورجيا وشرق أفريقيا والشرق الأوسط.">Founder | საერთაშორისო ბიზნეს და კულტურული ინიციატივები | საქართველო, აღმოსავლეთ აფრიკა და ახლო აღმოსავლეთი.</p>
           </div>
           <div class="link-group">
             <a class="btn-link" href="https://www.instagram.com/vakhtang.imerlishvili/" target="_blank" rel="noopener noreferrer">Instagram (@vakhtang.imerlishvili) ↗</a>
@@ -1664,8 +1692,8 @@
               onerror="this.style.display='none'"
             />
             <span class="tag tag-sky">Partner Platform</span>
-            <h3 data-ka="Facebook-ის გაზიარებული ბმულები" data-en="Facebook Shared Links">Facebook-ის გაზიარებული ბმულები</h3>
-            <p data-ka="ეკოსისტემასთან დაკავშირებული Facebook პოსტები და გვერდები." data-en="Ecosystem-related Facebook shares and community pages.">ეკოსისტემასთან დაკავშირებული Facebook პოსტები და გვერდები.</p>
+            <h3 data-ka="Facebook-ის გაზიარებული ბმულები" data-en="Facebook Shared Links" data-ar="روابط فيسبوك المشتركة">Facebook-ის გაზიარებული ბმულები</h3>
+            <p data-ka="ეკოსისტემასთან დაკავშირებული Facebook პოსტები და გვერდები." data-en="Ecosystem-related Facebook shares and community pages." data-ar="منشورات وصفحات فيسبوك المرتبطة بالمنظومة.">ეკოსისტემასთან დაკავშირებული Facebook პოსტები და გვერდები.</p>
           </div>
           <div class="link-group">
             <a class="btn-link" href="https://www.facebook.com/share/1KWdyPxHAU/" target="_blank" rel="noopener noreferrer">Rent a Car ↗</a>
@@ -1683,11 +1711,13 @@
       <div class="section-header">
         <span class="section-num" style="color: var(--accent-emerald);"
               data-ka="პირდაპირი კომუნიკაცია · პარტნიორობა და ვაჭრობა"
-              data-en="Direct Inquiry · Partnerships &amp; Trade">პირდაპირი კომუნიკაცია · პარტნიორობა და ვაჭრობა</span>
-        <h2 data-ka="Discuss a Trade Opportunity" data-en="Discuss a Trade Opportunity">Discuss a Trade Opportunity</h2>
+              data-en="Direct Inquiry · Partnerships &amp; Trade"
+              data-ar="تواصل مباشر · الشراكات والتجارة">პირდაპირი კომუნიკაცია · პარტნიორობა და ვაჭრობა</span>
+        <h2 data-ka="Discuss a Trade Opportunity" data-en="Discuss a Trade Opportunity" data-ar="مناقشة فرصة تجارية">Discuss a Trade Opportunity</h2>
         <p class="section-desc"
            data-ka="დაგვიკავშირდით სავაჭრო ფასილიტაციის, პარტნიორობის, ტურიზმის, ინვესტიციების ან კულტურული პროექტების საკითხებზე."
-           data-en="Reach out regarding trade facilitation, partnerships, tourism, investments, or cultural initiatives.">
+           data-en="Reach out regarding trade facilitation, partnerships, tourism, investments, or cultural initiatives."
+           data-ar="تواصل معنا بخصوص تسهيل التجارة أو الشراكات أو السياحة أو الاستثمارات أو المشاريع الثقافية.">
           დაგვიკავშირდით სავაჭრო ფასილიტაციის, პარტნიორობის, ტურიზმის, ინვესტიციების ან კულტურული პროექტების საკითხებზე.
         </p>
       </div>
@@ -1702,41 +1732,45 @@
 
           <div class="form-grid">
             <div class="form-field">
-              <label for="fullName" data-ka="სრული სახელი *" data-en="Full Name *">სრული სახელი *</label>
+              <label for="fullName" data-ka="სრული სახელი *" data-en="Full Name *" data-ar="الاسم الكامل *">სრული სახელი *</label>
               <input type="text" id="fullName" name="fullName" required
                      placeholder="Vakhtang Imerlishvili"
                      data-placeholder-ka="მაგ. ვახტანგ იმერლიშვილი"
-                     data-placeholder-en="Vakhtang Imerlishvili" />
+                     data-placeholder-en="Vakhtang Imerlishvili"
+                     data-placeholder-ar="مثال: فاختانغ إيميرليشفيلي" />
             </div>
 
             <div class="form-field">
-              <label for="organization" data-ka="ბიზნესი / ორგანიზაცია *" data-en="Business / Organization *">ბიზნესი / ორგანიზაცია *</label>
+              <label for="organization" data-ka="ბიზნესი / ორგანიზაცია *" data-en="Business / Organization *" data-ar="الشركة / المؤسسة *">ბიზნესი / ორგანიზაცია *</label>
               <input type="text" id="organization" name="organization" required
                      placeholder="კომპანიის ან ორგანიზაციის სახელი"
                      data-placeholder-ka="კომპანიის ან ორგანიზაციის სახელი"
-                     data-placeholder-en="Company or Institution Name" />
+                     data-placeholder-en="Company or Institution Name"
+                     data-placeholder-ar="اسم الشركة أو المؤسسة" />
             </div>
 
             <div class="form-field">
-              <label for="country" data-ka="ქვეყანა *" data-en="Country *">ქვეყანა *</label>
+              <label for="country" data-ka="ქვეყანა *" data-en="Country *" data-ar="الدولة *">ქვეყანა *</label>
               <input type="text" id="country" name="country" required
                      placeholder="საქართველო / კენია / UAE / Qatar..."
                      data-placeholder-ka="საქართველო / კენია / UAE / Qatar..."
-                     data-placeholder-en="Georgia / Kenya / UAE / Saudi Arabia / Qatar..." />
+                     data-placeholder-en="Georgia / Kenya / UAE / Saudi Arabia / Qatar..."
+                     data-placeholder-ar="جورجيا / كينيا / الإمارات / السعودية / قطر..." />
             </div>
 
             <div class="form-field">
-              <label for="emailAddress" data-ka="ელფოსტა *" data-en="Email *">ელფოსტა *</label>
+              <label for="emailAddress" data-ka="ელფოსტა *" data-en="Email *" data-ar="البريد الإلكتروني *">ელფოსტა *</label>
               <input type="email" id="emailAddress" name="emailAddress" required
                      placeholder="name@organization.com"
                      data-placeholder-ka="name@organization.com"
-                     data-placeholder-en="name@organization.com" />
+                     data-placeholder-en="name@organization.com"
+                     data-placeholder-ar="name@organization.com" />
             </div>
 
             <div class="form-field">
-              <label for="sectorOfInterest" data-ka="პროდუქტი ან სექტორი *" data-en="Product or Sector of Interest *">პროდუქტი ან სექტორი *</label>
+              <label for="sectorOfInterest" data-ka="პროდუქტი ან სექტორი *" data-en="Product or Sector of Interest *" data-ar="المنتج أو القطاع المطلوب *">პროდუქტი ან სექტორი *</label>
               <select id="sectorOfInterest" name="sectorOfInterest" required>
-                <option value="" disabled selected data-ka="აირჩიეთ სექტორი..." data-en="Select product or sector...">აირჩიეთ სექტორი...</option>
+                <option value="" disabled selected data-ka="აირჩიეთ სექტორი..." data-en="Select product or sector..." data-ar="اختر المنتج أو القطاع...">აირჩიეთ სექტორი...</option>
                 <option value="Kenyan Specialty Coffee">Kenyan Specialty Coffee</option>
                 <option value="Avocados">Avocados</option>
                 <option value="Cut Flowers">Cut Flowers</option>
@@ -1747,9 +1781,9 @@
             </div>
 
             <div class="form-field">
-              <label for="inquiryType" data-ka="მოთხოვნის ტიპი *" data-en="Type of Inquiry *">მოთხოვნის ტიპი *</label>
+              <label for="inquiryType" data-ka="მოთხოვნის ტიპი *" data-en="Type of Inquiry *" data-ar="نوع الاستفسار *">მოთხოვნის ტიპი *</label>
               <select id="inquiryType" name="inquiryType" required>
-                <option value="" disabled selected data-ka="აირჩიეთ ტიპი..." data-en="Select type of inquiry...">აირჩიეთ ტიპი...</option>
+                <option value="" disabled selected data-ka="აირჩიეთ ტიპი..." data-en="Select type of inquiry..." data-ar="اختر نوع الاستفسار...">აირჩიეთ ტიპი...</option>
                 <option value="Trade Opportunity">Trade Opportunity</option>
                 <option value="Supplier Discovery">Supplier Discovery</option>
                 <option value="Buyer Discovery">Buyer Discovery</option>
@@ -1759,9 +1793,9 @@
             </div>
 
             <div class="form-field form-field--full">
-              <label for="projectSelect" data-ka="პროექტის არჩევა *" data-en="Project Selection *">პროექტის არჩევა *</label>
+              <label for="projectSelect" data-ka="პროექტის არჩევა *" data-en="Project Selection *" data-ar="اختيار المشروع *">პროექტის არჩევა *</label>
               <select id="projectSelect" name="projectSelect" required>
-                <option value="" disabled selected data-ka="აირჩიეთ პროექტი..." data-en="Select a project...">აირჩიეთ პროექტი...</option>
+                <option value="" disabled selected data-ka="აირჩიეთ პროექტი..." data-en="Select a project..." data-ar="اختر مشروعاً...">აირჩიეთ პროექტი...</option>
                 <option value="Africa-Arabia Trade Desk">Africa–Arabia Trade Desk</option>
                 <option value="Chargali Legacy">Chargali Legacy</option>
                 <option value="Chargali Select">Chargali Select</option>
@@ -1776,22 +1810,24 @@
             </div>
 
             <div class="form-field form-field--full">
-              <label for="message" data-ka="შეტყობინება *" data-en="Message *">შეტყობინება *</label>
+              <label for="message" data-ka="შეტყობინება *" data-en="Message *" data-ar="الرسالة *">შეტყობინება *</label>
               <textarea id="message" name="message" rows="5" required
                         placeholder="აღწერეთ თქვენი სავაჭრო მოთხოვნა, ბაზარი ან პარტნიორობის წინადადება..."
                         data-placeholder-ka="აღწერეთ თქვენი სავაჭრო მოთხოვნა, ბაზარი ან პარტნიორობის წინადადება..."
-                        data-placeholder-en="Describe your trade opportunity, target market, or partnership proposal..."></textarea>
+                        data-placeholder-en="Describe your trade opportunity, target market, or partnership proposal..."
+                        data-placeholder-ar="صف فرصتك التجارية أو السوق المستهدف أو مقترح الشراكة..."></textarea>
             </div>
           </div>
 
           <div class="form-actions">
             <span style="font-size: 0.78rem; color: var(--text-muted);"
                   data-ka="სპამისგან დაცვა ჩართულია · მოთხოვნები მარშრუტირდება არჩეული პროექტის მიხედვით"
-                  data-en="Spam protection active · Inquiries routed by selected project">
+                  data-en="Spam protection active · Inquiries routed by selected project"
+                  data-ar="حماية البريد المزعج مفعّلة · تُوجّه الطلبات حسب المشروع المختار">
               სპამისგან დაცვა ჩართულია · მოთხოვნები მარშრუტირდება არჩეული პროექტის მიხედვით
             </span>
             <button type="submit" id="submitPartnershipBtn" class="btn-submit"
-                    data-ka="შეტყობინების გაგზავნა" data-en="Submit Message">შეტყობინების გაგზავნა</button>
+                    data-ka="შეტყობინების გაგზავნა" data-en="Submit Message" data-ar="إرسال الرسالة">შეტყობინების გაგზავნა</button>
           </div>
         </form>
 
@@ -1806,9 +1842,10 @@
       <span>© 2027 IMERLISHVILI &amp; PARTNERS — Vakhtang Imerlishvili</span>
       <div class="footer-actions">
         <span data-ka="BOUTIQUE TRADE &amp; INVESTMENT HOUSE · From the Caucasus to the Savanna · Trade · Travel · Heritage"
-              data-en="BOUTIQUE TRADE &amp; INVESTMENT HOUSE · From the Caucasus to the Savanna · Trade · Travel · Heritage">BOUTIQUE TRADE &amp; INVESTMENT HOUSE · From the Caucasus to the Savanna · Trade · Travel · Heritage</span>
+              data-en="BOUTIQUE TRADE &amp; INVESTMENT HOUSE · From the Caucasus to the Savanna · Trade · Travel · Heritage"
+              data-ar="دار التجارة والاستثمار المتخصصة · من القوقاز إلى السافانا · التجارة · السفر · التراث">BOUTIQUE TRADE &amp; INVESTMENT HOUSE · From the Caucasus to the Savanna · Trade · Travel · Heritage</span>
         <button type="button" class="btn-secondary" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
-                data-ka="↑ ზემოთ" data-en="↑ Top">↑ ზემოთ</button>
+                data-ka="↑ ზემოთ" data-en="↑ Top" data-ar="↑ للأعلى">↑ ზემოთ</button>
       </div>
     </div>
   </footer>
@@ -1876,7 +1913,11 @@
     }
 
     function applyTranslationsToElement(el, lang) {
-      const val = el.getAttribute("data-" + lang) || el.getAttribute("data-en") || el.getAttribute("data-ka");
+      const val =
+        el.getAttribute("data-" + lang) ||
+        el.getAttribute("data-en") ||
+        el.getAttribute("data-ka") ||
+        el.getAttribute("data-ar");
       if (typeof val !== "string") return;
 
       if (el.tagName === "OPTION") {
@@ -1890,13 +1931,13 @@
     }
 
     function setLang(lang) {
-      const targetLang = lang === "en" ? "en" : "ka";
+      const targetLang = ["ka", "en", "ar"].includes(lang) ? lang : "ka";
       currentLang = targetLang;
 
       document.documentElement.setAttribute("lang", targetLang);
-      document.documentElement.setAttribute("dir", "ltr");
+      document.documentElement.setAttribute("dir", targetLang === "ar" ? "rtl" : "ltr");
 
-      ["ka", "en"].forEach(code => {
+      ["ka", "en", "ar"].forEach(code => {
         const btn = document.getElementById("btn-" + code);
         if (btn) {
           btn.classList.toggle("active", code === targetLang);
@@ -1904,10 +1945,15 @@
         }
       });
 
-      document.querySelectorAll("[data-ka]").forEach(el => applyTranslationsToElement(el, targetLang));
+      document.querySelectorAll("[data-ka], [data-en], [data-ar]").forEach(el => {
+        applyTranslationsToElement(el, targetLang);
+      });
 
-      document.querySelectorAll("[data-placeholder-ka]").forEach(el => {
-        const ph = el.getAttribute("data-placeholder-" + targetLang) || el.getAttribute("data-placeholder-ka");
+      document.querySelectorAll("[data-placeholder-ka], [data-placeholder-en], [data-placeholder-ar]").forEach(el => {
+        const ph =
+          el.getAttribute("data-placeholder-" + targetLang) ||
+          el.getAttribute("data-placeholder-en") ||
+          el.getAttribute("data-placeholder-ka");
         if (typeof ph === "string") {
           el.setAttribute("placeholder", ph);
         }
@@ -1939,6 +1985,7 @@
         item[fieldPrefix] ||
         item[fieldPrefix + "_en"] ||
         item[fieldPrefix + "_ka"] ||
+        item[fieldPrefix + "_ar"] ||
         ""
       );
     }
@@ -2047,9 +2094,14 @@
         return;
       }
 
+      const sourceLabel =
+        currentLang === "ar" ? "المصدر الأصلي ↗" : currentLang === "en" ? "Original Source ↗" : "Original Source ↗";
+      const pubPrefix =
+        currentLang === "ar" ? "تاريخ النشر" : "Published";
+
       grid.innerHTML = filtered.map(item => {
         const title = escapeHtml(getLocalizedField(item, "title"));
-        const summary = escapeHtml(item.summary || getLocalizedField(item, "summary"));
+        const summary = escapeHtml(getLocalizedField(item, "summary"));
         const sourceName = escapeHtml(item.source_name || "Official Source");
         const catLabel = escapeHtml(
           item.categoryLabel ||
@@ -2057,7 +2109,7 @@
           (item.categories && item.categories[0]) ||
           "Intelligence"
         );
-        const pubDate = item.published_at ? `Published: ${escapeHtml(item.published_at)}` : "";
+        const pubDate = item.published_at ? `${pubPrefix}: ${escapeHtml(item.published_at)}` : "";
         const safeUrl = isSafeHttpUrl(item.source_url) ? item.source_url : null;
 
         return `
@@ -2073,7 +2125,7 @@
             </div>
             ${
               safeUrl
-                ? `<div class="link-group"><a class="btn-link" href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer">Original Source ↗</a></div>`
+                ? `<div class="link-group"><a class="btn-link" href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer">${sourceLabel}</a></div>`
                 : ""
             }
           </article>
@@ -2106,10 +2158,14 @@
       } catch (err) {
         const reason = err && err.message ? err.message : "Fetch error";
         const hadExisting = approvedNewsItems.length > 0;
-        const msg =
-          currentLang === "en"
-            ? `Feed Unavailable (${reason}). ${hadExisting ? "Preserving last loaded approved feed." : "No fictional articles are displayed."}`
-            : `ფიდი მიუწვდომელია (${reason}). ${hadExisting ? "შენარჩუნებულია ბოლო დამტკიცებული ფიდი." : "მოგონილი სიახლეები არ იტვირთება."}`;
+        let msg;
+        if (currentLang === "ar") {
+          msg = `الخلاصة غير متاحة (${reason}). ${hadExisting ? "تم الإبقاء على آخر خلاصة معتمدة." : "لا يتم عرض أخبار وهمية."}`;
+        } else if (currentLang === "en") {
+          msg = `Feed Unavailable (${reason}). ${hadExisting ? "Preserving last loaded approved feed." : "No fictional articles are displayed."}`;
+        } else {
+          msg = `ფიდი მიუწვდომელია (${reason}). ${hadExisting ? "შენარჩუნებულია ბოლო დამტკიცებული ფიდი." : "მოგონილი სიახლეები არ იტვირთება."}`;
+        }
         showNewsAlert(msg);
       }
 
@@ -2148,22 +2204,24 @@
       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
       if (!fullName || !organization || !country || !emailAddress || !sectorOfInterest || !inquiryType || !projectSelect || !message) {
-        showFormFeedback(
-          "error",
-          currentLang === "en"
-            ? "Please complete all required fields (*)."
-            : "გთხოვთ შეავსოთ ყველა სავალდებულო ველი (*)."
-        );
+        const reqMsg =
+          currentLang === "ar"
+            ? "يرجى تعبئة جميع الحقول المطلوبة (*)."
+            : currentLang === "en"
+              ? "Please complete all required fields (*)."
+              : "გთხოვთ შეავსოთ ყველა სავალდებულო ველი (*).";
+        showFormFeedback("error", reqMsg);
         return;
       }
 
       if (!emailRegex.test(emailAddress)) {
-        showFormFeedback(
-          "error",
-          currentLang === "en"
-            ? "Please enter a valid email address."
-            : "გთხოვთ მიუთითოთ სწორი ელფოსტის მისამართი."
-        );
+        const mailMsg =
+          currentLang === "ar"
+            ? "يرجى إدخال عنوان بريد إلكتروني صحيح."
+            : currentLang === "en"
+              ? "Please enter a valid email address."
+              : "გთხოვთ მიუთითოთ სწორი ელფოსტის მისამართი.";
+        showFormFeedback("error", mailMsg);
         return;
       }
 
@@ -2208,29 +2266,35 @@
           throw new Error(serverError || ("Delivery failed with status " + response.status));
         }
 
-        showFormFeedback(
-          "success",
-          currentLang === "en"
-            ? `Thank you, ${fullName}. Your inquiry regarding "${projectSelect}" (${inquiryType}) has been submitted.`
-            : `მადლობა, ${fullName}! თქვენი მოთხოვნა („${projectSelect}“ · ${inquiryType}) წარმატებით გაიგზავნა.`
-        );
+        const okMsg =
+          currentLang === "ar"
+            ? `شكراً لك يا ${fullName}. تم إرسال استفسارك بخصوص "${projectSelect}" (${inquiryType}).`
+            : currentLang === "en"
+              ? `Thank you, ${fullName}. Your inquiry regarding "${projectSelect}" (${inquiryType}) has been submitted.`
+              : `მადლობა, ${fullName}! თქვენი მოთხოვნა („${projectSelect}“ · ${inquiryType}) წარმატებით გაიგზავნა.`;
+        showFormFeedback("success", okMsg);
         if (form) {
           form.reset();
         }
       } catch (error) {
         const isNetworkBlock = error instanceof TypeError || /failed to fetch/i.test(String(error && error.message || ""));
-        const hint = isNetworkBlock
-          ? (currentLang === "en"
-              ? " Network request was blocked or aborted before a response (check ad-blockers/shields, CORS/connection, or Formspree form status)."
-              : " ქსელური მოთხოვნა დაიბლოკა ან შეწყდა პასუხის მიღებამდე (შეამოწმეთ Ad-blocker/დაცვა, ინტერნეტი ან Formspree ფორმის სტატუსი).")
-          : "";
+        let hint = "";
+        if (isNetworkBlock) {
+          hint =
+            currentLang === "ar"
+              ? " تم حظر الطلب أو إيقافه قبل استلام الرد (تحقق من مانع الإعلانات أو الاتصال أو حالة Formspree)."
+              : currentLang === "en"
+                ? " Network request was blocked or aborted before a response (check ad-blockers/shields, CORS/connection, or Formspree form status)."
+                : " ქსელური მოთხოვნა დაიბლოკა ან შეწყდა პასუხის მიღებამდე (შეამოწმეთ Ad-blocker/დაცვა, ინტერნეტი ან Formspree ფორმის სტატუსი).";
+        }
         const detail = error && error.message ? ` (${error.message})` : "";
-        showFormFeedback(
-          "error",
-          currentLang === "en"
-            ? `There was a problem sending your message${detail}.${hint}`
-            : `შეტყობინების გაგზავნისას დაფიქსირდა ტექნიკური შეცდომა${detail}.${hint}`
-        );
+        const errMsg =
+          currentLang === "ar"
+            ? `حدثت مشكلة أثناء إرسال رسالتك${detail}.${hint}`
+            : currentLang === "en"
+              ? `There was a problem sending your message${detail}.${hint}`
+              : `შეტყობინების გაგზავნისას დაფიქსირდა ტექნიკური შეცდომა${detail}.${hint}`;
+        showFormFeedback("error", errMsg);
       } finally {
         isSubmittingInquiry = false;
         if (submitBtn) {
