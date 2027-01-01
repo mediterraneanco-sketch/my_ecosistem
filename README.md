@@ -10,7 +10,8 @@
 https://mediterraneanco-sketch.github.io/my_ecosistem/
 
 ## Overview
-**IMERLISHVILI & PARTNERS** is an independent international ecosystem and portfolio bringing together business initiatives, trade facilitation, tourism, hospitality, market intelligence, and cultural publications connecting **Georgia, East Africa, the Middle East, and global markets**.
+ვაკავშირებთ საქართველოს, აღმოსავლეთ აფრიკასა და ახლო აღმოსავლეთს: ვაჭრობა, მოგზაურობა და კულტურული მემკვიდრეობა.  
+*(Connecting Georgia, East Africa, and the Middle East: Trade, Travel, and Cultural Heritage.)*
 
 ## Core Pillars & Initiatives
 
