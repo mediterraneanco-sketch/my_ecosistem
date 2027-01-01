@@ -79,13 +79,28 @@
       scroll-behavior: smooth;
     }
 
+    html, body {
+      max-width: 100%;
+      overflow-x: clip;
+      background-color: var(--bg-main);
+    }
+
     body {
       font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', 'Noto Sans Arabic', sans-serif;
       background-color: var(--bg-main);
       color: var(--text-primary);
       line-height: 1.65;
       min-height: 100vh;
-      overflow-x: hidden;
+    }
+
+    html[dir="rtl"] body {
+      text-align: right;
+    }
+
+    html[dir="rtl"] .nav-inner,
+    html[dir="rtl"] .hero-grid,
+    html[dir="rtl"] .form-grid {
+      direction: rtl;
     }
 
     html[dir="rtl"] .desk-positioning-quote {
@@ -95,6 +110,12 @@
 
     html[dir="rtl"] .nav-links a {
       letter-spacing: 0;
+    }
+
+    html[dir="rtl"] #searchInput,
+    html[dir="rtl"] #emailAddress {
+      direction: ltr;
+      text-align: right;
     }
 
     :focus-visible {
@@ -1934,6 +1955,7 @@
       const targetLang = ["ka", "en", "ar"].includes(lang) ? lang : "ka";
       currentLang = targetLang;
 
+      closeMobileMenu();
       document.documentElement.setAttribute("lang", targetLang);
       document.documentElement.setAttribute("dir", targetLang === "ar" ? "rtl" : "ltr");
 
@@ -2094,14 +2116,12 @@
         return;
       }
 
-      const sourceLabel =
-        currentLang === "ar" ? "المصدر الأصلي ↗" : currentLang === "en" ? "Original Source ↗" : "Original Source ↗";
-      const pubPrefix =
-        currentLang === "ar" ? "تاريخ النشر" : "Published";
+      const sourceLabel = "Original Source ↗";
+      const pubPrefix = currentLang === "ar" ? "تاريخ النشر" : "Published";
 
       grid.innerHTML = filtered.map(item => {
         const title = escapeHtml(getLocalizedField(item, "title"));
-        const summary = escapeHtml(getLocalizedField(item, "summary"));
+        const summary = escapeHtml(item.summary || getLocalizedField(item, "summary"));
         const sourceName = escapeHtml(item.source_name || "Official Source");
         const catLabel = escapeHtml(
           item.categoryLabel ||
