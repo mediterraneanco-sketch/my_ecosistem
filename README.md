@@ -1,55 +1,51 @@
 # IMERLISHVILI & PARTNERS
 
-**კავკასიიდან სავანამდე** · *From the Caucasus to the Savanna*  
-**Trade · Travel · Culture · Investment**  
-`GEORGIA · EAST AFRICA · THE MIDDLE EAST`
+**კავკასიიდან სავანამდე** · Trade · Travel · Culture · Investment · Georgia · East Africa · The Middle East
+
+დამოუკიდებელი სტატიკური ვებპორტფელი (GitHub Pages), რომელიც აერთიანებს ბიზნესის, საერთაშორისო ვაჭრობის, საკონსულტაციო მომსახურების, ტურიზმის, კულტურული გამოცემებისა და შერჩეული ანალიტიკის მიმართულებებს.
+
+- **საჯარო URL:** `https://mediterraneanco-sketch.github.io/my_ecosistem/`
+- **დამფუძნებელი:** ვახტანგ იმერლიშვილი (Vakhtang Imerlishvili)
+- **ენები:** ქართული (`KA`), ინგლისური (`EN`)
 
 ---
 
-## 📌 მიმოხილვა
+## პორტფელის სტრუქტურა
 
-**IMERLISHVILI & PARTNERS** (*Boutique Trade & Investment House*) არის დამოუკიდებელი საერთაშორისო პორტფელისა და ეკოსისტემის პლატფორმა, რომელიც აკავშირებს საქართველოს, აღმოსავლეთ აფრიკასა და ახლო აღმოსავლეთს ბიზნესის, ვაჭრობის, ტურიზმის, სტუმარმასპინძლობის, საინვესტიციო და კულტურული ინიციატივების მიმართულებით.
-
-- **ლაივ-ვერსია:** [https://mediterraneanco-sketch.github.io/my_ecosistem/](https://mediterraneanco-sketch.github.io/my_ecosistem/)
-- **დამფუძნებელი:** Vakhtang Imerlishvili (ვახტანგ იმერლიშვილი)
-
----
-
-## 🧭 ეკოსისტემის მიმართულებები
-
-1. **Chargali Legacy** — ფშავის მემკვიდრეობა, ეკოტურიზმი და მთის სტუმარმასპინძლობა (ჩარგალი / ბოწახი).
-2. **Chargali Select** — ქართული ღვინის, ბრენდისა და ჭაჭის B2B ექსპორტი საერთაშორისო ბაზრებზე.
-3. **Two Roots (Travel & Hospitality)** — საერთაშორისო საკონსულტაციო მომსახურება, კერძო ავიაციის კოორდინაცია, Two Roots მცხეთა და ნატახტარი.
-4. **Africa Projects** — კენიური სპეც-ყავა (*Nandi Crest Coffee*), აგრო-ექსპორტი (*Kenya RiftBloom Exports*) და ანალიტიკური პლატფორმა (*Africa Forward Insights*).
-5. **Africa–Arabia Trade Desk** — დამოუკიდებელი სავაჭრო ფასილიტაცია ნაირობისა და სპარსეთის ყურის ქვეყნებს შორის (UAE, Saudi Arabia, Qatar).
-6. **Cultural Projects** — ვაჟა-ფშაველას ნაწარმოებების მრავალენოვანი ციფრული გამოცემები.
+1. **Chargali Legacy (`#chargali`)** — ფშავის ბუნებრივი და კულტურული მემკვიდრეობის, სტუმარმასპინძლობისა და ბლოგ-ჟურნალის პლატფორმა.
+2. **Chargali Select (`#chargali-select`)** — ქართული ღვინისა და სპირტიანი სასმელების B2B ექსპორტის მიმართულება.
+3. **Two Roots — Travel & Advisory (`#travel`)** — საერთაშორისო საკონსულტაციო მომსახურება, კერძო ავიაციის მიმოხილვა, მობილობა/ტრანსფერები, მცხეთის კაფე და ნატახტარის პროექტი.
+4. **Africa Projects (`#africa`)** — Nandi Crest Coffee, Kenya RiftBloom Exports და Africa Forward Insights.
+5. **Africa–Arabia Trade Desk (`#africa-arabia-trade-desk`)** — დამოუკიდებელი სავაჭრო სერვისებისა და ბიზნესფასილიტაციის პლატფორმა (ნაირობი ↔ UAE, საუდის არაბეთი, კატარი).
+6. **Cultural Projects (`#culture`)** — ვაჟა-ფშაველას ნაწარმოებების ციფრული ადაპტაციები (*„სტუმარ-მასპინძელი“*, *„შვლის ნუკრის ნაამბობი“*, *„ხმელი წიფელი“*, *„არწივი ვნახე დაჭრილი“*, *„ჩხიკვთა ქორწილი“*).
+7. **Profiles (`#profiles`)** — დამფუძნებლის პროფილები და ეკოსისტემის სოციალური არხები.
+8. **Intelligence (`#intelligence`)** — დინამიკურად ჩატვირთული დამტკიცებული მიმოხილვები (`data/intelligence-feed.json`) თემატური ფილტრებით.
+9. **Contact & Partnerships (`#contact-partnerships`)** — საკონტაქტო ფორმა (Formspree) პროექტის მიხედვით მარშრუტიზაციითა და honeypot დაცვით.
 
 ---
 
-## ⚙️ ტექნიკური დეტალები
+## ფაილები და მონაცემთა წყაროები
 
-- **არქიტექტურა:** მსუბუქი სტატიკური საიტი (HTML5 / CSS3 / Vanilla JS) — სერვერული ბაზის გარეშე.
-- **ჰოსტინგი:** GitHub Pages
-- **ენები:** ქართული (`KA`) / ინგლისური (`EN`) — ავტომატური დამახსოვრებით `localStorage`-ის (`prefLang`) მეშვეობით.
-- **ფორმა:** კლიენტის მხარის ვალიდაცია და [Formspree](https://formspree.io/) ინტეგრაცია ანტი-სპამ honeypot დაცვით.
-- **ანალიტიკის ფიდი:** დინამიური ჩატვირთვა `data/intelligence-feed.json`-დან (ავტომატური ფილტრაცია და დუბლიკატების გაწმენდა).
-- **SEO & Accessibility:**
-  - Open Graph & Twitter Card მეტამონაცემები
-  - JSON-LD (`schema.org/Organization`)
-  - `sitemap.xml` და `robots.txt`
-  - `theme-color` (`#0B1720`) მობილური ბრაუზერებისთვის
-  - `scroll-margin-top: 90px` sticky header-თან თავსებადობისთვის
-  - `aria-live="polite"` და `aria-pressed` ფილტრებისა და შეტყობინებებისთვის
+- `index.html` — სრული სტატიკური აპლიკაცია (სტილები, მარკაპი, `KA`/`EN` გადართვა, ძიება, ფილტრები და ფორმის დამუშავება).
+- `data/intelligence-feed.json` — დამტკიცებული ანალიტიკური ჩანაწერების JSON ფიდი. მოსალოდნელი სქემა:
 
----
-
-## 📂 რეპოზიტორიის სტრუქტურა
-
-```text
-my_ecosistem/
-├── index.html                  # მთავარი სტატიკური გვერდი
-├── sitemap.xml                 # საძიებო სისტემების რუკა
-├── robots.txt                  # ინდექსაციის წესები
-├── data/
-│   └── intelligence-feed.json  # შერჩეული სიახლეებისა და ანალიტიკის JSON ფიდი
-└── README.md                   # პროექტის დოკუმენტაცია
+```json
+{
+  "items": [
+    {
+      "id": "unique-id",
+      "status": "approved",
+      "categories": ["economy", "regional"],
+      "categoryLabel_ka": "ეკონომიკა",
+      "categoryLabel_en": "Economy",
+      "source_name": "Official Source",
+      "source_url": "[https://example.org/report](https://example.org/report)",
+      "published_at": "2027-01-02",
+      "title_ka": "სათაური ქართულად",
+      "title_en": "Title in English",
+      "summary_ka": "მოკლე შეჯამება ქართულად.",
+      "summary_en": "Short summary in English.",
+      "archived": false
+    }
+  ]
+}
