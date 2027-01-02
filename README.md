@@ -1,47 +1,55 @@
-# IMERLISHVILI & PARTNERS | Boutique Trade & Investment House
+# IMERLISHVILI & PARTNERS
 
-**From the Caucasus to the Savanna · Trade · Travel · Heritage**
-
-An independent portfolio of business, trade, tourism, hospitality, and cultural initiatives connecting Georgia, East Africa, the Middle East, and global markets.
-
-- **Live Website:** https://mediterraneanco-sketch.github.io/my_ecosistem/
-- **Languages:** Georgian (KA) / English (EN)
-- **Founder:** Vakhtang Imerlishvili
+**კავკასიიდან სავანამდე** · *From the Caucasus to the Savanna*  
+**Trade · Travel · Culture · Investment**  
+`GEORGIA · EAST AFRICA · THE MIDDLE EAST`
 
 ---
 
-## Core Sections & Initiatives
+## 📌 მიმოხილვა
 
-1. **Curated Economic, Business & Tourism Intelligence** (`#intelligence`)  
-   Loads approved briefing items from `data/intelligence-feed.json` with category filters (`All`, `Global Economy & Business`, `Tourism & Travel`, `East Africa, Middle East & Georgia`).
-2. **Chargali Legacy** (`#chargali`)  
-   Family-owned private initiative in Chargali / Pshavi uniting heritage, mountain hospitality, and cottage investment opportunities.
-3. **Chargali Select** (`#chargali-select`)  
-   B2B export platform connecting Georgian wine, brandy, chacha, and craft spirit producers with international importers and distributors.
-4. **Two Roots — International Advisory, Travel & Aviation** (`#travel`)  
-   Destination research, travel advisory, private aviation coordination, Mtskheta Café, Natakhtari development, and regional mobility/travel partners.
-5. **Africa Projects — Kenya & East Africa** (`#africa`)  
-   - **Nandi Crest Coffee** (high-altitude Kenyan Arabica)
-   - **Kenya RiftBloom Exports** (avocados, roses, fresh herbs)
-   - **Africa Forward Insights** (market, trade, logistics, and investment intelligence)
-6. **Africa–Arabia Trade Desk** (`#africa-arabia-trade-desk`)  
-   Independent trade services and business facilitation platform connecting East Africa (Kenya) with Middle Eastern markets (UAE, Saudi Arabia, Qatar).
-7. **Cultural Projects — Literary Editions** (`#culture`)  
-   Digital multilingual adaptations of Vazha-Pshavela's works (*Host and Guest*, *The Fawn’s Tale*, *The Withered Beech*, *The Wounded Eagle*, *The Wedding of the Jays*).
-8. **Founder & Social Channels** (`#profiles`)  
-   - **Instagram:** https://www.instagram.com/vakhtang.imerlishvili/
-   - **LinkedIn:** https://www.linkedin.com/in/vakhtang-imerlishvili-africa
-   - **X:** https://x.com/AFIInsights
-9. **Contact & Partnerships** (`#contact-partnerships`)  
-   Direct inquiry form powered by Formspree with client-side validation, anti-spam honeypot, and project-based routing.
+**IMERLISHVILI & PARTNERS** (*Boutique Trade & Investment House*) არის დამოუკიდებელი საერთაშორისო პორტფელისა და ეკოსისტემის პლატფორმა, რომელიც აკავშირებს საქართველოს, აღმოსავლეთ აფრიკასა და ახლო აღმოსავლეთს ბიზნესის, ვაჭრობის, ტურიზმის, სტუმარმასპინძლობის, საინვესტიციო და კულტურული ინიციატივების მიმართულებით.
+
+- **ლაივ-ვერსია:** [https://mediterraneanco-sketch.github.io/my_ecosistem/](https://mediterraneanco-sketch.github.io/my_ecosistem/)
+- **დამფუძნებელი:** Vakhtang Imerlishvili (ვახტანგ იმერლიშვილი)
 
 ---
 
-## Project Structure
+## 🧭 ეკოსისტემის მიმართულებები
+
+1. **Chargali Legacy** — ფშავის მემკვიდრეობა, ეკოტურიზმი და მთის სტუმარმასპინძლობა (ჩარგალი / ბოწახი).
+2. **Chargali Select** — ქართული ღვინის, ბრენდისა და ჭაჭის B2B ექსპორტი საერთაშორისო ბაზრებზე.
+3. **Two Roots (Travel & Hospitality)** — საერთაშორისო საკონსულტაციო მომსახურება, კერძო ავიაციის კოორდინაცია, Two Roots მცხეთა და ნატახტარი.
+4. **Africa Projects** — კენიური სპეც-ყავა (*Nandi Crest Coffee*), აგრო-ექსპორტი (*Kenya RiftBloom Exports*) და ანალიტიკური პლატფორმა (*Africa Forward Insights*).
+5. **Africa–Arabia Trade Desk** — დამოუკიდებელი სავაჭრო ფასილიტაცია ნაირობისა და სპარსეთის ყურის ქვეყნებს შორის (UAE, Saudi Arabia, Qatar).
+6. **Cultural Projects** — ვაჟა-ფშაველას ნაწარმოებების მრავალენოვანი ციფრული გამოცემები.
+
+---
+
+## ⚙️ ტექნიკური დეტალები
+
+- **არქიტექტურა:** მსუბუქი სტატიკური საიტი (HTML5 / CSS3 / Vanilla JS) — სერვერული ბაზის გარეშე.
+- **ჰოსტინგი:** GitHub Pages
+- **ენები:** ქართული (`KA`) / ინგლისური (`EN`) — ავტომატური დამახსოვრებით `localStorage`-ის (`prefLang`) მეშვეობით.
+- **ფორმა:** კლიენტის მხარის ვალიდაცია და [Formspree](https://formspree.io/) ინტეგრაცია ანტი-სპამ honeypot დაცვით.
+- **ანალიტიკის ფიდი:** დინამიური ჩატვირთვა `data/intelligence-feed.json`-დან (ავტომატური ფილტრაცია და დუბლიკატების გაწმენდა).
+- **SEO & Accessibility:**
+  - Open Graph & Twitter Card მეტამონაცემები
+  - JSON-LD (`schema.org/Organization`)
+  - `sitemap.xml` და `robots.txt`
+  - `theme-color` (`#0B1720`) მობილური ბრაუზერებისთვის
+  - `scroll-margin-top: 90px` sticky header-თან თავსებადობისთვის
+  - `aria-live="polite"` და `aria-pressed` ფილტრებისა და შეტყობინებებისთვის
+
+---
+
+## 📂 რეპოზიტორიის სტრუქტურა
 
 ```text
 my_ecosistem/
-├── index.html                  # Main single-page bilingual (KA/EN) website
+├── index.html                  # მთავარი სტატიკური გვერდი
+├── sitemap.xml                 # საძიებო სისტემების რუკა
+├── robots.txt                  # ინდექსაციის წესები
 ├── data/
-│   └── intelligence-feed.json  # Curated news/intelligence feed (optional/dynamic)
-└── README.md
+│   └── intelligence-feed.json  # შერჩეული სიახლეებისა და ანალიტიკის JSON ფიდი
+└── README.md                   # პროექტის დოკუმენტაცია
