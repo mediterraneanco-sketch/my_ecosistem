@@ -1,46 +1,41 @@
-# IMERLISHVILI & PARTNERS — Boutique Trade & Investment House
+# IMERLISHVILI & PARTNERS | Boutique Trade & Investment House
 
 **From the Caucasus to the Savanna · Trade · Travel · Heritage**
 
-ორენოვანი (**KA / EN**, `dir="ltr"`) პორტფოლიო და ეკოსისტემის ჰაბი, რომელიც აერთიანებს საქართველოს, აღმოსავლეთ აფრიკისა და ახლო აღმოსავლეთის ბიზნეს, სავაჭრო, ტურისტულ, საკონსულტაციო და კულტურულ ინიციატივებს.
+ოფიციალური ვებსაიტი: [https://mediterraneanco-sketch.github.io/my_ecosistem/](https://mediterraneanco-sketch.github.io/my_ecosistem/)
 
-- **Live URL:** `https://mediterraneanco-sketch.github.io/my_ecosistem/`
-- **Founder:** Vakhtang Imerlishvili
-- **Contact Form Endpoint:** Formspree (`https://formspree.io/f/xzegwbrq`)
-- **Intelligence Feed Source:** `data/intelligence-feed.json`
+დამოუკიდებელი პორტფელი, რომელიც აერთიანებს ბიზნეს, საერთაშორისო ვაჭრობის, ტურიზმის, სტუმარმასპინძლობისა და კულტურული მემკვიდრეობის ინიციატივებს საქართველოს, აღმოსავლეთ აფრიკისა და ახლო აღმოსავლეთის ბაზრებზე.
 
 ---
 
-## ძირითადი ფუნქციონალი
+## ძირითადი შესაძლებლობები
 
-- **ორენოვანი ინტერფეისი (`KA` / `EN`):** გადართვა `setLang()` ფუნქციით (`Noto Sans Georgian` და `Plus Jakarta Sans` შრიფტები, ყოველთვის `dir="ltr"`).
-- **რესპონსიული ნავიგაცია:** Sticky Header, მობილური Drawer მენიუ (`toggleMobileMenu()`, `closeMobileMenu()`) და `overflow-x: hidden` `body`-ზე.
-- **პროექტების ძიება:** ცოცხალი ფილტრაცია (`filterCards()`) პროექტების ბარათებში.
-- **Curated Intelligence Feed:** `data/intelligence-feed.json`-ის ჩატვირთვა `loadApprovedNewsFeed()`-ით, `approved` სტატუსისა და HTTP/HTTPS URL-ის ვალიდაციით, დუბლიკატების ფილტრაციით და კატეგორიების ფილტრებით (`All`, `A. Global Economy & Business`, `B. Tourism & Travel`, `C. East Africa, Middle East & Georgia`).
-- **პარტნიორობისა და ვაჭრობის ფორმა:** Honeypot (`websiteTrap`), ელფოსტის ვალიდაცია, `ECOSYSTEM_INTEGRATION.projectRouting` მარშრუტიზაცია და JSON გაგზავნა Formspree-ზე (`handlePartnershipSubmit()`).
-
----
-
-## სექციები და მიმართულებები
-
-| # | სექცია | Anchor ID | ძირითადი შინაარსი |
-| :--- | :--- | :--- | :--- |
-| **01** | Chargali Legacy | `#chargali` | ფშავის მემკვიდრეობა, მთავარი საიტი, ბლოგ-ჟურნალი და სოციალური არხები |
-| **02** | Chargali Select | `#chargali-select` | B2B ექსპორტი და ქართული სასმელები |
-| **03** | Two Roots Advisory, Travel & Aviation | `#travel` | საერთაშორისო კონსულტაცია, ავიაცია, რეგიონული პარტნიორები, მცხეთის კაფე და ნატახტარი |
-| **04** | Africa Projects | `#africa` | Nandi Crest Coffee, Kenya RiftBloom Exports, Africa Forward Insights |
-| **—** | Africa–Arabia Trade Desk | `#africa-arabia-trade-desk` | დამოუკიდებელი სავაჭრო ფასილიტაცია (ნairobi ↔ UAE / Saudi Arabia / Qatar) |
-| **05** | Cultural Projects | `#culture` | ვაჟა-ფშაველას ნაწარმოებების ციფრული ადაპტაციები |
-| **06** | Founder & Profiles | `#profiles` | დამფუძნებლის არხები და Facebook-ის გაზიარებული ბმულები |
-| **07** | Contact & Partnerships | `#contact-partnerships` | სავაჭრო და პარტნიორული მოთხოვნების ფორმა |
+- **სამენოვანი ინტერფეისი (`KA` / `EN` / `AR`):** სრული ლოკალიზაცია ქართულ, ინგლისურ და არაბულ (RTL მხარდაჭერით) ენებზე.
+- **რეალურ დროში ძიება და ფილტრაცია:** პროექტის ბარათების ძიება დასახელების, მიმართულების ან ენის მიხედვით.
+- **ანალიტიკური სიახლეების მოდული:** `data/intelligence-feed.json`-ზე დაფუძნებული ფიდი კატეგორიის ფილტრებით (გლობალური ეკონომიკა, ტურიზმი, რეგიონული მიმოხილვა).
+- **ინტეგრირებული საკონტაქტო ფორმა:** Formspree-ზე მიბმული მოთხოვნის ფორმა სპამისგან დაცვით (honeypot), ვალიდაციითა და პროექტის მიხედვით ავტომატური მარშრუტიზაციით.
+- **რესპონსიული დიზაინი:** სრულად ადაპტირებული დესკტოპ და მობილურ ეკრანებზე (მობილური მენიუ, ოპტიმიზებული ბადეები).
 
 ---
 
-## რეპოზიტორიის სტრუქტურა
+## ვებსაიტის სტრუქტურა
+
+1. **Chargali Legacy** — ფშავის მემკვიდრეობა, ეკო-ტურიზმი, საკოტეჯე ინვესტიციები და ბლოგ-ჟურნალი.
+2. **Chargali Select** — B2B ექსპორტი და ქართული სასმელების (ღვინო, ბრენდი, ჭაჭა) პლატფორმა.
+3. **Two Roots — International Advisory & Coordination** — საერთაშორისო საკონსულტაციო მომსახურება, კერძო ავიაცია, ტურიზმი (`Great Times Tours & Travel`), მცხეთის კაფე და ნატახტარის პროექტი.
+4. **Africa Projects** — `Nandi Crest Coffee`, `Kenya RiftBloom Exports`, `Africa Forward Insights`.
+5. **Africa–Arabia Trade Desk** — დამოუკიდებელი საერთაშორისო სავაჭრო სერვისები და ბიზნესფასილიტაცია (ნაირობი ↔ ახლო აღმოსავლეთი).
+6. **Cultural Projects** — Vazha-Pshavela-ს ნაწარმოებების მრავალენოვანი ციფრული ადაპტაციები.
+7. **Founder & Social Channels** — დამფუძნებლის (Vakhtang Imerlishvili) პროფილები და სოციალური არხები.
+8. **Curated Intelligence & Contact** — ეკონომიკური ანალიტიკის ფანჯარა და პარტნიორობის/სავაჭრო შესაძლებლობის განხილვის ფორმა.
+
+---
+
+## ფაილების სტრუქტურა
 
 ```text
-.
-├── index.html                  # მთავარი ერთგვერდიანი KA/EN პორტფოლიო-ჰაბი
+my_ecosistem/
+├── index.html                   # მთავარი სამენოვანი ვებგვერდი (HTML / CSS / JS)
 ├── data/
-│   └── intelligence-feed.json  # დამტკიცებული ეკონომიკური და ტურისტული ფიდი
-└── README.md                   # დოკუმენტაცია
+│   └── intelligence-feed.json   # დამტკიცებული ანალიტიკური სიახლეების JSON ფიდი
+└── README.md                    # პროექტის დოკუმენტაცია
