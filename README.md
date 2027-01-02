@@ -2,40 +2,46 @@
 
 **From the Caucasus to the Savanna · Trade · Travel · Heritage**
 
-ოფიციალური ვებსაიტი: [https://mediterraneanco-sketch.github.io/my_ecosistem/](https://mediterraneanco-sketch.github.io/my_ecosistem/)
+An independent portfolio of business, trade, tourism, hospitality, and cultural initiatives connecting Georgia, East Africa, the Middle East, and global markets.
 
-დამოუკიდებელი პორტფელი, რომელიც აერთიანებს ბიზნეს, საერთაშორისო ვაჭრობის, ტურიზმის, სტუმარმასპინძლობისა და კულტურული მემკვიდრეობის ინიციატივებს საქართველოს, აღმოსავლეთ აფრიკისა და ახლო აღმოსავლეთის ბაზრებზე.
-
----
-
-## ძირითადი შესაძლებლობები
-
-- **ორენოვანი ინტერფეისი (`KA` / `EN`):** სრული ლოკალიზაცია ქართულ და ინგლისურ ენებზე.
-- **რეალურ დროში ძიება და ფილტრაცია:** პროექტის ბარათების ძიება დასახელების, მიმართულების ან ენის მიხედვით.
-- **ანალიტიკური სიახლეების მოდული:** `data/intelligence-feed.json`-ზე დაფუძნებული ფიდი კატეგორიის ფილტრებით (გლობალური ეკონომიკა, ტურიზმი, რეგიონული მიმოხილვა).
-- **ინტეგრირებული საკონტაქტო ფორმა:** Formspree-ზე მიბმული მოთხოვნის ფორმა სპამისგან დაცვით (honeypot), ვალიდაციითა და პროექტის მიხედვით ავტომატური მარშრუტიზაციით.
-- **რესპონსიული დიზაინი:** სრულად ადაპტირებული დესკტოპ და მობილურ ეკრანებზე (მობილური მენიუ, ოპტიმიზებული ბადეები).
+- **Live Website:** https://mediterraneanco-sketch.github.io/my_ecosistem/
+- **Languages:** Georgian (KA) / English (EN)
+- **Founder:** Vakhtang Imerlishvili
 
 ---
 
-## ვებსაიტის სტრუქტურა
+## Core Sections & Initiatives
 
-1. **Chargali Legacy** — ფშავის მემკვიდრეობა, ეკო-ტურიზმი, საკოტეჯე ინვესტიციები და ბლოგ-ჟურნალი.
-2. **Chargali Select** — B2B ექსპორტი და ქართული სასმელების (ღვინო, ბრენდი, ჭაჭა) პლატფორმა.
-3. **Two Roots — International Advisory & Coordination** — საერთაშორისო საკონსულტაციო მომსახურება, კერძო ავიაცია, ტურიზმი (`Great Times Tours & Travel`), მცხეთის კაფე და ნატახტარის პროექტი.
-4. **Africa Projects** — `Nandi Crest Coffee`, `Kenya RiftBloom Exports`, `Africa Forward Insights`.
-5. **Africa–Arabia Trade Desk** — დამოუკიდებელი საერთაშორისო სავაჭრო სერვისები და ბიზნესფასილიტაცია (ნაირობი ↔ ახლო აღმოსავლეთი).
-6. **Cultural Projects** — Vazha-Pshavela-ს ნაწარმოებების მრავალენოვანი ციფრული ადაპტაციები.
-7. **Founder & Social Channels** — დამფუძნებლის (Vakhtang Imerlishvili) პროფილები და სოციალური არხები.
-8. **Curated Intelligence & Contact** — ეკონომიკური ანალიტიკის ფანჯარა და პარტნიორობის/სავაჭრო შესაძლებლობის განხილვის ფორმა.
+1. **Curated Economic, Business & Tourism Intelligence** (`#intelligence`)  
+   Loads approved briefing items from `data/intelligence-feed.json` with category filters (`All`, `Global Economy & Business`, `Tourism & Travel`, `East Africa, Middle East & Georgia`).
+2. **Chargali Legacy** (`#chargali`)  
+   Family-owned private initiative in Chargali / Pshavi uniting heritage, mountain hospitality, and cottage investment opportunities.
+3. **Chargali Select** (`#chargali-select`)  
+   B2B export platform connecting Georgian wine, brandy, chacha, and craft spirit producers with international importers and distributors.
+4. **Two Roots — International Advisory, Travel & Aviation** (`#travel`)  
+   Destination research, travel advisory, private aviation coordination, Mtskheta Café, Natakhtari development, and regional mobility/travel partners.
+5. **Africa Projects — Kenya & East Africa** (`#africa`)  
+   - **Nandi Crest Coffee** (high-altitude Kenyan Arabica)
+   - **Kenya RiftBloom Exports** (avocados, roses, fresh herbs)
+   - **Africa Forward Insights** (market, trade, logistics, and investment intelligence)
+6. **Africa–Arabia Trade Desk** (`#africa-arabia-trade-desk`)  
+   Independent trade services and business facilitation platform connecting East Africa (Kenya) with Middle Eastern markets (UAE, Saudi Arabia, Qatar).
+7. **Cultural Projects — Literary Editions** (`#culture`)  
+   Digital multilingual adaptations of Vazha-Pshavela's works (*Host and Guest*, *The Fawn’s Tale*, *The Withered Beech*, *The Wounded Eagle*, *The Wedding of the Jays*).
+8. **Founder & Social Channels** (`#profiles`)  
+   - **Instagram:** https://www.instagram.com/vakhtang.imerlishvili/
+   - **LinkedIn:** https://www.linkedin.com/in/vakhtang-imerlishvili-africa
+   - **X:** https://x.com/AFIInsights
+9. **Contact & Partnerships** (`#contact-partnerships`)  
+   Direct inquiry form powered by Formspree with client-side validation, anti-spam honeypot, and project-based routing.
 
 ---
 
-## ფაილების სტრუქტურა
+## Project Structure
 
 ```text
 my_ecosistem/
-├── index.html                   # მთავარი ორენოვანი ვებგვერდი (HTML / CSS / JS)
+├── index.html                  # Main single-page bilingual (KA/EN) website
 ├── data/
-│   └── intelligence-feed.json   # დამტკიცებული ანალიტიკური სიახლეების JSON ფიდი
-└── README.md                    # პროექტის დოკუმენტაცია
+│   └── intelligence-feed.json  # Curated news/intelligence feed (optional/dynamic)
+└── README.md
